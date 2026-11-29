@@ -14,6 +14,24 @@ Train two small residual depth heads with the same initialization, frozen RGB fe
 - A better depth loss is insufficient to scale. Look for consistent gains in exact photographed owners and IDs at a comparable extras budget across both folds and more than one family. A gain only under independently refit translations or an oracle stays diagnostic. An improvement in depth without a placement improvement warrants locating the decoder failure before further fitting.
 - When a depth-input gain survives decoding, test whether source normals add independent evidence. For normals, judge geometry such as a change of facing or a step between parallel planes before adding more model heads.
 
+```mermaid
+flowchart LR
+    A[One screenshot] --> B[Frozen RGB reader]
+    A --> C[Frozen Depth Anything V2]
+    A --> D[Frozen MoGe-2]
+    B --> E[Foreground, material, center rays and pose]
+    C --> F[Relative depth converted to blocks]
+    B --> G[Small fitted residual comparison]
+    F -. Prior arm .-> G
+    F --> H[One-pass local depth comparison]
+    D --> H
+    E --> I[Round, combine votes and assign IDs]
+    G --> I
+    H --> I
+```
+
+The two depth trials offer alternative fields to the same voxel consumer. The frozen affine-only arm bypasses both. Minecraft labels train the small heads and grade the decoded output after source choices are fixed.
+
 ## Frozen normal-map preflight
 
 The archived Appearance Grid maps already exist for the primary cohort. Compare the angular jump in MoGe-2 normals and the magnitude of the Depth Anything V2 inverse-depth jump at the same adjacent native sample locations. Visible face labels supply geometric classes for grading only. No model was fitted for this check.
@@ -106,3 +124,24 @@ python -m evaluation.pretrained_plane_continuity --root $data --train "$snapshot
 The Astra Medium reviewer recommended a decoder intervention before training another metric head. The next test keeps the frozen V1 affine field, foreground, material, RGB pose, center rays, strongest-patch anchor and original registration. Both comparison arms use the same frozen MoGe normals for plane projection. Only one also uses normals to decide which immediate neighbors probably share a plane. Project a neighbor's block-center depth onto the recipient ray, aggregate the proposals once, and cap the movement at half a block. No connected-component merge or downstream iteration is involved. A separately labeled reference-plane gate uses the same projection rule to diagnose this one update.
 
 The reviewer flagged that a visible face and its block center are separated by half a block for unit cubes. Decorative faces can have different offsets even when their visible planes coincide. Score cube and decorative owner-candidate changes separately. If the reference gate offers little benefit, compare a source-estimated lattice rounding phase with the current single-patch anchor. If accurate neighbor links rescue placements and learned links lose them, inspect the links that actually change a rounded candidate. Keep the direct affine baseline. Distillation remains a separate future question with a matched RGB-only student and full build scoring.
+
+### One-pass depth sharing between nearby patches
+
+All 32 frozen affine no-ops reproduced. Every arm uses the same fixed original affine translation. Both source arms use MoGe for the plane projection. Their difference isolates the additional input to the continuity gate.
+
+| Fold and gate | Position hits | Own pos / own pos + ID | Extras | Own pos + ID with ≥8 votes | Extras with ≥8 votes |
+| --- | ---: | ---: | ---: | ---: | ---: |
+| Primary · unchanged | 2,109 | 257 / 35 | 9,207 | 32 | 5,447 |
+| Primary · RGB + depth | 2,090 | 257 / 31 | 9,097 | 28 | 5,427 |
+| Primary · RGB + depth + normal | 2,083 | 258 / 33 | 9,078 | 29 | 5,432 |
+| Primary · reference plane | 2,067 | 253 / 32 | 8,897 | 31 | 5,413 |
+| Secondary · unchanged | 2,161 | 264 / 52 | 8,454 | 43 | 4,774 |
+| Secondary · RGB + depth | 2,151 | 260 / 52 | 8,364 | 45 | 4,747 |
+| Secondary · RGB + depth + normal | 2,151 | 259 / 50 | 8,330 | 43 | 4,742 |
+| Secondary · reference plane | 2,119 | 260 / 51 | 8,102 | 43 | 4,727 |
+
+The combined source gate changes 9,373 primary and 8,278 secondary rounded patch votes. Full cubes gain and lose their only exact position candidate in 4 and 16 owners on primary and 1 and 18 on secondary. Decorative owners gain zero and lose one across both folds. Of accepted links with two known owners, 94.6% on primary and 95.0% on secondary remain within one owner. The combined gate produces fewer extras and loses two exact photographed IDs on each fold. Even the reference-plane gate removes false positions while losing exact IDs. Accurate plane membership alone cannot turn this particular projection and median update into a placement gain. Keep it as a diagnostic and test lattice phase before changing the weights again. [Decoded placement and vote transition trace](plane-smoothing.json)
+
+```powershell
+python -m evaluation.pretrained_plane_smoothing --root $data --continuity "$out/plane-continuity.json" --secondary-normals "$out/normal-cache-secondary" --out "$out/plane-smoothing.json"
+```
