@@ -239,3 +239,24 @@ Replaying the full selected angles over both development folds matches every sav
 ```powershell
 python -m evaluation.pretrained_pose_spatial_check --root $data --out "$out/pose-spatial-check.json"
 ```
+
+### Remove each external model in turn
+
+Complete the two-by-two comparison by using MoGe refinement with the original RGB metric-depth field. Replay all raw RGB controls and exact MoGe choices. Reuse the frozen affine and affine-plus-MoGe scores from the verified orientation receipt. Score the stand-alone builds with their ordinary whole-build translations.
+
+| Fold and external input | Position F1 | Typed F1 | Own pos / own pos + ID | Extras |
+| --- | ---: | ---: | ---: | ---: |
+| Primary · RGB only | 23.15% | 2.80% | 137 / 33 | 7,614 |
+| Primary · MoGe only | 22.85% | 2.77% | 174 / 39 | 7,630 |
+| Primary · Depth Anything only | 26.56% | 3.87% | 257 / 35 | 9,207 |
+| Primary · both | 29.47% | 4.07% | 422 / 55 | 8,804 |
+| Secondary · RGB only | 22.06% | 2.31% | 222 / 28 | 7,576 |
+| Secondary · MoGe only | 22.51% | 2.47% | 226 / 25 | 7,510 |
+| Secondary · Depth Anything only | 26.82% | 4.32% | 264 / 52 | 8,454 |
+| Secondary · both | 28.90% | 4.56% | 390 / 70 | 8,111 |
+
+Adding the MoGe camera correction to the Depth Anything arm improves exact photographed IDs and reduces extras in both folds. Removing Depth Anything while keeping MoGe loses both placement and typing gains, although it also emits fewer extras. The two maps contribute different evidence. This comparison does not establish that the combined arm holds its lead at the RGB-only extras budget or across a fresh cohort. [Four-cell matched ablation](pose-depth-ablation.json)
+
+```powershell
+python -m evaluation.pretrained_pose_depth_ablation --root $data --pose-receipt experiments/pretrained-depth-prior/normal-pose.json --secondary-normals "$out/normal-cache-secondary" --out "$out/pose-depth-ablation.json"
+```
