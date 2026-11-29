@@ -45,3 +45,12 @@ python -m training.camera_relative @fit --out runs/camera-pilot/camera.pt
 python -m evaluation.camera_relative_pilot --root $root --train $train --development $dev --baseline runs/camera-pilot/baseline.pt --challenger runs/camera-pilot/camera.pt --atlas $atlas --out runs/camera-pilot/scores.json
 python -m evaluation.camera_geometry_oracles --root $root --train $train --development $dev --baseline runs/camera-pilot/baseline.pt --challenger runs/camera-pilot/camera.pt --out runs/camera-pilot/oracles.json
 ```
+
+For the archived control use the cached Python 3.12 environment with the pinned ONNX Runtime and OpenCV wheels from the fixture library. The scripts resolve the cached dependencies from `--runtime`.
+
+```powershell
+& $scorePython -m evaluation.v1_control --root $root --train $train --development $dev --legacy ../../minecraft-image-reconstruction --runtime "$shared/runtime" --atlas $atlas --out runs/camera-pilot/v1-full
+& $scorePython -m evaluation.v1_ownership_audit --root $root --development $dev --legacy ../../minecraft-image-reconstruction --runtime "$shared/runtime" --replay runs/camera-pilot/v1-full --out runs/camera-pilot/v1-ownership.json
+& $scorePython -m evaluation.cache_source_depth --root $root --snapshot $train --legacy ../../minecraft-image-reconstruction --runtime "$shared/runtime" --out runs/camera-pilot/source-depth-train
+python -m evaluation.depth_order_audit --root $root --development $dev --checkpoint runs/camera-pilot/camera.pt --legacy-run runs/camera-pilot/v1-full --out runs/camera-pilot/depth-order.json
+```
