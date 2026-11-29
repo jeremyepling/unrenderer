@@ -49,6 +49,8 @@ def main():
         parser.add_argument("--" + arg, type=Path, required=True)
     parser.add_argument("--epochs", type=int, default=5)
     parser.add_argument("--seed", type=int, default=17)
+    parser.add_argument("--shuffle-seed", type=int,
+                        help="Set sample order independently of model initialization.")
     parser.add_argument("--native-ownership", action="store_true")
     parser.add_argument("--native-coordinate-classification", action="store_true",
                         help="Classify visible relative XYZ coordinates on the native reader.")
@@ -93,11 +95,13 @@ def main():
              else Reader(len(materials))).to(args.device)
     optimizer = torch.optim.Adam(model.parameters(), lr=0.003)
     geometry_metric = "visible_xyz_smooth_l1" if coordinate_sizes is None else "visible_xyz_ce"
+    shuffle = (None if args.shuffle_seed is None
+               else torch.Generator().manual_seed(args.shuffle_seed))
     args.out.parent.mkdir(parents=True, exist_ok=True)
     curve = []
     for epoch in range(1, args.epochs + 1):
         totals = [0.0, 0.0, 0.0]
-        for index in torch.randperm(len(samples)).tolist():
+        for index in torch.randperm(len(samples), generator=shuffle).tolist():
             image, labels, xyz, owner = (t.to(args.device) for t in samples[index])
             outputs = model(image)
             logits, positions = outputs[:2]
@@ -130,6 +134,8 @@ def main():
                               epochs=epoch, seed=args.seed)
             if coordinate_sizes is not None:
                 checkpoint["coordinate_sizes"] = coordinate_sizes
+            if args.shuffle_seed is not None:
+                checkpoint["shuffle_seed"] = args.shuffle_seed
             torch.save(checkpoint, path)
         if args.track:
             args.out.with_suffix(".curve.json").write_text(json.dumps(curve, indent=2))
