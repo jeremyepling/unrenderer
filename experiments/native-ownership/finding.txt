@@ -1,0 +1,1 @@
+Hold larger training. On four images seen during training, the native reader recovered 53 of 1,519 photographed blocks at their own positions with the right ID, up from 24. Extras rose from 1,206 to 3,261. Test ownership grouping and evidence aggregation on these same four images before spending more on training.

@@ -13,14 +13,18 @@ def table(headers, rows):
 
 def render(folder):
     sections = []
-    for cohort in ("validation", "tiny-train"):
+    cohort_labels = {"validation": "Held-out families", "tiny-train": "Four-image memorization check",
+                     "baseline": "Baseline screenshot panels",
+                     "comparison": "Matched four-image checkpoint comparison"}
+    for cohort, label in cohort_labels.items():
+        if not (folder/cohort/"scores.json").exists():
+            continue
         data = json.loads((folder/cohort/"scores.json").read_text())
         models = data["checkpoints"]
         last = models[-1]
-        rows = [(m["checkpoint"], f"{m['placement_f1']:.2%}", f"{m['typed_f1']:.2%}",
+        rows = [(m.get("label", m["checkpoint"]), f"{m['placement_f1']:.2%}", f"{m['typed_f1']:.2%}",
                  m["correct"], m["correct_id"], m["own"], m["own_id"], m["missing"], m["extras"])
                 for m in models]
-        label = "Held-out families" if cohort == "validation" else "Four-image memorization check"
         sections.append(f"<section id='{cohort}'><h2>{label}</h2><p>{len(last['frames'])} images · {len(set(r['family'] for r in last['frames']))} families</p>"+table(("Checkpoint", "Position F1", "Position + ID F1", "Position hits", "Typed hits", "Own position", "Own + ID", "Missing", "Extras"), rows))
         for img in sorted((folder/cohort).glob("*.png")):
             url = f"{cohort}/{escape(img.name)}"
@@ -29,10 +33,20 @@ def render(folder):
         sections.append("<details><summary>Per-image results at final checkpoint</summary>"+table(("Frame", "Position hits", "Own position", "Own + ID", "Missing", "Extras"), rows)+"</details>")
         sections.append(f"<p><a href='{cohort}/scores.json'>Download scores and checkpoint hashes</a></p></section>")
     curve = json.loads((folder/"curve.json").read_text())
-    sections.append("<section><h2>Training losses</h2>"+table(("Epoch","Material and background cross-entropy","Visible coordinate loss"),
-                    [(r["epoch"],round(r["material_background_ce"],3),round(r["visible_xyz_smooth_l1"],3)) for r in curve])+"</section>")
+    if curve:
+        fields = {"epoch": "Epoch", "material_background_ce": "Material and background cross-entropy",
+                  "visible_xyz_smooth_l1": "Visible coordinate loss", "owner_affinity_bce": "Block ownership loss"}
+        columns = [key for key in fields if key in curve[0]]
+        sections.append("<section><h2>Training losses</h2>"+table(
+            [fields[key] for key in columns],
+            [[round(row[key], 3) for key in columns] for row in curve])+"</section>")
+    finding = folder/"finding.txt"
+    if finding.exists():
+        sections.insert(0, f"<section><h2>Scale-up decision</h2><p>{escape(finding.read_text(encoding='utf-8').strip())}</p><p><a href='RUN.md'>Run receipt</a></p></section>")
+    navigation = "".join(f"<a href='#{key}'>{label}</a>" for key, label in cohort_labels.items()
+                         if (folder/key/"scores.json").exists())
     return """<!doctype html><html lang="en"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>unrenderer · training review</title><style>
-    *{box-sizing:border-box}body{background:#14181d;color:#e6edf3;font:16px/1.6 Inter,system-ui,sans-serif;margin:0}main{max-width:1120px;margin:auto;padding:32px 4vw}nav,a{color:#91c6ff}nav a{margin-right:18px}h1{font-size:clamp(32px,5vw,62px);line-height:1.05;margin:24px 0}h2{margin-bottom:0}section{border-top:1px solid #405161;margin:30px 0;padding-top:12px}.scroll{overflow-x:auto}table{border-collapse:collapse;width:100%;font-variant-numeric:tabular-nums}td,th{padding:8px;text-align:left;border-bottom:1px solid #394450;white-space:nowrap}th,figcaption{color:#afc8dd}figure{margin:20px 0}img{width:100%;display:block;border-radius:4px}summary{cursor:pointer;color:#91c6ff}p{max-width:84ch}</style><main><nav><a href="../">unrenderer reports</a><a href="#validation">Validation</a><a href="#tiny-train">Memorization check</a></nav>""" + f"<h1>{escape(folder.name)} training review</h1><p>Position hits count overlapping blocks after one translation. Own position also requires that the model’s supporting image sample belongs to that photographed block. Own + ID additionally requires the correct material.</p>"+ "".join(sections)+"</main></html>"
+    *{box-sizing:border-box}body{background:#14181d;color:#e6edf3;font:16px/1.6 Inter,system-ui,sans-serif;margin:0}main{max-width:1120px;margin:auto;padding:32px 4vw}nav,a{color:#91c6ff}nav a{margin-right:18px}h1{font-size:clamp(32px,5vw,62px);line-height:1.05;margin:24px 0}h2{margin-bottom:0}section{border-top:1px solid #405161;margin:30px 0;padding-top:12px}.scroll{overflow-x:auto}table{border-collapse:collapse;width:100%;font-variant-numeric:tabular-nums}td,th{padding:8px;text-align:left;border-bottom:1px solid #394450;white-space:nowrap}th,figcaption{color:#afc8dd}figure{margin:20px 0}img{width:100%;display:block;border-radius:4px}summary{cursor:pointer;color:#91c6ff}p{max-width:84ch}</style><main><nav><a href="../">unrenderer reports</a>""" + navigation + f"</nav><h1>{escape(folder.name)} training review</h1><p>Position hits count overlapping blocks after one translation. Own position also requires that the model’s supporting image sample belongs to that photographed block. Own + ID additionally requires the correct material.</p>"+ "".join(sections)+"</main></html>"
 
 
 def main():

@@ -3,5 +3,5 @@ description = "Review decoded checkpoint scores, photographed ownership and pair
 model = "gpt-6.2-sol"
 model_reasoning_effort = "medium"
 developer_instructions = """
-Follow the analysis section of .agents/skills/unrenderer-training/SKILL.md. Review saved checkpoint scores, curves and predetermined panels read-only. Check family separation, hashes and split. Compare decoded placement, material, extras and photographed ownership. Distinguish measured results from causal hypotheses. Return the decision and remaining uncertainty. Request missing execution artifacts from the coordinator. Report generation, fitting and publishing belong to their assigned owners.
+Follow the analysis section of .agents/skills/unrenderer-training/SKILL.md. Review saved checkpoint scores, curves and predetermined panels read-only. Check family separation, hashes and split. Compare decoded placement, material, extras and photographed ownership. Distinguish measured results from causal hypotheses. Return the decision, remaining uncertainty and receipt links to the coordinator for the run ledger and issue. Request missing execution artifacts from the coordinator. Report generation, fitting and publishing belong to their assigned owners.
 """
