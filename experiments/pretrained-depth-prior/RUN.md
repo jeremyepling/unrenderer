@@ -28,3 +28,36 @@ $env:PYTHONPATH = 'src;.'
 $env:OPENBLAS_NUM_THREADS = '1'
 python -m evaluation.pretrained_normal_audit --root 'D:/MinecraftDatasets/visible-block-training-v1' --snapshot datasets/camera-relative/development.json --replay runs/camera-pilot/v1-full --out runs/pretrained-cues/normal-audit.json
 ```
+
+## Matched depth-head result
+
+Both 241-parameter pointwise heads use frozen camera outputs, native patch RGB summaries and foreground confidence. They predict a metric adjustment to the camera reader's forward depth and start at exactly zero adjustment. A training-only affine conversion supplies the extra channel in the prior arm. Supervise with Smooth L1 in blocks, equally weighted by photographed owner over baseline-foreground patches. Use seed 17, shuffle seed 17, 20 epochs and 960 Adam updates per arm. Both arms used one CPU thread. Owner-weighted fitting loss ended at 3.241 for RGB control and 2.565 for RGB plus the depth prior. [Training receipt](depth-heads.receipt.json)
+
+| Fold and depth source | Common-sample median error, blocks | Near-pair order | All placement F1 | All own pos / own pos + ID | All extras | Same output count own pos / own pos + ID |
+| --- | ---: | ---: | ---: | ---: | ---: | ---: |
+| Primary · frozen RGB depth | 3.45 | 53.4% | 23.15% | 137 / 33 | 7,614 | 135 / 33 |
+| Primary · frozen V1 affine | 2.71 | 73.3% | 26.56% | 257 / 35 | 9,207 | 230 / 32 |
+| Primary · fitted RGB control | 3.88 | 53.6% | 20.63% | 77 / 21 | 11,299 | 57 / 16 |
+| Primary · fitted RGB + depth | 3.20 | 64.2% | 23.59% | 166 / 23 | 12,426 | 106 / 13 |
+| Secondary · frozen RGB depth | 4.87 | 54.6% | 22.06% | 222 / 28 | 7,576 | 222 / 28 |
+| Secondary · frozen V1 affine | 3.56 | 70.1% | 26.82% | 264 / 52 | 8,454 | 234 / 47 |
+| Secondary · fitted RGB control | 3.50 | 55.6% | 20.26% | 140 / 7 | 10,871 | 100 / 3 |
+| Secondary · fitted RGB + depth | 3.20 | 64.2% | 25.39% | 279 / 49 | 12,046 | 201 / 41 |
+
+The prior helps the fitted head beat its matched RGB control on common-sample depth error and unfiltered placements in both folds. It also beats the control on secondary exact photographed IDs under equal output count. On primary this equality control yields three fewer exact photographed IDs. At equal output count, the prior trails the simpler frozen V1 affine in both folds on photographed positions and IDs. The secondary prior head reduces median metric error relative to the affine but falls behind on near-pair ordering and exact typed reconstruction. This is the main reason to investigate vote fragmentation and test normal maps for a distinct geometry task. [Paired per-family depth and decoded metrics](depth-scores.json)
+
+The common-depth diagnostic enrolls the identical 4,305 and 5,218 photographed owners across the corresponding fold's arms. Near ordering uses a true forward-depth gap of 0.5 to 1 block. Every frozen RGB and frozen affine frame reproduced its previous metrics. All filtered scores retain their arm's original unfiltered translation. The equal-extras rows in the receipt use reference labels to choose a prefix of a source-ranked list. They provide a diagnostic only. The frozen affine also beats the learned prior there on exact photographed IDs in both folds.
+
+### Reproduce the paired fit and score
+
+```powershell
+$env:PYTHONPATH = 'src;.'
+$env:OPENBLAS_NUM_THREADS = '1'
+$data = 'D:/MinecraftDatasets/visible-block-training-v1'
+$snapshots = 'datasets/camera-relative'
+$prior = 'runs/camera-pilot'
+$out = 'runs/pretrained-cues'
+$common = @('--root',$data,'--baseline',"$prior/baseline.pt",'--challenger',"$prior/camera.pt",'--calibration',"$prior/calibrated-depth.json")
+python -m training.depth_prior_pilot @common --snapshot "$snapshots/train.json" --train-cache "$prior/source-depth-train" --epochs 20 --seed 17 --shuffle-seed 17 --out "$out/depth-heads.pt"
+python -m evaluation.depth_prior_pilot @common --train "$snapshots/train.json" --primary "$snapshots/development.json" --secondary "$snapshots/secondary.json" --primary-cache "$prior/v1-full" --secondary-cache "$prior/source-depth-secondary" --secondary-control "$prior/secondary-depth.json" --head-checkpoint "$out/depth-heads.pt" --out "$out/depth-scores.json"
+```
