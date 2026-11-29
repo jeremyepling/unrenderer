@@ -1,0 +1,1662 @@
+{
+  "frozen_inputs": {
+    "v1_revision": "fb1c5e76d3ac0a51cbe00b277de9b51a19db17e9",
+    "v1_scores_sha256": "2714a48a1fd3965129b0429fb2e1707f720e873a7b79979e4238ab1410a3f706",
+    "ownership_sha256": "f33b93940f9ea1c7e4bf2b2716a559d063884817fe021b0aac3a37a345af1091",
+    "development_sha256": "9675952400e72361f7d10cf5732316dcf13dc6f60151903f5413aa78844cc69e",
+    "checkpoint_sha256": "64794783a96493ebab27b5a8f170bc9615778e5cdd2b9c92ac099f6da2578c54",
+    "calibration_sha256": "83df5b031a6940fbada27cf967ee63170b94f710977cdb665e1ca99d71981c33",
+    "script_sha256": "85c4b8138969480e85d6d716cc8a98d05b9a0a53c02f53e570b591dac75ec3fe",
+    "legacy_export_support_sha256": "9e45a0221e39c81c80d72c3a64da718b130781416275969c480cd22e1ed177d0"
+  },
+  "scope": "No fit. Exact chart-projected centers of frozen RGB-only V1 exports. Report both registered exact owners and every photographed first-hit owner at an in-bounds source center pixel.",
+  "projection": "Normalize K^-1 H by the mean of its first two column lengths; use the positive-depth sign. Move half a block inward from the face along the signed V1 export normal.",
+  "comparison": "Sample the archived V1 inverse-depth raster at the same native center pixel and apply the previously frozen global training affine and clipping.",
+  "synthetic_projection_passed": true,
+  "intrinsic": [
+    [
+      864.4418842287348,
+      0.0,
+      719.9999911353935
+    ],
+    [
+      0.0,
+      864.4419633689404,
+      450.00000478239394
+    ],
+    [
+      0.0,
+      0.0,
+      1.0
+    ]
+  ],
+  "totals": {
+    "visible_owners": 4565,
+    "exported": 1131,
+    "exact_positions": 480,
+    "eligible_source_anchors": 1131,
+    "photographed_centers": 1131,
+    "own_center": 205,
+    "previous_rounded_quad_own_center": 205
+  },
+  "own_center_fraction_visible": 0.044906900328587074,
+  "depth": {
+    "chart_face_depth": {
+      "count": 205,
+      "within_half_block": 203,
+      "within_half_block_fraction": 0.9902439024390244,
+      "median_error_blocks": 0.4618265038853906,
+      "median_signed_error_blocks": -0.461329240696557
+    },
+    "chart_center_depth": {
+      "count": 205,
+      "within_half_block": 203,
+      "within_half_block_fraction": 0.9902439024390244,
+      "median_error_blocks": 0.04364417822740485,
+      "median_signed_error_blocks": -0.0400519695740158
+    },
+    "calibrated_global_depth": {
+      "count": 205,
+      "within_half_block": 22,
+      "within_half_block_fraction": 0.1073170731707317,
+      "median_error_blocks": 2.6942006665340585,
+      "median_signed_error_blocks": 2.6942006665340585
+    }
+  },
+  "photographed_depth": {
+    "chart_face_depth": {
+      "count": 1131,
+      "within_half_block": 367,
+      "within_half_block_fraction": 0.3244916003536693,
+      "median_error_blocks": 28.08776853221227,
+      "median_signed_error_blocks": 28.08776853221227
+    },
+    "chart_center_depth": {
+      "count": 1131,
+      "within_half_block": 367,
+      "within_half_block_fraction": 0.3244916003536693,
+      "median_error_blocks": 28.528131924144066,
+      "median_signed_error_blocks": 28.528131924144066
+    },
+    "calibrated_global_depth": {
+      "count": 1131,
+      "within_half_block": 24,
+      "within_half_block_fraction": 0.021220159151193633,
+      "median_error_blocks": 3.280679269979352,
+      "median_signed_error_blocks": 3.202167842542222
+    }
+  },
+  "source_outward_normal_facing_all_exports": true,
+  "reference_normal_sign": {
+    "photographed": 1131,
+    "same_hemisphere": 1130,
+    "same_face_at_cosine_0_9": 1114,
+    "same_forward_component_sign": 1131
+  },
+  "chart_median_error_spread": {
+    "charts_with_photographed_centers": 18,
+    "min_median_error_blocks": 0.013395892001334175,
+    "median_of_median_errors_blocks": 0.15098616839534618,
+    "max_median_error_blocks": 107.33403205273024
+  },
+  "frames": [
+    {
+      "id": "screen-wall-07-v0-p0-near-frontal-afternoon",
+      "family": "screen-wall",
+      "visible_owners": 306,
+      "exported": 5,
+      "exact_positions": 5,
+      "eligible_source_anchors": 5,
+      "photographed_centers": 5,
+      "own_center": 0,
+      "normal_sign": {
+        "photographed": 5,
+        "same_hemisphere": 5,
+        "same_face_at_cosine_0_9": 5,
+        "same_forward_component_sign": 5
+      },
+      "previous_rounded_quad_own_center": 0,
+      "charts": {
+        "mask-5": {
+          "method": "connected-source-atlas",
+          "column_length_ratio": 1.003578117101526,
+          "absolute_scaled_column_cosine": 0.004710084623247275,
+          "normal_camera": [
+            -0.03851090468391053,
+            0.5150742792577864,
+            -0.8562799758650782
+          ],
+          "eligible_source_anchors": 5,
+          "exact_chart_center_depth": {
+            "count": 0,
+            "within_half_block": 0,
+            "within_half_block_fraction": null,
+            "median_error_blocks": null,
+            "median_signed_error_blocks": null
+          },
+          "photographed_chart_center_depth": {
+            "count": 5,
+            "within_half_block": 5,
+            "within_half_block_fraction": 1.0,
+            "median_error_blocks": 0.02118316173303114,
+            "median_signed_error_blocks": 0.02118316173303114
+          }
+        }
+      },
+      "chart_artifact_sha256": {
+        "charts.json": "467b5cc796ad5d69d82d4b6c104c8f6c2ccbe35cd30f8c9681c7a083c38c283c",
+        "oriented-charts.json": "1417aa858f01de4d1a58836b8a68ddae1e0647cbfd7787207202b8d966d7a4c3",
+        "assembly.json": "679287119a96b2ee116bba9d42b47db4fb871a5534d0a6c94a468d978311dbf4"
+      },
+      "depth": {
+        "chart_face_depth": {
+          "count": 0,
+          "within_half_block": 0,
+          "within_half_block_fraction": null,
+          "median_error_blocks": null,
+          "median_signed_error_blocks": null
+        },
+        "chart_center_depth": {
+          "count": 0,
+          "within_half_block": 0,
+          "within_half_block_fraction": null,
+          "median_error_blocks": null,
+          "median_signed_error_blocks": null
+        },
+        "calibrated_global_depth": {
+          "count": 0,
+          "within_half_block": 0,
+          "within_half_block_fraction": null,
+          "median_error_blocks": null,
+          "median_signed_error_blocks": null
+        }
+      },
+      "photographed_depth": {
+        "chart_face_depth": {
+          "count": 5,
+          "within_half_block": 5,
+          "within_half_block_fraction": 1.0,
+          "median_error_blocks": 0.406956826199508,
+          "median_signed_error_blocks": -0.406956826199508
+        },
+        "chart_center_depth": {
+          "count": 5,
+          "within_half_block": 5,
+          "within_half_block_fraction": 1.0,
+          "median_error_blocks": 0.02118316173303114,
+          "median_signed_error_blocks": 0.02118316173303114
+        },
+        "calibrated_global_depth": {
+          "count": 5,
+          "within_half_block": 0,
+          "within_half_block_fraction": 0.0,
+          "median_error_blocks": 4.106191555693346,
+          "median_signed_error_blocks": 4.106191555693346
+        }
+      }
+    },
+    {
+      "id": "screen-wall-18-v1-p1-left-afternoon",
+      "family": "screen-wall",
+      "visible_owners": 312,
+      "exported": 0,
+      "exact_positions": 0,
+      "eligible_source_anchors": 0,
+      "photographed_centers": 0,
+      "own_center": 0,
+      "normal_sign": {},
+      "previous_rounded_quad_own_center": 0,
+      "charts": {},
+      "chart_artifact_sha256": {
+        "charts.json": "e814b2ece92f3b779bb0efa9ff12c36e11b72e2eaf67647b89d030c68675550f",
+        "oriented-charts.json": "052110e641960dc07ddac4d664ef561bae5cac2d166dabf8ca97551c634fe739",
+        "assembly.json": "6af71ea7da97a65446f9021af411b89d0355bf720b01a8a5f1f7292c5467e407"
+      },
+      "depth": {
+        "chart_face_depth": {
+          "count": 0,
+          "within_half_block": 0,
+          "within_half_block_fraction": null,
+          "median_error_blocks": null,
+          "median_signed_error_blocks": null
+        },
+        "chart_center_depth": {
+          "count": 0,
+          "within_half_block": 0,
+          "within_half_block_fraction": null,
+          "median_error_blocks": null,
+          "median_signed_error_blocks": null
+        },
+        "calibrated_global_depth": {
+          "count": 0,
+          "within_half_block": 0,
+          "within_half_block_fraction": null,
+          "median_error_blocks": null,
+          "median_signed_error_blocks": null
+        }
+      },
+      "photographed_depth": {
+        "chart_face_depth": {
+          "count": 0,
+          "within_half_block": 0,
+          "within_half_block_fraction": null,
+          "median_error_blocks": null,
+          "median_signed_error_blocks": null
+        },
+        "chart_center_depth": {
+          "count": 0,
+          "within_half_block": 0,
+          "within_half_block_fraction": null,
+          "median_error_blocks": null,
+          "median_signed_error_blocks": null
+        },
+        "calibrated_global_depth": {
+          "count": 0,
+          "within_half_block": 0,
+          "within_half_block_fraction": null,
+          "median_error_blocks": null,
+          "median_signed_error_blocks": null
+        }
+      }
+    },
+    {
+      "id": "zigzag-wall-07-v0-p0-near-frontal-afternoon",
+      "family": "zigzag-wall",
+      "visible_owners": 149,
+      "exported": 48,
+      "exact_positions": 48,
+      "eligible_source_anchors": 48,
+      "photographed_centers": 48,
+      "own_center": 48,
+      "normal_sign": {
+        "photographed": 48,
+        "same_hemisphere": 48,
+        "same_face_at_cosine_0_9": 48,
+        "same_forward_component_sign": 48
+      },
+      "previous_rounded_quad_own_center": 48,
+      "charts": {
+        "mask-0": {
+          "method": "independent-texture-fold",
+          "column_length_ratio": 1.000147300757184,
+          "absolute_scaled_column_cosine": 0.0026494493653641785,
+          "normal_camera": [
+            -0.04660556677002563,
+            0.5691305394884539,
+            -0.8209253012105462
+          ],
+          "eligible_source_anchors": 48,
+          "exact_chart_center_depth": {
+            "count": 48,
+            "within_half_block": 48,
+            "within_half_block_fraction": 1.0,
+            "median_error_blocks": 0.07353725573862668,
+            "median_signed_error_blocks": -0.07353725573862668
+          },
+          "photographed_chart_center_depth": {
+            "count": 48,
+            "within_half_block": 48,
+            "within_half_block_fraction": 1.0,
+            "median_error_blocks": 0.07353725573862668,
+            "median_signed_error_blocks": -0.07353725573862668
+          }
+        }
+      },
+      "chart_artifact_sha256": {
+        "charts.json": "8ad06ee937fa4d26f89a3e9119ab2bec140eed2639041d84e21e3979beb2e820",
+        "oriented-charts.json": "612949a27a76fae71881a9174c78c8dcbab7f8b69c42cc8bf894dcf45fc05508",
+        "assembly.json": "f38d371b0003069626463a8806266d3b0074e540e962cf4fed82e8678a39a711"
+      },
+      "depth": {
+        "chart_face_depth": {
+          "count": 48,
+          "within_half_block": 48,
+          "within_half_block_fraction": 1.0,
+          "median_error_blocks": 0.4839999063439002,
+          "median_signed_error_blocks": -0.4839999063439002
+        },
+        "chart_center_depth": {
+          "count": 48,
+          "within_half_block": 48,
+          "within_half_block_fraction": 1.0,
+          "median_error_blocks": 0.07353725573862668,
+          "median_signed_error_blocks": -0.07353725573862668
+        },
+        "calibrated_global_depth": {
+          "count": 48,
+          "within_half_block": 0,
+          "within_half_block_fraction": 0.0,
+          "median_error_blocks": 5.301912591509955,
+          "median_signed_error_blocks": 5.301912591509955
+        }
+      },
+      "photographed_depth": {
+        "chart_face_depth": {
+          "count": 48,
+          "within_half_block": 48,
+          "within_half_block_fraction": 1.0,
+          "median_error_blocks": 0.4839999063439002,
+          "median_signed_error_blocks": -0.4839999063439002
+        },
+        "chart_center_depth": {
+          "count": 48,
+          "within_half_block": 48,
+          "within_half_block_fraction": 1.0,
+          "median_error_blocks": 0.07353725573862668,
+          "median_signed_error_blocks": -0.07353725573862668
+        },
+        "calibrated_global_depth": {
+          "count": 48,
+          "within_half_block": 0,
+          "within_half_block_fraction": 0.0,
+          "median_error_blocks": 5.301912591509955,
+          "median_signed_error_blocks": 5.301912591509955
+        }
+      }
+    },
+    {
+      "id": "zigzag-wall-18-v1-p1-left-afternoon",
+      "family": "zigzag-wall",
+      "visible_owners": 238,
+      "exported": 79,
+      "exact_positions": 79,
+      "eligible_source_anchors": 79,
+      "photographed_centers": 79,
+      "own_center": 0,
+      "normal_sign": {
+        "photographed": 79,
+        "same_hemisphere": 79,
+        "same_face_at_cosine_0_9": 79,
+        "same_forward_component_sign": 79
+      },
+      "previous_rounded_quad_own_center": 0,
+      "charts": {
+        "mask-1": {
+          "method": "connected-source-atlas",
+          "column_length_ratio": 1.0056491247830934,
+          "absolute_scaled_column_cosine": 0.0003670072398019303,
+          "normal_camera": [
+            0.48790703202552876,
+            0.47075331608212334,
+            -0.7350768963161094
+          ],
+          "eligible_source_anchors": 52,
+          "exact_chart_center_depth": {
+            "count": 0,
+            "within_half_block": 0,
+            "within_half_block_fraction": null,
+            "median_error_blocks": null,
+            "median_signed_error_blocks": null
+          },
+          "photographed_chart_center_depth": {
+            "count": 52,
+            "within_half_block": 52,
+            "within_half_block_fraction": 1.0,
+            "median_error_blocks": 0.03553957567981225,
+            "median_signed_error_blocks": -0.03553957567981225
+          }
+        },
+        "mask-2-wall-1": {
+          "method": "connected-source-atlas",
+          "column_length_ratio": 1.0137328985240919,
+          "absolute_scaled_column_cosine": 1.7841648528450862e-05,
+          "normal_camera": [
+            -0.8728955997712669,
+            0.26312866432823195,
+            -0.4108729461875057
+          ],
+          "eligible_source_anchors": 27,
+          "exact_chart_center_depth": {
+            "count": 0,
+            "within_half_block": 0,
+            "within_half_block_fraction": null,
+            "median_error_blocks": null,
+            "median_signed_error_blocks": null
+          },
+          "photographed_chart_center_depth": {
+            "count": 27,
+            "within_half_block": 27,
+            "within_half_block_fraction": 1.0,
+            "median_error_blocks": 0.1295228436458462,
+            "median_signed_error_blocks": 0.1295228436458462
+          }
+        }
+      },
+      "chart_artifact_sha256": {
+        "charts.json": "9788af27ca1107d25cf9f410891dd8056b19d0262cc0a39fa9e17fb1498a50c7",
+        "oriented-charts.json": "e52e8db921988da722868f484cf10463353f3b1559b918a5e0a19affa8e8a82e",
+        "assembly.json": "21a47a0f4dd469befc212be14741284cd2b8a5561be559dbba175133b147c6ea"
+      },
+      "depth": {
+        "chart_face_depth": {
+          "count": 0,
+          "within_half_block": 0,
+          "within_half_block_fraction": null,
+          "median_error_blocks": null,
+          "median_signed_error_blocks": null
+        },
+        "chart_center_depth": {
+          "count": 0,
+          "within_half_block": 0,
+          "within_half_block_fraction": null,
+          "median_error_blocks": null,
+          "median_signed_error_blocks": null
+        },
+        "calibrated_global_depth": {
+          "count": 0,
+          "within_half_block": 0,
+          "within_half_block_fraction": null,
+          "median_error_blocks": null,
+          "median_signed_error_blocks": null
+        }
+      },
+      "photographed_depth": {
+        "chart_face_depth": {
+          "count": 79,
+          "within_half_block": 79,
+          "within_half_block_fraction": 1.0,
+          "median_error_blocks": 0.3991870703540137,
+          "median_signed_error_blocks": -0.3991870703540137
+        },
+        "chart_center_depth": {
+          "count": 79,
+          "within_half_block": 79,
+          "within_half_block_fraction": 1.0,
+          "median_error_blocks": 0.03943052916366163,
+          "median_signed_error_blocks": -0.03164862219595932
+        },
+        "calibrated_global_depth": {
+          "count": 79,
+          "within_half_block": 0,
+          "within_half_block_fraction": 0.0,
+          "median_error_blocks": 3.799426932937358,
+          "median_signed_error_blocks": 3.799426932937358
+        }
+      }
+    },
+    {
+      "id": "offset-piers-07-v0-p0-near-frontal-afternoon",
+      "family": "offset-piers",
+      "visible_owners": 163,
+      "exported": 12,
+      "exact_positions": 12,
+      "eligible_source_anchors": 12,
+      "photographed_centers": 12,
+      "own_center": 12,
+      "normal_sign": {
+        "photographed": 12,
+        "same_hemisphere": 12,
+        "same_face_at_cosine_0_9": 12,
+        "same_forward_component_sign": 12
+      },
+      "previous_rounded_quad_own_center": 12,
+      "charts": {
+        "mask-2-wall-1": {
+          "method": "connected-source-atlas",
+          "column_length_ratio": 1.0006605410593876,
+          "absolute_scaled_column_cosine": 0.00047655076553847545,
+          "normal_camera": [
+            -0.03957895948835929,
+            0.5263085232251684,
+            -0.8493720294113536
+          ],
+          "eligible_source_anchors": 12,
+          "exact_chart_center_depth": {
+            "count": 12,
+            "within_half_block": 12,
+            "within_half_block_fraction": 1.0,
+            "median_error_blocks": 0.35600625560990995,
+            "median_signed_error_blocks": 0.35600625560990995
+          },
+          "photographed_chart_center_depth": {
+            "count": 12,
+            "within_half_block": 12,
+            "within_half_block_fraction": 1.0,
+            "median_error_blocks": 0.35600625560990995,
+            "median_signed_error_blocks": 0.35600625560990995
+          }
+        }
+      },
+      "chart_artifact_sha256": {
+        "charts.json": "f6941302351c42d4a4f700252da51d4e6a179343860d73d4b2a0a13dce269b0e",
+        "oriented-charts.json": "411920b0e82ada96a46ba0f66592a86c07c33ed96c142a9891c05d59d9d8778f",
+        "assembly.json": "e4db27aed385584551d144e379181372c71b9cce18da368704e27bcf59092343"
+      },
+      "depth": {
+        "chart_face_depth": {
+          "count": 12,
+          "within_half_block": 12,
+          "within_half_block_fraction": 1.0,
+          "median_error_blocks": 0.06867975909576618,
+          "median_signed_error_blocks": -0.06867975909576618
+        },
+        "chart_center_depth": {
+          "count": 12,
+          "within_half_block": 12,
+          "within_half_block_fraction": 1.0,
+          "median_error_blocks": 0.35600625560990995,
+          "median_signed_error_blocks": 0.35600625560990995
+        },
+        "calibrated_global_depth": {
+          "count": 12,
+          "within_half_block": 0,
+          "within_half_block_fraction": 0.0,
+          "median_error_blocks": 3.0337727709727833,
+          "median_signed_error_blocks": 3.0337727709727833
+        }
+      },
+      "photographed_depth": {
+        "chart_face_depth": {
+          "count": 12,
+          "within_half_block": 12,
+          "within_half_block_fraction": 1.0,
+          "median_error_blocks": 0.06867975909576618,
+          "median_signed_error_blocks": -0.06867975909576618
+        },
+        "chart_center_depth": {
+          "count": 12,
+          "within_half_block": 12,
+          "within_half_block_fraction": 1.0,
+          "median_error_blocks": 0.35600625560990995,
+          "median_signed_error_blocks": 0.35600625560990995
+        },
+        "calibrated_global_depth": {
+          "count": 12,
+          "within_half_block": 0,
+          "within_half_block_fraction": 0.0,
+          "median_error_blocks": 3.0337727709727833,
+          "median_signed_error_blocks": 3.0337727709727833
+        }
+      }
+    },
+    {
+      "id": "offset-piers-18-v1-p1-left-afternoon",
+      "family": "offset-piers",
+      "visible_owners": 296,
+      "exported": 49,
+      "exact_positions": 42,
+      "eligible_source_anchors": 49,
+      "photographed_centers": 49,
+      "own_center": 0,
+      "normal_sign": {
+        "photographed": 49,
+        "same_hemisphere": 49,
+        "same_face_at_cosine_0_9": 49,
+        "same_forward_component_sign": 49
+      },
+      "previous_rounded_quad_own_center": 0,
+      "charts": {
+        "mask-1-wall-0": {
+          "method": "local-atlas-window",
+          "column_length_ratio": 1.011296541496601,
+          "absolute_scaled_column_cosine": 0.03161001832324491,
+          "normal_camera": [
+            -0.8741430767142687,
+            0.2718668321043226,
+            -0.40244540876257023
+          ],
+          "eligible_source_anchors": 49,
+          "exact_chart_center_depth": {
+            "count": 0,
+            "within_half_block": 0,
+            "within_half_block_fraction": null,
+            "median_error_blocks": null,
+            "median_signed_error_blocks": null
+          },
+          "photographed_chart_center_depth": {
+            "count": 49,
+            "within_half_block": 49,
+            "within_half_block_fraction": 1.0,
+            "median_error_blocks": 0.06380255340489782,
+            "median_signed_error_blocks": 0.06028606674029646
+          }
+        }
+      },
+      "chart_artifact_sha256": {
+        "charts.json": "26b7465992cc51ee15b253ca2abe14f73e766f883baf16d6381835918b1571fb",
+        "oriented-charts.json": "11ce721ac7cf4bb243232d735323ce7fb684966d6cde32d97d40556b9da7cc16",
+        "assembly.json": "959b533a03159fa6d9fddf6541b9b03c75a8655829db2876d29e018a1d702652"
+      },
+      "depth": {
+        "chart_face_depth": {
+          "count": 0,
+          "within_half_block": 0,
+          "within_half_block_fraction": null,
+          "median_error_blocks": null,
+          "median_signed_error_blocks": null
+        },
+        "chart_center_depth": {
+          "count": 0,
+          "within_half_block": 0,
+          "within_half_block_fraction": null,
+          "median_error_blocks": null,
+          "median_signed_error_blocks": null
+        },
+        "calibrated_global_depth": {
+          "count": 0,
+          "within_half_block": 0,
+          "within_half_block_fraction": null,
+          "median_error_blocks": null,
+          "median_signed_error_blocks": null
+        }
+      },
+      "photographed_depth": {
+        "chart_face_depth": {
+          "count": 49,
+          "within_half_block": 49,
+          "within_half_block_fraction": 1.0,
+          "median_error_blocks": 0.14093663764098707,
+          "median_signed_error_blocks": -0.14093663764098707
+        },
+        "chart_center_depth": {
+          "count": 49,
+          "within_half_block": 49,
+          "within_half_block_fraction": 1.0,
+          "median_error_blocks": 0.06380255340489782,
+          "median_signed_error_blocks": 0.06028606674029646
+        },
+        "calibrated_global_depth": {
+          "count": 49,
+          "within_half_block": 0,
+          "within_half_block_fraction": 0.0,
+          "median_error_blocks": 2.4714449187623018,
+          "median_signed_error_blocks": 2.4714449187623018
+        }
+      }
+    },
+    {
+      "id": "cantilever-balcony-07-v0-p0-near-frontal-afternoon",
+      "family": "cantilever-balcony",
+      "visible_owners": 271,
+      "exported": 183,
+      "exact_positions": 25,
+      "eligible_source_anchors": 183,
+      "photographed_centers": 183,
+      "own_center": 0,
+      "normal_sign": {
+        "photographed": 183,
+        "same_hemisphere": 183,
+        "same_face_at_cosine_0_9": 183,
+        "same_forward_component_sign": 183
+      },
+      "previous_rounded_quad_own_center": 0,
+      "charts": {
+        "mask-0": {
+          "method": "independent-texture-fold",
+          "column_length_ratio": 1.9732057248630215,
+          "absolute_scaled_column_cosine": 0.00997118686243634,
+          "normal_camera": [
+            -0.03606825927690853,
+            0.47224931218375404,
+            -0.8807267838635913
+          ],
+          "eligible_source_anchors": 183,
+          "exact_chart_center_depth": {
+            "count": 0,
+            "within_half_block": 0,
+            "within_half_block_fraction": null,
+            "median_error_blocks": null,
+            "median_signed_error_blocks": null
+          },
+          "photographed_chart_center_depth": {
+            "count": 183,
+            "within_half_block": 0,
+            "within_half_block_fraction": 0.0,
+            "median_error_blocks": 28.618693460585323,
+            "median_signed_error_blocks": 28.618693460585323
+          }
+        }
+      },
+      "chart_artifact_sha256": {
+        "charts.json": "f4e9f3f7b64500b53b41daa0bd198aa5c8f608d6460a74942124ddf59e0fcd48",
+        "oriented-charts.json": "72ec4519edbeab141a00ab4f0d2986b7d47db595a137acb68f22f5addcff4b3c",
+        "assembly.json": "077dca8a73fa65dd8782b73f47e8b896b43fcad3af4ad84fc0124732977e060b"
+      },
+      "depth": {
+        "chart_face_depth": {
+          "count": 0,
+          "within_half_block": 0,
+          "within_half_block_fraction": null,
+          "median_error_blocks": null,
+          "median_signed_error_blocks": null
+        },
+        "chart_center_depth": {
+          "count": 0,
+          "within_half_block": 0,
+          "within_half_block_fraction": null,
+          "median_error_blocks": null,
+          "median_signed_error_blocks": null
+        },
+        "calibrated_global_depth": {
+          "count": 0,
+          "within_half_block": 0,
+          "within_half_block_fraction": null,
+          "median_error_blocks": null,
+          "median_signed_error_blocks": null
+        }
+      },
+      "photographed_depth": {
+        "chart_face_depth": {
+          "count": 183,
+          "within_half_block": 0,
+          "within_half_block_fraction": 0.0,
+          "median_error_blocks": 28.178330068653526,
+          "median_signed_error_blocks": 28.178330068653526
+        },
+        "chart_center_depth": {
+          "count": 183,
+          "within_half_block": 0,
+          "within_half_block_fraction": 0.0,
+          "median_error_blocks": 28.618693460585323,
+          "median_signed_error_blocks": 28.618693460585323
+        },
+        "calibrated_global_depth": {
+          "count": 183,
+          "within_half_block": 0,
+          "within_half_block_fraction": 0.0,
+          "median_error_blocks": 7.462234545972724,
+          "median_signed_error_blocks": 7.462234545972724
+        }
+      }
+    },
+    {
+      "id": "cantilever-balcony-18-v1-p1-left-afternoon",
+      "family": "cantilever-balcony",
+      "visible_owners": 376,
+      "exported": 77,
+      "exact_positions": 33,
+      "eligible_source_anchors": 77,
+      "photographed_centers": 77,
+      "own_center": 2,
+      "normal_sign": {
+        "photographed": 77,
+        "same_hemisphere": 77,
+        "same_face_at_cosine_0_9": 77,
+        "same_forward_component_sign": 77
+      },
+      "previous_rounded_quad_own_center": 2,
+      "charts": {
+        "mask-1": {
+          "method": "independent-texture-fold",
+          "column_length_ratio": 1.7306357588632986,
+          "absolute_scaled_column_cosine": 0.044088622965680106,
+          "normal_camera": [
+            0.4414603850112012,
+            0.47503523779011253,
+            -0.7612189247013327
+          ],
+          "eligible_source_anchors": 77,
+          "exact_chart_center_depth": {
+            "count": 2,
+            "within_half_block": 0,
+            "within_half_block_fraction": 0.0,
+            "median_error_blocks": 31.233708011666614,
+            "median_signed_error_blocks": 31.233708011666614
+          },
+          "photographed_chart_center_depth": {
+            "count": 77,
+            "within_half_block": 0,
+            "within_half_block_fraction": 0.0,
+            "median_error_blocks": 29.58227113158909,
+            "median_signed_error_blocks": 29.58227113158909
+          }
+        }
+      },
+      "chart_artifact_sha256": {
+        "charts.json": "ef83292833ba2b6fc01ec59eadf41e28f1f7bcfb19385962f0779932b2c273a0",
+        "oriented-charts.json": "e2bea4a0f938bb23c9467b46f05fa47b7b2b123c8644e2c86fc321008a2de111",
+        "assembly.json": "30168d199c3579a3707bf1403ef893b99345195d398b073dce9e349d954cd464"
+      },
+      "depth": {
+        "chart_face_depth": {
+          "count": 2,
+          "within_half_block": 0,
+          "within_half_block_fraction": 0.0,
+          "median_error_blocks": 30.853098549315945,
+          "median_signed_error_blocks": 30.853098549315945
+        },
+        "chart_center_depth": {
+          "count": 2,
+          "within_half_block": 0,
+          "within_half_block_fraction": 0.0,
+          "median_error_blocks": 31.233708011666614,
+          "median_signed_error_blocks": 31.233708011666614
+        },
+        "calibrated_global_depth": {
+          "count": 2,
+          "within_half_block": 0,
+          "within_half_block_fraction": 0.0,
+          "median_error_blocks": 2.888677017910558,
+          "median_signed_error_blocks": 2.888677017910558
+        }
+      },
+      "photographed_depth": {
+        "chart_face_depth": {
+          "count": 77,
+          "within_half_block": 0,
+          "within_half_block_fraction": 0.0,
+          "median_error_blocks": 29.20166166923842,
+          "median_signed_error_blocks": 29.20166166923842
+        },
+        "chart_center_depth": {
+          "count": 77,
+          "within_half_block": 0,
+          "within_half_block_fraction": 0.0,
+          "median_error_blocks": 29.58227113158909,
+          "median_signed_error_blocks": 29.58227113158909
+        },
+        "calibrated_global_depth": {
+          "count": 77,
+          "within_half_block": 0,
+          "within_half_block_fraction": 0.0,
+          "median_error_blocks": 2.7983233056995758,
+          "median_signed_error_blocks": 2.7983233056995758
+        }
+      }
+    },
+    {
+      "id": "hip-roof-07-v0-p0-near-frontal-afternoon",
+      "family": "hip-roof",
+      "visible_owners": 302,
+      "exported": 56,
+      "exact_positions": 56,
+      "eligible_source_anchors": 56,
+      "photographed_centers": 56,
+      "own_center": 56,
+      "normal_sign": {
+        "photographed": 56,
+        "same_hemisphere": 56,
+        "same_face_at_cosine_0_9": 56,
+        "same_forward_component_sign": 56
+      },
+      "previous_rounded_quad_own_center": 56,
+      "charts": {
+        "mask-0": {
+          "method": "connected-source-atlas",
+          "column_length_ratio": 1.0044178739458236,
+          "absolute_scaled_column_cosine": 5.691486666369581e-05,
+          "normal_camera": [
+            -0.0517491092893932,
+            0.5023576453737318,
+            -0.8631099731913161
+          ],
+          "eligible_source_anchors": 56,
+          "exact_chart_center_depth": {
+            "count": 56,
+            "within_half_block": 56,
+            "within_half_block_fraction": 1.0,
+            "median_error_blocks": 0.013395892001334175,
+            "median_signed_error_blocks": -0.0005541738986565292
+          },
+          "photographed_chart_center_depth": {
+            "count": 56,
+            "within_half_block": 56,
+            "within_half_block_fraction": 1.0,
+            "median_error_blocks": 0.013395892001334175,
+            "median_signed_error_blocks": -0.0005541738986565292
+          }
+        }
+      },
+      "chart_artifact_sha256": {
+        "charts.json": "7283a75ac8550404f26993ce8d9f00d8cfbd8e17c7a114b703bc590cfaba684c",
+        "oriented-charts.json": "036d4a1b3d2b80fa47222e19455dcc4d2648105c15fe1c9144f29b3d763fac46",
+        "assembly.json": "a2c0422d04187958bfb50a9e604363ccbeec59ae21ab43856da62bbfad11980d"
+      },
+      "depth": {
+        "chart_face_depth": {
+          "count": 56,
+          "within_half_block": 56,
+          "within_half_block_fraction": 1.0,
+          "median_error_blocks": 0.43210916049431347,
+          "median_signed_error_blocks": -0.43210916049431347
+        },
+        "chart_center_depth": {
+          "count": 56,
+          "within_half_block": 56,
+          "within_half_block_fraction": 1.0,
+          "median_error_blocks": 0.013395892001334175,
+          "median_signed_error_blocks": -0.0005541738986565292
+        },
+        "calibrated_global_depth": {
+          "count": 56,
+          "within_half_block": 22,
+          "within_half_block_fraction": 0.39285714285714285,
+          "median_error_blocks": 0.7028189028481222,
+          "median_signed_error_blocks": -0.7028189028481222
+        }
+      },
+      "photographed_depth": {
+        "chart_face_depth": {
+          "count": 56,
+          "within_half_block": 56,
+          "within_half_block_fraction": 1.0,
+          "median_error_blocks": 0.43210916049431347,
+          "median_signed_error_blocks": -0.43210916049431347
+        },
+        "chart_center_depth": {
+          "count": 56,
+          "within_half_block": 56,
+          "within_half_block_fraction": 1.0,
+          "median_error_blocks": 0.013395892001334175,
+          "median_signed_error_blocks": -0.0005541738986565292
+        },
+        "calibrated_global_depth": {
+          "count": 56,
+          "within_half_block": 22,
+          "within_half_block_fraction": 0.39285714285714285,
+          "median_error_blocks": 0.7028189028481222,
+          "median_signed_error_blocks": -0.7028189028481222
+        }
+      }
+    },
+    {
+      "id": "hip-roof-18-v1-p1-left-afternoon",
+      "family": "hip-roof",
+      "visible_owners": 425,
+      "exported": 0,
+      "exact_positions": 0,
+      "eligible_source_anchors": 0,
+      "photographed_centers": 0,
+      "own_center": 0,
+      "normal_sign": {},
+      "previous_rounded_quad_own_center": 0,
+      "charts": {},
+      "chart_artifact_sha256": {
+        "charts.json": "e1cec01e690a587849bf594a891680dedf28a44ba98522dd4394d6c29974ccc4",
+        "oriented-charts.json": "052110e641960dc07ddac4d664ef561bae5cac2d166dabf8ca97551c634fe739",
+        "assembly.json": "6af71ea7da97a65446f9021af411b89d0355bf720b01a8a5f1f7292c5467e407"
+      },
+      "depth": {
+        "chart_face_depth": {
+          "count": 0,
+          "within_half_block": 0,
+          "within_half_block_fraction": null,
+          "median_error_blocks": null,
+          "median_signed_error_blocks": null
+        },
+        "chart_center_depth": {
+          "count": 0,
+          "within_half_block": 0,
+          "within_half_block_fraction": null,
+          "median_error_blocks": null,
+          "median_signed_error_blocks": null
+        },
+        "calibrated_global_depth": {
+          "count": 0,
+          "within_half_block": 0,
+          "within_half_block_fraction": null,
+          "median_error_blocks": null,
+          "median_signed_error_blocks": null
+        }
+      },
+      "photographed_depth": {
+        "chart_face_depth": {
+          "count": 0,
+          "within_half_block": 0,
+          "within_half_block_fraction": null,
+          "median_error_blocks": null,
+          "median_signed_error_blocks": null
+        },
+        "chart_center_depth": {
+          "count": 0,
+          "within_half_block": 0,
+          "within_half_block_fraction": null,
+          "median_error_blocks": null,
+          "median_signed_error_blocks": null
+        },
+        "calibrated_global_depth": {
+          "count": 0,
+          "within_half_block": 0,
+          "within_half_block_fraction": null,
+          "median_error_blocks": null,
+          "median_signed_error_blocks": null
+        }
+      }
+    },
+    {
+      "id": "covered-bridge-07-v0-p0-near-frontal-afternoon",
+      "family": "covered-bridge",
+      "visible_owners": 164,
+      "exported": 43,
+      "exact_positions": 43,
+      "eligible_source_anchors": 43,
+      "photographed_centers": 43,
+      "own_center": 43,
+      "normal_sign": {
+        "photographed": 43,
+        "same_hemisphere": 43,
+        "same_face_at_cosine_0_9": 43,
+        "same_forward_component_sign": 43
+      },
+      "previous_rounded_quad_own_center": 43,
+      "charts": {
+        "mask-0": {
+          "method": "connected-source-atlas",
+          "column_length_ratio": 1.0022530542859993,
+          "absolute_scaled_column_cosine": 0.0017153756360851796,
+          "normal_camera": [
+            -0.022884832209147728,
+            0.5522642345929718,
+            -0.8333549661723979
+          ],
+          "eligible_source_anchors": 43,
+          "exact_chart_center_depth": {
+            "count": 43,
+            "within_half_block": 43,
+            "within_half_block_fraction": 1.0,
+            "median_error_blocks": 0.05076071357853884,
+            "median_signed_error_blocks": -0.05076071357853884
+          },
+          "photographed_chart_center_depth": {
+            "count": 43,
+            "within_half_block": 43,
+            "within_half_block_fraction": 1.0,
+            "median_error_blocks": 0.05076071357853884,
+            "median_signed_error_blocks": -0.05076071357853884
+          }
+        }
+      },
+      "chart_artifact_sha256": {
+        "charts.json": "984dae843eb60fa0a24d9ada943c2cb60dd51b2ee9cec3be0eb064c5dd7b9894",
+        "oriented-charts.json": "4ab78bc2947cc789b86ea3d73c2e0cb497b976de8c348d54fa9d86356638b158",
+        "assembly.json": "a5b1952467cd1a2c33d48a91ed25cdb53ce749911e554f60e78076fde65289cb"
+      },
+      "depth": {
+        "chart_face_depth": {
+          "count": 43,
+          "within_half_block": 43,
+          "within_half_block_fraction": 1.0,
+          "median_error_blocks": 0.4674381966647374,
+          "median_signed_error_blocks": -0.4674381966647374
+        },
+        "chart_center_depth": {
+          "count": 43,
+          "within_half_block": 43,
+          "within_half_block_fraction": 1.0,
+          "median_error_blocks": 0.05076071357853884,
+          "median_signed_error_blocks": -0.05076071357853884
+        },
+        "calibrated_global_depth": {
+          "count": 43,
+          "within_half_block": 0,
+          "within_half_block_fraction": 0.0,
+          "median_error_blocks": 5.0667544909169315,
+          "median_signed_error_blocks": 5.0667544909169315
+        }
+      },
+      "photographed_depth": {
+        "chart_face_depth": {
+          "count": 43,
+          "within_half_block": 43,
+          "within_half_block_fraction": 1.0,
+          "median_error_blocks": 0.4674381966647374,
+          "median_signed_error_blocks": -0.4674381966647374
+        },
+        "chart_center_depth": {
+          "count": 43,
+          "within_half_block": 43,
+          "within_half_block_fraction": 1.0,
+          "median_error_blocks": 0.05076071357853884,
+          "median_signed_error_blocks": -0.05076071357853884
+        },
+        "calibrated_global_depth": {
+          "count": 43,
+          "within_half_block": 0,
+          "within_half_block_fraction": 0.0,
+          "median_error_blocks": 5.0667544909169315,
+          "median_signed_error_blocks": 5.0667544909169315
+        }
+      }
+    },
+    {
+      "id": "covered-bridge-18-v1-p1-left-afternoon",
+      "family": "covered-bridge",
+      "visible_owners": 232,
+      "exported": 15,
+      "exact_positions": 15,
+      "eligible_source_anchors": 15,
+      "photographed_centers": 15,
+      "own_center": 0,
+      "normal_sign": {
+        "photographed": 15,
+        "same_hemisphere": 15,
+        "same_face_at_cosine_0_9": 15,
+        "same_forward_component_sign": 15
+      },
+      "previous_rounded_quad_own_center": 0,
+      "charts": {
+        "mask-0": {
+          "method": "connected-source-atlas",
+          "column_length_ratio": 1.0161824605837384,
+          "absolute_scaled_column_cosine": 0.0008323220890393922,
+          "normal_camera": [
+            0.4418252814761092,
+            0.48285501715469836,
+            -0.7560697408685872
+          ],
+          "eligible_source_anchors": 15,
+          "exact_chart_center_depth": {
+            "count": 0,
+            "within_half_block": 0,
+            "within_half_block_fraction": null,
+            "median_error_blocks": null,
+            "median_signed_error_blocks": null
+          },
+          "photographed_chart_center_depth": {
+            "count": 15,
+            "within_half_block": 15,
+            "within_half_block_fraction": 1.0,
+            "median_error_blocks": 0.08858824146137856,
+            "median_signed_error_blocks": -0.08858824146137856
+          }
+        }
+      },
+      "chart_artifact_sha256": {
+        "charts.json": "0280b32d187b825e3b29fd29aa7a66769e203e964a3d9c71ae8a458abf3c4b42",
+        "oriented-charts.json": "3ae363feac516a08fed2757fd1c8a6ca47efb67aa0a87b9452df5002e9a8b357",
+        "assembly.json": "73c84a555784cd026961ecad5fd09e1653478ca1b63e0b08777f4ea2c03b80ab"
+      },
+      "depth": {
+        "chart_face_depth": {
+          "count": 0,
+          "within_half_block": 0,
+          "within_half_block_fraction": null,
+          "median_error_blocks": null,
+          "median_signed_error_blocks": null
+        },
+        "chart_center_depth": {
+          "count": 0,
+          "within_half_block": 0,
+          "within_half_block_fraction": null,
+          "median_error_blocks": null,
+          "median_signed_error_blocks": null
+        },
+        "calibrated_global_depth": {
+          "count": 0,
+          "within_half_block": 0,
+          "within_half_block_fraction": null,
+          "median_error_blocks": null,
+          "median_signed_error_blocks": null
+        }
+      },
+      "photographed_depth": {
+        "chart_face_depth": {
+          "count": 15,
+          "within_half_block": 15,
+          "within_half_block_fraction": 1.0,
+          "median_error_blocks": 0.4666231118956716,
+          "median_signed_error_blocks": -0.4666231118956716
+        },
+        "chart_center_depth": {
+          "count": 15,
+          "within_half_block": 15,
+          "within_half_block_fraction": 1.0,
+          "median_error_blocks": 0.08858824146137856,
+          "median_signed_error_blocks": -0.08858824146137856
+        },
+        "calibrated_global_depth": {
+          "count": 15,
+          "within_half_block": 0,
+          "within_half_block_fraction": 0.0,
+          "median_error_blocks": 1.787413218552711,
+          "median_signed_error_blocks": 1.787413218552711
+        }
+      }
+    },
+    {
+      "id": "staggered-pavilions-07-v0-p0-near-frontal-afternoon",
+      "family": "staggered-pavilions",
+      "visible_owners": 447,
+      "exported": 44,
+      "exact_positions": 44,
+      "eligible_source_anchors": 44,
+      "photographed_centers": 44,
+      "own_center": 44,
+      "normal_sign": {
+        "photographed": 44,
+        "same_hemisphere": 44,
+        "same_face_at_cosine_0_9": 44,
+        "same_forward_component_sign": 44
+      },
+      "previous_rounded_quad_own_center": 44,
+      "charts": {
+        "mask-1": {
+          "method": "connected-source-atlas",
+          "column_length_ratio": 1.0058224476939945,
+          "absolute_scaled_column_cosine": 0.00013339941731996008,
+          "normal_camera": [
+            -0.07925405353097933,
+            0.5198820670090155,
+            -0.8505536028971615
+          ],
+          "eligible_source_anchors": 44,
+          "exact_chart_center_depth": {
+            "count": 44,
+            "within_half_block": 44,
+            "within_half_block_fraction": 1.0,
+            "median_error_blocks": 0.0403041719709929,
+            "median_signed_error_blocks": -0.0403041719709929
+          },
+          "photographed_chart_center_depth": {
+            "count": 44,
+            "within_half_block": 44,
+            "within_half_block_fraction": 1.0,
+            "median_error_blocks": 0.0403041719709929,
+            "median_signed_error_blocks": -0.0403041719709929
+          }
+        }
+      },
+      "chart_artifact_sha256": {
+        "charts.json": "95314a3b6f845267fb3b3eb139c34a6a119d788d9a8079b6b92c664851e45769",
+        "oriented-charts.json": "b25b25268157c7a483326e332de51946717d70c25d0631527f3127f24f543173",
+        "assembly.json": "87b55948774811973af4e3e8b82d0987d67c5466d3de087e049a70c4797924d3"
+      },
+      "depth": {
+        "chart_face_depth": {
+          "count": 44,
+          "within_half_block": 44,
+          "within_half_block_fraction": 1.0,
+          "median_error_blocks": 0.4655809734195753,
+          "median_signed_error_blocks": -0.4655809734195753
+        },
+        "chart_center_depth": {
+          "count": 44,
+          "within_half_block": 44,
+          "within_half_block_fraction": 1.0,
+          "median_error_blocks": 0.0403041719709929,
+          "median_signed_error_blocks": -0.0403041719709929
+        },
+        "calibrated_global_depth": {
+          "count": 44,
+          "within_half_block": 0,
+          "within_half_block_fraction": 0.0,
+          "median_error_blocks": 2.190516780544,
+          "median_signed_error_blocks": -2.190516780544
+        }
+      },
+      "photographed_depth": {
+        "chart_face_depth": {
+          "count": 44,
+          "within_half_block": 44,
+          "within_half_block_fraction": 1.0,
+          "median_error_blocks": 0.4655809734195753,
+          "median_signed_error_blocks": -0.4655809734195753
+        },
+        "chart_center_depth": {
+          "count": 44,
+          "within_half_block": 44,
+          "within_half_block_fraction": 1.0,
+          "median_error_blocks": 0.0403041719709929,
+          "median_signed_error_blocks": -0.0403041719709929
+        },
+        "calibrated_global_depth": {
+          "count": 44,
+          "within_half_block": 0,
+          "within_half_block_fraction": 0.0,
+          "median_error_blocks": 2.190516780544,
+          "median_signed_error_blocks": -2.190516780544
+        }
+      }
+    },
+    {
+      "id": "staggered-pavilions-18-v1-p1-left-afternoon",
+      "family": "staggered-pavilions",
+      "visible_owners": 724,
+      "exported": 94,
+      "exact_positions": 59,
+      "eligible_source_anchors": 94,
+      "photographed_centers": 94,
+      "own_center": 0,
+      "normal_sign": {
+        "photographed": 94,
+        "same_hemisphere": 93,
+        "same_face_at_cosine_0_9": 93,
+        "same_forward_component_sign": 94
+      },
+      "previous_rounded_quad_own_center": 0,
+      "charts": {
+        "mask-0": {
+          "method": "connected-source-atlas",
+          "column_length_ratio": 1.0253348946973013,
+          "absolute_scaled_column_cosine": 0.0006210001718514687,
+          "normal_camera": [
+            -0.8858404810077565,
+            0.25426187038553233,
+            -0.38812052699644384
+          ],
+          "eligible_source_anchors": 94,
+          "exact_chart_center_depth": {
+            "count": 0,
+            "within_half_block": 0,
+            "within_half_block_fraction": null,
+            "median_error_blocks": null,
+            "median_signed_error_blocks": null
+          },
+          "photographed_chart_center_depth": {
+            "count": 94,
+            "within_half_block": 11,
+            "within_half_block_fraction": 0.11702127659574468,
+            "median_error_blocks": 2.6085065021242393,
+            "median_signed_error_blocks": -2.6085065021242393
+          }
+        }
+      },
+      "chart_artifact_sha256": {
+        "charts.json": "a7182a5652af3b2b75f0b2ce5de13e51382851d70e089745085c4443090e5758",
+        "oriented-charts.json": "64097dc528cff4a656202a92e846d00d6788cf3dd90ff6648ee6abdee7bbc2c9",
+        "assembly.json": "bc724830f77561189f9162e3cef4e9ba4fee0f2d50e3407931319bbed9c7a38e"
+      },
+      "depth": {
+        "chart_face_depth": {
+          "count": 0,
+          "within_half_block": 0,
+          "within_half_block_fraction": null,
+          "median_error_blocks": null,
+          "median_signed_error_blocks": null
+        },
+        "chart_center_depth": {
+          "count": 0,
+          "within_half_block": 0,
+          "within_half_block_fraction": null,
+          "median_error_blocks": null,
+          "median_signed_error_blocks": null
+        },
+        "calibrated_global_depth": {
+          "count": 0,
+          "within_half_block": 0,
+          "within_half_block_fraction": null,
+          "median_error_blocks": null,
+          "median_signed_error_blocks": null
+        }
+      },
+      "photographed_depth": {
+        "chart_face_depth": {
+          "count": 94,
+          "within_half_block": 11,
+          "within_half_block_fraction": 0.11702127659574468,
+          "median_error_blocks": 2.802566765622462,
+          "median_signed_error_blocks": -2.802566765622462
+        },
+        "chart_center_depth": {
+          "count": 94,
+          "within_half_block": 11,
+          "within_half_block_fraction": 0.11702127659574468,
+          "median_error_blocks": 2.6085065021242393,
+          "median_signed_error_blocks": -2.6085065021242393
+        },
+        "calibrated_global_depth": {
+          "count": 94,
+          "within_half_block": 0,
+          "within_half_block_fraction": 0.0,
+          "median_error_blocks": 4.3572521269427025,
+          "median_signed_error_blocks": -4.3572521269427025
+        }
+      }
+    },
+    {
+      "id": "staggered-monuments-07-v0-p0-near-frontal-afternoon",
+      "family": "staggered-monuments",
+      "visible_owners": 73,
+      "exported": 421,
+      "exact_positions": 14,
+      "eligible_source_anchors": 421,
+      "photographed_centers": 421,
+      "own_center": 0,
+      "normal_sign": {
+        "photographed": 421,
+        "same_hemisphere": 421,
+        "same_face_at_cosine_0_9": 405,
+        "same_forward_component_sign": 421
+      },
+      "previous_rounded_quad_own_center": 0,
+      "charts": {
+        "mask-1~p1": {
+          "method": "local-atlas-window",
+          "column_length_ratio": 1.0089312373620574,
+          "absolute_scaled_column_cosine": 0.0003159923651074976,
+          "normal_camera": [
+            -0.008978955931383132,
+            0.47709336350307047,
+            -0.8788067482966375
+          ],
+          "eligible_source_anchors": 38,
+          "exact_chart_center_depth": {
+            "count": 0,
+            "within_half_block": 0,
+            "within_half_block_fraction": null,
+            "median_error_blocks": null,
+            "median_signed_error_blocks": null
+          },
+          "photographed_chart_center_depth": {
+            "count": 38,
+            "within_half_block": 0,
+            "within_half_block_fraction": 0.0,
+            "median_error_blocks": 104.74110795552534,
+            "median_signed_error_blocks": 104.74110795552534
+          }
+        },
+        "mask-1~p7": {
+          "method": "local-atlas-window",
+          "column_length_ratio": 1.0089312373620574,
+          "absolute_scaled_column_cosine": 0.0003159923651074976,
+          "normal_camera": [
+            -0.008978955931383132,
+            0.47709336350307047,
+            -0.8788067482966375
+          ],
+          "eligible_source_anchors": 364,
+          "exact_chart_center_depth": {
+            "count": 0,
+            "within_half_block": 0,
+            "within_half_block_fraction": null,
+            "median_error_blocks": null,
+            "median_signed_error_blocks": null
+          },
+          "photographed_chart_center_depth": {
+            "count": 364,
+            "within_half_block": 0,
+            "within_half_block_fraction": 0.0,
+            "median_error_blocks": 106.57842818719679,
+            "median_signed_error_blocks": 106.57842818719679
+          }
+        },
+        "mask-1~p4": {
+          "method": "local-atlas-window",
+          "column_length_ratio": 1.0089312373620574,
+          "absolute_scaled_column_cosine": 0.0003159923651074976,
+          "normal_camera": [
+            -0.008978955931383132,
+            0.47709336350307047,
+            -0.8788067482966375
+          ],
+          "eligible_source_anchors": 14,
+          "exact_chart_center_depth": {
+            "count": 0,
+            "within_half_block": 0,
+            "within_half_block_fraction": null,
+            "median_error_blocks": null,
+            "median_signed_error_blocks": null
+          },
+          "photographed_chart_center_depth": {
+            "count": 14,
+            "within_half_block": 0,
+            "within_half_block_fraction": 0.0,
+            "median_error_blocks": 107.33403205273024,
+            "median_signed_error_blocks": 107.33403205273024
+          }
+        },
+        "mask-1~p8": {
+          "method": "local-atlas-window",
+          "column_length_ratio": 1.0089312373620574,
+          "absolute_scaled_column_cosine": 0.0003159923651074976,
+          "normal_camera": [
+            -0.008978955931383132,
+            0.47709336350307047,
+            -0.8788067482966375
+          ],
+          "eligible_source_anchors": 5,
+          "exact_chart_center_depth": {
+            "count": 0,
+            "within_half_block": 0,
+            "within_half_block_fraction": null,
+            "median_error_blocks": null,
+            "median_signed_error_blocks": null
+          },
+          "photographed_chart_center_depth": {
+            "count": 5,
+            "within_half_block": 0,
+            "within_half_block_fraction": 0.0,
+            "median_error_blocks": 106.19965634562445,
+            "median_signed_error_blocks": 106.19965634562445
+          }
+        }
+      },
+      "chart_artifact_sha256": {
+        "charts.json": "a3bb7d930b00ba24967d78f46023dc9aa8aabe41b0af0ff7944919506b31eab0",
+        "oriented-charts.json": "43a97bf9ba4307224f63994e16e109a398091055001c328ca87e6c9155d44e6a",
+        "assembly.json": "15362264c856d35aa118a78e154c01a0294fe052de773e5f395669a07edd5100"
+      },
+      "depth": {
+        "chart_face_depth": {
+          "count": 0,
+          "within_half_block": 0,
+          "within_half_block_fraction": null,
+          "median_error_blocks": null,
+          "median_signed_error_blocks": null
+        },
+        "chart_center_depth": {
+          "count": 0,
+          "within_half_block": 0,
+          "within_half_block_fraction": null,
+          "median_error_blocks": null,
+          "median_signed_error_blocks": null
+        },
+        "calibrated_global_depth": {
+          "count": 0,
+          "within_half_block": 0,
+          "within_half_block_fraction": null,
+          "median_error_blocks": null,
+          "median_signed_error_blocks": null
+        }
+      },
+      "photographed_depth": {
+        "chart_face_depth": {
+          "count": 421,
+          "within_half_block": 0,
+          "within_half_block_fraction": 0.0,
+          "median_error_blocks": 106.07434426359272,
+          "median_signed_error_blocks": 106.07434426359272
+        },
+        "chart_center_depth": {
+          "count": 421,
+          "within_half_block": 0,
+          "within_half_block_fraction": 0.0,
+          "median_error_blocks": 106.51374763774103,
+          "median_signed_error_blocks": 106.51374763774103
+        },
+        "calibrated_global_depth": {
+          "count": 421,
+          "within_half_block": 0,
+          "within_half_block_fraction": 0.0,
+          "median_error_blocks": 3.204786264580452,
+          "median_signed_error_blocks": 3.204786264580452
+        }
+      }
+    },
+    {
+      "id": "staggered-monuments-18-v1-p1-left-afternoon",
+      "family": "staggered-monuments",
+      "visible_owners": 87,
+      "exported": 5,
+      "exact_positions": 5,
+      "eligible_source_anchors": 5,
+      "photographed_centers": 5,
+      "own_center": 0,
+      "normal_sign": {
+        "photographed": 5,
+        "same_hemisphere": 5,
+        "same_face_at_cosine_0_9": 5,
+        "same_forward_component_sign": 5
+      },
+      "previous_rounded_quad_own_center": 0,
+      "charts": {
+        "mask-2": {
+          "method": "connected-source-atlas",
+          "column_length_ratio": 1.0156213171154052,
+          "absolute_scaled_column_cosine": 0.001310242997486098,
+          "normal_camera": [
+            0.4961230920972254,
+            0.47194988939965365,
+            -0.728783355588986
+          ],
+          "eligible_source_anchors": 5,
+          "exact_chart_center_depth": {
+            "count": 0,
+            "within_half_block": 0,
+            "within_half_block_fraction": null,
+            "median_error_blocks": null,
+            "median_signed_error_blocks": null
+          },
+          "photographed_chart_center_depth": {
+            "count": 5,
+            "within_half_block": 5,
+            "within_half_block_fraction": 1.0,
+            "median_error_blocks": 0.17244949314484614,
+            "median_signed_error_blocks": 0.17244949314484614
+          }
+        }
+      },
+      "chart_artifact_sha256": {
+        "charts.json": "9cc8a31b606e091559c9e2fa5f7ed62e79bdd952c85c1f013f887543498c3db4",
+        "oriented-charts.json": "9866b4e7005fe4d9e26e1cb3b5dc01ac83c3b06e4604f8bfda7c0035573af9c5",
+        "assembly.json": "bc4a999d238ef0038db421fc0b7078194c6038ccb8b0cddb2535ee6f04913391"
+      },
+      "depth": {
+        "chart_face_depth": {
+          "count": 0,
+          "within_half_block": 0,
+          "within_half_block_fraction": null,
+          "median_error_blocks": null,
+          "median_signed_error_blocks": null
+        },
+        "chart_center_depth": {
+          "count": 0,
+          "within_half_block": 0,
+          "within_half_block_fraction": null,
+          "median_error_blocks": null,
+          "median_signed_error_blocks": null
+        },
+        "calibrated_global_depth": {
+          "count": 0,
+          "within_half_block": 0,
+          "within_half_block_fraction": null,
+          "median_error_blocks": null,
+          "median_signed_error_blocks": null
+        }
+      },
+      "photographed_depth": {
+        "chart_face_depth": {
+          "count": 5,
+          "within_half_block": 5,
+          "within_half_block_fraction": 1.0,
+          "median_error_blocks": 0.19194218464964763,
+          "median_signed_error_blocks": -0.19194218464964763
+        },
+        "chart_center_depth": {
+          "count": 5,
+          "within_half_block": 5,
+          "within_half_block_fraction": 1.0,
+          "median_error_blocks": 0.17244949314484614,
+          "median_signed_error_blocks": 0.17244949314484614
+        },
+        "calibrated_global_depth": {
+          "count": 5,
+          "within_half_block": 2,
+          "within_half_block_fraction": 0.4,
+          "median_error_blocks": 0.5119570669892717,
+          "median_signed_error_blocks": -0.5119570669892717
+        }
+      }
+    }
+  ]
+}

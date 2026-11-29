@@ -87,6 +87,14 @@ Among winning patches whose pixels have a labeled owner, 7.24% of learned depth 
 
 The global depth gain repeated on the secondary fold with 878 additional extras. Atlas substitution gained 12 exact owner IDs and lost 47 on identical coordinates, with 237 of 264 photographed-owner matches in the atlas vocabulary. The small primary-fold atlas gain on global depth did not transfer. The restricted Java 26.3 vocabulary covers 3,761 of 4,565 primary reference blocks. The direct depth-only replay and the controls re-run alongside the atlas gave identical per-frame results. [Secondary per-frame scores](secondary-depth-atlas.json) · [Vocabulary coverage](coverage.json)
 
+### Metric depth from sparse archived charts
+
+Normalize the first two columns of \(K^{-1}H\) to one block per chart cell, using the camera intrinsics fixed on training data. For an exported cell, backproject its chart center and move half a block inward from the sampled face. A synthetic round trip checks this calculation and the sign convention. The evaluation labels identify which exported chart cells hit their own photographed owner under the archived placement translation.
+
+On those 205 confirmed centers, the chart placed 203 within half a block of the true forward depth, with 0.044-block median absolute error. The calibrated raster met the same tolerance at 22 centers, with 2.694-block median error. The exact chart centers account for 4.49% of the 4,565 reference visible owners. Five near-frontal views contribute all 203 chart depth successes.
+
+The source can identify 1,131 exported centers before seeing labels. All have a photographed owner and 367 land within half a block of the owner's depth. The full set has 28.53-block median absolute error. Four near-isotropic charts in one image have median errors over 100 blocks. Source-only grid orthogonality and equal step lengths cannot validate the scale. Reliable charts are promising metric anchors once a gate can reject gross scale errors. The measured conditional success uses label-verified placement and cannot be used as an inference gate. [Chart depth audit](v1-chart-depth.json)
+
 ## Reproduction
 
 Use an active PyTorch environment for native fits and scoring, the pinned local ONNX runtime for archived Appearance Grid and depth inference, and fresh private output directories.
@@ -118,4 +126,5 @@ python -m evaluation.calibrated_depth_support --root $root --development $dev --
 $secondary = 'datasets/camera-relative/secondary.json'
 & $scorePython -m evaluation.cache_source_depth --root $root --snapshot $secondary --legacy ../../minecraft-image-reconstruction --runtime "$shared/runtime" --out runs/camera-pilot/source-depth-secondary
 python -m evaluation.secondary_depth_check --root $root --train $train --primary $dev --secondary $secondary --baseline runs/camera-pilot/baseline.pt --challenger runs/camera-pilot/camera.pt --calibration runs/camera-pilot/calibrated-depth.json --cache runs/camera-pilot/source-depth-secondary --atlas $atlas --out runs/camera-pilot/secondary-depth-atlas.json
+python -m evaluation.v1_chart_depth_audit --root $root --development $dev --legacy ../../minecraft-image-reconstruction --replay runs/camera-pilot/v1-full --checkpoint runs/camera-pilot/camera.pt --calibration runs/camera-pilot/calibrated-depth.json --ownership runs/camera-pilot/v1-ownership.json --out runs/camera-pilot/v1-chart-depth.json
 ```
