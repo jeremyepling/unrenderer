@@ -76,3 +76,9 @@ python -m evaluation.material_atlas_swap --root $root --snapshot $snapshot --che
 ```
 
 [Screenshot-only swap receipt with fixed alignment, source and asset hashes, and per-family results](atlas-source-only.json)
+
+## Independent OCR review and decision
+
+An Astra Medium reviewer examined the round as a document-reconstruction problem and checked the populations and handoff between the two readers. The restricted atlas earns a place as a scored material candidate in the next geometry experiment. Keep it experimental. Three hits under each geometry arm come from the same validation frame, so summing the arms would overstate the transfer evidence. All 35 or 41 correctly placed owners were in the 66-ID vocabulary. The restricted atlas has not demonstrated retrieval beyond that catalog on these winners.
+
+Prioritize screenshot-derived center and depth for geometry. Keep atlas material scores available alongside model scores for those candidate faces. Freeze the crop and ranking rules, then compare source-only substitutions on fresh development families. Report catalog misses, shared-texture ambiguity, incorrect unique matches, own-position-and-ID counts and extras. Keep registration fixed for the material comparison. If the material gain disappears outside offset-span, use the atlas as a diagnostic. The learned-to-learned swaps and larger training remain on hold.
