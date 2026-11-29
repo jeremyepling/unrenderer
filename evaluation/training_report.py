@@ -10,7 +10,7 @@ import torch
 
 from evaluation.score import score
 from training.dataset import digest, frame
-from unrenderer.predict import predict
+from unrenderer.predict import DECODERS, predict
 
 
 def trace(build, owners, visible, registration):
@@ -70,6 +70,7 @@ def main():
         parser.add_argument("--"+arg, type=Path, required=True)
     parser.add_argument("--checkpoints", nargs="+", type=Path, required=True)
     parser.add_argument("--split", choices=("train", "validation"), default="validation")
+    parser.add_argument("--decoder", choices=DECODERS, default="independent")
     args = parser.parse_args()
     torch.set_num_threads(1)
     args.out.mkdir(parents=True, exist_ok=False)
@@ -82,7 +83,7 @@ def main():
         rows = []
         for index, entry in enumerate(frames):
             rgb, owners, visible = frame(args.root, entry, args.split)
-            build = predict(rgb, checkpoint)
+            build = predict(rgb, checkpoint, decoder=args.decoder)
             result = score(build, visible)
             traced = trace(build, owners, visible, result["registration"])
             truth = {tuple(b["xyz_world"]): b["block_id"] for b in visible.values()}
@@ -96,7 +97,7 @@ def main():
                 texture.append(f"![{entry['id']}]({name})")
         results.append(dict(checkpoint=checkpoint.name, sha256=digest(checkpoint),
                             **summarize(rows), frames=rows))
-    receipt = dict(snapshot=digest(args.snapshot), split=args.split,
+    receipt = dict(snapshot=digest(args.snapshot), split=args.split, decoder=args.decoder,
                    torch=str(torch.__version__), checkpoints=results)
     (args.out/"scores.json").write_text(json.dumps(receipt, indent=2)+"\n")
     lines = ["# Direct reader checkpoint comparison", "",

@@ -6,11 +6,16 @@ import torch
 
 from .model import Reader, image_tensor
 from .native import NativeReader, native_rgb
+from .group_votes import group_votes
+
+DECODERS = ("independent", "affinity", "affinity-xyz")
 
 
 @torch.inference_mode()
-def predict(image, checkpoint):
+def predict(image, checkpoint, *, decoder="independent"):
     saved = torch.load(checkpoint, weights_only=True, map_location="cpu")
+    if decoder not in DECODERS or (decoder != "independent" and saved["version"] != 2):
+        raise ValueError("Vote grouping requires a native reader checkpoint and a supported decoder")
     if saved["version"] == 2:
         model = NativeReader(len(saved["materials"]))
         rgb = native_rgb(image)
@@ -22,8 +27,14 @@ def predict(image, checkpoint):
     else:
         raise ValueError("Unsupported checkpoint")
     model.load_state_dict(saved["weights"])
-    logits, xyz = model.eval()(rgb[None])[:2]
+    outputs = model.eval()(rgb[None])
+    logits, xyz = outputs[:2]
     confidence, ids = logits[0].softmax(0).max(0)
+    if decoder != "independent":
+        blocks = group_votes(ids.numpy(), confidence.numpy(), xyz[0].permute(1, 2, 0).numpy(),
+                             outputs[2][0].numpy(), saved["materials"],
+                             limit_position_step=decoder == "affinity-xyz")
+        return dict(version=1, evidence_size=saved["size"], blocks=blocks)
     points = xyz[0].round().int().permute(1, 2, 0).tolist()
     materials = ids.tolist()
     scores = confidence.tolist()
@@ -41,9 +52,10 @@ def main():
     parser = argparse.ArgumentParser()
     for arg in ("image", "checkpoint", "out"):
         parser.add_argument("--" + arg, type=Path, required=True)
+    parser.add_argument("--decoder", choices=DECODERS, default="independent")
     args = parser.parse_args()
     with args.out.open("x") as output:
-        json.dump(predict(args.image, args.checkpoint), output)
+        json.dump(predict(args.image, args.checkpoint, decoder=args.decoder), output)
 
 
 if __name__ == "__main__":
