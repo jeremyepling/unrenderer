@@ -61,6 +61,8 @@ The Sol Medium reviewer agreed that the combined method fails the exact-owner-an
 
 Use the pinned archived checkout at `fb1c5e7`, the cached ONNX CPU environment for map inference, and the existing PyTorch environment for the frame scorer. The freeze command reads release metadata only. The map cache checks frame and RGB hashes and opens only the allowlisted screenshots. The scorer completes all four builds and their source-ranked output budgets before opening camera and ownership labels. The calibrated depth, checkpoints and model hashes are those of the previous round. No model receives a reference camera or material label at inference.
 
+Use fresh output paths when rerunning the freeze, cache and source scoring commands. The diagnostic command below uses the experiment's existing private cache at `runs/front100-transfer/cache`. It checks that cache's exact receipt, including its recorded inference timings.
+
 ```powershell
 $env:PYTHONPATH = 'src;.'
 $env:OPENBLAS_NUM_THREADS = '1'
