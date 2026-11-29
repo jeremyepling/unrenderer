@@ -34,6 +34,29 @@ MoGe lowers median camera orientation error from 23.92° to 13.33° and improves
 
 At two CPU threads, source map inference averages 1.68 seconds for Depth Anything and 2.82 seconds for MoGe per image. The cache completes in 111.4 seconds, including cache handling. At one thread, cached four-arm build generation and ranking average 0.66 seconds per image, while evaluation averages 3.33 seconds. The four-arm timings do not estimate the full latency of an integrated standalone predictor. [Map and runtime receipt](cache.receipt.json)
 
+## Reference-assisted failure diagnosis
+
+Replay the original RGB and combined source outputs by identical build fingerprints and ordinary scores. Starting from the combined arm, supply true rotation, true camera-forward block-center depth, or both. True depth applies only at common valid foreground patches with a first-visible reference owner. Unlabeled foreground keeps the source depth. The reference labels supply pixels' owners only in this diagnostic. Keep the predicted center rays, foreground, material, confidence and voxel decoder fixed. Each build receives one ordinary score-time translation.
+
+| Diagnostic geometry | Coordinate hits | Photographed owners | Own position and ID | Extras |
+| --- | ---: | ---: | ---: | ---: |
+| Source depth and normals | 2,977 | 105 | 0 | 11,023 |
+| Reference rotation | 3,810 | 304 | 26 | 9,812 |
+| Reference center depth | 9,229 | 1,387 | 120 | 32,617 |
+| Reference rotation and center depth | 24,716 | 10,089 | 515 | 13,485 |
+
+Supplying depth while retaining the estimated pose adds many false positions. The combined reference substitution provides substantially more correct photographed positions than either substitution alone. This is a diagnostic of the current geometry handoffs and decoder under labels. It does not imply a source model can recover those placements.
+
+The earlier affine depth conversion constrains estimates to 11.49–32.65 blocks forward. On this panel, 25,961 of 31,904 true visible centers lie beyond 32.65 blocks, and 297 lie below the lower bound. Only 15 of 780,804 source-valid predictions hit either clamp. The conversion severely compresses this cohort into its fitting range before the clamp. Raising the clamp alone would change very few predictions.
+
+Recognition is a separate transfer failure. A reference-grouped material diagnostic enrolls 25,746 photographed owners with at least one sufficiently sampled face. For the 14,820 in-vocabulary owners, the strongest patch supplies 2,059 correct IDs (13.89%). Sample-weighted face pooling supplies 2,103 (14.19%). Even with both geometry references, the frozen model names 515 of its 5,823 correctly placed in-vocabulary photographed owners. The limited vocabulary and weak source recognition both need to be accounted for. [Reference substitutions and material diagnostic](oracles.json)
+
+## Recommendation
+
+Hold the combined standalone pilot and any larger fit. Retain the frozen models as experimental evidence sources. The next highest-value test is a source-only way to establish **camera orientation and the size of a block in the image** over a wider range of camera distances. Compare the two changes separately and together on a fresh nonsealed family panel. Keep near views as controls. A measured texture ruler on a visible plane is one candidate for metric scale. The current train-range conversion, wider pitch search and any source scale cue each need a frozen comparator. Require improved photographed ownership and exact IDs at comparable extra counts before advancing. A separate material training test should begin with true-owner groups on diverse palettes so geometry cannot hide recognition failures.
+
+The Sol Medium reviewer agreed that the combined method fails the exact-owner-and-ID transfer gate. It noted that the combined method improves common-count precision and camera angle while losing typed ownership, and documented the two-family limit of the archive validation subset. This experiment ran on CPU, and the archived dataset and product defaults are unchanged.
+
 ## Reproduction
 
 Use the pinned archived checkout at `fb1c5e7`, the cached ONNX CPU environment for map inference, and the existing PyTorch environment for the frame scorer. The freeze command reads release metadata only. The map cache checks frame and RGB hashes and opens only the allowlisted screenshots. The scorer completes all four builds and their source-ranked output budgets before opening camera and ownership labels. The calibrated depth, checkpoints and model hashes are those of the previous round. No model receives a reference camera or material label at inference.
@@ -50,4 +73,5 @@ $onnxPython = 'C:/Users/jerem/.cache/codex-runtimes/codex-primary-runtime/depend
 python -m evaluation.freeze_front100_transfer --release-manifest "$fixture/frames/floating-front-100-v1/manifest.json" --out "$out/manifest-recheck.json"
 & $onnxPython -m evaluation.cache_front100_vision --fixture-root $fixture --snapshot $snapshot --legacy $legacy --runtime $runtime --out "$out/cache"
 python -m evaluation.front100_pretrained_transfer --fixture-root $fixture --snapshot $snapshot --cache "$out/cache" --out "$out/scores.json"
+python -m evaluation.front100_transfer_oracles --fixture-root $fixture --snapshot $snapshot --cache "$out/cache" --transfer-receipt experiments/front100-pretrained-transfer/scores.json --out "$out/oracles.json"
 ```
