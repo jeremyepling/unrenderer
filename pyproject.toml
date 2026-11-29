@@ -1,0 +1,22 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "unrenderer"
+version = "0.1.0"
+requires-python = ">=3.11"
+dependencies = ["torch>=2.1", "numpy>=1.24", "Pillow>=10"]
+
+[project.scripts]
+unrenderer = "unrenderer.predict:main"
+unrenderer-train = "training.train:main"
+unrenderer-score = "evaluation.score:main"
+
+[tool.setuptools]
+packages = ["unrenderer", "training", "evaluation"]
+
+[tool.setuptools.package-dir]
+unrenderer = "src/unrenderer"
+training = "training"
+evaluation = "evaluation"

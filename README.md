@@ -1,3 +1,21 @@
 # unrenderer
 
 Reconstruct the visible blocks of a Minecraft build from a single screenshot, including their relative positions, block IDs, and observable states.
+
+Read the [project plan](PROJECT_PLAN.md) for the training sequence, candidate-placement comparisons, release workflow, and recommended reviewer roles.
+
+## Run the offline bootstrap
+
+Install with `python -m pip install -e .` in a Python environment with CPU PyTorch. Set `$root` to the existing producer's `visible-block-training-v1/smoke` directory. The checked-in snapshot pins one training frame. Use a fresh run directory each time.
+
+```powershell
+$snapshot = 'datasets/producer-smoke.json'
+$id = 'columned-porch-12-v0-p0-near-frontal-afternoon'
+$run = 'runs/first-smoke'
+unrenderer-train --root $root --snapshot $snapshot --epochs 1 --out "$run/reader.pt"
+Copy-Item "$root/frames/$id/rgb.png" "$run/input.png"
+unrenderer --image "$run/input.png" --checkpoint "$run/reader.pt" --out "$run/build.json"
+unrenderer-score --root $root --snapshot $snapshot --split train --id $id --build "$run/build.json"
+```
+
+The build JSON contains integer positions in a common relative frame, predicted block IDs, and a supporting image sample in the declared evidence resolution. The bootstrap scorer selects a single translation by position overlap and reuses it for material scoring. It is intended for small frames. The train-frame run verifies plumbing. Held-out accuracy, state prediction and joint placement selection are subsequent milestones.

@@ -1,0 +1,9 @@
+{
+  "description": "Single train frame from the producer smoke fixture for offline wiring verification.",
+  "frames": [
+    {
+      "id": "columned-porch-12-v0-p0-near-frontal-afternoon",
+      "frame_sha256": "db2c2c357c678e92c6017d8ba2c5317770ff56364ae7395c0b858d2f6eea46b4"
+    }
+  ]
+}
