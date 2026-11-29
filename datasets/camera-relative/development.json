@@ -1,0 +1,87 @@
+{
+  "role": "development",
+  "producer_split": "train",
+  "recipe_sha256": "251a6e1edf256afd75513ac531f2b440f8a342f8fe650e291ffb251f54f0619b",
+  "frames": [
+    {
+      "id": "screen-wall-07-v0-p0-near-frontal-afternoon",
+      "family": "screen-wall",
+      "frame_sha256": "c559d9e2f7b92e31effb9c5db6c68736c9bb55ce69bd9ae90669a1a5479614f1"
+    },
+    {
+      "id": "screen-wall-18-v1-p1-left-afternoon",
+      "family": "screen-wall",
+      "frame_sha256": "ceea1a2c834ac449184346aeba28f257905e08a38188efc683a8a7db3f62e284"
+    },
+    {
+      "id": "zigzag-wall-07-v0-p0-near-frontal-afternoon",
+      "family": "zigzag-wall",
+      "frame_sha256": "350ae646f0a57cd35356e2658dfb13b5af7ab4611c98cd7caba686084929d75e"
+    },
+    {
+      "id": "zigzag-wall-18-v1-p1-left-afternoon",
+      "family": "zigzag-wall",
+      "frame_sha256": "55fac8782f533a9cd55283a97906a65e525f0bb89c8db0ef5cdcfdb8d0465bcf"
+    },
+    {
+      "id": "offset-piers-07-v0-p0-near-frontal-afternoon",
+      "family": "offset-piers",
+      "frame_sha256": "56577bbee36a9cc0dac995d99c45cf6e342f8de7ae98d66621b0335b99f1f5d8"
+    },
+    {
+      "id": "offset-piers-18-v1-p1-left-afternoon",
+      "family": "offset-piers",
+      "frame_sha256": "0baf0be8db46eb0a9abab7bcd2e538b594b1121afb56a9ee848d5f58e1fb3037"
+    },
+    {
+      "id": "cantilever-balcony-07-v0-p0-near-frontal-afternoon",
+      "family": "cantilever-balcony",
+      "frame_sha256": "dbd93ff250e37b6e3c15dbbaaa224f5ab76f09a93fc332bfeab36f038c7d3703"
+    },
+    {
+      "id": "cantilever-balcony-18-v1-p1-left-afternoon",
+      "family": "cantilever-balcony",
+      "frame_sha256": "7a04840cf298cae51e6f313d7f57b94f075b9f0704d83d980be704805c41ca49"
+    },
+    {
+      "id": "hip-roof-07-v0-p0-near-frontal-afternoon",
+      "family": "hip-roof",
+      "frame_sha256": "59526faa9464f2f83ca987e9eec80baa0281eae1dfcb0770ddf4bb5ae0c21731"
+    },
+    {
+      "id": "hip-roof-18-v1-p1-left-afternoon",
+      "family": "hip-roof",
+      "frame_sha256": "ad74f16ed5e77857890f7156996d9d06b2613aa966f69c208aada5e714801bf9"
+    },
+    {
+      "id": "covered-bridge-07-v0-p0-near-frontal-afternoon",
+      "family": "covered-bridge",
+      "frame_sha256": "1cb04d7dc457cb3881e84c28f46e078754177ac193427d8627a5ffdd5625daf8"
+    },
+    {
+      "id": "covered-bridge-18-v1-p1-left-afternoon",
+      "family": "covered-bridge",
+      "frame_sha256": "62e19737e50d1ab3504da008cbaabebe598a8798c42458d9e4f7b78139c4078c"
+    },
+    {
+      "id": "staggered-pavilions-07-v0-p0-near-frontal-afternoon",
+      "family": "staggered-pavilions",
+      "frame_sha256": "59c14f3ab297b5f618dbe3a2099b64f9bb1056f1456414696b9980d8c1a3ef55"
+    },
+    {
+      "id": "staggered-pavilions-18-v1-p1-left-afternoon",
+      "family": "staggered-pavilions",
+      "frame_sha256": "7a5b7e6a81ee28bbdb121b33fbb6f1fc5bd20c861370a857174efd354b02b552"
+    },
+    {
+      "id": "staggered-monuments-07-v0-p0-near-frontal-afternoon",
+      "family": "staggered-monuments",
+      "frame_sha256": "f312417da9c32410fa7b32ce2a71018bfb63f66a200d525271cc5724ffc8b4ff"
+    },
+    {
+      "id": "staggered-monuments-18-v1-p1-left-afternoon",
+      "family": "staggered-monuments",
+      "frame_sha256": "911b90399f658d05986e5aa51c0d8d698dd9a47778a832d87b087b98572630e9"
+    }
+  ]
+}
