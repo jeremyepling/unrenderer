@@ -12,13 +12,14 @@ def native_rgb(path):
 
 
 class NativeReader(nn.Module):
-    def __init__(self, materials):
+    def __init__(self, materials, coordinate_sizes=None):
         super().__init__()
+        self.position_channels = 3 if coordinate_sizes is None else sum(coordinate_sizes)
         self.stem = nn.Sequential(nn.Conv2d(50, 32, 3, padding=1), nn.ReLU())
         self.context = nn.Sequential(nn.Conv2d(32, 64, 3, padding=1), nn.ReLU(),
                                      nn.Conv2d(64, 64, 3, padding=1), nn.ReLU())
         self.head = nn.Sequential(nn.Conv2d(96, 32, 3, padding=1), nn.ReLU(),
-                                  nn.Conv2d(32, materials + 6, 1))
+                                  nn.Conv2d(32, materials + 3 + self.position_channels, 1))
 
     def forward(self, rgb):
         patches = F.pixel_unshuffle(rgb, 4)
@@ -30,4 +31,5 @@ class NativeReader(nn.Module):
         context = self.context(F.avg_pool2d(local, 4))
         context = F.interpolate(context, size=(h, w), mode="bilinear", align_corners=False)
         values = self.head(torch.cat((local, context), 1))
-        return values[:, :-5], values[:, -5:-2], values[:, -2:]
+        position_start = values.shape[1] - self.position_channels - 2
+        return values[:, :position_start], values[:, position_start:-2], values[:, -2:]

@@ -14,10 +14,11 @@ DECODERS = ("independent", "affinity", "affinity-xyz")
 @torch.inference_mode()
 def predict(image, checkpoint, *, decoder="independent"):
     saved = torch.load(checkpoint, weights_only=True, map_location="cpu")
-    if decoder not in DECODERS or (decoder != "independent" and saved["version"] != 2):
+    if decoder not in DECODERS or (decoder != "independent" and saved["version"] not in (2, 3)):
         raise ValueError("Vote grouping requires a native reader checkpoint and a supported decoder")
-    if saved["version"] == 2:
-        model = NativeReader(len(saved["materials"]))
+    coordinate_sizes = saved["coordinate_sizes"] if saved["version"] == 3 else None
+    if saved["version"] in (2, 3):
+        model = NativeReader(len(saved["materials"]), coordinate_sizes)
         rgb = native_rgb(image)
         if (rgb.shape[-1], rgb.shape[-2]) != tuple(4*n for n in saved["size"]):
             raise ValueError("Native pilot checkpoint requires its original image dimensions")
@@ -29,6 +30,8 @@ def predict(image, checkpoint, *, decoder="independent"):
     model.load_state_dict(saved["weights"])
     outputs = model.eval()(rgb[None])
     logits, xyz = outputs[:2]
+    if coordinate_sizes is not None:
+        xyz = torch.stack([axis.argmax(1) for axis in xyz.split(coordinate_sizes, dim=1)], dim=1)
     confidence, ids = logits[0].softmax(0).max(0)
     if decoder != "independent":
         blocks = group_votes(ids.numpy(), confidence.numpy(), xyz[0].permute(1, 2, 0).numpy(),
