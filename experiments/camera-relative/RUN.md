@@ -147,6 +147,12 @@ Pooling weakly improves on choosing one winning face in both cohorts. The primar
 
 The pilots use one seed, known capture dimensions, train-fixed camera intrinsics and upright views. Development families are held out from their matching fits. The numbers do not establish transfer to screenshots with new FOVs, different resource packs, or strong shadows. Hidden blocks and exact decorative states are outside these scores. No sealed examples were accessed.
 
+### Final independent OCR review
+
+The 60-minute Astra Medium review agreed with holding deployment and scale. It recommended running two independent geometry checks. For the sparse path, compare a frozen RGB-only extension of a textured plane grid with the same decoder without extension. Start with the ten directly touching smooth faces and report the wider connected set and family breakdown separately. Existing labels define the evaluation slice. Use a fixed alignment and score new correct owners, extras and previous correct owners lost. This tests the plane-ruler idea before fitting a learned ranking model.
+
+For the dense path, the reviewer recommended comparing metric depth errors at identical native source samples across the two folds. The earlier winner-depth tables condition on different sets. The dense comparison can proceed independently of finding better chart candidates. If the residuals confirm the gap, isolate owner-balanced metric depth supervision first and test a neighbor term as a separate ablation. The lead adopts that ordering to distinguish the effect of the two objectives. The sparse chart failures do not delay the dense comparison. The multi-face and lighting replays do not change the material training decision. Scale after the source-only gain in exact photographed positions and IDs repeats across families at a comparable extras budget.
+
 ## Reproduction
 
 Use an active PyTorch environment for native fits and scoring, the pinned local ONNX runtime for archived Appearance Grid and depth inference, and fresh private output directories.
