@@ -1,0 +1,468 @@
+{
+  "snapshot_sha256": "9675952400e72361f7d10cf5732316dcf13dc6f60151903f5413aa78844cc69e",
+  "split": "train",
+  "checkpoints": [
+    {
+      "checkpoint": "baseline.pt",
+      "sha256": "be56fc5b7698c44c0f3e5329cb382dc513f45aa1ae8be92c106bfdb1a9709810",
+      "materials": [
+        "minecraft:acacia_planks",
+        "minecraft:andesite",
+        "minecraft:birch_fence",
+        "minecraft:birch_fence_gate",
+        "minecraft:birch_planks",
+        "minecraft:birch_slab",
+        "minecraft:birch_stairs",
+        "minecraft:birch_trapdoor",
+        "minecraft:blue_concrete",
+        "minecraft:bricks",
+        "minecraft:calcite",
+        "minecraft:cherry_door",
+        "minecraft:cherry_planks",
+        "minecraft:cherry_slab",
+        "minecraft:cherry_stairs",
+        "minecraft:cherry_trapdoor",
+        "minecraft:cut_sandstone",
+        "minecraft:cyan_terracotta",
+        "minecraft:dark_oak_planks",
+        "minecraft:deepslate_bricks",
+        "minecraft:deepslate_tiles",
+        "minecraft:green_terracotta",
+        "minecraft:jungle_planks",
+        "minecraft:light_gray_concrete",
+        "minecraft:mangrove_door",
+        "minecraft:mangrove_planks",
+        "minecraft:mangrove_slab",
+        "minecraft:mangrove_stairs",
+        "minecraft:mangrove_trapdoor",
+        "minecraft:mossy_stone_bricks",
+        "minecraft:oak_fence",
+        "minecraft:oak_fence_gate",
+        "minecraft:oak_planks",
+        "minecraft:oak_slab",
+        "minecraft:oak_stairs",
+        "minecraft:oak_trapdoor",
+        "minecraft:orange_terracotta",
+        "minecraft:polished_deepslate",
+        "minecraft:polished_tuff",
+        "minecraft:sandstone",
+        "minecraft:smooth_stone",
+        "minecraft:spruce_door",
+        "minecraft:spruce_planks",
+        "minecraft:spruce_slab",
+        "minecraft:spruce_stairs",
+        "minecraft:spruce_trapdoor",
+        "minecraft:stone",
+        "minecraft:stone_bricks",
+        "minecraft:terracotta",
+        "minecraft:tuff",
+        "minecraft:tuff_bricks",
+        "minecraft:waxed_copper_block",
+        "minecraft:waxed_exposed_cut_copper",
+        "minecraft:waxed_oxidized_copper",
+        "minecraft:waxed_oxidized_cut_copper",
+        "minecraft:waxed_weathered_cut_copper",
+        "minecraft:white_concrete"
+      ],
+      "coordinate_sizes": null,
+      "frames": [
+        {
+          "id": "screen-wall-07-v0-p0-near-frontal-afternoon",
+          "family": "screen-wall",
+          "visible": 306,
+          "visible_in_vocabulary": 306,
+          "absent_ids": [],
+          "in_coordinate_range_at_training_origin": null
+        },
+        {
+          "id": "screen-wall-18-v1-p1-left-afternoon",
+          "family": "screen-wall",
+          "visible": 312,
+          "visible_in_vocabulary": 227,
+          "absent_ids": [
+            "minecraft:dark_oak_door",
+            "minecraft:dark_oak_slab",
+            "minecraft:dark_oak_stairs",
+            "minecraft:dark_oak_trapdoor"
+          ],
+          "in_coordinate_range_at_training_origin": null
+        },
+        {
+          "id": "zigzag-wall-07-v0-p0-near-frontal-afternoon",
+          "family": "zigzag-wall",
+          "visible": 149,
+          "visible_in_vocabulary": 149,
+          "absent_ids": [],
+          "in_coordinate_range_at_training_origin": null
+        },
+        {
+          "id": "zigzag-wall-18-v1-p1-left-afternoon",
+          "family": "zigzag-wall",
+          "visible": 238,
+          "visible_in_vocabulary": 164,
+          "absent_ids": [
+            "minecraft:acacia_slab",
+            "minecraft:acacia_stairs",
+            "minecraft:acacia_trapdoor"
+          ],
+          "in_coordinate_range_at_training_origin": null
+        },
+        {
+          "id": "offset-piers-07-v0-p0-near-frontal-afternoon",
+          "family": "offset-piers",
+          "visible": 163,
+          "visible_in_vocabulary": 163,
+          "absent_ids": [],
+          "in_coordinate_range_at_training_origin": null
+        },
+        {
+          "id": "offset-piers-18-v1-p1-left-afternoon",
+          "family": "offset-piers",
+          "visible": 296,
+          "visible_in_vocabulary": 186,
+          "absent_ids": [
+            "minecraft:dark_oak_slab",
+            "minecraft:dark_oak_stairs",
+            "minecraft:dark_oak_trapdoor"
+          ],
+          "in_coordinate_range_at_training_origin": null
+        },
+        {
+          "id": "cantilever-balcony-07-v0-p0-near-frontal-afternoon",
+          "family": "cantilever-balcony",
+          "visible": 271,
+          "visible_in_vocabulary": 271,
+          "absent_ids": [],
+          "in_coordinate_range_at_training_origin": null
+        },
+        {
+          "id": "cantilever-balcony-18-v1-p1-left-afternoon",
+          "family": "cantilever-balcony",
+          "visible": 376,
+          "visible_in_vocabulary": 260,
+          "absent_ids": [
+            "minecraft:acacia_fence",
+            "minecraft:acacia_fence_gate",
+            "minecraft:acacia_slab",
+            "minecraft:acacia_stairs"
+          ],
+          "in_coordinate_range_at_training_origin": null
+        },
+        {
+          "id": "hip-roof-07-v0-p0-near-frontal-afternoon",
+          "family": "hip-roof",
+          "visible": 302,
+          "visible_in_vocabulary": 302,
+          "absent_ids": [],
+          "in_coordinate_range_at_training_origin": null
+        },
+        {
+          "id": "hip-roof-18-v1-p1-left-afternoon",
+          "family": "hip-roof",
+          "visible": 425,
+          "visible_in_vocabulary": 274,
+          "absent_ids": [
+            "minecraft:dark_oak_slab",
+            "minecraft:dark_oak_stairs",
+            "minecraft:dark_oak_trapdoor"
+          ],
+          "in_coordinate_range_at_training_origin": null
+        },
+        {
+          "id": "covered-bridge-07-v0-p0-near-frontal-afternoon",
+          "family": "covered-bridge",
+          "visible": 164,
+          "visible_in_vocabulary": 164,
+          "absent_ids": [],
+          "in_coordinate_range_at_training_origin": null
+        },
+        {
+          "id": "covered-bridge-18-v1-p1-left-afternoon",
+          "family": "covered-bridge",
+          "visible": 232,
+          "visible_in_vocabulary": 168,
+          "absent_ids": [
+            "minecraft:acacia_fence",
+            "minecraft:acacia_fence_gate",
+            "minecraft:acacia_slab",
+            "minecraft:acacia_stairs"
+          ],
+          "in_coordinate_range_at_training_origin": null
+        },
+        {
+          "id": "staggered-pavilions-07-v0-p0-near-frontal-afternoon",
+          "family": "staggered-pavilions",
+          "visible": 447,
+          "visible_in_vocabulary": 447,
+          "absent_ids": [],
+          "in_coordinate_range_at_training_origin": null
+        },
+        {
+          "id": "staggered-pavilions-18-v1-p1-left-afternoon",
+          "family": "staggered-pavilions",
+          "visible": 724,
+          "visible_in_vocabulary": 544,
+          "absent_ids": [
+            "minecraft:dark_oak_door",
+            "minecraft:dark_oak_slab",
+            "minecraft:dark_oak_stairs",
+            "minecraft:dark_oak_trapdoor"
+          ],
+          "in_coordinate_range_at_training_origin": null
+        },
+        {
+          "id": "staggered-monuments-07-v0-p0-near-frontal-afternoon",
+          "family": "staggered-monuments",
+          "visible": 73,
+          "visible_in_vocabulary": 73,
+          "absent_ids": [],
+          "in_coordinate_range_at_training_origin": null
+        },
+        {
+          "id": "staggered-monuments-18-v1-p1-left-afternoon",
+          "family": "staggered-monuments",
+          "visible": 87,
+          "visible_in_vocabulary": 63,
+          "absent_ids": [
+            "minecraft:acacia_fence",
+            "minecraft:acacia_fence_gate",
+            "minecraft:acacia_slab",
+            "minecraft:acacia_stairs"
+          ],
+          "in_coordinate_range_at_training_origin": null
+        }
+      ]
+    },
+    {
+      "checkpoint": "camera.pt",
+      "sha256": "64794783a96493ebab27b5a8f170bc9615778e5cdd2b9c92ac099f6da2578c54",
+      "materials": [
+        "minecraft:acacia_planks",
+        "minecraft:andesite",
+        "minecraft:birch_fence",
+        "minecraft:birch_fence_gate",
+        "minecraft:birch_planks",
+        "minecraft:birch_slab",
+        "minecraft:birch_stairs",
+        "minecraft:birch_trapdoor",
+        "minecraft:blue_concrete",
+        "minecraft:bricks",
+        "minecraft:calcite",
+        "minecraft:cherry_door",
+        "minecraft:cherry_planks",
+        "minecraft:cherry_slab",
+        "minecraft:cherry_stairs",
+        "minecraft:cherry_trapdoor",
+        "minecraft:cut_sandstone",
+        "minecraft:cyan_terracotta",
+        "minecraft:dark_oak_planks",
+        "minecraft:deepslate_bricks",
+        "minecraft:deepslate_tiles",
+        "minecraft:green_terracotta",
+        "minecraft:jungle_planks",
+        "minecraft:light_gray_concrete",
+        "minecraft:mangrove_door",
+        "minecraft:mangrove_planks",
+        "minecraft:mangrove_slab",
+        "minecraft:mangrove_stairs",
+        "minecraft:mangrove_trapdoor",
+        "minecraft:mossy_stone_bricks",
+        "minecraft:oak_fence",
+        "minecraft:oak_fence_gate",
+        "minecraft:oak_planks",
+        "minecraft:oak_slab",
+        "minecraft:oak_stairs",
+        "minecraft:oak_trapdoor",
+        "minecraft:orange_terracotta",
+        "minecraft:polished_deepslate",
+        "minecraft:polished_tuff",
+        "minecraft:sandstone",
+        "minecraft:smooth_stone",
+        "minecraft:spruce_door",
+        "minecraft:spruce_planks",
+        "minecraft:spruce_slab",
+        "minecraft:spruce_stairs",
+        "minecraft:spruce_trapdoor",
+        "minecraft:stone",
+        "minecraft:stone_bricks",
+        "minecraft:terracotta",
+        "minecraft:tuff",
+        "minecraft:tuff_bricks",
+        "minecraft:waxed_copper_block",
+        "minecraft:waxed_exposed_cut_copper",
+        "minecraft:waxed_oxidized_copper",
+        "minecraft:waxed_oxidized_cut_copper",
+        "minecraft:waxed_weathered_cut_copper",
+        "minecraft:white_concrete"
+      ],
+      "coordinate_sizes": null,
+      "frames": [
+        {
+          "id": "screen-wall-07-v0-p0-near-frontal-afternoon",
+          "family": "screen-wall",
+          "visible": 306,
+          "visible_in_vocabulary": 306,
+          "absent_ids": [],
+          "in_coordinate_range_at_training_origin": null
+        },
+        {
+          "id": "screen-wall-18-v1-p1-left-afternoon",
+          "family": "screen-wall",
+          "visible": 312,
+          "visible_in_vocabulary": 227,
+          "absent_ids": [
+            "minecraft:dark_oak_door",
+            "minecraft:dark_oak_slab",
+            "minecraft:dark_oak_stairs",
+            "minecraft:dark_oak_trapdoor"
+          ],
+          "in_coordinate_range_at_training_origin": null
+        },
+        {
+          "id": "zigzag-wall-07-v0-p0-near-frontal-afternoon",
+          "family": "zigzag-wall",
+          "visible": 149,
+          "visible_in_vocabulary": 149,
+          "absent_ids": [],
+          "in_coordinate_range_at_training_origin": null
+        },
+        {
+          "id": "zigzag-wall-18-v1-p1-left-afternoon",
+          "family": "zigzag-wall",
+          "visible": 238,
+          "visible_in_vocabulary": 164,
+          "absent_ids": [
+            "minecraft:acacia_slab",
+            "minecraft:acacia_stairs",
+            "minecraft:acacia_trapdoor"
+          ],
+          "in_coordinate_range_at_training_origin": null
+        },
+        {
+          "id": "offset-piers-07-v0-p0-near-frontal-afternoon",
+          "family": "offset-piers",
+          "visible": 163,
+          "visible_in_vocabulary": 163,
+          "absent_ids": [],
+          "in_coordinate_range_at_training_origin": null
+        },
+        {
+          "id": "offset-piers-18-v1-p1-left-afternoon",
+          "family": "offset-piers",
+          "visible": 296,
+          "visible_in_vocabulary": 186,
+          "absent_ids": [
+            "minecraft:dark_oak_slab",
+            "minecraft:dark_oak_stairs",
+            "minecraft:dark_oak_trapdoor"
+          ],
+          "in_coordinate_range_at_training_origin": null
+        },
+        {
+          "id": "cantilever-balcony-07-v0-p0-near-frontal-afternoon",
+          "family": "cantilever-balcony",
+          "visible": 271,
+          "visible_in_vocabulary": 271,
+          "absent_ids": [],
+          "in_coordinate_range_at_training_origin": null
+        },
+        {
+          "id": "cantilever-balcony-18-v1-p1-left-afternoon",
+          "family": "cantilever-balcony",
+          "visible": 376,
+          "visible_in_vocabulary": 260,
+          "absent_ids": [
+            "minecraft:acacia_fence",
+            "minecraft:acacia_fence_gate",
+            "minecraft:acacia_slab",
+            "minecraft:acacia_stairs"
+          ],
+          "in_coordinate_range_at_training_origin": null
+        },
+        {
+          "id": "hip-roof-07-v0-p0-near-frontal-afternoon",
+          "family": "hip-roof",
+          "visible": 302,
+          "visible_in_vocabulary": 302,
+          "absent_ids": [],
+          "in_coordinate_range_at_training_origin": null
+        },
+        {
+          "id": "hip-roof-18-v1-p1-left-afternoon",
+          "family": "hip-roof",
+          "visible": 425,
+          "visible_in_vocabulary": 274,
+          "absent_ids": [
+            "minecraft:dark_oak_slab",
+            "minecraft:dark_oak_stairs",
+            "minecraft:dark_oak_trapdoor"
+          ],
+          "in_coordinate_range_at_training_origin": null
+        },
+        {
+          "id": "covered-bridge-07-v0-p0-near-frontal-afternoon",
+          "family": "covered-bridge",
+          "visible": 164,
+          "visible_in_vocabulary": 164,
+          "absent_ids": [],
+          "in_coordinate_range_at_training_origin": null
+        },
+        {
+          "id": "covered-bridge-18-v1-p1-left-afternoon",
+          "family": "covered-bridge",
+          "visible": 232,
+          "visible_in_vocabulary": 168,
+          "absent_ids": [
+            "minecraft:acacia_fence",
+            "minecraft:acacia_fence_gate",
+            "minecraft:acacia_slab",
+            "minecraft:acacia_stairs"
+          ],
+          "in_coordinate_range_at_training_origin": null
+        },
+        {
+          "id": "staggered-pavilions-07-v0-p0-near-frontal-afternoon",
+          "family": "staggered-pavilions",
+          "visible": 447,
+          "visible_in_vocabulary": 447,
+          "absent_ids": [],
+          "in_coordinate_range_at_training_origin": null
+        },
+        {
+          "id": "staggered-pavilions-18-v1-p1-left-afternoon",
+          "family": "staggered-pavilions",
+          "visible": 724,
+          "visible_in_vocabulary": 544,
+          "absent_ids": [
+            "minecraft:dark_oak_door",
+            "minecraft:dark_oak_slab",
+            "minecraft:dark_oak_stairs",
+            "minecraft:dark_oak_trapdoor"
+          ],
+          "in_coordinate_range_at_training_origin": null
+        },
+        {
+          "id": "staggered-monuments-07-v0-p0-near-frontal-afternoon",
+          "family": "staggered-monuments",
+          "visible": 73,
+          "visible_in_vocabulary": 73,
+          "absent_ids": [],
+          "in_coordinate_range_at_training_origin": null
+        },
+        {
+          "id": "staggered-monuments-18-v1-p1-left-afternoon",
+          "family": "staggered-monuments",
+          "visible": 87,
+          "visible_in_vocabulary": 63,
+          "absent_ids": [
+            "minecraft:acacia_fence",
+            "minecraft:acacia_fence_gate",
+            "minecraft:acacia_slab",
+            "minecraft:acacia_stairs"
+          ],
+          "in_coordinate_range_at_training_origin": null
+        }
+      ]
+    }
+  ]
+}

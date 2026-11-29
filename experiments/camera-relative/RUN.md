@@ -1,6 +1,28 @@
 # Camera-relative pilot and frozen-depth follow-up
 
+[Related native ownership research question](https://github.com/jeremyepling/unrenderer/issues/1)
+
 The objective is to place each visible photographed block at its exact relative integer coordinate and identify its block ID from one screenshot. The Python runs use the private artifact directories below. The shared source data is read-only.
+
+Each fitted reader sees native 4 × 4 RGB patches and pooled screenshot context. The baseline predicts world-coordinate offsets. The camera reader predicts a lateral offset on the owner's center-depth plane and the owner's forward center depth. A separate readout estimates upright rotation from pooled features. Each accepted patch votes for one voxel. Rounding relative to the strongest foreground sample establishes an origin, and the highest-confidence patch at each rounded coordinate provides that voxel's ID and image provenance. The fit includes an adjacent same-owner loss. The camera decoder tested here still reads the independent votes. Earlier connected-component grouping merged distinct owners in the native reader. [Prior grouping results](../vote-round/RUN.md)
+
+```mermaid
+flowchart LR
+    RGB[Native screenshot] --> F[Patch and image features]
+    F --> C[Foreground and ID scores]
+    F --> G[Camera-relative offsets and depth]
+    F --> R[Upright camera estimate]
+    RGB --> V[Archived inverse depth]
+    V --> K[Training-only affine calibration]
+    G --> B[Backproject patch votes]
+    K -. replace depth .-> B
+    R --> B
+    C --> Q[Round and select voxel winners]
+    B --> Q
+    Q --> M[Compare learned IDs with atlas at fixed winning patches]
+```
+
+The placement metric gives one truth-fitted integer translation to an emitted build and scores coordinate matches, misses and extras. A photographed-owner match additionally requires its recorded supporting image sample to show that same reference block. Exact photographed ID requires the ID to match as well. Each geometry arm has its own placement translation unless specified. Material swaps use the original geometry, original evidence and original translation. Reference substitutions consume labels only in the diagnostic scorer.
 
 ## Frozen cohorts
 
@@ -8,10 +30,13 @@ Withhold the fourth producer training family in each of eight archetypes. Fit on
 
 - [Fitting manifest](../../datasets/camera-relative/train.json) SHA-256 `e9a61164ddc1024ca535bfb65849b75fe7f6fe95353e6db813e5dfd693986c75`.
 - [Development manifest](../../datasets/camera-relative/development.json) SHA-256 `9675952400e72361f7d10cf5732316dcf13dc6f60151903f5413aa78844cc69e`.
+- [Secondary manifest](../../datasets/camera-relative/secondary.json) SHA-256 `e413583f535ea2d907784b5e52d40a354c2876486d2cfc51e8f57fc3439e459d`. This freezes 16 additional captures across eight producer validation families. Those families were absent from both pilot fits and the primary fold. Earlier experiments consulted other views from some of these families.
 
 ## Phase 1. Camera representation and external controls
 
 The baseline predicts relative XYZ directly. The challenger predicts the photographed owner's projected center relative to the native sample ray and the center's camera-forward depth in blocks. Its separate RGB head predicts an upright continuous camera rotation. The geometry comparison holds foreground, material logits and confidence to the regression reader for all three arms. The same finished voxel candidates and registration are reused for each material comparison. Both fits used 40 epochs, 1,920 updates, Adam at 0.003, initialization seed 17 and independent shuffle seed 17. The paired training vocabulary contains 57 IDs.
+
+The two fits changed neural-network weights. Every subsequent swap used frozen checkpoints. The depth calibration fitted a slope and an intercept on training owners. The support experiment changed the minimum patch-vote count for emission. The atlas swap changed the rule for naming a frozen voxel. The archived reader, affine calibrator and renderer assets remained pinned throughout.
 
 | Geometry arm | Position F1 | Coordinate hits | Extras | Own position | Own position + learned ID | Own position + atlas ID |
 | --- | ---: | ---: | ---: | ---: | ---: | ---: |
@@ -44,11 +69,31 @@ Fit two inverse-depth calibrations using 15,492 visible training owner observati
 
 Both calibrated depth arms increased own-position matches on 13 of 16 images. The global arm added 1,593 extras and improved exact photographed ID by only two. At reference orientation, the global and anchored calibrations recovered 383 and 423 own positions, with 60 and 93 exact IDs. This demonstrates useful information from a train-calibrated external depth cue while retaining a substantial geometry, pose and recognition gap. [Calibrated depth scores and fitted coefficients](calibrated-depth.json)
 
+### Support thresholds and material replacement
+
+Under the global depth arm, requiring eight votes per voxel with its original translation removes 3,760 extras and loses 51 photographed owners and three exact learned IDs. The restricted atlas goes from 47 to 39 exact photographed IDs. Re-optimizing the translation after filtering instead gives 244 photographed owners, 35 learned IDs, 51 atlas IDs and 5,414 extras. Score thresholds with fixed translations as well as the standard per-build translation so that alignment changes remain visible.
+
+Among winning patches whose pixels have a labeled owner, 7.24% of learned depth predictions and 5.56% of global-depth predictions are within half a block of their true owner depth. The global arm orders 27,771 of 37,504 pairs with separations between half a block and one block correctly. The learned arm orders 12,767 of 24,077 such pairs correctly. Each statistic is conditional on the arm's own winners. The ordering improvement coexists with substantial absolute error. The global winner median absolute error is 3.375 blocks, with a median signed error of +3.026 blocks. [Vote support and winner depths](calibrated-depth-support.json)
+
+### Secondary transfer with fixed fitted coefficients
+
+| Geometry and material | Position hits | Misses | Extras | Own position | Own position + ID | Placement F1 | Typed F1 |
+| --- | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: |
+| Direct coordinate regression | 1,531 | 3,967 | 7,504 | 43 | 9 | 21.07% | 1.93% |
+| Camera-relative with learned depth | 1,621 | 3,877 | 7,576 | 222 | 28 | 22.06% | 2.31% |
+| V1 global affine depth, learned IDs | 2,161 | 3,337 | 8,454 | 264 | 52 | 26.82% | 4.32% |
+| V1 anchored affine depth, learned IDs | 2,376 | 3,122 | 9,559 | 252 | 47 | 27.26% | 4.05% |
+| V1 global affine depth, restricted atlas IDs | 2,161 | 3,337 | 8,454 | 264 | 17 | 26.82% | 1.76% |
+
+The global depth gain repeated on the secondary fold with 878 additional extras. Atlas substitution gained 12 exact owner IDs and lost 47 on identical coordinates, with 237 of 264 photographed-owner matches in the atlas vocabulary. The small primary-fold atlas gain on global depth did not transfer. The restricted Java 26.3 vocabulary covers 3,761 of 4,565 primary reference blocks. The direct depth-only replay and the controls re-run alongside the atlas gave identical per-frame results. [Secondary per-frame scores](secondary-depth-atlas.json) · [Vocabulary coverage](coverage.json)
+
 ## Reproduction
 
 Use an active PyTorch environment for native fits and scoring, the pinned local ONNX runtime for archived Appearance Grid and depth inference, and fresh private output directories.
 
 ```powershell
+$env:PYTHONPATH = 'src;.'
+$env:OPENBLAS_NUM_THREADS = '1'
 $root = 'D:/MinecraftDatasets/visible-block-training-v1'
 $train = 'datasets/camera-relative/train.json'
 $dev = 'datasets/camera-relative/development.json'
@@ -69,4 +114,8 @@ For the archived control use the cached Python 3.12 environment with the pinned 
 & $scorePython -m evaluation.cache_source_depth --root $root --snapshot $train --legacy ../../minecraft-image-reconstruction --runtime "$shared/runtime" --out runs/camera-pilot/source-depth-train
 python -m evaluation.depth_order_audit --root $root --development $dev --checkpoint runs/camera-pilot/camera.pt --legacy-run runs/camera-pilot/v1-full --out runs/camera-pilot/depth-order.json
 python -m evaluation.calibrated_depth_pilot --root $root --train $train --development $dev --baseline runs/camera-pilot/baseline.pt --challenger runs/camera-pilot/camera.pt --train-cache runs/camera-pilot/source-depth-train --development-cache runs/camera-pilot/v1-full --out runs/camera-pilot/calibrated-depth.json
+python -m evaluation.calibrated_depth_support --root $root --development $dev --baseline runs/camera-pilot/baseline.pt --challenger runs/camera-pilot/camera.pt --calibration runs/camera-pilot/calibrated-depth.json --development-cache runs/camera-pilot/v1-full --atlas $atlas --out runs/camera-pilot/calibrated-depth-support.json
+$secondary = 'datasets/camera-relative/secondary.json'
+& $scorePython -m evaluation.cache_source_depth --root $root --snapshot $secondary --legacy ../../minecraft-image-reconstruction --runtime "$shared/runtime" --out runs/camera-pilot/source-depth-secondary
+python -m evaluation.secondary_depth_check --root $root --train $train --primary $dev --secondary $secondary --baseline runs/camera-pilot/baseline.pt --challenger runs/camera-pilot/camera.pt --calibration runs/camera-pilot/calibrated-depth.json --cache runs/camera-pilot/source-depth-secondary --atlas $atlas --out runs/camera-pilot/secondary-depth-atlas.json
 ```
