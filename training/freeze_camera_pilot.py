@@ -39,9 +39,32 @@ def freeze(root, recipe, out):
                                          encoding="utf-8")
 
 
+def freeze_secondary(root, recipe, out):
+    spec = json.loads(recipe.read_text(encoding="utf-8"))
+    rows = []
+    for group in spec["families"].values():
+        for family in (row["id"] for row in group if row["split"] == "validation"):
+            for view in VIEWS["development"]:
+                paths = (root/"frames").glob(f"{family}-{view}-*/frame.json")
+                path = next(p for p in sorted(paths)
+                            if p.parent.name.endswith(("morning", "afternoon", "noon")))
+                data = path.read_bytes()
+                record = json.loads(data)
+                if (record["id"], record["family"], record["split"]) != (
+                        path.parent.name, family, "validation"):
+                    raise ValueError(path)
+                rows.append(dict(id=record["id"], family=family, frame_sha256=sha256(data).hexdigest()))
+    out.mkdir(parents=True, exist_ok=True)
+    with (out/"secondary.json").open("x", encoding="utf-8") as file:
+        json.dump(dict(role="secondary", producer_split="validation",
+                       recipe_sha256=sha256(recipe.read_bytes()).hexdigest(), frames=rows), file, indent=2)
+        file.write("\n")
+
+
 if __name__ == "__main__":
     parser = argparse.ArgumentParser(description=__doc__)
     for name in ("root", "recipe", "out"):
         parser.add_argument("--" + name, type=Path, required=True)
+    parser.add_argument("--secondary", action="store_true")
     args = parser.parse_args()
-    freeze(args.root, args.recipe, args.out)
+    (freeze_secondary if args.secondary else freeze)(args.root, args.recipe, args.out)

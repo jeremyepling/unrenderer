@@ -20,7 +20,11 @@ def cache(root, snapshot, legacy, runtime, out):
     from engine import surface_fields
 
     surface_fields.SETTINGS["threads"] = 2
-    entries = json.loads(snapshot.read_text())["frames"]
+    manifest = json.loads(snapshot.read_text())
+    split = manifest.get("producer_split", "train")
+    if split not in ("train", "validation"):
+        raise ValueError("Source depth cache requires a non-sealed manifest")
+    entries = manifest["frames"]
     out.mkdir(parents=True, exist_ok=False)
     rows = []
     for entry in entries:
@@ -32,7 +36,7 @@ def cache(root, snapshot, legacy, runtime, out):
         rgb = folder/"rgb.png"
         source = digest(rgb)
         if (record["id"], record["family"], record["split"], record["files"]["rgb.png"]) != (
-                entry["id"], entry["family"], "train", source):
+                entry["id"], entry["family"], split, source):
             raise ValueError(rgb)
         path = out/(entry["id"]+".npz")
         start = perf_counter()

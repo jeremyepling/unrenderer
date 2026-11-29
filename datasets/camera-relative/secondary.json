@@ -1,0 +1,87 @@
+{
+  "role": "secondary",
+  "producer_split": "validation",
+  "recipe_sha256": "251a6e1edf256afd75513ac531f2b440f8a342f8fe650e291ffb251f54f0619b",
+  "frames": [
+    {
+      "id": "split-doorway-07-v0-p0-near-frontal-afternoon",
+      "family": "split-doorway",
+      "frame_sha256": "1140557577b8694c7432f0345261d1c7c61c363618a58582fb41c5ddb49fad3c"
+    },
+    {
+      "id": "split-doorway-18-v1-p1-left-afternoon",
+      "family": "split-doorway",
+      "frame_sha256": "a4d6ef4a473586bdbb4fb0f91f4403ff23c427a1ac01506ff85a696b7e290157"
+    },
+    {
+      "id": "corner-pavilion-07-v0-p0-near-frontal-afternoon",
+      "family": "corner-pavilion",
+      "frame_sha256": "7b8c03106720f54ef67ad23722ed0bb34c897d70411fdc4c8f503a2a0db7d50a"
+    },
+    {
+      "id": "corner-pavilion-18-v1-p1-left-afternoon",
+      "family": "corner-pavilion",
+      "frame_sha256": "feca95e78beb38b6603054a81b9fe2499487bddc125ee17e30e42a59d8c2999a"
+    },
+    {
+      "id": "recessed-loggia-07-v0-p0-near-frontal-afternoon",
+      "family": "recessed-loggia",
+      "frame_sha256": "b3c42d15a62c8a416ed883a2ba45c125627287f7ad282258795bfaec5eef4007"
+    },
+    {
+      "id": "recessed-loggia-18-v1-p1-left-afternoon",
+      "family": "recessed-loggia",
+      "frame_sha256": "49502b26a80acae835592db3ffe188cf2719f69cd4d2d31ac63ad15e9ffbd631"
+    },
+    {
+      "id": "log-cabin-stoop-07-v0-p0-near-frontal-afternoon",
+      "family": "log-cabin-stoop",
+      "frame_sha256": "f20a89b581f9b1248ac25235416cf5f65740e6dea5083af27700260c848a4683"
+    },
+    {
+      "id": "log-cabin-stoop-18-v1-p1-left-afternoon",
+      "family": "log-cabin-stoop",
+      "frame_sha256": "bb4857cb655dd2959216db613994ad73e547003a20f51b015ce812597b207101"
+    },
+    {
+      "id": "cross-gable-07-v0-p0-near-frontal-afternoon",
+      "family": "cross-gable",
+      "frame_sha256": "c3af46261c8022dfcaf7f4de829f7c3e37592c3500e085284730ac3991cd8c1c"
+    },
+    {
+      "id": "cross-gable-18-v1-p1-left-afternoon",
+      "family": "cross-gable",
+      "frame_sha256": "add8c81a34af4956dd6c2f69280f33a479bb169a4f7f6f4b01223d42058582b3"
+    },
+    {
+      "id": "offset-span-07-v0-p0-near-frontal-afternoon",
+      "family": "offset-span",
+      "frame_sha256": "e67ded6edc3648292863325cdbedf2b333378c5666a7b9a603220b4457d90e5a"
+    },
+    {
+      "id": "offset-span-18-v1-p1-left-afternoon",
+      "family": "offset-span",
+      "frame_sha256": "2d6f3d4cf2eff35d276cc4099f2cab7765aa145cb783a9b086e88b2e01143792"
+    },
+    {
+      "id": "open-belfry-07-v0-p0-near-frontal-afternoon",
+      "family": "open-belfry",
+      "frame_sha256": "9e4c07af293a1e9e6376199f03ca353de7f2ce04bccbbf5df3a468df9939858f"
+    },
+    {
+      "id": "open-belfry-18-v1-p1-left-afternoon",
+      "family": "open-belfry",
+      "frame_sha256": "b8c67ca2ac45325b88c4e75b48dd6341e97e350ad54c37bb73cc5dc7bfa2c62d"
+    },
+    {
+      "id": "market-court-07-v0-p0-near-frontal-afternoon",
+      "family": "market-court",
+      "frame_sha256": "bf9e5774f9aecfe0963e3aa45459b242759916378414487fca200d1c3b67d415"
+    },
+    {
+      "id": "market-court-18-v1-p1-left-afternoon",
+      "family": "market-court",
+      "frame_sha256": "d6292154f7e89c87765bf39ddb268407be78d2693d550510b472b1d1c9245362"
+    }
+  ]
+}
