@@ -100,3 +100,9 @@ foreach ($fold in 'train','secondary') {
 }
 python -m evaluation.pretrained_plane_continuity --root $data --train "$snapshots/train.json" --primary "$snapshots/development.json" --secondary "$snapshots/secondary.json" --train-depth "$prior/source-depth-train" --secondary-depth "$prior/source-depth-secondary" --train-normals "$out/normal-cache-train" --secondary-normals "$out/normal-cache-secondary" --primary-replay "$prior/v1-full" --out "$out/plane-continuity.json"
 ```
+
+## 20-minute independent OCR review
+
+The Astra Medium reviewer recommended a decoder intervention before training another metric head. The next test keeps the frozen V1 affine field, foreground, material, RGB pose, center rays, strongest-patch anchor and original registration. Both comparison arms use the same frozen MoGe normals for plane projection. Only one also uses normals to decide which immediate neighbors probably share a plane. Project a neighbor's block-center depth onto the recipient ray, aggregate the proposals once, and cap the movement at half a block. No connected-component merge or downstream iteration is involved. A separately labeled reference-plane gate uses the same projection rule to diagnose this one update.
+
+The reviewer flagged that a visible face and its block center are separated by half a block for unit cubes. Decorative faces can have different offsets even when their visible planes coincide. Score cube and decorative owner-candidate changes separately. If the reference gate offers little benefit, compare a source-estimated lattice rounding phase with the current single-patch anchor. If accurate neighbor links rescue placements and learned links lose them, inspect the links that actually change a rounded candidate. Keep the direct affine baseline. Distillation remains a separate future question with a matched RGB-only student and full build scoring.
