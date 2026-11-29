@@ -1,0 +1,3235 @@
+{
+  "scope": "No-fit spatial source-support audit of the existing normal pose chooser. No build variant or runtime decision.",
+  "split_rule": "Use a fixed image midpoint, left columns 0\u2013179 and right columns 180\u2013359 of the 360-wide evidence grid. Apply the unchanged sampler and thresholds independently on each half's predicted foreground.",
+  "dependence": "Both halves use the same RGB pose and whole-image cached normals. Their samples are disjoint but the original model's receptive field is shared.",
+  "disagreement": "Geodesic angle between half-selected orientations. Include all pairs and report subsets with enough support and nonzero adjustments separately.",
+  "threshold_degrees": 6.0,
+  "search": {
+    "yaw_offset_degrees": [
+      -12,
+      -6,
+      0,
+      6,
+      12
+    ],
+    "pitch_offset_degrees": [
+      -8,
+      -4,
+      0,
+      4,
+      8
+    ],
+    "sample_stride": 4,
+    "minimum_normal_samples": 64,
+    "axis_loss_cap": 0.1,
+    "minimum_loss_improvement": 0.002,
+    "tie_tolerance": 1e-12
+  },
+  "artifact_sha256": {
+    "primary": "9675952400e72361f7d10cf5732316dcf13dc6f60151903f5413aa78844cc69e",
+    "secondary": "e413583f535ea2d907784b5e52d40a354c2876486d2cfc51e8f57fc3439e459d",
+    "baseline": "be56fc5b7698c44c0f3e5329cb382dc513f45aa1ae8be92c106bfdb1a9709810",
+    "camera": "64794783a96493ebab27b5a8f170bc9615778e5cdd2b9c92ac099f6da2578c54",
+    "pose_receipt": "d4c86d0c6a2ff45fc4181b24c488fd8a00c8560fd527a87da19860d66f9cd487",
+    "secondary_normals": "b1119d2b1689b9eb3079645b90b3af9ceb2c7b3ed517ce8d27821ef05630ae91"
+  },
+  "code_sha256": {
+    "audit": "a9227eed7bb2422b45ae4d771b5114bbda82927efec5354cb8620616d78b17b7",
+    "chooser": "db2b20bf1325294a85871ad8fddb7ec1310ae141173b6858d4b33177f4ecd6fc",
+    "frozen_maps": "64f1f04c59b4ccb0e77f807152272e78c50f2de71f7aa15ea9919e6656cc1c01",
+    "truth_score": "db2b20bf1325294a85871ad8fddb7ec1310ae141173b6858d4b33177f4ecd6fc"
+  },
+  "folds": {
+    "primary": {
+      "producer_split": "train",
+      "frame_count": 16,
+      "switches": {
+        "full": 13,
+        "left": 15,
+        "right": 13
+      },
+      "insufficient_samples": {
+        "left": 0,
+        "right": 0
+      },
+      "agreement": {
+        "all_pairs": {
+          "frames": 16,
+          "within_6_degrees": 15,
+          "median_disagreement_degrees": 0.0
+        },
+        "both_supported": {
+          "frames": 16,
+          "within_6_degrees": 15,
+          "median_disagreement_degrees": 0.0
+        },
+        "either_half_switched": {
+          "frames": 15,
+          "within_6_degrees": 14,
+          "median_disagreement_degrees": 0.0
+        },
+        "both_halves_switched": {
+          "frames": 13,
+          "within_6_degrees": 13,
+          "median_disagreement_degrees": 0.0
+        },
+        "full_switched": {
+          "frames": 13,
+          "within_6_degrees": 13,
+          "median_disagreement_degrees": 0.0
+        }
+      },
+      "full_improved": 11,
+      "full_worsened": 2,
+      "median_full_minus_rgb_error_degrees": -4.571511600952347,
+      "truth_error": {
+        "rgb": {
+          "median_degrees": 8.322354406671026,
+          "within_2_degrees": 0
+        },
+        "full": {
+          "median_degrees": 6.101085023618874,
+          "within_2_degrees": 2
+        },
+        "left": {
+          "median_degrees": 6.101085023618874,
+          "within_2_degrees": 2
+        },
+        "right": {
+          "median_degrees": 6.101085023618874,
+          "within_2_degrees": 2
+        }
+      },
+      "major_failures": {
+        "halves_disagree_above_6": [
+          {
+            "id": "screen-wall-07-v0-p0-near-frontal-afternoon",
+            "degrees": 7.210088383889348
+          }
+        ],
+        "full_worsens_by_6_or_more": [],
+        "full_error_above_6": [
+          {
+            "id": "screen-wall-18-v1-p1-left-afternoon",
+            "degrees": 7.298122714449757
+          },
+          {
+            "id": "zigzag-wall-07-v0-p0-near-frontal-afternoon",
+            "degrees": 6.860306954407689
+          },
+          {
+            "id": "offset-piers-07-v0-p0-near-frontal-afternoon",
+            "degrees": 7.238992433088043
+          },
+          {
+            "id": "offset-piers-18-v1-p1-left-afternoon",
+            "degrees": 8.770436210855847
+          },
+          {
+            "id": "cantilever-balcony-18-v1-p1-left-afternoon",
+            "degrees": 6.256749110990603
+          },
+          {
+            "id": "hip-roof-18-v1-p1-left-afternoon",
+            "degrees": 9.954824839372474
+          },
+          {
+            "id": "covered-bridge-18-v1-p1-left-afternoon",
+            "degrees": 9.053938042451437
+          },
+          {
+            "id": "staggered-pavilions-18-v1-p1-left-afternoon",
+            "degrees": 9.426660219908653
+          }
+        ]
+      },
+      "frames": [
+        {
+          "id": "screen-wall-07-v0-p0-near-frontal-afternoon",
+          "family": "screen-wall",
+          "frame_sha256": "c559d9e2f7b92e31effb9c5db6c68736c9bb55ce69bd9ae90669a1a5479614f1",
+          "normal_sha256": "6d8908f3eef38af207c5d494da5ac9dd431e9ed5ef991a9def9f32a517714eed",
+          "full": {
+            "sampled_patches": 5506,
+            "tested_orientations": 25,
+            "proposed_offset_degrees": [
+              6,
+              4
+            ],
+            "applied_offset_degrees": [
+              0,
+              0
+            ],
+            "original_axis_loss": 0.022215599421708095,
+            "best_axis_loss": 0.020464560801947175,
+            "selected_axis_loss": 0.022215599421708095,
+            "reason": "below minimum improvement or original orientation won"
+          },
+          "left": {
+            "sampled_patches": 2867,
+            "tested_orientations": 25,
+            "proposed_offset_degrees": [
+              6,
+              4
+            ],
+            "applied_offset_degrees": [
+              6,
+              4
+            ],
+            "original_axis_loss": 0.019620489175367763,
+            "best_axis_loss": 0.016931845834539636,
+            "selected_axis_loss": 0.016931845834539636,
+            "reason": "applied"
+          },
+          "right": {
+            "sampled_patches": 2639,
+            "tested_orientations": 25,
+            "proposed_offset_degrees": [
+              0,
+              4
+            ],
+            "applied_offset_degrees": [
+              0,
+              0
+            ],
+            "original_axis_loss": 0.024456991561026632,
+            "best_axis_loss": 0.02307633287835351,
+            "selected_axis_loss": 0.024456991561026632,
+            "reason": "below minimum improvement or original orientation won"
+          },
+          "camera": {
+            "rgb": {
+              "yaw_pitch_degrees": [
+                -1.398552770900982,
+                18.894397662492697
+              ],
+              "angle_error_degrees": 3.5142403612170283
+            },
+            "full": {
+              "yaw_pitch_degrees": [
+                -1.398552770900982,
+                18.894397662492697
+              ],
+              "angle_error_degrees": 3.5142403612170283
+            },
+            "left": {
+              "yaw_pitch_degrees": [
+                4.601447229099018,
+                22.894397662492697
+              ],
+              "angle_error_degrees": 5.542428044762088
+            },
+            "right": {
+              "yaw_pitch_degrees": [
+                -1.398552770900982,
+                18.894397662492697
+              ],
+              "angle_error_degrees": 3.5142403612170283
+            }
+          },
+          "full_exact_replay": true,
+          "full_switched": false,
+          "left_switched": true,
+          "right_switched": false,
+          "left_valid_patches": 11467,
+          "right_valid_patches": 10555,
+          "half_disagreement_degrees": 7.210088383889348,
+          "halves_within_6_degrees": false,
+          "both_halves_sampled_enough": true,
+          "full_minus_rgb_error_degrees": 0.0
+        },
+        {
+          "id": "screen-wall-18-v1-p1-left-afternoon",
+          "family": "screen-wall",
+          "frame_sha256": "ceea1a2c834ac449184346aeba28f257905e08a38188efc683a8a7db3f62e284",
+          "normal_sha256": "c1b25dba4bf3e0a969e4d0a6f8b811607ae140cb42117d8373697b7ed70e6de1",
+          "full": {
+            "sampled_patches": 5690,
+            "tested_orientations": 25,
+            "proposed_offset_degrees": [
+              -12,
+              8
+            ],
+            "applied_offset_degrees": [
+              -12,
+              8
+            ],
+            "original_axis_loss": 0.056686035248818364,
+            "best_axis_loss": 0.03863692058594462,
+            "selected_axis_loss": 0.03863692058594462,
+            "reason": "applied"
+          },
+          "left": {
+            "sampled_patches": 2865,
+            "tested_orientations": 25,
+            "proposed_offset_degrees": [
+              -12,
+              4
+            ],
+            "applied_offset_degrees": [
+              -12,
+              4
+            ],
+            "original_axis_loss": 0.05259546950934939,
+            "best_axis_loss": 0.041826212977412305,
+            "selected_axis_loss": 0.041826212977412305,
+            "reason": "applied"
+          },
+          "right": {
+            "sampled_patches": 2825,
+            "tested_orientations": 25,
+            "proposed_offset_degrees": [
+              -12,
+              8
+            ],
+            "applied_offset_degrees": [
+              -12,
+              8
+            ],
+            "original_axis_loss": 0.060244219700361284,
+            "best_axis_loss": 0.03474976291819541,
+            "selected_axis_loss": 0.03474976291819541,
+            "reason": "applied"
+          },
+          "camera": {
+            "rgb": {
+              "yaw_pitch_degrees": [
+                -21.08871026630351,
+                15.386897668394017
+              ],
+              "angle_error_degrees": 17.103302514122756
+            },
+            "full": {
+              "yaw_pitch_degrees": [
+                -33.0887102663035,
+                23.386897668394013
+              ],
+              "angle_error_degrees": 7.298122714449757
+            },
+            "left": {
+              "yaw_pitch_degrees": [
+                -33.08871026630351,
+                19.386897668394017
+              ],
+              "angle_error_degrees": 11.052181542048004
+            },
+            "right": {
+              "yaw_pitch_degrees": [
+                -33.0887102663035,
+                23.386897668394013
+              ],
+              "angle_error_degrees": 7.298122714449757
+            }
+          },
+          "full_exact_replay": true,
+          "full_switched": true,
+          "left_switched": true,
+          "right_switched": true,
+          "left_valid_patches": 11458,
+          "right_valid_patches": 11300,
+          "half_disagreement_degrees": 3.9999999999998583,
+          "halves_within_6_degrees": true,
+          "both_halves_sampled_enough": true,
+          "full_minus_rgb_error_degrees": -9.805179799672999
+        },
+        {
+          "id": "zigzag-wall-07-v0-p0-near-frontal-afternoon",
+          "family": "zigzag-wall",
+          "frame_sha256": "350ae646f0a57cd35356e2658dfb13b5af7ab4611c98cd7caba686084929d75e",
+          "normal_sha256": "b3992452dbe96d6a73d25e4d19d6ab7d273ca70e87af0724d28db486052c6fcd",
+          "full": {
+            "sampled_patches": 8372,
+            "tested_orientations": 25,
+            "proposed_offset_degrees": [
+              12,
+              8
+            ],
+            "applied_offset_degrees": [
+              12,
+              8
+            ],
+            "original_axis_loss": 0.037436036544362665,
+            "best_axis_loss": 0.008675948109997517,
+            "selected_axis_loss": 0.008675948109997517,
+            "reason": "applied"
+          },
+          "left": {
+            "sampled_patches": 4318,
+            "tested_orientations": 25,
+            "proposed_offset_degrees": [
+              12,
+              8
+            ],
+            "applied_offset_degrees": [
+              12,
+              8
+            ],
+            "original_axis_loss": 0.03742888873620631,
+            "best_axis_loss": 0.00852727959657291,
+            "selected_axis_loss": 0.00852727959657291,
+            "reason": "applied"
+          },
+          "right": {
+            "sampled_patches": 4054,
+            "tested_orientations": 25,
+            "proposed_offset_degrees": [
+              12,
+              8
+            ],
+            "applied_offset_degrees": [
+              12,
+              8
+            ],
+            "original_axis_loss": 0.03777733012241252,
+            "best_axis_loss": 0.00889464892254856,
+            "selected_axis_loss": 0.00889464892254856,
+            "reason": "applied"
+          },
+          "camera": {
+            "rgb": {
+              "yaw_pitch_degrees": [
+                -6.49703913147495,
+                15.899488118467454
+              ],
+              "angle_error_degrees": 8.752358626004273
+            },
+            "full": {
+              "yaw_pitch_degrees": [
+                5.502960868525051,
+                23.89948811846745
+              ],
+              "angle_error_degrees": 6.860306954407689
+            },
+            "left": {
+              "yaw_pitch_degrees": [
+                5.502960868525051,
+                23.89948811846745
+              ],
+              "angle_error_degrees": 6.860306954407689
+            },
+            "right": {
+              "yaw_pitch_degrees": [
+                5.502960868525051,
+                23.89948811846745
+              ],
+              "angle_error_degrees": 6.860306954407689
+            }
+          },
+          "full_exact_replay": true,
+          "full_switched": true,
+          "left_switched": true,
+          "right_switched": true,
+          "left_valid_patches": 17269,
+          "right_valid_patches": 16216,
+          "half_disagreement_degrees": 0.0,
+          "halves_within_6_degrees": true,
+          "both_halves_sampled_enough": true,
+          "full_minus_rgb_error_degrees": -1.892051671596584
+        },
+        {
+          "id": "zigzag-wall-18-v1-p1-left-afternoon",
+          "family": "zigzag-wall",
+          "frame_sha256": "55fac8782f533a9cd55283a97906a65e525f0bb89c8db0ef5cdcfdb8d0465bcf",
+          "normal_sha256": "db74dd617d07e8e32366f511efd618b7df34b9e4ef2449992494adbc625161cf",
+          "full": {
+            "sampled_patches": 8763,
+            "tested_orientations": 25,
+            "proposed_offset_degrees": [
+              0,
+              0
+            ],
+            "applied_offset_degrees": [
+              0,
+              0
+            ],
+            "original_axis_loss": 0.01376538662449707,
+            "best_axis_loss": 0.01376538662449707,
+            "selected_axis_loss": 0.01376538662449707,
+            "reason": "below minimum improvement or original orientation won"
+          },
+          "left": {
+            "sampled_patches": 4505,
+            "tested_orientations": 25,
+            "proposed_offset_degrees": [
+              0,
+              0
+            ],
+            "applied_offset_degrees": [
+              0,
+              0
+            ],
+            "original_axis_loss": 0.007936724784776741,
+            "best_axis_loss": 0.007936724784776741,
+            "selected_axis_loss": 0.007936724784776741,
+            "reason": "below minimum improvement or original orientation won"
+          },
+          "right": {
+            "sampled_patches": 4259,
+            "tested_orientations": 25,
+            "proposed_offset_degrees": [
+              0,
+              0
+            ],
+            "applied_offset_degrees": [
+              0,
+              0
+            ],
+            "original_axis_loss": 0.01955996673429511,
+            "best_axis_loss": 0.01955996673429511,
+            "selected_axis_loss": 0.01955996673429511,
+            "reason": "below minimum improvement or original orientation won"
+          },
+          "camera": {
+            "rgb": {
+              "yaw_pitch_degrees": [
+                -27.731994588358457,
+                24.50381323740836
+              ],
+              "angle_error_degrees": 5.945420936247146
+            },
+            "full": {
+              "yaw_pitch_degrees": [
+                -27.731994588358457,
+                24.50381323740836
+              ],
+              "angle_error_degrees": 5.945420936247146
+            },
+            "left": {
+              "yaw_pitch_degrees": [
+                -27.731994588358457,
+                24.50381323740836
+              ],
+              "angle_error_degrees": 5.945420936247146
+            },
+            "right": {
+              "yaw_pitch_degrees": [
+                -27.731994588358457,
+                24.50381323740836
+              ],
+              "angle_error_degrees": 5.945420936247146
+            }
+          },
+          "full_exact_replay": true,
+          "full_switched": false,
+          "left_switched": false,
+          "right_switched": false,
+          "left_valid_patches": 18017,
+          "right_valid_patches": 17034,
+          "half_disagreement_degrees": 0.0,
+          "halves_within_6_degrees": true,
+          "both_halves_sampled_enough": true,
+          "full_minus_rgb_error_degrees": 0.0
+        },
+        {
+          "id": "offset-piers-07-v0-p0-near-frontal-afternoon",
+          "family": "offset-piers",
+          "frame_sha256": "56577bbee36a9cc0dac995d99c45cf6e342f8de7ae98d66621b0335b99f1f5d8",
+          "normal_sha256": "c90386e0d623739548de18b60d7caee36d2b1742c86870bb6fa16b5726762191",
+          "full": {
+            "sampled_patches": 8847,
+            "tested_orientations": 25,
+            "proposed_offset_degrees": [
+              6,
+              8
+            ],
+            "applied_offset_degrees": [
+              6,
+              8
+            ],
+            "original_axis_loss": 0.019871257733272488,
+            "best_axis_loss": 0.007086009581311741,
+            "selected_axis_loss": 0.007086009581311741,
+            "reason": "applied"
+          },
+          "left": {
+            "sampled_patches": 4254,
+            "tested_orientations": 25,
+            "proposed_offset_degrees": [
+              6,
+              8
+            ],
+            "applied_offset_degrees": [
+              6,
+              8
+            ],
+            "original_axis_loss": 0.02263051061989462,
+            "best_axis_loss": 0.008053351629226201,
+            "selected_axis_loss": 0.008053351629226201,
+            "reason": "applied"
+          },
+          "right": {
+            "sampled_patches": 4593,
+            "tested_orientations": 25,
+            "proposed_offset_degrees": [
+              6,
+              8
+            ],
+            "applied_offset_degrees": [
+              6,
+              8
+            ],
+            "original_axis_loss": 0.017092476240836398,
+            "best_axis_loss": 0.0059057097442887655,
+            "selected_axis_loss": 0.0059057097442887655,
+            "reason": "applied"
+          },
+          "camera": {
+            "rgb": {
+              "yaw_pitch_degrees": [
+                -4.968183526158259,
+                17.17404222108024
+              ],
+              "angle_error_degrees": 7.016906848273975
+            },
+            "full": {
+              "yaw_pitch_degrees": [
+                1.0318164738417408,
+                25.174042221080242
+              ],
+              "angle_error_degrees": 7.238992433088043
+            },
+            "left": {
+              "yaw_pitch_degrees": [
+                1.0318164738417408,
+                25.174042221080242
+              ],
+              "angle_error_degrees": 7.238992433088043
+            },
+            "right": {
+              "yaw_pitch_degrees": [
+                1.0318164738417408,
+                25.174042221080242
+              ],
+              "angle_error_degrees": 7.238992433088043
+            }
+          },
+          "full_exact_replay": true,
+          "full_switched": true,
+          "left_switched": true,
+          "right_switched": true,
+          "left_valid_patches": 17013,
+          "right_valid_patches": 18372,
+          "half_disagreement_degrees": 0.0,
+          "halves_within_6_degrees": true,
+          "both_halves_sampled_enough": true,
+          "full_minus_rgb_error_degrees": 0.22208558481406815
+        },
+        {
+          "id": "offset-piers-18-v1-p1-left-afternoon",
+          "family": "offset-piers",
+          "frame_sha256": "0baf0be8db46eb0a9abab7bcd2e538b594b1121afb56a9ee848d5f58e1fb3037",
+          "normal_sha256": "dcbe090df6ced0d3a73f9b89beb281c85737d3a8596286164a79a35a2bf18aff",
+          "full": {
+            "sampled_patches": 6937,
+            "tested_orientations": 25,
+            "proposed_offset_degrees": [
+              0,
+              8
+            ],
+            "applied_offset_degrees": [
+              0,
+              8
+            ],
+            "original_axis_loss": 0.0349579644498165,
+            "best_axis_loss": 0.02867899099702708,
+            "selected_axis_loss": 0.02867899099702708,
+            "reason": "applied"
+          },
+          "left": {
+            "sampled_patches": 3340,
+            "tested_orientations": 25,
+            "proposed_offset_degrees": [
+              0,
+              8
+            ],
+            "applied_offset_degrees": [
+              0,
+              8
+            ],
+            "original_axis_loss": 0.034826044427637114,
+            "best_axis_loss": 0.029202509583838927,
+            "selected_axis_loss": 0.029202509583838927,
+            "reason": "applied"
+          },
+          "right": {
+            "sampled_patches": 3597,
+            "tested_orientations": 25,
+            "proposed_offset_degrees": [
+              0,
+              8
+            ],
+            "applied_offset_degrees": [
+              0,
+              8
+            ],
+            "original_axis_loss": 0.03404908263981864,
+            "best_axis_loss": 0.027122584036135124,
+            "selected_axis_loss": 0.027122584036135124,
+            "reason": "applied"
+          },
+          "camera": {
+            "rgb": {
+              "yaw_pitch_degrees": [
+                -29.64528769489475,
+                13.236726701587026
+              ],
+              "angle_error_degrees": 16.7669996927354
+            },
+            "full": {
+              "yaw_pitch_degrees": [
+                -29.64528769489475,
+                21.236726701587024
+              ],
+              "angle_error_degrees": 8.770436210855847
+            },
+            "left": {
+              "yaw_pitch_degrees": [
+                -29.64528769489475,
+                21.236726701587024
+              ],
+              "angle_error_degrees": 8.770436210855847
+            },
+            "right": {
+              "yaw_pitch_degrees": [
+                -29.64528769489475,
+                21.236726701587024
+              ],
+              "angle_error_degrees": 8.770436210855847
+            }
+          },
+          "full_exact_replay": true,
+          "full_switched": true,
+          "left_switched": true,
+          "right_switched": true,
+          "left_valid_patches": 13358,
+          "right_valid_patches": 14387,
+          "half_disagreement_degrees": 0.0,
+          "halves_within_6_degrees": true,
+          "both_halves_sampled_enough": true,
+          "full_minus_rgb_error_degrees": -7.996563481879553
+        },
+        {
+          "id": "cantilever-balcony-07-v0-p0-near-frontal-afternoon",
+          "family": "cantilever-balcony",
+          "frame_sha256": "dbd93ff250e37b6e3c15dbbaaa224f5ab76f09a93fc332bfeab36f038c7d3703",
+          "normal_sha256": "f4dd0c6f32b38d0244b2ffa739433ef648d694bd591f8cc5bcaac7247f9c1361",
+          "full": {
+            "sampled_patches": 9596,
+            "tested_orientations": 25,
+            "proposed_offset_degrees": [
+              6,
+              0
+            ],
+            "applied_offset_degrees": [
+              6,
+              0
+            ],
+            "original_axis_loss": 0.018272273914711035,
+            "best_axis_loss": 0.012285107987539139,
+            "selected_axis_loss": 0.012285107987539139,
+            "reason": "applied"
+          },
+          "left": {
+            "sampled_patches": 4671,
+            "tested_orientations": 25,
+            "proposed_offset_degrees": [
+              6,
+              0
+            ],
+            "applied_offset_degrees": [
+              6,
+              0
+            ],
+            "original_axis_loss": 0.017100163252460453,
+            "best_axis_loss": 0.012085057309920034,
+            "selected_axis_loss": 0.012085057309920034,
+            "reason": "applied"
+          },
+          "right": {
+            "sampled_patches": 4926,
+            "tested_orientations": 25,
+            "proposed_offset_degrees": [
+              6,
+              4
+            ],
+            "applied_offset_degrees": [
+              6,
+              4
+            ],
+            "original_axis_loss": 0.019643282576978602,
+            "best_axis_loss": 0.012657261062802358,
+            "selected_axis_loss": 0.012657261062802358,
+            "reason": "applied"
+          },
+          "camera": {
+            "rgb": {
+              "yaw_pitch_degrees": [
+                -5.82042534903615,
+                16.936112363367346
+              ],
+              "angle_error_degrees": 7.89235018733778
+            },
+            "full": {
+              "yaw_pitch_degrees": [
+                0.1795746509638496,
+                16.936112363367346
+              ],
+              "angle_error_degrees": 2.1084882472038244
+            },
+            "left": {
+              "yaw_pitch_degrees": [
+                0.1795746509638496,
+                16.936112363367346
+              ],
+              "angle_error_degrees": 2.1084882472038244
+            },
+            "right": {
+              "yaw_pitch_degrees": [
+                0.1795746509638496,
+                20.936112363367346
+              ],
+              "angle_error_degrees": 3.4545586325819113
+            }
+          },
+          "full_exact_replay": true,
+          "full_switched": true,
+          "left_switched": true,
+          "right_switched": true,
+          "left_valid_patches": 18681,
+          "right_valid_patches": 19703,
+          "half_disagreement_degrees": 4.000000000000042,
+          "halves_within_6_degrees": true,
+          "both_halves_sampled_enough": true,
+          "full_minus_rgb_error_degrees": -5.783861940133956
+        },
+        {
+          "id": "cantilever-balcony-18-v1-p1-left-afternoon",
+          "family": "cantilever-balcony",
+          "frame_sha256": "7a04840cf298cae51e6f313d7f57b94f075b9f0704d83d980be704805c41ca49",
+          "normal_sha256": "7f631d52731c45e1266a5bbbe3c8ba47e5c131b3a1b64175f161ea525365014d",
+          "full": {
+            "sampled_patches": 6032,
+            "tested_orientations": 25,
+            "proposed_offset_degrees": [
+              6,
+              0
+            ],
+            "applied_offset_degrees": [
+              6,
+              0
+            ],
+            "original_axis_loss": 0.030792289044581436,
+            "best_axis_loss": 0.028357573808800295,
+            "selected_axis_loss": 0.028357573808800295,
+            "reason": "applied"
+          },
+          "left": {
+            "sampled_patches": 3562,
+            "tested_orientations": 25,
+            "proposed_offset_degrees": [
+              6,
+              0
+            ],
+            "applied_offset_degrees": [
+              6,
+              0
+            ],
+            "original_axis_loss": 0.03148429268307053,
+            "best_axis_loss": 0.028893656661061858,
+            "selected_axis_loss": 0.028893656661061858,
+            "reason": "applied"
+          },
+          "right": {
+            "sampled_patches": 2471,
+            "tested_orientations": 25,
+            "proposed_offset_degrees": [
+              6,
+              0
+            ],
+            "applied_offset_degrees": [
+              6,
+              0
+            ],
+            "original_axis_loss": 0.029782829809861935,
+            "best_axis_loss": 0.027370862597918003,
+            "selected_axis_loss": 0.027370862597918003,
+            "reason": "applied"
+          },
+          "camera": {
+            "rgb": {
+              "yaw_pitch_degrees": [
+                -31.873354866331674,
+                25.296046696702902
+              ],
+              "angle_error_degrees": 5.0630648040974915
+            },
+            "full": {
+              "yaw_pitch_degrees": [
+                -25.873354866331674,
+                25.296046696702906
+              ],
+              "angle_error_degrees": 6.256749110990603
+            },
+            "left": {
+              "yaw_pitch_degrees": [
+                -25.873354866331674,
+                25.296046696702906
+              ],
+              "angle_error_degrees": 6.256749110990603
+            },
+            "right": {
+              "yaw_pitch_degrees": [
+                -25.873354866331674,
+                25.296046696702906
+              ],
+              "angle_error_degrees": 6.256749110990603
+            }
+          },
+          "full_exact_replay": true,
+          "full_switched": true,
+          "left_switched": true,
+          "right_switched": true,
+          "left_valid_patches": 14245,
+          "right_valid_patches": 9881,
+          "half_disagreement_degrees": 0.0,
+          "halves_within_6_degrees": true,
+          "both_halves_sampled_enough": true,
+          "full_minus_rgb_error_degrees": 1.1936843068931111
+        },
+        {
+          "id": "hip-roof-07-v0-p0-near-frontal-afternoon",
+          "family": "hip-roof",
+          "frame_sha256": "59526faa9464f2f83ca987e9eec80baa0281eae1dfcb0770ddf4bb5ae0c21731",
+          "normal_sha256": "c641c996fb4705405aa748070d35b400849c476908e63b319ca67205bfc53758",
+          "full": {
+            "sampled_patches": 7505,
+            "tested_orientations": 25,
+            "proposed_offset_degrees": [
+              6,
+              0
+            ],
+            "applied_offset_degrees": [
+              6,
+              0
+            ],
+            "original_axis_loss": 0.015089634284526436,
+            "best_axis_loss": 0.010105957405810264,
+            "selected_axis_loss": 0.010105957405810264,
+            "reason": "applied"
+          },
+          "left": {
+            "sampled_patches": 3607,
+            "tested_orientations": 25,
+            "proposed_offset_degrees": [
+              6,
+              0
+            ],
+            "applied_offset_degrees": [
+              6,
+              0
+            ],
+            "original_axis_loss": 0.016102545496569958,
+            "best_axis_loss": 0.010911645487406287,
+            "selected_axis_loss": 0.010911645487406287,
+            "reason": "applied"
+          },
+          "right": {
+            "sampled_patches": 3899,
+            "tested_orientations": 25,
+            "proposed_offset_degrees": [
+              6,
+              0
+            ],
+            "applied_offset_degrees": [
+              6,
+              0
+            ],
+            "original_axis_loss": 0.014838633321334428,
+            "best_axis_loss": 0.010175916752180741,
+            "selected_axis_loss": 0.010175916752180741,
+            "reason": "applied"
+          },
+          "camera": {
+            "rgb": {
+              "yaw_pitch_degrees": [
+                -3.5158973686299655,
+                18.704351242756637
+              ],
+              "angle_error_degrees": 5.5606540392996635
+            },
+            "full": {
+              "yaw_pitch_degrees": [
+                2.4841026313700345,
+                18.704351242756637
+              ],
+              "angle_error_degrees": 0.8546683769572485
+            },
+            "left": {
+              "yaw_pitch_degrees": [
+                2.4841026313700345,
+                18.704351242756637
+              ],
+              "angle_error_degrees": 0.8546683769572485
+            },
+            "right": {
+              "yaw_pitch_degrees": [
+                2.4841026313700345,
+                18.704351242756637
+              ],
+              "angle_error_degrees": 0.8546683769572485
+            }
+          },
+          "full_exact_replay": true,
+          "full_switched": true,
+          "left_switched": true,
+          "right_switched": true,
+          "left_valid_patches": 14425,
+          "right_valid_patches": 15595,
+          "half_disagreement_degrees": 0.0,
+          "halves_within_6_degrees": true,
+          "both_halves_sampled_enough": true,
+          "full_minus_rgb_error_degrees": -4.705985662342415
+        },
+        {
+          "id": "hip-roof-18-v1-p1-left-afternoon",
+          "family": "hip-roof",
+          "frame_sha256": "ad74f16ed5e77857890f7156996d9d06b2613aa966f69c208aada5e714801bf9",
+          "normal_sha256": "fdbbe7ac17f4a2602f3d2ac922fd14a8da60699c93455f5e3dff473c42316967",
+          "full": {
+            "sampled_patches": 6635,
+            "tested_orientations": 25,
+            "proposed_offset_degrees": [
+              6,
+              4
+            ],
+            "applied_offset_degrees": [
+              6,
+              4
+            ],
+            "original_axis_loss": 0.040165123604500384,
+            "best_axis_loss": 0.03640156546499494,
+            "selected_axis_loss": 0.03640156546499494,
+            "reason": "applied"
+          },
+          "left": {
+            "sampled_patches": 3651,
+            "tested_orientations": 25,
+            "proposed_offset_degrees": [
+              6,
+              4
+            ],
+            "applied_offset_degrees": [
+              6,
+              4
+            ],
+            "original_axis_loss": 0.036848451293790496,
+            "best_axis_loss": 0.0329173839389795,
+            "selected_axis_loss": 0.0329173839389795,
+            "reason": "applied"
+          },
+          "right": {
+            "sampled_patches": 2984,
+            "tested_orientations": 25,
+            "proposed_offset_degrees": [
+              6,
+              4
+            ],
+            "applied_offset_degrees": [
+              6,
+              4
+            ],
+            "original_axis_loss": 0.044628644515353054,
+            "best_axis_loss": 0.04110311274859834,
+            "selected_axis_loss": 0.04110311274859834,
+            "reason": "applied"
+          },
+          "camera": {
+            "rgb": {
+              "yaw_pitch_degrees": [
+                -31.010355614451058,
+                17.38322500528109
+              ],
+              "angle_error_degrees": 12.657001653792594
+            },
+            "full": {
+              "yaw_pitch_degrees": [
+                -25.010355614451054,
+                21.38322500528109
+              ],
+              "angle_error_degrees": 9.954824839372474
+            },
+            "left": {
+              "yaw_pitch_degrees": [
+                -25.010355614451054,
+                21.38322500528109
+              ],
+              "angle_error_degrees": 9.954824839372474
+            },
+            "right": {
+              "yaw_pitch_degrees": [
+                -25.010355614451054,
+                21.38322500528109
+              ],
+              "angle_error_degrees": 9.954824839372474
+            }
+          },
+          "full_exact_replay": true,
+          "full_switched": true,
+          "left_switched": true,
+          "right_switched": true,
+          "left_valid_patches": 14601,
+          "right_valid_patches": 11936,
+          "half_disagreement_degrees": 0.0,
+          "halves_within_6_degrees": true,
+          "both_halves_sampled_enough": true,
+          "full_minus_rgb_error_degrees": -2.7021768144201204
+        },
+        {
+          "id": "covered-bridge-07-v0-p0-near-frontal-afternoon",
+          "family": "covered-bridge",
+          "frame_sha256": "1cb04d7dc457cb3881e84c28f46e078754177ac193427d8627a5ffdd5625daf8",
+          "normal_sha256": "2e373fef73da7811da5469306ce3895c23a00d4adbeea0bec5dcd49892194c04",
+          "full": {
+            "sampled_patches": 5892,
+            "tested_orientations": 25,
+            "proposed_offset_degrees": [
+              12,
+              8
+            ],
+            "applied_offset_degrees": [
+              12,
+              8
+            ],
+            "original_axis_loss": 0.06040851212669281,
+            "best_axis_loss": 0.021951571010355546,
+            "selected_axis_loss": 0.021951571010355546,
+            "reason": "applied"
+          },
+          "left": {
+            "sampled_patches": 2964,
+            "tested_orientations": 25,
+            "proposed_offset_degrees": [
+              12,
+              8
+            ],
+            "applied_offset_degrees": [
+              12,
+              8
+            ],
+            "original_axis_loss": 0.05662400231322331,
+            "best_axis_loss": 0.021732284141349457,
+            "selected_axis_loss": 0.021732284141349457,
+            "reason": "applied"
+          },
+          "right": {
+            "sampled_patches": 2928,
+            "tested_orientations": 25,
+            "proposed_offset_degrees": [
+              12,
+              8
+            ],
+            "applied_offset_degrees": [
+              12,
+              8
+            ],
+            "original_axis_loss": 0.06447956014991625,
+            "best_axis_loss": 0.02244894162142224,
+            "selected_axis_loss": 0.02244894162142224,
+            "reason": "applied"
+          },
+          "camera": {
+            "rgb": {
+              "yaw_pitch_degrees": [
+                -13.602910943554681,
+                10.577443064582841
+              ],
+              "angle_error_degrees": 17.268592449996728
+            },
+            "full": {
+              "yaw_pitch_degrees": [
+                -1.6029109435546811,
+                18.577443064582845
+              ],
+              "angle_error_degrees": 3.648878162744539
+            },
+            "left": {
+              "yaw_pitch_degrees": [
+                -1.6029109435546811,
+                18.577443064582845
+              ],
+              "angle_error_degrees": 3.648878162744539
+            },
+            "right": {
+              "yaw_pitch_degrees": [
+                -1.6029109435546811,
+                18.577443064582845
+              ],
+              "angle_error_degrees": 3.648878162744539
+            }
+          },
+          "full_exact_replay": true,
+          "full_switched": true,
+          "left_switched": true,
+          "right_switched": true,
+          "left_valid_patches": 11855,
+          "right_valid_patches": 11711,
+          "half_disagreement_degrees": 0.0,
+          "halves_within_6_degrees": true,
+          "both_halves_sampled_enough": true,
+          "full_minus_rgb_error_degrees": -13.619714287252188
+        },
+        {
+          "id": "covered-bridge-18-v1-p1-left-afternoon",
+          "family": "covered-bridge",
+          "frame_sha256": "62e19737e50d1ab3504da008cbaabebe598a8798c42458d9e4f7b78139c4078c",
+          "normal_sha256": "e00702fb7eab46bb1bae5e2eb90ce13bf119f5ad1d7fa32dfb0b362186b64dd1",
+          "full": {
+            "sampled_patches": 4835,
+            "tested_orientations": 25,
+            "proposed_offset_degrees": [
+              12,
+              8
+            ],
+            "applied_offset_degrees": [
+              12,
+              8
+            ],
+            "original_axis_loss": 0.0778120619530088,
+            "best_axis_loss": 0.04955229314739841,
+            "selected_axis_loss": 0.04955229314739841,
+            "reason": "applied"
+          },
+          "left": {
+            "sampled_patches": 2622,
+            "tested_orientations": 25,
+            "proposed_offset_degrees": [
+              12,
+              8
+            ],
+            "applied_offset_degrees": [
+              12,
+              8
+            ],
+            "original_axis_loss": 0.0757170907145414,
+            "best_axis_loss": 0.04713416647840409,
+            "selected_axis_loss": 0.04713416647840409,
+            "reason": "applied"
+          },
+          "right": {
+            "sampled_patches": 2213,
+            "tested_orientations": 25,
+            "proposed_offset_degrees": [
+              12,
+              8
+            ],
+            "applied_offset_degrees": [
+              12,
+              8
+            ],
+            "original_axis_loss": 0.07940852629148829,
+            "best_axis_loss": 0.050628420140805555,
+            "selected_axis_loss": 0.050628420140805555,
+            "reason": "applied"
+          },
+          "camera": {
+            "rgb": {
+              "yaw_pitch_degrees": [
+                -51.05082104193349,
+                21.761759004392086
+              ],
+              "angle_error_degrees": 22.588487555517606
+            },
+            "full": {
+              "yaw_pitch_degrees": [
+                -39.05082104193349,
+                29.761759004392083
+              ],
+              "angle_error_degrees": 9.053938042451437
+            },
+            "left": {
+              "yaw_pitch_degrees": [
+                -39.05082104193349,
+                29.761759004392083
+              ],
+              "angle_error_degrees": 9.053938042451437
+            },
+            "right": {
+              "yaw_pitch_degrees": [
+                -39.05082104193349,
+                29.761759004392083
+              ],
+              "angle_error_degrees": 9.053938042451437
+            }
+          },
+          "full_exact_replay": true,
+          "full_switched": true,
+          "left_switched": true,
+          "right_switched": true,
+          "left_valid_patches": 10488,
+          "right_valid_patches": 8850,
+          "half_disagreement_degrees": 0.0,
+          "halves_within_6_degrees": true,
+          "both_halves_sampled_enough": true,
+          "full_minus_rgb_error_degrees": -13.53454951306617
+        },
+        {
+          "id": "staggered-pavilions-07-v0-p0-near-frontal-afternoon",
+          "family": "staggered-pavilions",
+          "frame_sha256": "59c14f3ab297b5f618dbe3a2099b64f9bb1056f1456414696b9980d8c1a3ef55",
+          "normal_sha256": "8aac580eb27bd515280e285f625c29a9821cb814744a9c08bd6bbea59cde1bd1",
+          "full": {
+            "sampled_patches": 6748,
+            "tested_orientations": 25,
+            "proposed_offset_degrees": [
+              6,
+              0
+            ],
+            "applied_offset_degrees": [
+              6,
+              0
+            ],
+            "original_axis_loss": 0.017374546233147898,
+            "best_axis_loss": 0.009835750877705869,
+            "selected_axis_loss": 0.009835750877705869,
+            "reason": "applied"
+          },
+          "left": {
+            "sampled_patches": 4048,
+            "tested_orientations": 25,
+            "proposed_offset_degrees": [
+              6,
+              0
+            ],
+            "applied_offset_degrees": [
+              6,
+              0
+            ],
+            "original_axis_loss": 0.0195966051738006,
+            "best_axis_loss": 0.011488493946496078,
+            "selected_axis_loss": 0.011488493946496078,
+            "reason": "applied"
+          },
+          "right": {
+            "sampled_patches": 2701,
+            "tested_orientations": 25,
+            "proposed_offset_degrees": [
+              6,
+              0
+            ],
+            "applied_offset_degrees": [
+              6,
+              0
+            ],
+            "original_axis_loss": 0.013256893560160276,
+            "best_axis_loss": 0.006364513623384235,
+            "selected_axis_loss": 0.006364513623384235,
+            "reason": "applied"
+          },
+          "camera": {
+            "rgb": {
+              "yaw_pitch_degrees": [
+                -3.4132450080148047,
+                18.86441677562219
+              ],
+              "angle_error_degrees": 5.481779179542425
+            },
+            "full": {
+              "yaw_pitch_degrees": [
+                2.5867549919851953,
+                18.864416775622193
+              ],
+              "angle_error_degrees": 1.044741639980146
+            },
+            "left": {
+              "yaw_pitch_degrees": [
+                2.5867549919851953,
+                18.864416775622193
+              ],
+              "angle_error_degrees": 1.044741639980146
+            },
+            "right": {
+              "yaw_pitch_degrees": [
+                2.5867549919851953,
+                18.864416775622193
+              ],
+              "angle_error_degrees": 1.044741639980146
+            }
+          },
+          "full_exact_replay": true,
+          "full_switched": true,
+          "left_switched": true,
+          "right_switched": true,
+          "left_valid_patches": 16189,
+          "right_valid_patches": 10801,
+          "half_disagreement_degrees": 0.0,
+          "halves_within_6_degrees": true,
+          "both_halves_sampled_enough": true,
+          "full_minus_rgb_error_degrees": -4.437037539562279
+        },
+        {
+          "id": "staggered-pavilions-18-v1-p1-left-afternoon",
+          "family": "staggered-pavilions",
+          "frame_sha256": "7a5b7e6a81ee28bbdb121b33fbb6f1fc5bd20c861370a857174efd354b02b552",
+          "normal_sha256": "dbc31d78792d52ae884be23bce249c377517c690292270dfb591e0653bfd7593",
+          "full": {
+            "sampled_patches": 6201,
+            "tested_orientations": 25,
+            "proposed_offset_degrees": [
+              0,
+              8
+            ],
+            "applied_offset_degrees": [
+              0,
+              8
+            ],
+            "original_axis_loss": 0.03615939227226338,
+            "best_axis_loss": 0.03150654913975283,
+            "selected_axis_loss": 0.03150654913975283,
+            "reason": "applied"
+          },
+          "left": {
+            "sampled_patches": 3381,
+            "tested_orientations": 25,
+            "proposed_offset_degrees": [
+              0,
+              8
+            ],
+            "applied_offset_degrees": [
+              0,
+              8
+            ],
+            "original_axis_loss": 0.028787595728272275,
+            "best_axis_loss": 0.02472503883641234,
+            "selected_axis_loss": 0.02472503883641234,
+            "reason": "applied"
+          },
+          "right": {
+            "sampled_patches": 2821,
+            "tested_orientations": 25,
+            "proposed_offset_degrees": [
+              0,
+              8
+            ],
+            "applied_offset_degrees": [
+              0,
+              8
+            ],
+            "original_axis_loss": 0.045626439791380376,
+            "best_axis_loss": 0.04030849220349314,
+            "selected_axis_loss": 0.04030849220349314,
+            "reason": "applied"
+          },
+          "camera": {
+            "rgb": {
+              "yaw_pitch_degrees": [
+                -27.46291658373576,
+                12.920432865945909
+              ],
+              "angle_error_degrees": 17.265594232653307
+            },
+            "full": {
+              "yaw_pitch_degrees": [
+                -27.46291658373576,
+                20.920432865945912
+              ],
+              "angle_error_degrees": 9.426660219908653
+            },
+            "left": {
+              "yaw_pitch_degrees": [
+                -27.46291658373576,
+                20.920432865945912
+              ],
+              "angle_error_degrees": 9.426660219908653
+            },
+            "right": {
+              "yaw_pitch_degrees": [
+                -27.46291658373576,
+                20.920432865945912
+              ],
+              "angle_error_degrees": 9.426660219908653
+            }
+          },
+          "full_exact_replay": true,
+          "full_switched": true,
+          "left_switched": true,
+          "right_switched": true,
+          "left_valid_patches": 13523,
+          "right_valid_patches": 11281,
+          "half_disagreement_degrees": 0.0,
+          "halves_within_6_degrees": true,
+          "both_halves_sampled_enough": true,
+          "full_minus_rgb_error_degrees": -7.838934012744653
+        },
+        {
+          "id": "staggered-monuments-07-v0-p0-near-frontal-afternoon",
+          "family": "staggered-monuments",
+          "frame_sha256": "f312417da9c32410fa7b32ce2a71018bfb63f66a200d525271cc5724ffc8b4ff",
+          "normal_sha256": "82de30d9b76f2ae5ca8085c94b47ef3936bb04196a8ce5688a9c06f9b4078451",
+          "full": {
+            "sampled_patches": 2763,
+            "tested_orientations": 25,
+            "proposed_offset_degrees": [
+              0,
+              4
+            ],
+            "applied_offset_degrees": [
+              0,
+              0
+            ],
+            "original_axis_loss": 0.026508495443609132,
+            "best_axis_loss": 0.024576094169694793,
+            "selected_axis_loss": 0.026508495443609132,
+            "reason": "below minimum improvement or original orientation won"
+          },
+          "left": {
+            "sampled_patches": 1702,
+            "tested_orientations": 25,
+            "proposed_offset_degrees": [
+              0,
+              4
+            ],
+            "applied_offset_degrees": [
+              0,
+              4
+            ],
+            "original_axis_loss": 0.02457470078766757,
+            "best_axis_loss": 0.021726516628138844,
+            "selected_axis_loss": 0.021726516628138844,
+            "reason": "applied"
+          },
+          "right": {
+            "sampled_patches": 1062,
+            "tested_orientations": 25,
+            "proposed_offset_degrees": [
+              0,
+              4
+            ],
+            "applied_offset_degrees": [
+              0,
+              0
+            ],
+            "original_axis_loss": 0.02948913899729173,
+            "best_axis_loss": 0.02903382082140247,
+            "selected_axis_loss": 0.02948913899729173,
+            "reason": "below minimum improvement or original orientation won"
+          },
+          "camera": {
+            "rgb": {
+              "yaw_pitch_degrees": [
+                -1.0559050017829368,
+                14.481770400241539
+              ],
+              "angle_error_degrees": 4.659784156168342
+            },
+            "full": {
+              "yaw_pitch_degrees": [
+                -1.0559050017829368,
+                14.481770400241539
+              ],
+              "angle_error_degrees": 4.659784156168342
+            },
+            "left": {
+              "yaw_pitch_degrees": [
+                -1.0559050017829368,
+                18.48177040024154
+              ],
+              "angle_error_degrees": 3.0936410513861454
+            },
+            "right": {
+              "yaw_pitch_degrees": [
+                -1.0559050017829368,
+                14.481770400241539
+              ],
+              "angle_error_degrees": 4.659784156168342
+            }
+          },
+          "full_exact_replay": true,
+          "full_switched": false,
+          "left_switched": true,
+          "right_switched": false,
+          "left_valid_patches": 6806,
+          "right_valid_patches": 4246,
+          "half_disagreement_degrees": 3.9999999999998583,
+          "halves_within_6_degrees": true,
+          "both_halves_sampled_enough": true,
+          "full_minus_rgb_error_degrees": 0.0
+        },
+        {
+          "id": "staggered-monuments-18-v1-p1-left-afternoon",
+          "family": "staggered-monuments",
+          "frame_sha256": "911b90399f658d05986e5aa51c0d8d698dd9a47778a832d87b087b98572630e9",
+          "normal_sha256": "b440654199f64861271107b532ba0bf57fa59d5c23d1b7ec7eb41a28cc736d00",
+          "full": {
+            "sampled_patches": 1742,
+            "tested_orientations": 25,
+            "proposed_offset_degrees": [
+              0,
+              8
+            ],
+            "applied_offset_degrees": [
+              0,
+              8
+            ],
+            "original_axis_loss": 0.03903125701169011,
+            "best_axis_loss": 0.03477616509612655,
+            "selected_axis_loss": 0.03477616509612655,
+            "reason": "applied"
+          },
+          "left": {
+            "sampled_patches": 758,
+            "tested_orientations": 25,
+            "proposed_offset_degrees": [
+              0,
+              8
+            ],
+            "applied_offset_degrees": [
+              0,
+              8
+            ],
+            "original_axis_loss": 0.0407433909878047,
+            "best_axis_loss": 0.03708385432313366,
+            "selected_axis_loss": 0.03708385432313366,
+            "reason": "applied"
+          },
+          "right": {
+            "sampled_patches": 984,
+            "tested_orientations": 25,
+            "proposed_offset_degrees": [
+              0,
+              8
+            ],
+            "applied_offset_degrees": [
+              0,
+              8
+            ],
+            "original_axis_loss": 0.03988843962661803,
+            "best_axis_loss": 0.035472324598171456,
+            "selected_axis_loss": 0.035472324598171456,
+            "reason": "applied"
+          },
+          "camera": {
+            "rgb": {
+              "yaw_pitch_degrees": [
+                -29.803575049550954,
+                16.92142763815571
+              ],
+              "angle_error_degrees": 13.080041581753337
+            },
+            "full": {
+              "yaw_pitch_degrees": [
+                -29.803575049550954,
+                24.92142763815571
+              ],
+              "angle_error_degrees": 5.082367987748086
+            },
+            "left": {
+              "yaw_pitch_degrees": [
+                -29.803575049550954,
+                24.92142763815571
+              ],
+              "angle_error_degrees": 5.082367987748086
+            },
+            "right": {
+              "yaw_pitch_degrees": [
+                -29.803575049550954,
+                24.92142763815571
+              ],
+              "angle_error_degrees": 5.082367987748086
+            }
+          },
+          "full_exact_replay": true,
+          "full_switched": true,
+          "left_switched": true,
+          "right_switched": true,
+          "left_valid_patches": 3032,
+          "right_valid_patches": 3933,
+          "half_disagreement_degrees": 0.0,
+          "halves_within_6_degrees": true,
+          "both_halves_sampled_enough": true,
+          "full_minus_rgb_error_degrees": -7.997673594005251
+        }
+      ]
+    },
+    "secondary": {
+      "producer_split": "validation",
+      "frame_count": 16,
+      "switches": {
+        "full": 14,
+        "left": 14,
+        "right": 14
+      },
+      "insufficient_samples": {
+        "left": 0,
+        "right": 0
+      },
+      "agreement": {
+        "all_pairs": {
+          "frames": 16,
+          "within_6_degrees": 16,
+          "median_disagreement_degrees": 0.0
+        },
+        "both_supported": {
+          "frames": 16,
+          "within_6_degrees": 16,
+          "median_disagreement_degrees": 0.0
+        },
+        "either_half_switched": {
+          "frames": 14,
+          "within_6_degrees": 14,
+          "median_disagreement_degrees": 0.0
+        },
+        "both_halves_switched": {
+          "frames": 14,
+          "within_6_degrees": 14,
+          "median_disagreement_degrees": 0.0
+        },
+        "full_switched": {
+          "frames": 14,
+          "within_6_degrees": 14,
+          "median_disagreement_degrees": 0.0
+        }
+      },
+      "full_improved": 14,
+      "full_worsened": 0,
+      "median_full_minus_rgb_error_degrees": -5.33391094739101,
+      "truth_error": {
+        "rgb": {
+          "median_degrees": 8.028740409197734,
+          "within_2_degrees": 0
+        },
+        "full": {
+          "median_degrees": 3.574435414306688,
+          "within_2_degrees": 2
+        },
+        "left": {
+          "median_degrees": 3.9381955065419807,
+          "within_2_degrees": 2
+        },
+        "right": {
+          "median_degrees": 4.219175411322411,
+          "within_2_degrees": 1
+        }
+      },
+      "major_failures": {
+        "halves_disagree_above_6": [],
+        "full_worsens_by_6_or_more": [],
+        "full_error_above_6": [
+          {
+            "id": "corner-pavilion-07-v0-p0-near-frontal-afternoon",
+            "degrees": 7.947719822000758
+          }
+        ]
+      },
+      "frames": [
+        {
+          "id": "split-doorway-07-v0-p0-near-frontal-afternoon",
+          "family": "split-doorway",
+          "frame_sha256": "1140557577b8694c7432f0345261d1c7c61c363618a58582fb41c5ddb49fad3c",
+          "normal_sha256": "a6e5fb74bf73b57b18ab6d7824ef6582ff86996b4cbcf1d188f03638be848f85",
+          "full": {
+            "sampled_patches": 12201,
+            "tested_orientations": 25,
+            "proposed_offset_degrees": [
+              6,
+              4
+            ],
+            "applied_offset_degrees": [
+              6,
+              4
+            ],
+            "original_axis_loss": 0.011719097904704238,
+            "best_axis_loss": 0.0076563170080596885,
+            "selected_axis_loss": 0.0076563170080596885,
+            "reason": "applied"
+          },
+          "left": {
+            "sampled_patches": 6054,
+            "tested_orientations": 25,
+            "proposed_offset_degrees": [
+              6,
+              4
+            ],
+            "applied_offset_degrees": [
+              6,
+              4
+            ],
+            "original_axis_loss": 0.008268216337079073,
+            "best_axis_loss": 0.00515376123857393,
+            "selected_axis_loss": 0.00515376123857393,
+            "reason": "applied"
+          },
+          "right": {
+            "sampled_patches": 6147,
+            "tested_orientations": 25,
+            "proposed_offset_degrees": [
+              6,
+              4
+            ],
+            "applied_offset_degrees": [
+              6,
+              4
+            ],
+            "original_axis_loss": 0.014995809512459468,
+            "best_axis_loss": 0.009896070783277493,
+            "selected_axis_loss": 0.009896070783277493,
+            "reason": "applied"
+          },
+          "camera": {
+            "rgb": {
+              "yaw_pitch_degrees": [
+                -2.9699112216316657,
+                17.89200690847123
+              ],
+              "angle_error_degrees": 4.9710859659382045
+            },
+            "full": {
+              "yaw_pitch_degrees": [
+                3.0300887783683343,
+                21.89200690847123
+              ],
+              "angle_error_degrees": 4.025962269740523
+            },
+            "left": {
+              "yaw_pitch_degrees": [
+                3.0300887783683343,
+                21.89200690847123
+              ],
+              "angle_error_degrees": 4.025962269740523
+            },
+            "right": {
+              "yaw_pitch_degrees": [
+                3.0300887783683343,
+                21.89200690847123
+              ],
+              "angle_error_degrees": 4.025962269740523
+            }
+          },
+          "full_exact_replay": true,
+          "full_switched": true,
+          "left_switched": true,
+          "right_switched": true,
+          "left_valid_patches": 24216,
+          "right_valid_patches": 24586,
+          "half_disagreement_degrees": 0.0,
+          "halves_within_6_degrees": true,
+          "both_halves_sampled_enough": true,
+          "full_minus_rgb_error_degrees": -0.9451236961976814
+        },
+        {
+          "id": "split-doorway-18-v1-p1-left-afternoon",
+          "family": "split-doorway",
+          "frame_sha256": "a4d6ef4a473586bdbb4fb0f91f4403ff23c427a1ac01506ff85a696b7e290157",
+          "normal_sha256": "a2baa68a8bb6737252a8960f21dfd40bc83889fec250b683f09219a1c8b9a35c",
+          "full": {
+            "sampled_patches": 5520,
+            "tested_orientations": 25,
+            "proposed_offset_degrees": [
+              -6,
+              -4
+            ],
+            "applied_offset_degrees": [
+              -6,
+              -4
+            ],
+            "original_axis_loss": 0.028676143455670253,
+            "best_axis_loss": 0.020640323827002278,
+            "selected_axis_loss": 0.020640323827002278,
+            "reason": "applied"
+          },
+          "left": {
+            "sampled_patches": 2674,
+            "tested_orientations": 25,
+            "proposed_offset_degrees": [
+              -6,
+              -4
+            ],
+            "applied_offset_degrees": [
+              -6,
+              -4
+            ],
+            "original_axis_loss": 0.02695304795013437,
+            "best_axis_loss": 0.017867347125716294,
+            "selected_axis_loss": 0.017867347125716294,
+            "reason": "applied"
+          },
+          "right": {
+            "sampled_patches": 2847,
+            "tested_orientations": 25,
+            "proposed_offset_degrees": [
+              -6,
+              -4
+            ],
+            "applied_offset_degrees": [
+              -6,
+              -4
+            ],
+            "original_axis_loss": 0.030700871718555362,
+            "best_axis_loss": 0.023412073046838632,
+            "selected_axis_loss": 0.023412073046838632,
+            "reason": "applied"
+          },
+          "camera": {
+            "rgb": {
+              "yaw_pitch_degrees": [
+                -21.300286014449277,
+                15.09476328379905
+              ],
+              "angle_error_degrees": 9.613535683213886
+            },
+            "full": {
+              "yaw_pitch_degrees": [
+                -27.300286014449277,
+                11.094763283799049
+              ],
+              "angle_error_degrees": 2.7013871194224954
+            },
+            "left": {
+              "yaw_pitch_degrees": [
+                -27.300286014449277,
+                11.094763283799049
+              ],
+              "angle_error_degrees": 2.7013871194224954
+            },
+            "right": {
+              "yaw_pitch_degrees": [
+                -27.300286014449277,
+                11.094763283799049
+              ],
+              "angle_error_degrees": 2.7013871194224954
+            }
+          },
+          "full_exact_replay": true,
+          "full_switched": true,
+          "left_switched": true,
+          "right_switched": true,
+          "left_valid_patches": 10695,
+          "right_valid_patches": 11385,
+          "half_disagreement_degrees": 0.0,
+          "halves_within_6_degrees": true,
+          "both_halves_sampled_enough": true,
+          "full_minus_rgb_error_degrees": -6.912148563791391
+        },
+        {
+          "id": "corner-pavilion-07-v0-p0-near-frontal-afternoon",
+          "family": "corner-pavilion",
+          "frame_sha256": "7b8c03106720f54ef67ad23722ed0bb34c897d70411fdc4c8f503a2a0db7d50a",
+          "normal_sha256": "699e5a6db5a78acc8fdac5c92a4566399af89fdeb597ae04c73c66e5cc104738",
+          "full": {
+            "sampled_patches": 7476,
+            "tested_orientations": 25,
+            "proposed_offset_degrees": [
+              12,
+              4
+            ],
+            "applied_offset_degrees": [
+              12,
+              4
+            ],
+            "original_axis_loss": 0.04653922215765799,
+            "best_axis_loss": 0.011300973371868753,
+            "selected_axis_loss": 0.011300973371868753,
+            "reason": "applied"
+          },
+          "left": {
+            "sampled_patches": 3567,
+            "tested_orientations": 25,
+            "proposed_offset_degrees": [
+              12,
+              4
+            ],
+            "applied_offset_degrees": [
+              12,
+              4
+            ],
+            "original_axis_loss": 0.05052019330025258,
+            "best_axis_loss": 0.014657740367769394,
+            "selected_axis_loss": 0.014657740367769394,
+            "reason": "applied"
+          },
+          "right": {
+            "sampled_patches": 3909,
+            "tested_orientations": 25,
+            "proposed_offset_degrees": [
+              12,
+              4
+            ],
+            "applied_offset_degrees": [
+              12,
+              4
+            ],
+            "original_axis_loss": 0.04377389763782412,
+            "best_axis_loss": 0.009768282057784336,
+            "selected_axis_loss": 0.009768282057784336,
+            "reason": "applied"
+          },
+          "camera": {
+            "rgb": {
+              "yaw_pitch_degrees": [
+                -12.32274922361514,
+                21.60125137005074
+              ],
+              "angle_error_degrees": 14.766265488492127
+            },
+            "full": {
+              "yaw_pitch_degrees": [
+                -0.32274922361514063,
+                25.601251370050743
+              ],
+              "angle_error_degrees": 7.947719822000758
+            },
+            "left": {
+              "yaw_pitch_degrees": [
+                -0.32274922361514063,
+                25.601251370050743
+              ],
+              "angle_error_degrees": 7.947719822000758
+            },
+            "right": {
+              "yaw_pitch_degrees": [
+                -0.32274922361514063,
+                25.601251370050743
+              ],
+              "angle_error_degrees": 7.947719822000758
+            }
+          },
+          "full_exact_replay": true,
+          "full_switched": true,
+          "left_switched": true,
+          "right_switched": true,
+          "left_valid_patches": 14267,
+          "right_valid_patches": 15636,
+          "half_disagreement_degrees": 0.0,
+          "halves_within_6_degrees": true,
+          "both_halves_sampled_enough": true,
+          "full_minus_rgb_error_degrees": -6.818545666491369
+        },
+        {
+          "id": "corner-pavilion-18-v1-p1-left-afternoon",
+          "family": "corner-pavilion",
+          "frame_sha256": "feca95e78beb38b6603054a81b9fe2499487bddc125ee17e30e42a59d8c2999a",
+          "normal_sha256": "6b9ccaa06e63b0d9410cef1b113c138dda698529968768463bf0c5f8f0e27eb6",
+          "full": {
+            "sampled_patches": 4478,
+            "tested_orientations": 25,
+            "proposed_offset_degrees": [
+              12,
+              0
+            ],
+            "applied_offset_degrees": [
+              12,
+              0
+            ],
+            "original_axis_loss": 0.042041895738591226,
+            "best_axis_loss": 0.02970037216553455,
+            "selected_axis_loss": 0.02970037216553455,
+            "reason": "applied"
+          },
+          "left": {
+            "sampled_patches": 2457,
+            "tested_orientations": 25,
+            "proposed_offset_degrees": [
+              12,
+              0
+            ],
+            "applied_offset_degrees": [
+              12,
+              0
+            ],
+            "original_axis_loss": 0.03865677774624011,
+            "best_axis_loss": 0.025191759730879146,
+            "selected_axis_loss": 0.025191759730879146,
+            "reason": "applied"
+          },
+          "right": {
+            "sampled_patches": 2022,
+            "tested_orientations": 25,
+            "proposed_offset_degrees": [
+              12,
+              0
+            ],
+            "applied_offset_degrees": [
+              12,
+              0
+            ],
+            "original_axis_loss": 0.04585170214761032,
+            "best_axis_loss": 0.03453064152206801,
+            "selected_axis_loss": 0.03453064152206801,
+            "reason": "applied"
+          },
+          "camera": {
+            "rgb": {
+              "yaw_pitch_degrees": [
+                -37.20778980673502,
+                9.253915796914917
+              ],
+              "angle_error_degrees": 7.415987226922205
+            },
+            "full": {
+              "yaw_pitch_degrees": [
+                -25.20778980673502,
+                9.253915796914916
+              ],
+              "angle_error_degrees": 5.100236742626496
+            },
+            "left": {
+              "yaw_pitch_degrees": [
+                -25.20778980673502,
+                9.253915796914916
+              ],
+              "angle_error_degrees": 5.100236742626496
+            },
+            "right": {
+              "yaw_pitch_degrees": [
+                -25.20778980673502,
+                9.253915796914916
+              ],
+              "angle_error_degrees": 5.100236742626496
+            }
+          },
+          "full_exact_replay": true,
+          "full_switched": true,
+          "left_switched": true,
+          "right_switched": true,
+          "left_valid_patches": 9826,
+          "right_valid_patches": 8086,
+          "half_disagreement_degrees": 0.0,
+          "halves_within_6_degrees": true,
+          "both_halves_sampled_enough": true,
+          "full_minus_rgb_error_degrees": -2.315750484295709
+        },
+        {
+          "id": "recessed-loggia-07-v0-p0-near-frontal-afternoon",
+          "family": "recessed-loggia",
+          "frame_sha256": "b3c42d15a62c8a416ed883a2ba45c125627287f7ad282258795bfaec5eef4007",
+          "normal_sha256": "0c67f1b58ca839c58e4b0b9d954793c37991ca2482cf635228d1689a620c7e8a",
+          "full": {
+            "sampled_patches": 9058,
+            "tested_orientations": 25,
+            "proposed_offset_degrees": [
+              6,
+              4
+            ],
+            "applied_offset_degrees": [
+              6,
+              4
+            ],
+            "original_axis_loss": 0.016766835055200404,
+            "best_axis_loss": 0.010025101352131414,
+            "selected_axis_loss": 0.010025101352131414,
+            "reason": "applied"
+          },
+          "left": {
+            "sampled_patches": 4516,
+            "tested_orientations": 25,
+            "proposed_offset_degrees": [
+              6,
+              4
+            ],
+            "applied_offset_degrees": [
+              6,
+              4
+            ],
+            "original_axis_loss": 0.0164830465655068,
+            "best_axis_loss": 0.010135678747048913,
+            "selected_axis_loss": 0.010135678747048913,
+            "reason": "applied"
+          },
+          "right": {
+            "sampled_patches": 4543,
+            "tested_orientations": 25,
+            "proposed_offset_degrees": [
+              6,
+              4
+            ],
+            "applied_offset_degrees": [
+              6,
+              4
+            ],
+            "original_axis_loss": 0.016899266407795342,
+            "best_axis_loss": 0.009808694620705943,
+            "selected_axis_loss": 0.009808694620705943,
+            "reason": "applied"
+          },
+          "camera": {
+            "rgb": {
+              "yaw_pitch_degrees": [
+                -4.52029492793825,
+                17.72620077188858
+              ],
+              "angle_error_degrees": 6.5260372101385355
+            },
+            "full": {
+              "yaw_pitch_degrees": [
+                1.4797050720617506,
+                21.72620077188858
+              ],
+              "angle_error_degrees": 3.7623358224392183
+            },
+            "left": {
+              "yaw_pitch_degrees": [
+                1.4797050720617506,
+                21.72620077188858
+              ],
+              "angle_error_degrees": 3.7623358224392183
+            },
+            "right": {
+              "yaw_pitch_degrees": [
+                1.4797050720617506,
+                21.72620077188858
+              ],
+              "angle_error_degrees": 3.7623358224392183
+            }
+          },
+          "full_exact_replay": true,
+          "full_switched": true,
+          "left_switched": true,
+          "right_switched": true,
+          "left_valid_patches": 18061,
+          "right_valid_patches": 18170,
+          "half_disagreement_degrees": 0.0,
+          "halves_within_6_degrees": true,
+          "both_halves_sampled_enough": true,
+          "full_minus_rgb_error_degrees": -2.7637013876993173
+        },
+        {
+          "id": "recessed-loggia-18-v1-p1-left-afternoon",
+          "family": "recessed-loggia",
+          "frame_sha256": "49502b26a80acae835592db3ffe188cf2719f69cd4d2d31ac63ad15e9ffbd631",
+          "normal_sha256": "fa901a542a10d96575f5e6e7a8da4a873834401b2a5b8c1e5d2468c44b0acdd3",
+          "full": {
+            "sampled_patches": 6053,
+            "tested_orientations": 25,
+            "proposed_offset_degrees": [
+              12,
+              0
+            ],
+            "applied_offset_degrees": [
+              12,
+              0
+            ],
+            "original_axis_loss": 0.04116346737691936,
+            "best_axis_loss": 0.026630460138550287,
+            "selected_axis_loss": 0.026630460138550287,
+            "reason": "applied"
+          },
+          "left": {
+            "sampled_patches": 3240,
+            "tested_orientations": 25,
+            "proposed_offset_degrees": [
+              12,
+              0
+            ],
+            "applied_offset_degrees": [
+              12,
+              0
+            ],
+            "original_axis_loss": 0.03919041959279807,
+            "best_axis_loss": 0.020247030751911647,
+            "selected_axis_loss": 0.020247030751911647,
+            "reason": "applied"
+          },
+          "right": {
+            "sampled_patches": 2814,
+            "tested_orientations": 25,
+            "proposed_offset_degrees": [
+              12,
+              0
+            ],
+            "applied_offset_degrees": [
+              12,
+              0
+            ],
+            "original_axis_loss": 0.04339567250540798,
+            "best_axis_loss": 0.033659501067756226,
+            "selected_axis_loss": 0.033659501067756226,
+            "reason": "applied"
+          },
+          "camera": {
+            "rgb": {
+              "yaw_pitch_degrees": [
+                -39.30853666537976,
+                10.035584700916399
+              ],
+              "angle_error_degrees": 9.358242567154683
+            },
+            "full": {
+              "yaw_pitch_degrees": [
+                -27.308536665379762,
+                10.035584700916399
+              ],
+              "angle_error_degrees": 2.859013647814476
+            },
+            "left": {
+              "yaw_pitch_degrees": [
+                -27.308536665379762,
+                10.035584700916399
+              ],
+              "angle_error_degrees": 2.859013647814476
+            },
+            "right": {
+              "yaw_pitch_degrees": [
+                -27.308536665379762,
+                10.035584700916399
+              ],
+              "angle_error_degrees": 2.859013647814476
+            }
+          },
+          "full_exact_replay": true,
+          "full_switched": true,
+          "left_switched": true,
+          "right_switched": true,
+          "left_valid_patches": 12957,
+          "right_valid_patches": 11253,
+          "half_disagreement_degrees": 0.0,
+          "halves_within_6_degrees": true,
+          "both_halves_sampled_enough": true,
+          "full_minus_rgb_error_degrees": -6.499228919340207
+        },
+        {
+          "id": "log-cabin-stoop-07-v0-p0-near-frontal-afternoon",
+          "family": "log-cabin-stoop",
+          "frame_sha256": "f20a89b581f9b1248ac25235416cf5f65740e6dea5083af27700260c848a4683",
+          "normal_sha256": "98fb4a276c25412de43c61e8b50d8cafa74b0c40f7f4906a2f5ad3d9a59b2654",
+          "full": {
+            "sampled_patches": 6642,
+            "tested_orientations": 25,
+            "proposed_offset_degrees": [
+              6,
+              4
+            ],
+            "applied_offset_degrees": [
+              6,
+              4
+            ],
+            "original_axis_loss": 0.02588862002122263,
+            "best_axis_loss": 0.017827803009380028,
+            "selected_axis_loss": 0.017827803009380028,
+            "reason": "applied"
+          },
+          "left": {
+            "sampled_patches": 3377,
+            "tested_orientations": 25,
+            "proposed_offset_degrees": [
+              12,
+              4
+            ],
+            "applied_offset_degrees": [
+              12,
+              4
+            ],
+            "original_axis_loss": 0.029799395955929397,
+            "best_axis_loss": 0.01642316133072039,
+            "selected_axis_loss": 0.01642316133072039,
+            "reason": "applied"
+          },
+          "right": {
+            "sampled_patches": 3265,
+            "tested_orientations": 25,
+            "proposed_offset_degrees": [
+              6,
+              4
+            ],
+            "applied_offset_degrees": [
+              6,
+              4
+            ],
+            "original_axis_loss": 0.02221681509675022,
+            "best_axis_loss": 0.017032659379300628,
+            "selected_axis_loss": 0.017032659379300628,
+            "reason": "applied"
+          },
+          "camera": {
+            "rgb": {
+              "yaw_pitch_degrees": [
+                -5.574131527948475,
+                15.367611606519137
+              ],
+              "angle_error_degrees": 8.017910425679242
+            },
+            "full": {
+              "yaw_pitch_degrees": [
+                0.42586847205152534,
+                19.367611606519137
+              ],
+              "angle_error_degrees": 2.0852183355364247
+            },
+            "left": {
+              "yaw_pitch_degrees": [
+                6.4258684720515244,
+                19.367611606519137
+              ],
+              "angle_error_degrees": 4.632247569083462
+            },
+            "right": {
+              "yaw_pitch_degrees": [
+                0.42586847205152534,
+                19.367611606519137
+              ],
+              "angle_error_degrees": 2.0852183355364247
+            }
+          },
+          "full_exact_replay": true,
+          "full_switched": true,
+          "left_switched": true,
+          "right_switched": true,
+          "left_valid_patches": 13506,
+          "right_valid_patches": 13060,
+          "half_disagreement_degrees": 5.999999999999904,
+          "halves_within_6_degrees": true,
+          "both_halves_sampled_enough": true,
+          "full_minus_rgb_error_degrees": -5.932692090142817
+        },
+        {
+          "id": "log-cabin-stoop-18-v1-p1-left-afternoon",
+          "family": "log-cabin-stoop",
+          "frame_sha256": "bb4857cb655dd2959216db613994ad73e547003a20f51b015ce812597b207101",
+          "normal_sha256": "24529d6a539003d02e4dbf002a12e9dfcd20b5f215c5e2cb1f9386e47c297bf1",
+          "full": {
+            "sampled_patches": 4716,
+            "tested_orientations": 25,
+            "proposed_offset_degrees": [
+              12,
+              4
+            ],
+            "applied_offset_degrees": [
+              12,
+              4
+            ],
+            "original_axis_loss": 0.04599749554308858,
+            "best_axis_loss": 0.028044857464910363,
+            "selected_axis_loss": 0.028044857464910363,
+            "reason": "applied"
+          },
+          "left": {
+            "sampled_patches": 2338,
+            "tested_orientations": 25,
+            "proposed_offset_degrees": [
+              12,
+              4
+            ],
+            "applied_offset_degrees": [
+              12,
+              4
+            ],
+            "original_axis_loss": 0.04556183522868525,
+            "best_axis_loss": 0.024467189015069585,
+            "selected_axis_loss": 0.024467189015069585,
+            "reason": "applied"
+          },
+          "right": {
+            "sampled_patches": 2378,
+            "tested_orientations": 25,
+            "proposed_offset_degrees": [
+              12,
+              4
+            ],
+            "applied_offset_degrees": [
+              12,
+              4
+            ],
+            "original_axis_loss": 0.046010851584548484,
+            "best_axis_loss": 0.03074184891024459,
+            "selected_axis_loss": 0.03074184891024459,
+            "reason": "applied"
+          },
+          "camera": {
+            "rgb": {
+              "yaw_pitch_degrees": [
+                -41.509465090416796,
+                5.217376167286193
+              ],
+              "angle_error_degrees": 12.876091775070389
+            },
+            "full": {
+              "yaw_pitch_degrees": [
+                -29.509465090416796,
+                9.217376167286194
+              ],
+              "angle_error_degrees": 1.8488817418412522
+            },
+            "left": {
+              "yaw_pitch_degrees": [
+                -29.509465090416796,
+                9.217376167286194
+              ],
+              "angle_error_degrees": 1.8488817418412522
+            },
+            "right": {
+              "yaw_pitch_degrees": [
+                -29.509465090416796,
+                9.217376167286194
+              ],
+              "angle_error_degrees": 1.8488817418412522
+            }
+          },
+          "full_exact_replay": true,
+          "full_switched": true,
+          "left_switched": true,
+          "right_switched": true,
+          "left_valid_patches": 9352,
+          "right_valid_patches": 9510,
+          "half_disagreement_degrees": 0.0,
+          "halves_within_6_degrees": true,
+          "both_halves_sampled_enough": true,
+          "full_minus_rgb_error_degrees": -11.027210033229137
+        },
+        {
+          "id": "cross-gable-07-v0-p0-near-frontal-afternoon",
+          "family": "cross-gable",
+          "frame_sha256": "c3af46261c8022dfcaf7f4de829f7c3e37592c3500e085284730ac3991cd8c1c",
+          "normal_sha256": "51e110dbe9615dfa33b6548ca2ef5be28e62902cba99d8bcad7f9f34062072ef",
+          "full": {
+            "sampled_patches": 6945,
+            "tested_orientations": 25,
+            "proposed_offset_degrees": [
+              6,
+              4
+            ],
+            "applied_offset_degrees": [
+              6,
+              4
+            ],
+            "original_axis_loss": 0.031165566988399576,
+            "best_axis_loss": 0.023659169575892362,
+            "selected_axis_loss": 0.023659169575892362,
+            "reason": "applied"
+          },
+          "left": {
+            "sampled_patches": 3518,
+            "tested_orientations": 25,
+            "proposed_offset_degrees": [
+              12,
+              4
+            ],
+            "applied_offset_degrees": [
+              12,
+              4
+            ],
+            "original_axis_loss": 0.03473386826598863,
+            "best_axis_loss": 0.024781806451023475,
+            "selected_axis_loss": 0.024781806451023475,
+            "reason": "applied"
+          },
+          "right": {
+            "sampled_patches": 3427,
+            "tested_orientations": 25,
+            "proposed_offset_degrees": [
+              6,
+              4
+            ],
+            "applied_offset_degrees": [
+              6,
+              4
+            ],
+            "original_axis_loss": 0.027722793598553966,
+            "best_axis_loss": 0.021832821155764206,
+            "selected_axis_loss": 0.021832821155764206,
+            "reason": "applied"
+          },
+          "camera": {
+            "rgb": {
+              "yaw_pitch_degrees": [
+                -6.720203647929608,
+                16.01739233529511
+              ],
+              "angle_error_degrees": 8.942323059756863
+            },
+            "full": {
+              "yaw_pitch_degrees": [
+                -0.7202036479296083,
+                20.01739233529511
+              ],
+              "angle_error_degrees": 3.386535006174158
+            },
+            "left": {
+              "yaw_pitch_degrees": [
+                5.279796352070392,
+                20.01739233529511
+              ],
+              "angle_error_degrees": 3.8504287433434383
+            },
+            "right": {
+              "yaw_pitch_degrees": [
+                -0.7202036479296083,
+                20.01739233529511
+              ],
+              "angle_error_degrees": 3.386535006174158
+            }
+          },
+          "full_exact_replay": true,
+          "full_switched": true,
+          "left_switched": true,
+          "right_switched": true,
+          "left_valid_patches": 14072,
+          "right_valid_patches": 13706,
+          "half_disagreement_degrees": 6.000000000000026,
+          "halves_within_6_degrees": true,
+          "both_halves_sampled_enough": true,
+          "full_minus_rgb_error_degrees": -5.555788053582704
+        },
+        {
+          "id": "cross-gable-18-v1-p1-left-afternoon",
+          "family": "cross-gable",
+          "frame_sha256": "add8c81a34af4956dd6c2f69280f33a479bb169a4f7f6f4b01223d42058582b3",
+          "normal_sha256": "41645cff0557f1cd67b4300f4d4f755a7fd1a56e8380175aa78f5255661db2a3",
+          "full": {
+            "sampled_patches": 4416,
+            "tested_orientations": 25,
+            "proposed_offset_degrees": [
+              12,
+              -4
+            ],
+            "applied_offset_degrees": [
+              12,
+              -4
+            ],
+            "original_axis_loss": 0.04751768656118448,
+            "best_axis_loss": 0.038627766948463683,
+            "selected_axis_loss": 0.038627766948463683,
+            "reason": "applied"
+          },
+          "left": {
+            "sampled_patches": 2109,
+            "tested_orientations": 25,
+            "proposed_offset_degrees": [
+              12,
+              -4
+            ],
+            "applied_offset_degrees": [
+              12,
+              -4
+            ],
+            "original_axis_loss": 0.038789645412231503,
+            "best_axis_loss": 0.02772998676956718,
+            "selected_axis_loss": 0.02772998676956718,
+            "reason": "applied"
+          },
+          "right": {
+            "sampled_patches": 2307,
+            "tested_orientations": 25,
+            "proposed_offset_degrees": [
+              12,
+              -4
+            ],
+            "applied_offset_degrees": [
+              12,
+              -4
+            ],
+            "original_axis_loss": 0.05432961591943149,
+            "best_axis_loss": 0.04785074325857841,
+            "selected_axis_loss": 0.04785074325857841,
+            "reason": "applied"
+          },
+          "camera": {
+            "rgb": {
+              "yaw_pitch_degrees": [
+                -37.24563959346242,
+                11.661594809819825
+              ],
+              "angle_error_degrees": 7.27573093145336
+            },
+            "full": {
+              "yaw_pitch_degrees": [
+                -25.24563959346242,
+                7.661594809819825
+              ],
+              "angle_error_degrees": 5.808838034010819
+            },
+            "left": {
+              "yaw_pitch_degrees": [
+                -25.24563959346242,
+                7.661594809819825
+              ],
+              "angle_error_degrees": 5.808838034010819
+            },
+            "right": {
+              "yaw_pitch_degrees": [
+                -25.24563959346242,
+                7.661594809819825
+              ],
+              "angle_error_degrees": 5.808838034010819
+            }
+          },
+          "full_exact_replay": true,
+          "full_switched": true,
+          "left_switched": true,
+          "right_switched": true,
+          "left_valid_patches": 8435,
+          "right_valid_patches": 9227,
+          "half_disagreement_degrees": 0.0,
+          "halves_within_6_degrees": true,
+          "both_halves_sampled_enough": true,
+          "full_minus_rgb_error_degrees": -1.4668928974425413
+        },
+        {
+          "id": "offset-span-07-v0-p0-near-frontal-afternoon",
+          "family": "offset-span",
+          "frame_sha256": "e67ded6edc3648292863325cdbedf2b333378c5666a7b9a603220b4457d90e5a",
+          "normal_sha256": "a8229f32b5fda9b326d920cf23f4d2496c9f7bd99f034f3925a621f48ecf825e",
+          "full": {
+            "sampled_patches": 4914,
+            "tested_orientations": 25,
+            "proposed_offset_degrees": [
+              0,
+              -4
+            ],
+            "applied_offset_degrees": [
+              0,
+              0
+            ],
+            "original_axis_loss": 0.008181551139366245,
+            "best_axis_loss": 0.006894667631036286,
+            "selected_axis_loss": 0.008181551139366245,
+            "reason": "below minimum improvement or original orientation won"
+          },
+          "left": {
+            "sampled_patches": 2876,
+            "tested_orientations": 25,
+            "proposed_offset_degrees": [
+              0,
+              -4
+            ],
+            "applied_offset_degrees": [
+              0,
+              0
+            ],
+            "original_axis_loss": 0.009582997136587154,
+            "best_axis_loss": 0.007664282185936947,
+            "selected_axis_loss": 0.009582997136587154,
+            "reason": "below minimum improvement or original orientation won"
+          },
+          "right": {
+            "sampled_patches": 2038,
+            "tested_orientations": 25,
+            "proposed_offset_degrees": [
+              0,
+              -4
+            ],
+            "applied_offset_degrees": [
+              0,
+              0
+            ],
+            "original_axis_loss": 0.005608168995977533,
+            "best_axis_loss": 0.005222557692689975,
+            "selected_axis_loss": 0.005608168995977533,
+            "reason": "below minimum improvement or original orientation won"
+          },
+          "camera": {
+            "rgb": {
+              "yaw_pitch_degrees": [
+                3.1707542729496803,
+                22.31744634197686
+              ],
+              "angle_error_degrees": 4.473291524040887
+            },
+            "full": {
+              "yaw_pitch_degrees": [
+                3.1707542729496803,
+                22.31744634197686
+              ],
+              "angle_error_degrees": 4.473291524040887
+            },
+            "left": {
+              "yaw_pitch_degrees": [
+                3.1707542729496803,
+                22.31744634197686
+              ],
+              "angle_error_degrees": 4.473291524040887
+            },
+            "right": {
+              "yaw_pitch_degrees": [
+                3.1707542729496803,
+                22.31744634197686
+              ],
+              "angle_error_degrees": 4.473291524040887
+            }
+          },
+          "full_exact_replay": true,
+          "full_switched": false,
+          "left_switched": false,
+          "right_switched": false,
+          "left_valid_patches": 11503,
+          "right_valid_patches": 8150,
+          "half_disagreement_degrees": 0.0,
+          "halves_within_6_degrees": true,
+          "both_halves_sampled_enough": true,
+          "full_minus_rgb_error_degrees": 0.0
+        },
+        {
+          "id": "offset-span-18-v1-p1-left-afternoon",
+          "family": "offset-span",
+          "frame_sha256": "2d6f3d4cf2eff35d276cc4099f2cab7765aa145cb783a9b086e88b2e01143792",
+          "normal_sha256": "f0dd28ae16b7a73d96ff0644e6243ad73a1bcb72ac3905c45c8d0a76179ce430",
+          "full": {
+            "sampled_patches": 2769,
+            "tested_orientations": 25,
+            "proposed_offset_degrees": [
+              0,
+              -4
+            ],
+            "applied_offset_degrees": [
+              0,
+              0
+            ],
+            "original_axis_loss": 0.03773778419332853,
+            "best_axis_loss": 0.0365123523574599,
+            "selected_axis_loss": 0.03773778419332853,
+            "reason": "below minimum improvement or original orientation won"
+          },
+          "left": {
+            "sampled_patches": 1187,
+            "tested_orientations": 25,
+            "proposed_offset_degrees": [
+              0,
+              -4
+            ],
+            "applied_offset_degrees": [
+              0,
+              0
+            ],
+            "original_axis_loss": 0.035120013379514335,
+            "best_axis_loss": 0.033186144307815746,
+            "selected_axis_loss": 0.035120013379514335,
+            "reason": "below minimum improvement or original orientation won"
+          },
+          "right": {
+            "sampled_patches": 1583,
+            "tested_orientations": 25,
+            "proposed_offset_degrees": [
+              0,
+              -4
+            ],
+            "applied_offset_degrees": [
+              0,
+              0
+            ],
+            "original_axis_loss": 0.039962618556834105,
+            "best_axis_loss": 0.039169884400190695,
+            "selected_axis_loss": 0.039962618556834105,
+            "reason": "below minimum improvement or original orientation won"
+          },
+          "camera": {
+            "rgb": {
+              "yaw_pitch_degrees": [
+                -25.096953205807498,
+                14.160791528394464
+              ],
+              "angle_error_degrees": 5.8330505451799635
+            },
+            "full": {
+              "yaw_pitch_degrees": [
+                -25.096953205807498,
+                14.160791528394464
+              ],
+              "angle_error_degrees": 5.8330505451799635
+            },
+            "left": {
+              "yaw_pitch_degrees": [
+                -25.096953205807498,
+                14.160791528394464
+              ],
+              "angle_error_degrees": 5.8330505451799635
+            },
+            "right": {
+              "yaw_pitch_degrees": [
+                -25.096953205807498,
+                14.160791528394464
+              ],
+              "angle_error_degrees": 5.8330505451799635
+            }
+          },
+          "full_exact_replay": true,
+          "full_switched": false,
+          "left_switched": false,
+          "right_switched": false,
+          "left_valid_patches": 4745,
+          "right_valid_patches": 6329,
+          "half_disagreement_degrees": 0.0,
+          "halves_within_6_degrees": true,
+          "both_halves_sampled_enough": true,
+          "full_minus_rgb_error_degrees": 0.0
+        },
+        {
+          "id": "open-belfry-07-v0-p0-near-frontal-afternoon",
+          "family": "open-belfry",
+          "frame_sha256": "9e4c07af293a1e9e6376199f03ca353de7f2ce04bccbbf5df3a468df9939858f",
+          "normal_sha256": "d9e5e6bcb6953ac2c64778ce163ae35373764404691923aae2f9276847abdc4a",
+          "full": {
+            "sampled_patches": 4143,
+            "tested_orientations": 25,
+            "proposed_offset_degrees": [
+              6,
+              4
+            ],
+            "applied_offset_degrees": [
+              6,
+              4
+            ],
+            "original_axis_loss": 0.030813956870836868,
+            "best_axis_loss": 0.02379752113391539,
+            "selected_axis_loss": 0.02379752113391539,
+            "reason": "applied"
+          },
+          "left": {
+            "sampled_patches": 2100,
+            "tested_orientations": 25,
+            "proposed_offset_degrees": [
+              6,
+              4
+            ],
+            "applied_offset_degrees": [
+              6,
+              4
+            ],
+            "original_axis_loss": 0.03171832801068508,
+            "best_axis_loss": 0.02452878983588665,
+            "selected_axis_loss": 0.02452878983588665,
+            "reason": "applied"
+          },
+          "right": {
+            "sampled_patches": 2043,
+            "tested_orientations": 25,
+            "proposed_offset_degrees": [
+              6,
+              4
+            ],
+            "applied_offset_degrees": [
+              6,
+              4
+            ],
+            "original_axis_loss": 0.029550923309406896,
+            "best_axis_loss": 0.02260863036842189,
+            "selected_axis_loss": 0.02260863036842189,
+            "reason": "applied"
+          },
+          "camera": {
+            "rgb": {
+              "yaw_pitch_degrees": [
+                -6.654016801235232,
+                17.525279021517964
+              ],
+              "angle_error_degrees": 8.66700520951533
+            },
+            "full": {
+              "yaw_pitch_degrees": [
+                -0.6540168012352323,
+                21.525279021517964
+              ],
+              "angle_error_degrees": 4.412388552904298
+            },
+            "left": {
+              "yaw_pitch_degrees": [
+                -0.6540168012352323,
+                21.525279021517964
+              ],
+              "angle_error_degrees": 4.412388552904298
+            },
+            "right": {
+              "yaw_pitch_degrees": [
+                -0.6540168012352323,
+                21.525279021517964
+              ],
+              "angle_error_degrees": 4.412388552904298
+            }
+          },
+          "full_exact_replay": true,
+          "full_switched": true,
+          "left_switched": true,
+          "right_switched": true,
+          "left_valid_patches": 8399,
+          "right_valid_patches": 8172,
+          "half_disagreement_degrees": 0.0,
+          "halves_within_6_degrees": true,
+          "both_halves_sampled_enough": true,
+          "full_minus_rgb_error_degrees": -4.254616656611031
+        },
+        {
+          "id": "open-belfry-18-v1-p1-left-afternoon",
+          "family": "open-belfry",
+          "frame_sha256": "b8c67ca2ac45325b88c4e75b48dd6341e97e350ad54c37bb73cc5dc7bfa2c62d",
+          "normal_sha256": "0bf15dbd1d22a7fd363168a677c84333d9ecb68807f6197b812d3685da0a2e7b",
+          "full": {
+            "sampled_patches": 3603,
+            "tested_orientations": 25,
+            "proposed_offset_degrees": [
+              -6,
+              -4
+            ],
+            "applied_offset_degrees": [
+              -6,
+              -4
+            ],
+            "original_axis_loss": 0.034559666936709366,
+            "best_axis_loss": 0.02938533871352159,
+            "selected_axis_loss": 0.02938533871352159,
+            "reason": "applied"
+          },
+          "left": {
+            "sampled_patches": 1988,
+            "tested_orientations": 25,
+            "proposed_offset_degrees": [
+              -6,
+              -4
+            ],
+            "applied_offset_degrees": [
+              -6,
+              -4
+            ],
+            "original_axis_loss": 0.03153378823180604,
+            "best_axis_loss": 0.028308328471098213,
+            "selected_axis_loss": 0.028308328471098213,
+            "reason": "applied"
+          },
+          "right": {
+            "sampled_patches": 1615,
+            "tested_orientations": 25,
+            "proposed_offset_degrees": [
+              -6,
+              -4
+            ],
+            "applied_offset_degrees": [
+              -6,
+              -4
+            ],
+            "original_axis_loss": 0.038329149668618265,
+            "best_axis_loss": 0.030997331721588868,
+            "selected_axis_loss": 0.030997331721588868,
+            "reason": "applied"
+          },
+          "camera": {
+            "rgb": {
+              "yaw_pitch_degrees": [
+                -22.023556944344254,
+                13.424075595772
+              ],
+              "angle_error_degrees": 8.336094087033299
+            },
+            "full": {
+              "yaw_pitch_degrees": [
+                -28.023556944344257,
+                9.424075595772003
+              ],
+              "angle_error_degrees": 2.527777989600565
+            },
+            "left": {
+              "yaw_pitch_degrees": [
+                -28.023556944344257,
+                9.424075595772003
+              ],
+              "angle_error_degrees": 2.527777989600565
+            },
+            "right": {
+              "yaw_pitch_degrees": [
+                -28.023556944344257,
+                9.424075595772003
+              ],
+              "angle_error_degrees": 2.527777989600565
+            }
+          },
+          "full_exact_replay": true,
+          "full_switched": true,
+          "left_switched": true,
+          "right_switched": true,
+          "left_valid_patches": 7952,
+          "right_valid_patches": 6460,
+          "half_disagreement_degrees": 0.0,
+          "halves_within_6_degrees": true,
+          "both_halves_sampled_enough": true,
+          "full_minus_rgb_error_degrees": -5.8083160974327335
+        },
+        {
+          "id": "market-court-07-v0-p0-near-frontal-afternoon",
+          "family": "market-court",
+          "frame_sha256": "bf9e5774f9aecfe0963e3aa45459b242759916378414487fca200d1c3b67d415",
+          "normal_sha256": "d88193e9695b7733d06dc81b15c057d45bfa098f24fcac2aacfd24d256c8ab0f",
+          "full": {
+            "sampled_patches": 6192,
+            "tested_orientations": 25,
+            "proposed_offset_degrees": [
+              6,
+              8
+            ],
+            "applied_offset_degrees": [
+              6,
+              8
+            ],
+            "original_axis_loss": 0.027897745841600635,
+            "best_axis_loss": 0.017544381342270286,
+            "selected_axis_loss": 0.017544381342270286,
+            "reason": "applied"
+          },
+          "left": {
+            "sampled_patches": 4040,
+            "tested_orientations": 25,
+            "proposed_offset_degrees": [
+              6,
+              8
+            ],
+            "applied_offset_degrees": [
+              6,
+              8
+            ],
+            "original_axis_loss": 0.02585211929207132,
+            "best_axis_loss": 0.014574756475042293,
+            "selected_axis_loss": 0.014574756475042293,
+            "reason": "applied"
+          },
+          "right": {
+            "sampled_patches": 2152,
+            "tested_orientations": 25,
+            "proposed_offset_degrees": [
+              0,
+              8
+            ],
+            "applied_offset_degrees": [
+              0,
+              8
+            ],
+            "original_axis_loss": 0.03136071788554317,
+            "best_axis_loss": 0.021082467007461764,
+            "selected_axis_loss": 0.021082467007461764,
+            "reason": "applied"
+          },
+          "camera": {
+            "rgb": {
+              "yaw_pitch_degrees": [
+                -3.708576680785612,
+                12.676356950404644
+              ],
+              "angle_error_degrees": 7.804205171581113
+            },
+            "full": {
+              "yaw_pitch_degrees": [
+                2.2914233192143882,
+                20.676356950404646
+              ],
+              "angle_error_degrees": 2.692171330381799
+            },
+            "left": {
+              "yaw_pitch_degrees": [
+                2.2914233192143882,
+                20.676356950404646
+              ],
+              "angle_error_degrees": 2.692171330381799
+            },
+            "right": {
+              "yaw_pitch_degrees": [
+                -3.708576680785612,
+                20.676356950404642
+              ],
+              "angle_error_degrees": 6.30434950223227
+            }
+          },
+          "full_exact_replay": true,
+          "full_switched": true,
+          "left_switched": true,
+          "right_switched": true,
+          "left_valid_patches": 16160,
+          "right_valid_patches": 8607,
+          "half_disagreement_degrees": 6.000000000000026,
+          "halves_within_6_degrees": true,
+          "both_halves_sampled_enough": true,
+          "full_minus_rgb_error_degrees": -5.112033841199315
+        },
+        {
+          "id": "market-court-18-v1-p1-left-afternoon",
+          "family": "market-court",
+          "frame_sha256": "d6292154f7e89c87765bf39ddb268407be78d2693d550510b472b1d1c9245362",
+          "normal_sha256": "354172ebdbf16c9098d222835cb32f3dcb33bce8d045213f75630621d87fbaa6",
+          "full": {
+            "sampled_patches": 4115,
+            "tested_orientations": 25,
+            "proposed_offset_degrees": [
+              6,
+              4
+            ],
+            "applied_offset_degrees": [
+              6,
+              4
+            ],
+            "original_axis_loss": 0.046900627813862006,
+            "best_axis_loss": 0.04162748910833925,
+            "selected_axis_loss": 0.04162748910833925,
+            "reason": "applied"
+          },
+          "left": {
+            "sampled_patches": 1678,
+            "tested_orientations": 25,
+            "proposed_offset_degrees": [
+              6,
+              4
+            ],
+            "applied_offset_degrees": [
+              6,
+              4
+            ],
+            "original_axis_loss": 0.035933073125254573,
+            "best_axis_loss": 0.03210437942360639,
+            "selected_axis_loss": 0.03210437942360639,
+            "reason": "applied"
+          },
+          "right": {
+            "sampled_patches": 2437,
+            "tested_orientations": 25,
+            "proposed_offset_degrees": [
+              12,
+              4
+            ],
+            "applied_offset_degrees": [
+              12,
+              4
+            ],
+            "original_axis_loss": 0.05403890527499938,
+            "best_axis_loss": 0.04666360761379631,
+            "selected_axis_loss": 0.04666360761379631,
+            "reason": "applied"
+          },
+          "camera": {
+            "rgb": {
+              "yaw_pitch_degrees": [
+                -36.67022676455349,
+                6.509377175245895
+              ],
+              "angle_error_degrees": 8.039570392716227
+            },
+            "full": {
+              "yaw_pitch_degrees": [
+                -30.670226764553494,
+                10.509377175245895
+              ],
+              "angle_error_degrees": 0.8306006957559634
+            },
+            "left": {
+              "yaw_pitch_degrees": [
+                -30.670226764553494,
+                10.509377175245895
+              ],
+              "angle_error_degrees": 0.8306006957559634
+            },
+            "right": {
+              "yaw_pitch_degrees": [
+                -24.670226764553494,
+                10.509377175245895
+              ],
+              "angle_error_degrees": 5.352301858564409
+            }
+          },
+          "full_exact_replay": true,
+          "full_switched": true,
+          "left_switched": true,
+          "right_switched": true,
+          "left_valid_patches": 6712,
+          "right_valid_patches": 9748,
+          "half_disagreement_degrees": 6.000000000000026,
+          "halves_within_6_degrees": true,
+          "both_halves_sampled_enough": true,
+          "full_minus_rgb_error_degrees": -7.2089696969602635
+        }
+      ]
+    }
+  },
+  "elapsed_seconds": 20.713687199982814,
+  "device": "cpu",
+  "torch": "2.11.0+cu128",
+  "numpy": "2.2.6"
+}

@@ -25,9 +25,13 @@ flowchart LR
     F -. Prior arm .-> G
     F --> H[One-pass local depth comparison]
     D --> H
+    B --> P[RGB or normal-refined camera]
+    D -. Pose challenger .-> P
     E --> I[Round, combine votes and assign IDs]
+    F --> I
     G --> I
     H --> I
+    P --> I
 ```
 
 The two depth trials offer alternative fields to the same voxel consumer. The frozen affine-only arm bypasses both. Minecraft labels train the small heads and grade the decoded output after source choices are fixed.
@@ -226,4 +230,12 @@ The rule applies a nonzero shift on four primary and six secondary views. It mat
 
 ```powershell
 python -m evaluation.pretrained_pose_source_alignment --root $data --pose-receipt "$out/normal-pose.json" --secondary-normals "$out/normal-cache-secondary" --out "$out/pose-source-alignment.json"
+```
+
+### Check spatial support for the pose choice
+
+Replaying the full selected angles over both development folds matches every saved decision and angle metric. Reuse the same camera estimate and whole-image normal field, then run the frozen pose search once on the left foreground half and once on the right. All halves pass the minimum sample count. The two half estimates differ by at most 6° on 15 of 16 primary views and all 16 secondary views. They agree within that bound on every view where both halves change orientation. Screen-wall near-frontal is the sole larger disagreement at 7.21°. The check shows pose support is spatially distributed in these images. Both halves come from the same pretrained normal field, so it does not measure independent model agreement or guarantee transfer to different kinds of photographs. [Spatial pose audit](pose-spatial-check.json)
+
+```powershell
+python -m evaluation.pretrained_pose_spatial_check --root $data --out "$out/pose-spatial-check.json"
 ```
