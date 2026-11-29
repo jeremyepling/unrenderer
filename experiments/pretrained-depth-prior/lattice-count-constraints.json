@@ -1,0 +1,1209 @@
+{
+  "scope": "Reference chooser over frozen finite phase options. Counts can be constrained, but equal or higher counts do not imply that any specific previously correct neighbor survived.",
+  "source_receipt_sha256": "c3b11c285a77002b0afec2d95647d06f9b24f7022fd00f9e45ff247117a40dcf",
+  "script_sha256": "c576eef7d91f77f79fc47c2a2bb5a9c7502b45081dfe52d69f0596a0fe72a0bc",
+  "folds": {
+    "primary": {
+      "positions_and_extras": {
+        "required_nondecreasing_counts": [
+          "correct"
+        ],
+        "extras_capped_per_frame": true,
+        "totals": {
+          "own_id": 20,
+          "own": 66,
+          "correct_id": 23,
+          "correct": 69,
+          "extras": -83
+        },
+        "own_id_gains_by_family": {
+          "screen-wall": 2,
+          "zigzag-wall": 2,
+          "offset-piers": 0,
+          "cantilever-balcony": 5,
+          "hip-roof": 4,
+          "covered-bridge": 0,
+          "staggered-pavilions": 7,
+          "staggered-monuments": 0
+        },
+        "improved_frames": 5,
+        "frames": [
+          {
+            "id": "screen-wall-07-v0-p0-near-frontal-afternoon",
+            "family": "screen-wall",
+            "eligible": 4,
+            "offset_thirds": [
+              1,
+              0,
+              1
+            ],
+            "delta": {
+              "own_id": 2,
+              "own": 2,
+              "correct_id": 8,
+              "correct": 6,
+              "extras": -8
+            }
+          },
+          {
+            "id": "screen-wall-18-v1-p1-left-afternoon",
+            "family": "screen-wall",
+            "eligible": 2,
+            "offset_thirds": [
+              0,
+              0,
+              0
+            ],
+            "delta": {
+              "own_id": 0,
+              "own": 0,
+              "correct_id": 0,
+              "correct": 0,
+              "extras": 0
+            }
+          },
+          {
+            "id": "zigzag-wall-07-v0-p0-near-frontal-afternoon",
+            "family": "zigzag-wall",
+            "eligible": 1,
+            "offset_thirds": [
+              0,
+              0,
+              0
+            ],
+            "delta": {
+              "own_id": 0,
+              "own": 0,
+              "correct_id": 0,
+              "correct": 0,
+              "extras": 0
+            }
+          },
+          {
+            "id": "zigzag-wall-18-v1-p1-left-afternoon",
+            "family": "zigzag-wall",
+            "eligible": 9,
+            "offset_thirds": [
+              -1,
+              -1,
+              1
+            ],
+            "delta": {
+              "own_id": 2,
+              "own": 3,
+              "correct_id": 2,
+              "correct": 22,
+              "extras": -5
+            }
+          },
+          {
+            "id": "offset-piers-07-v0-p0-near-frontal-afternoon",
+            "family": "offset-piers",
+            "eligible": 3,
+            "offset_thirds": [
+              0,
+              0,
+              0
+            ],
+            "delta": {
+              "own_id": 0,
+              "own": 0,
+              "correct_id": 0,
+              "correct": 0,
+              "extras": 0
+            }
+          },
+          {
+            "id": "offset-piers-18-v1-p1-left-afternoon",
+            "family": "offset-piers",
+            "eligible": 3,
+            "offset_thirds": [
+              0,
+              -1,
+              -1
+            ],
+            "delta": {
+              "own_id": 0,
+              "own": 2,
+              "correct_id": 3,
+              "correct": 6,
+              "extras": -1
+            }
+          },
+          {
+            "id": "cantilever-balcony-07-v0-p0-near-frontal-afternoon",
+            "family": "cantilever-balcony",
+            "eligible": 2,
+            "offset_thirds": [
+              -1,
+              1,
+              -1
+            ],
+            "delta": {
+              "own_id": 0,
+              "own": 7,
+              "correct_id": -1,
+              "correct": 0,
+              "extras": -14
+            }
+          },
+          {
+            "id": "cantilever-balcony-18-v1-p1-left-afternoon",
+            "family": "cantilever-balcony",
+            "eligible": 7,
+            "offset_thirds": [
+              -1,
+              1,
+              0
+            ],
+            "delta": {
+              "own_id": 5,
+              "own": 22,
+              "correct_id": 1,
+              "correct": 16,
+              "extras": -32
+            }
+          },
+          {
+            "id": "hip-roof-07-v0-p0-near-frontal-afternoon",
+            "family": "hip-roof",
+            "eligible": 8,
+            "offset_thirds": [
+              0,
+              -1,
+              0
+            ],
+            "delta": {
+              "own_id": 4,
+              "own": 14,
+              "correct_id": 3,
+              "correct": 5,
+              "extras": -11
+            }
+          },
+          {
+            "id": "hip-roof-18-v1-p1-left-afternoon",
+            "family": "hip-roof",
+            "eligible": 10,
+            "offset_thirds": [
+              0,
+              0,
+              0
+            ],
+            "delta": {
+              "own_id": 0,
+              "own": 0,
+              "correct_id": 0,
+              "correct": 0,
+              "extras": 0
+            }
+          },
+          {
+            "id": "covered-bridge-07-v0-p0-near-frontal-afternoon",
+            "family": "covered-bridge",
+            "eligible": 7,
+            "offset_thirds": [
+              -1,
+              1,
+              0
+            ],
+            "delta": {
+              "own_id": 0,
+              "own": 3,
+              "correct_id": 0,
+              "correct": 8,
+              "extras": -7
+            }
+          },
+          {
+            "id": "covered-bridge-18-v1-p1-left-afternoon",
+            "family": "covered-bridge",
+            "eligible": 6,
+            "offset_thirds": [
+              1,
+              0,
+              1
+            ],
+            "delta": {
+              "own_id": 0,
+              "own": 3,
+              "correct_id": 0,
+              "correct": 2,
+              "extras": -3
+            }
+          },
+          {
+            "id": "staggered-pavilions-07-v0-p0-near-frontal-afternoon",
+            "family": "staggered-pavilions",
+            "eligible": 3,
+            "offset_thirds": [
+              -1,
+              0,
+              0
+            ],
+            "delta": {
+              "own_id": 7,
+              "own": 10,
+              "correct_id": 7,
+              "correct": 4,
+              "extras": -2
+            }
+          },
+          {
+            "id": "staggered-pavilions-18-v1-p1-left-afternoon",
+            "family": "staggered-pavilions",
+            "eligible": 5,
+            "offset_thirds": [
+              0,
+              0,
+              0
+            ],
+            "delta": {
+              "own_id": 0,
+              "own": 0,
+              "correct_id": 0,
+              "correct": 0,
+              "extras": 0
+            }
+          },
+          {
+            "id": "staggered-monuments-07-v0-p0-near-frontal-afternoon",
+            "family": "staggered-monuments",
+            "eligible": 1,
+            "offset_thirds": [
+              0,
+              0,
+              0
+            ],
+            "delta": {
+              "own_id": 0,
+              "own": 0,
+              "correct_id": 0,
+              "correct": 0,
+              "extras": 0
+            }
+          },
+          {
+            "id": "staggered-monuments-18-v1-p1-left-afternoon",
+            "family": "staggered-monuments",
+            "eligible": 2,
+            "offset_thirds": [
+              0,
+              0,
+              0
+            ],
+            "delta": {
+              "own_id": 0,
+              "own": 0,
+              "correct_id": 0,
+              "correct": 0,
+              "extras": 0
+            }
+          }
+        ]
+      },
+      "all_geometry_and_id_counts": {
+        "required_nondecreasing_counts": [
+          "correct",
+          "correct_id",
+          "own",
+          "own_id"
+        ],
+        "extras_capped_per_frame": true,
+        "totals": {
+          "own_id": 20,
+          "own": 59,
+          "correct_id": 24,
+          "correct": 69,
+          "extras": -69
+        },
+        "own_id_gains_by_family": {
+          "screen-wall": 2,
+          "zigzag-wall": 2,
+          "offset-piers": 0,
+          "cantilever-balcony": 5,
+          "hip-roof": 4,
+          "covered-bridge": 0,
+          "staggered-pavilions": 7,
+          "staggered-monuments": 0
+        },
+        "improved_frames": 5,
+        "frames": [
+          {
+            "id": "screen-wall-07-v0-p0-near-frontal-afternoon",
+            "family": "screen-wall",
+            "eligible": 3,
+            "offset_thirds": [
+              1,
+              0,
+              1
+            ],
+            "delta": {
+              "own_id": 2,
+              "own": 2,
+              "correct_id": 8,
+              "correct": 6,
+              "extras": -8
+            }
+          },
+          {
+            "id": "screen-wall-18-v1-p1-left-afternoon",
+            "family": "screen-wall",
+            "eligible": 1,
+            "offset_thirds": [
+              0,
+              0,
+              0
+            ],
+            "delta": {
+              "own_id": 0,
+              "own": 0,
+              "correct_id": 0,
+              "correct": 0,
+              "extras": 0
+            }
+          },
+          {
+            "id": "zigzag-wall-07-v0-p0-near-frontal-afternoon",
+            "family": "zigzag-wall",
+            "eligible": 1,
+            "offset_thirds": [
+              0,
+              0,
+              0
+            ],
+            "delta": {
+              "own_id": 0,
+              "own": 0,
+              "correct_id": 0,
+              "correct": 0,
+              "extras": 0
+            }
+          },
+          {
+            "id": "zigzag-wall-18-v1-p1-left-afternoon",
+            "family": "zigzag-wall",
+            "eligible": 6,
+            "offset_thirds": [
+              -1,
+              -1,
+              1
+            ],
+            "delta": {
+              "own_id": 2,
+              "own": 3,
+              "correct_id": 2,
+              "correct": 22,
+              "extras": -5
+            }
+          },
+          {
+            "id": "offset-piers-07-v0-p0-near-frontal-afternoon",
+            "family": "offset-piers",
+            "eligible": 1,
+            "offset_thirds": [
+              0,
+              0,
+              0
+            ],
+            "delta": {
+              "own_id": 0,
+              "own": 0,
+              "correct_id": 0,
+              "correct": 0,
+              "extras": 0
+            }
+          },
+          {
+            "id": "offset-piers-18-v1-p1-left-afternoon",
+            "family": "offset-piers",
+            "eligible": 3,
+            "offset_thirds": [
+              0,
+              -1,
+              -1
+            ],
+            "delta": {
+              "own_id": 0,
+              "own": 2,
+              "correct_id": 3,
+              "correct": 6,
+              "extras": -1
+            }
+          },
+          {
+            "id": "cantilever-balcony-07-v0-p0-near-frontal-afternoon",
+            "family": "cantilever-balcony",
+            "eligible": 1,
+            "offset_thirds": [
+              0,
+              0,
+              0
+            ],
+            "delta": {
+              "own_id": 0,
+              "own": 0,
+              "correct_id": 0,
+              "correct": 0,
+              "extras": 0
+            }
+          },
+          {
+            "id": "cantilever-balcony-18-v1-p1-left-afternoon",
+            "family": "cantilever-balcony",
+            "eligible": 3,
+            "offset_thirds": [
+              -1,
+              1,
+              0
+            ],
+            "delta": {
+              "own_id": 5,
+              "own": 22,
+              "correct_id": 1,
+              "correct": 16,
+              "extras": -32
+            }
+          },
+          {
+            "id": "hip-roof-07-v0-p0-near-frontal-afternoon",
+            "family": "hip-roof",
+            "eligible": 3,
+            "offset_thirds": [
+              0,
+              -1,
+              0
+            ],
+            "delta": {
+              "own_id": 4,
+              "own": 14,
+              "correct_id": 3,
+              "correct": 5,
+              "extras": -11
+            }
+          },
+          {
+            "id": "hip-roof-18-v1-p1-left-afternoon",
+            "family": "hip-roof",
+            "eligible": 1,
+            "offset_thirds": [
+              0,
+              0,
+              0
+            ],
+            "delta": {
+              "own_id": 0,
+              "own": 0,
+              "correct_id": 0,
+              "correct": 0,
+              "extras": 0
+            }
+          },
+          {
+            "id": "covered-bridge-07-v0-p0-near-frontal-afternoon",
+            "family": "covered-bridge",
+            "eligible": 5,
+            "offset_thirds": [
+              -1,
+              1,
+              0
+            ],
+            "delta": {
+              "own_id": 0,
+              "own": 3,
+              "correct_id": 0,
+              "correct": 8,
+              "extras": -7
+            }
+          },
+          {
+            "id": "covered-bridge-18-v1-p1-left-afternoon",
+            "family": "covered-bridge",
+            "eligible": 2,
+            "offset_thirds": [
+              1,
+              0,
+              1
+            ],
+            "delta": {
+              "own_id": 0,
+              "own": 3,
+              "correct_id": 0,
+              "correct": 2,
+              "extras": -3
+            }
+          },
+          {
+            "id": "staggered-pavilions-07-v0-p0-near-frontal-afternoon",
+            "family": "staggered-pavilions",
+            "eligible": 2,
+            "offset_thirds": [
+              -1,
+              0,
+              0
+            ],
+            "delta": {
+              "own_id": 7,
+              "own": 10,
+              "correct_id": 7,
+              "correct": 4,
+              "extras": -2
+            }
+          },
+          {
+            "id": "staggered-pavilions-18-v1-p1-left-afternoon",
+            "family": "staggered-pavilions",
+            "eligible": 1,
+            "offset_thirds": [
+              0,
+              0,
+              0
+            ],
+            "delta": {
+              "own_id": 0,
+              "own": 0,
+              "correct_id": 0,
+              "correct": 0,
+              "extras": 0
+            }
+          },
+          {
+            "id": "staggered-monuments-07-v0-p0-near-frontal-afternoon",
+            "family": "staggered-monuments",
+            "eligible": 1,
+            "offset_thirds": [
+              0,
+              0,
+              0
+            ],
+            "delta": {
+              "own_id": 0,
+              "own": 0,
+              "correct_id": 0,
+              "correct": 0,
+              "extras": 0
+            }
+          },
+          {
+            "id": "staggered-monuments-18-v1-p1-left-afternoon",
+            "family": "staggered-monuments",
+            "eligible": 1,
+            "offset_thirds": [
+              0,
+              0,
+              0
+            ],
+            "delta": {
+              "own_id": 0,
+              "own": 0,
+              "correct_id": 0,
+              "correct": 0,
+              "extras": 0
+            }
+          }
+        ]
+      }
+    },
+    "secondary": {
+      "positions_and_extras": {
+        "required_nondecreasing_counts": [
+          "correct"
+        ],
+        "extras_capped_per_frame": true,
+        "totals": {
+          "own_id": 33,
+          "own": 97,
+          "correct_id": 18,
+          "correct": 78,
+          "extras": -165
+        },
+        "own_id_gains_by_family": {
+          "split-doorway": 1,
+          "corner-pavilion": 9,
+          "recessed-loggia": 5,
+          "log-cabin-stoop": 1,
+          "cross-gable": 14,
+          "offset-span": 0,
+          "open-belfry": 0,
+          "market-court": 3
+        },
+        "improved_frames": 6,
+        "frames": [
+          {
+            "id": "split-doorway-07-v0-p0-near-frontal-afternoon",
+            "family": "split-doorway",
+            "eligible": 10,
+            "offset_thirds": [
+              1,
+              0,
+              1
+            ],
+            "delta": {
+              "own_id": 0,
+              "own": 2,
+              "correct_id": 7,
+              "correct": 0,
+              "extras": -14
+            }
+          },
+          {
+            "id": "split-doorway-18-v1-p1-left-afternoon",
+            "family": "split-doorway",
+            "eligible": 4,
+            "offset_thirds": [
+              -1,
+              -1,
+              0
+            ],
+            "delta": {
+              "own_id": 1,
+              "own": 9,
+              "correct_id": 2,
+              "correct": 5,
+              "extras": -27
+            }
+          },
+          {
+            "id": "corner-pavilion-07-v0-p0-near-frontal-afternoon",
+            "family": "corner-pavilion",
+            "eligible": 8,
+            "offset_thirds": [
+              1,
+              1,
+              -1
+            ],
+            "delta": {
+              "own_id": 9,
+              "own": 7,
+              "correct_id": 0,
+              "correct": 0,
+              "extras": -5
+            }
+          },
+          {
+            "id": "corner-pavilion-18-v1-p1-left-afternoon",
+            "family": "corner-pavilion",
+            "eligible": 4,
+            "offset_thirds": [
+              0,
+              0,
+              0
+            ],
+            "delta": {
+              "own_id": 0,
+              "own": 0,
+              "correct_id": 0,
+              "correct": 0,
+              "extras": 0
+            }
+          },
+          {
+            "id": "recessed-loggia-07-v0-p0-near-frontal-afternoon",
+            "family": "recessed-loggia",
+            "eligible": 4,
+            "offset_thirds": [
+              -1,
+              1,
+              1
+            ],
+            "delta": {
+              "own_id": 5,
+              "own": 22,
+              "correct_id": 2,
+              "correct": 5,
+              "extras": -5
+            }
+          },
+          {
+            "id": "recessed-loggia-18-v1-p1-left-afternoon",
+            "family": "recessed-loggia",
+            "eligible": 3,
+            "offset_thirds": [
+              0,
+              -1,
+              1
+            ],
+            "delta": {
+              "own_id": 0,
+              "own": 0,
+              "correct_id": 3,
+              "correct": 2,
+              "extras": -6
+            }
+          },
+          {
+            "id": "log-cabin-stoop-07-v0-p0-near-frontal-afternoon",
+            "family": "log-cabin-stoop",
+            "eligible": 7,
+            "offset_thirds": [
+              1,
+              -1,
+              1
+            ],
+            "delta": {
+              "own_id": 1,
+              "own": -2,
+              "correct_id": 4,
+              "correct": 9,
+              "extras": -42
+            }
+          },
+          {
+            "id": "log-cabin-stoop-18-v1-p1-left-afternoon",
+            "family": "log-cabin-stoop",
+            "eligible": 3,
+            "offset_thirds": [
+              -1,
+              0,
+              1
+            ],
+            "delta": {
+              "own_id": 0,
+              "own": 3,
+              "correct_id": 1,
+              "correct": 23,
+              "extras": -2
+            }
+          },
+          {
+            "id": "cross-gable-07-v0-p0-near-frontal-afternoon",
+            "family": "cross-gable",
+            "eligible": 12,
+            "offset_thirds": [
+              -1,
+              1,
+              -1
+            ],
+            "delta": {
+              "own_id": 14,
+              "own": 37,
+              "correct_id": -10,
+              "correct": 21,
+              "extras": -7
+            }
+          },
+          {
+            "id": "cross-gable-18-v1-p1-left-afternoon",
+            "family": "cross-gable",
+            "eligible": 2,
+            "offset_thirds": [
+              0,
+              0,
+              0
+            ],
+            "delta": {
+              "own_id": 0,
+              "own": 0,
+              "correct_id": 0,
+              "correct": 0,
+              "extras": 0
+            }
+          },
+          {
+            "id": "offset-span-07-v0-p0-near-frontal-afternoon",
+            "family": "offset-span",
+            "eligible": 1,
+            "offset_thirds": [
+              0,
+              0,
+              0
+            ],
+            "delta": {
+              "own_id": 0,
+              "own": 0,
+              "correct_id": 0,
+              "correct": 0,
+              "extras": 0
+            }
+          },
+          {
+            "id": "offset-span-18-v1-p1-left-afternoon",
+            "family": "offset-span",
+            "eligible": 8,
+            "offset_thirds": [
+              1,
+              1,
+              0
+            ],
+            "delta": {
+              "own_id": 0,
+              "own": 5,
+              "correct_id": 0,
+              "correct": 5,
+              "extras": -17
+            }
+          },
+          {
+            "id": "open-belfry-07-v0-p0-near-frontal-afternoon",
+            "family": "open-belfry",
+            "eligible": 1,
+            "offset_thirds": [
+              0,
+              0,
+              0
+            ],
+            "delta": {
+              "own_id": 0,
+              "own": 0,
+              "correct_id": 0,
+              "correct": 0,
+              "extras": 0
+            }
+          },
+          {
+            "id": "open-belfry-18-v1-p1-left-afternoon",
+            "family": "open-belfry",
+            "eligible": 9,
+            "offset_thirds": [
+              1,
+              0,
+              1
+            ],
+            "delta": {
+              "own_id": 0,
+              "own": 2,
+              "correct_id": 5,
+              "correct": 4,
+              "extras": 0
+            }
+          },
+          {
+            "id": "market-court-07-v0-p0-near-frontal-afternoon",
+            "family": "market-court",
+            "eligible": 11,
+            "offset_thirds": [
+              -1,
+              -1,
+              0
+            ],
+            "delta": {
+              "own_id": 3,
+              "own": 6,
+              "correct_id": 4,
+              "correct": 2,
+              "extras": -37
+            }
+          },
+          {
+            "id": "market-court-18-v1-p1-left-afternoon",
+            "family": "market-court",
+            "eligible": 5,
+            "offset_thirds": [
+              0,
+              -1,
+              1
+            ],
+            "delta": {
+              "own_id": 0,
+              "own": 6,
+              "correct_id": 0,
+              "correct": 2,
+              "extras": -3
+            }
+          }
+        ]
+      },
+      "all_geometry_and_id_counts": {
+        "required_nondecreasing_counts": [
+          "correct",
+          "correct_id",
+          "own",
+          "own_id"
+        ],
+        "extras_capped_per_frame": true,
+        "totals": {
+          "own_id": 31,
+          "own": 95,
+          "correct_id": 43,
+          "correct": 109,
+          "extras": -159
+        },
+        "own_id_gains_by_family": {
+          "split-doorway": 1,
+          "corner-pavilion": 9,
+          "recessed-loggia": 5,
+          "log-cabin-stoop": 0,
+          "cross-gable": 13,
+          "offset-span": 0,
+          "open-belfry": 0,
+          "market-court": 3
+        },
+        "improved_frames": 5,
+        "frames": [
+          {
+            "id": "split-doorway-07-v0-p0-near-frontal-afternoon",
+            "family": "split-doorway",
+            "eligible": 2,
+            "offset_thirds": [
+              1,
+              0,
+              1
+            ],
+            "delta": {
+              "own_id": 0,
+              "own": 2,
+              "correct_id": 7,
+              "correct": 0,
+              "extras": -14
+            }
+          },
+          {
+            "id": "split-doorway-18-v1-p1-left-afternoon",
+            "family": "split-doorway",
+            "eligible": 2,
+            "offset_thirds": [
+              -1,
+              -1,
+              0
+            ],
+            "delta": {
+              "own_id": 1,
+              "own": 9,
+              "correct_id": 2,
+              "correct": 5,
+              "extras": -27
+            }
+          },
+          {
+            "id": "corner-pavilion-07-v0-p0-near-frontal-afternoon",
+            "family": "corner-pavilion",
+            "eligible": 3,
+            "offset_thirds": [
+              1,
+              1,
+              -1
+            ],
+            "delta": {
+              "own_id": 9,
+              "own": 7,
+              "correct_id": 0,
+              "correct": 0,
+              "extras": -5
+            }
+          },
+          {
+            "id": "corner-pavilion-18-v1-p1-left-afternoon",
+            "family": "corner-pavilion",
+            "eligible": 1,
+            "offset_thirds": [
+              0,
+              0,
+              0
+            ],
+            "delta": {
+              "own_id": 0,
+              "own": 0,
+              "correct_id": 0,
+              "correct": 0,
+              "extras": 0
+            }
+          },
+          {
+            "id": "recessed-loggia-07-v0-p0-near-frontal-afternoon",
+            "family": "recessed-loggia",
+            "eligible": 2,
+            "offset_thirds": [
+              -1,
+              1,
+              1
+            ],
+            "delta": {
+              "own_id": 5,
+              "own": 22,
+              "correct_id": 2,
+              "correct": 5,
+              "extras": -5
+            }
+          },
+          {
+            "id": "recessed-loggia-18-v1-p1-left-afternoon",
+            "family": "recessed-loggia",
+            "eligible": 3,
+            "offset_thirds": [
+              0,
+              -1,
+              1
+            ],
+            "delta": {
+              "own_id": 0,
+              "own": 0,
+              "correct_id": 3,
+              "correct": 2,
+              "extras": -6
+            }
+          },
+          {
+            "id": "log-cabin-stoop-07-v0-p0-near-frontal-afternoon",
+            "family": "log-cabin-stoop",
+            "eligible": 3,
+            "offset_thirds": [
+              1,
+              0,
+              0
+            ],
+            "delta": {
+              "own_id": 0,
+              "own": 12,
+              "correct_id": 0,
+              "correct": 15,
+              "extras": -23
+            }
+          },
+          {
+            "id": "log-cabin-stoop-18-v1-p1-left-afternoon",
+            "family": "log-cabin-stoop",
+            "eligible": 2,
+            "offset_thirds": [
+              -1,
+              0,
+              1
+            ],
+            "delta": {
+              "own_id": 0,
+              "own": 3,
+              "correct_id": 1,
+              "correct": 23,
+              "extras": -2
+            }
+          },
+          {
+            "id": "cross-gable-07-v0-p0-near-frontal-afternoon",
+            "family": "cross-gable",
+            "eligible": 7,
+            "offset_thirds": [
+              -1,
+              1,
+              1
+            ],
+            "delta": {
+              "own_id": 13,
+              "own": 21,
+              "correct_id": 19,
+              "correct": 46,
+              "extras": -20
+            }
+          },
+          {
+            "id": "cross-gable-18-v1-p1-left-afternoon",
+            "family": "cross-gable",
+            "eligible": 1,
+            "offset_thirds": [
+              0,
+              0,
+              0
+            ],
+            "delta": {
+              "own_id": 0,
+              "own": 0,
+              "correct_id": 0,
+              "correct": 0,
+              "extras": 0
+            }
+          },
+          {
+            "id": "offset-span-07-v0-p0-near-frontal-afternoon",
+            "family": "offset-span",
+            "eligible": 1,
+            "offset_thirds": [
+              0,
+              0,
+              0
+            ],
+            "delta": {
+              "own_id": 0,
+              "own": 0,
+              "correct_id": 0,
+              "correct": 0,
+              "extras": 0
+            }
+          },
+          {
+            "id": "offset-span-18-v1-p1-left-afternoon",
+            "family": "offset-span",
+            "eligible": 5,
+            "offset_thirds": [
+              1,
+              1,
+              0
+            ],
+            "delta": {
+              "own_id": 0,
+              "own": 5,
+              "correct_id": 0,
+              "correct": 5,
+              "extras": -17
+            }
+          },
+          {
+            "id": "open-belfry-07-v0-p0-near-frontal-afternoon",
+            "family": "open-belfry",
+            "eligible": 1,
+            "offset_thirds": [
+              0,
+              0,
+              0
+            ],
+            "delta": {
+              "own_id": 0,
+              "own": 0,
+              "correct_id": 0,
+              "correct": 0,
+              "extras": 0
+            }
+          },
+          {
+            "id": "open-belfry-18-v1-p1-left-afternoon",
+            "family": "open-belfry",
+            "eligible": 4,
+            "offset_thirds": [
+              1,
+              0,
+              1
+            ],
+            "delta": {
+              "own_id": 0,
+              "own": 2,
+              "correct_id": 5,
+              "correct": 4,
+              "extras": 0
+            }
+          },
+          {
+            "id": "market-court-07-v0-p0-near-frontal-afternoon",
+            "family": "market-court",
+            "eligible": 7,
+            "offset_thirds": [
+              -1,
+              -1,
+              0
+            ],
+            "delta": {
+              "own_id": 3,
+              "own": 6,
+              "correct_id": 4,
+              "correct": 2,
+              "extras": -37
+            }
+          },
+          {
+            "id": "market-court-18-v1-p1-left-afternoon",
+            "family": "market-court",
+            "eligible": 5,
+            "offset_thirds": [
+              0,
+              -1,
+              1
+            ],
+            "delta": {
+              "own_id": 0,
+              "own": 6,
+              "correct_id": 0,
+              "correct": 2,
+              "extras": -3
+            }
+          }
+        ]
+      }
+    }
+  }
+}

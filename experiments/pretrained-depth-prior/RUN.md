@@ -155,3 +155,16 @@ The source estimator changes five of 48 axes across three primary frames and six
 ```powershell
 python -m evaluation.pretrained_lattice_phase @common --train "$snapshots/train.json" --primary "$snapshots/development.json" --secondary "$snapshots/secondary.json" --primary-cache "$prior/v1-full" --secondary-cache "$prior/source-depth-secondary" --secondary-control "$prior/secondary-depth.json" --out "$out/lattice-phase.json"
 ```
+
+### How much can rounding phase recover?
+
+Evaluate 27 fixed fractional phases, taking each axis from −⅓, 0, or +⅓ block. The zero build reproduces the original phase and fixed translation on all 32 views. An evaluator-only chooser maximizes exact photographed IDs, then photographed positions, typed coordinate hits, and coordinate hits. It prefers fewer extras and retains the incumbent on a full tie.
+
+The reference chooser raises exact photographed IDs from 35 to 76 on primary, and from 52 to 101 on secondary. It improves that count on 10 primary and nine secondary images across seven families in each fold. Total coordinate hits fall by 36 and 33. Each fold loses eight existing exact photographed IDs and gains 49 and 57 respectively. The positive effect is conditional on choosing from truth. It also exposes the cost of replacing a whole phase at once.
+
+Using the same saved options, apply a stricter reference policy that rejects any candidate whose total coordinates, typed coordinates, photographed owners, or exact photographed IDs fall or whose extras increase. The policy still gains 20 and 31 exact photographed IDs over baseline, reduces extras by 69 and 159, and gains exact IDs on five images per fold. Those are count constraints. They do not certify preservation of particular neighboring blocks. This is enough candidate headroom for a small source-only verifier experiment. It does not support shipping phase changes or scaling a learned ranker without a reliable image cue. [Finite reference phase replay](lattice-headroom.json) · [Count-constrained reference chooser](lattice-count-constraints.json)
+
+```powershell
+python -m evaluation.pretrained_lattice_headroom --root $data --phase-receipt "$out/lattice-phase.json" --out "$out/lattice-headroom.json"
+python -m evaluation.lattice_count_constraints --phase-receipt "$out/lattice-headroom.json" --out "$out/lattice-count-constraints.json"
+```
