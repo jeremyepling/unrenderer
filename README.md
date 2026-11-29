@@ -22,4 +22,4 @@ The build JSON contains integer positions in a common relative frame, predicted 
 
 ## Training reports
 
-See the [pilot report](experiments/pilot-01/validation/README.md) and [reproduction commands](experiments/pilot-01/RUN.md). The dedicated [dataset producer](https://github.com/jeremyepling/unrenderer-dataset-creation) owns capture and labels. First-hit supervision and visual scoring run offline against frozen training and validation manifests.
+See the [live training report](https://unrenderer-training-review.vercel.app/pilot-01/) and [reproduction commands](experiments/pilot-01/RUN.md). The dedicated [dataset producer](https://github.com/jeremyepling/unrenderer-dataset-creation) owns capture and labels. First-hit supervision and visual scoring run offline against frozen training and validation manifests.
