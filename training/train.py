@@ -2,11 +2,36 @@ import argparse
 import json
 from pathlib import Path
 
+import numpy as np
+from PIL import Image
 import torch
 import torch.nn.functional as F
 
 from unrenderer.model import Reader, image_tensor
+from unrenderer.native import NativeReader, native_rgb
 from .dataset import digest, frame, targets
+
+
+def owner_edges(owners, visible, size):
+    samples = np.asarray(Image.fromarray(owners.astype(np.int32)).resize(
+        size, Image.Resampling.NEAREST))
+    lookup = np.zeros(int(owners.max()) + 1, dtype=np.int64)
+    for fid, block in visible.items():
+        lookup[fid] = block["id"]
+    return torch.from_numpy(lookup[samples])
+
+
+def ownership_loss(logits, owners):
+    direction_losses = []
+    for prediction, left, right in (
+        (logits[0, 0, :, :-1], owners[:, :-1], owners[:, 1:]),
+        (logits[0, 1, :-1, :], owners[:-1, :], owners[1:, :]),
+    ):
+        visible = (left > 0) | (right > 0)
+        if visible.any():
+            direction_losses.append(F.binary_cross_entropy_with_logits(
+                prediction[visible], (left[visible] == right[visible]).float()))
+    return torch.stack(direction_losses).mean() if direction_losses else logits.sum() * 0
 
 
 def main():
@@ -15,6 +40,8 @@ def main():
         parser.add_argument("--" + arg, type=Path, required=True)
     parser.add_argument("--epochs", type=int, default=5)
     parser.add_argument("--seed", type=int, default=17)
+    parser.add_argument("--native-ownership", action="store_true")
+    parser.add_argument("--device", choices=("cpu", "cuda"), default="cpu")
     parser.add_argument("--track", action="store_true",
                         help="Record epoch losses and retain epoch 1 and midpoint weights.")
     args = parser.parse_args()
@@ -31,29 +58,38 @@ def main():
         names.update(b["block_id"] for b in visible.values())
     materials = sorted(names)
     vocab = {name: index + 1 for index, name in enumerate(materials)}
-    size = (96, 60)
-    model = Reader(len(materials))
+    size = (360, 225) if args.native_ownership else (96, 60)
+    version = 2 if args.native_ownership else 1
+    model = (NativeReader if args.native_ownership else Reader)(len(materials)).to(args.device)
     optimizer = torch.optim.Adam(model.parameters(), lr=0.003)
     # Cache the small, resized tensors for this bounded pilot.
     samples = []
     for entry in entries:
         rgb, owners, visible = frame(args.root, entry, "train")
         classes, xyz = targets(owners, visible, size, vocab)
-        samples.append((image_tensor(rgb, size)[None], torch.from_numpy(classes),
-                        torch.from_numpy(xyz)))
+        image = native_rgb(rgb) if args.native_ownership else image_tensor(rgb, size)
+        if args.native_ownership and image.shape[-2:] != (size[1]*4, size[0]*4):
+            raise ValueError("Expected a 1440 × 900 native capture")
+        affinity = owner_edges(owners, visible, size) if args.native_ownership else torch.empty(0)
+        samples.append((image[None], torch.from_numpy(classes), torch.from_numpy(xyz), affinity))
     args.out.parent.mkdir(parents=True, exist_ok=True)
     curve = []
     for epoch in range(1, args.epochs + 1):
-        totals = [0.0, 0.0]
+        totals = [0.0, 0.0, 0.0]
         for index in torch.randperm(len(samples)).tolist():
-            image, labels, xyz = samples[index]
-            logits, positions = model(image)
+            image, labels, xyz, owner = (t.to(args.device) for t in samples[index])
+            outputs = model(image)
+            logits, positions = outputs[:2]
             mask = labels > 0
             appearance = F.cross_entropy(logits, labels[None])
             geometry = positions.sum() * 0
             if mask.any():
                 geometry = F.smooth_l1_loss(positions[0, :, mask], xyz[:, mask])
             loss = appearance + geometry
+            if args.native_ownership:
+                affinity = ownership_loss(outputs[2], owner)
+                loss = loss + affinity
+                totals[2] += float(affinity.detach())
             optimizer.zero_grad()
             loss.backward()
             optimizer.step()
@@ -61,9 +97,11 @@ def main():
             totals[1] += float(geometry.detach())
         curve.append(dict(epoch=epoch, material_background_ce=totals[0]/len(samples),
                           visible_xyz_smooth_l1=totals[1]/len(samples)))
+        if args.native_ownership:
+            curve[-1]["owner_affinity_bce"] = totals[2]/len(samples)
         if epoch == args.epochs or args.track and epoch in (1, args.epochs // 2):
             path = args.out if epoch == args.epochs else args.out.with_suffix(f".epoch-{epoch}.pt")
-            torch.save(dict(version=1, weights=model.state_dict(), size=list(size), materials=materials,
+            torch.save(dict(version=version, weights=model.state_dict(), size=list(size), materials=materials,
                             snapshot=digest(args.snapshot), epochs=epoch, seed=args.seed), path)
         if args.track:
             args.out.with_suffix(".curve.json").write_text(json.dumps(curve, indent=2))
