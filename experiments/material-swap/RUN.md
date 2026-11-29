@@ -53,3 +53,26 @@ python -m evaluation.material_atlas_probe --root $root --snapshot $snapshot --ch
 ```
 
 [Atlas receipt with client and atlas hashes, coverage, timing, and per-family results](atlas-reference-faces.json)
+
+## Atlas substitution from screenshot-only crops
+
+Replay both geometry decoders again. At each emitted voxel's winning patch, take a fixed 16 × 16 crop directly from screenshot RGB and rank atlas materials. Crop selection uses the winning patch and image bounds. It does not consume reference ownership, face corners, or ID. Compare material outputs at the same emitted positions, evidence pixels and translations. All 32 archived original controls matched.
+
+| Frozen geometry | Material output | Position + ID hits | Own position + ID |
+| --- | --- | ---: | ---: |
+| Regression | Original | 36 | 0 |
+| Regression | Best previously scored learned donor | 42 | 1 |
+| Regression | Atlas restricted to 66 IDs | 103 | 4 |
+| Regression | Atlas across 1,191 IDs | 25 | 0 |
+| Neighbor-offset | Original | 29 | 0 |
+| Neighbor-offset | Best previously scored learned donor | 31 | 0 |
+| Neighbor-offset | Atlas restricted to 66 IDs | 39 | 3 |
+| Neighbor-offset | Atlas across 1,191 IDs | 0 | 0 |
+
+The restricted atlas recovered three photographed blocks in the offset-span family with each geometry arm. Regression geometry also recovered one in recessed-loggia. The best learned donor on regression geometry recovered one in log-cabin-stoop. Geometry stays fixed at 35 and 41 own-position hits across 5,008 visible blocks. That is the maximum possible own-position-and-ID count for these two frozen outputs, even with perfect material selection. The best learned donor was chosen descriptively on the same validation set. These views have been reused in development and the gains need confirmation on a fresh family cohort.
+
+```powershell
+python -m evaluation.material_atlas_swap --root $root --snapshot $snapshot --checkpoints $checkpoints --swaps runs/material-swap/scores.json --atlas $atlas --out runs/material-atlas/source-only.json
+```
+
+[Screenshot-only swap receipt with fixed alignment, source and asset hashes, and per-family results](atlas-source-only.json)
