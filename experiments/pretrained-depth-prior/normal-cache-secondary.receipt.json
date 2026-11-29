@@ -1,0 +1,249 @@
+{
+  "snapshot_sha256": "e413583f535ea2d907784b5e52d40a354c2876486d2cfc51e8f57fc3439e459d",
+  "role": "secondary",
+  "producer_split": "validation",
+  "model_name": "moge-2-vits.onnx",
+  "model_sha256": "24eacb5dc7a2c54c7bc98f7de085ffbed79ad006ea5b664c2c2cdc02ff3a52f0",
+  "legacy_revision": "fb1c5e76d3ac0a51cbe00b277de9b51a19db17e9",
+  "threads": 2,
+  "source_sha256": {
+    "cache": "69ab6bed63b0aaeb373945bbe634f9ccc4ce65b667bcb3a32da947e295a39748",
+    "archived_infer": "eb11f66dd32e0edfc499adcf39f03d715f553d97778738491ae2f0b53ad6a468",
+    "normal_sampler": "28cebb5fbb7d9b556b17340f86622ce3daa02b59244d923953fd99395e0dacf2"
+  },
+  "preprocessing": {
+    "provider": "CPUExecutionProvider",
+    "normal_max_side": 720,
+    "normal_tokens": 1200,
+    "input_resize": "Lanczos",
+    "native_resize": "PIL bilinear per float32 channel",
+    "native_size": [
+      1440,
+      900
+    ],
+    "sample_offset": 2,
+    "sample_stride": 4,
+    "shape": [
+      225,
+      360,
+      3
+    ],
+    "dtype": "float32",
+    "layout": "HWC",
+    "renormalized_after_resize": false
+  },
+  "onnxruntime": "1.23.2",
+  "numpy": "2.3.5",
+  "pillow": "13.0.0",
+  "elapsed_seconds": 48.64890309999464,
+  "frames": [
+    {
+      "id": "split-doorway-07-v0-p0-near-frontal-afternoon",
+      "family": "split-doorway",
+      "frame_sha256": "1140557577b8694c7432f0345261d1c7c61c363618a58582fb41c5ddb49fad3c",
+      "rgb_sha256": "0dc8be655456be779cae1769d8096ef26b02fbe46869180403bcafd9e9071483",
+      "normal_sha256": "a6e5fb74bf73b57b18ab6d7824ef6582ff86996b4cbcf1d188f03638be848f85",
+      "raw_shape": [
+        450,
+        720,
+        3
+      ],
+      "seconds": 2.5848763000103645
+    },
+    {
+      "id": "split-doorway-18-v1-p1-left-afternoon",
+      "family": "split-doorway",
+      "frame_sha256": "a4d6ef4a473586bdbb4fb0f91f4403ff23c427a1ac01506ff85a696b7e290157",
+      "rgb_sha256": "a096b685e00f69354fc563a44087d59c8a28b26709502acebed7b00237b8c137",
+      "normal_sha256": "a2baa68a8bb6737252a8960f21dfd40bc83889fec250b683f09219a1c8b9a35c",
+      "raw_shape": [
+        450,
+        720,
+        3
+      ],
+      "seconds": 2.737628400005633
+    },
+    {
+      "id": "corner-pavilion-07-v0-p0-near-frontal-afternoon",
+      "family": "corner-pavilion",
+      "frame_sha256": "7b8c03106720f54ef67ad23722ed0bb34c897d70411fdc4c8f503a2a0db7d50a",
+      "rgb_sha256": "a21bbf7cf11d54c3a0e9c7afe0785a17fe4c749976e789d674572d0a9c51b8f1",
+      "normal_sha256": "699e5a6db5a78acc8fdac5c92a4566399af89fdeb597ae04c73c66e5cc104738",
+      "raw_shape": [
+        450,
+        720,
+        3
+      ],
+      "seconds": 2.7635283999843523
+    },
+    {
+      "id": "corner-pavilion-18-v1-p1-left-afternoon",
+      "family": "corner-pavilion",
+      "frame_sha256": "feca95e78beb38b6603054a81b9fe2499487bddc125ee17e30e42a59d8c2999a",
+      "rgb_sha256": "38b2c333424e5d6fd77ac5ea842654c5a66ea71899fdaccf0effc677c84d516f",
+      "normal_sha256": "6b9ccaa06e63b0d9410cef1b113c138dda698529968768463bf0c5f8f0e27eb6",
+      "raw_shape": [
+        450,
+        720,
+        3
+      ],
+      "seconds": 2.4962523999856785
+    },
+    {
+      "id": "recessed-loggia-07-v0-p0-near-frontal-afternoon",
+      "family": "recessed-loggia",
+      "frame_sha256": "b3c42d15a62c8a416ed883a2ba45c125627287f7ad282258795bfaec5eef4007",
+      "rgb_sha256": "3e3c38101f5a13ffe3e4ac92f7d34e67108eb428ab5aa91f6dda067bc44e93f9",
+      "normal_sha256": "0c67f1b58ca839c58e4b0b9d954793c37991ca2482cf635228d1689a620c7e8a",
+      "raw_shape": [
+        450,
+        720,
+        3
+      ],
+      "seconds": 2.7761366000049748
+    },
+    {
+      "id": "recessed-loggia-18-v1-p1-left-afternoon",
+      "family": "recessed-loggia",
+      "frame_sha256": "49502b26a80acae835592db3ffe188cf2719f69cd4d2d31ac63ad15e9ffbd631",
+      "rgb_sha256": "b3119eb1b30236133ae0b94dd633cb2a40c8e5dea7a7fe2c2baee7facc91c9ec",
+      "normal_sha256": "fa901a542a10d96575f5e6e7a8da4a873834401b2a5b8c1e5d2468c44b0acdd3",
+      "raw_shape": [
+        450,
+        720,
+        3
+      ],
+      "seconds": 3.0582204000093043
+    },
+    {
+      "id": "log-cabin-stoop-07-v0-p0-near-frontal-afternoon",
+      "family": "log-cabin-stoop",
+      "frame_sha256": "f20a89b581f9b1248ac25235416cf5f65740e6dea5083af27700260c848a4683",
+      "rgb_sha256": "c92d8703fcb297de30324cd7450be131fbd229e065dc295c6d56b92a778e4a25",
+      "normal_sha256": "98fb4a276c25412de43c61e8b50d8cafa74b0c40f7f4906a2f5ad3d9a59b2654",
+      "raw_shape": [
+        450,
+        720,
+        3
+      ],
+      "seconds": 2.7813656000071205
+    },
+    {
+      "id": "log-cabin-stoop-18-v1-p1-left-afternoon",
+      "family": "log-cabin-stoop",
+      "frame_sha256": "bb4857cb655dd2959216db613994ad73e547003a20f51b015ce812597b207101",
+      "rgb_sha256": "b3e5f60731e2e1318bde4a73d36a2a966be32c7fe3b5cb1bcd2661cb9b99d245",
+      "normal_sha256": "24529d6a539003d02e4dbf002a12e9dfcd20b5f215c5e2cb1f9386e47c297bf1",
+      "raw_shape": [
+        450,
+        720,
+        3
+      ],
+      "seconds": 2.606435399997281
+    },
+    {
+      "id": "cross-gable-07-v0-p0-near-frontal-afternoon",
+      "family": "cross-gable",
+      "frame_sha256": "c3af46261c8022dfcaf7f4de829f7c3e37592c3500e085284730ac3991cd8c1c",
+      "rgb_sha256": "3dc612fec3f4fe56dd90d433a803425c6e24ff4da5129bc9904aa13f6d6fb2c4",
+      "normal_sha256": "51e110dbe9615dfa33b6548ca2ef5be28e62902cba99d8bcad7f9f34062072ef",
+      "raw_shape": [
+        450,
+        720,
+        3
+      ],
+      "seconds": 2.878439600026468
+    },
+    {
+      "id": "cross-gable-18-v1-p1-left-afternoon",
+      "family": "cross-gable",
+      "frame_sha256": "add8c81a34af4956dd6c2f69280f33a479bb169a4f7f6f4b01223d42058582b3",
+      "rgb_sha256": "b99717e43e50f1403cc7f6628b59ef16b53b5e76fe291892aaf15ebe8cde5cc1",
+      "normal_sha256": "41645cff0557f1cd67b4300f4d4f755a7fd1a56e8380175aa78f5255661db2a3",
+      "raw_shape": [
+        450,
+        720,
+        3
+      ],
+      "seconds": 3.1930390000052284
+    },
+    {
+      "id": "offset-span-07-v0-p0-near-frontal-afternoon",
+      "family": "offset-span",
+      "frame_sha256": "e67ded6edc3648292863325cdbedf2b333378c5666a7b9a603220b4457d90e5a",
+      "rgb_sha256": "c2686b3052fcbe9b829d727efc701c33c8419cfb2b0555fcc9c65dfecbfe90d1",
+      "normal_sha256": "a8229f32b5fda9b326d920cf23f4d2496c9f7bd99f034f3925a621f48ecf825e",
+      "raw_shape": [
+        450,
+        720,
+        3
+      ],
+      "seconds": 2.9598966000194196
+    },
+    {
+      "id": "offset-span-18-v1-p1-left-afternoon",
+      "family": "offset-span",
+      "frame_sha256": "2d6f3d4cf2eff35d276cc4099f2cab7765aa145cb783a9b086e88b2e01143792",
+      "rgb_sha256": "e96e2650c5bf795e3a9558edd4829744f1bb5157f4dbd56d8ceff1086fd97665",
+      "normal_sha256": "f0dd28ae16b7a73d96ff0644e6243ad73a1bcb72ac3905c45c8d0a76179ce430",
+      "raw_shape": [
+        450,
+        720,
+        3
+      ],
+      "seconds": 2.972534300002735
+    },
+    {
+      "id": "open-belfry-07-v0-p0-near-frontal-afternoon",
+      "family": "open-belfry",
+      "frame_sha256": "9e4c07af293a1e9e6376199f03ca353de7f2ce04bccbbf5df3a468df9939858f",
+      "rgb_sha256": "ebc97fed40679fdf7ae5b4ef5df44c63af7f66663eb0e37fb3f083c114be95b1",
+      "normal_sha256": "d9e5e6bcb6953ac2c64778ce163ae35373764404691923aae2f9276847abdc4a",
+      "raw_shape": [
+        450,
+        720,
+        3
+      ],
+      "seconds": 3.799313700001221
+    },
+    {
+      "id": "open-belfry-18-v1-p1-left-afternoon",
+      "family": "open-belfry",
+      "frame_sha256": "b8c67ca2ac45325b88c4e75b48dd6341e97e350ad54c37bb73cc5dc7bfa2c62d",
+      "rgb_sha256": "a6a036d9cba2e11be10825d904ba51fc7fa429cb927f0dfc7266163a2d80fd83",
+      "normal_sha256": "0bf15dbd1d22a7fd363168a677c84333d9ecb68807f6197b812d3685da0a2e7b",
+      "raw_shape": [
+        450,
+        720,
+        3
+      ],
+      "seconds": 3.4117084000026807
+    },
+    {
+      "id": "market-court-07-v0-p0-near-frontal-afternoon",
+      "family": "market-court",
+      "frame_sha256": "bf9e5774f9aecfe0963e3aa45459b242759916378414487fca200d1c3b67d415",
+      "rgb_sha256": "8684dba4af622ae69dc61b5373271d6bcf1872727095dbc55502d2e2c86e3627",
+      "normal_sha256": "d88193e9695b7733d06dc81b15c057d45bfa098f24fcac2aacfd24d256c8ab0f",
+      "raw_shape": [
+        450,
+        720,
+        3
+      ],
+      "seconds": 3.1232980999920983
+    },
+    {
+      "id": "market-court-18-v1-p1-left-afternoon",
+      "family": "market-court",
+      "frame_sha256": "d6292154f7e89c87765bf39ddb268407be78d2693d550510b472b1d1c9245362",
+      "rgb_sha256": "7df4ba9e8adef7cc0085812570fa3b6f7c565151efd4af3e11823c5135cc6ca3",
+      "normal_sha256": "354172ebdbf16c9098d222835cb32f3dcb33bce8d045213f75630621d87fbaa6",
+      "raw_shape": [
+        450,
+        720,
+        3
+      ],
+      "seconds": 2.86111460000393
+    }
+  ]
+}

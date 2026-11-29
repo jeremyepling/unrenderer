@@ -1,0 +1,665 @@
+{
+  "snapshot_sha256": "e9a61164ddc1024ca535bfb65849b75fe7f6fe95353e6db813e5dfd693986c75",
+  "role": "train",
+  "producer_split": "train",
+  "model_name": "moge-2-vits.onnx",
+  "model_sha256": "24eacb5dc7a2c54c7bc98f7de085ffbed79ad006ea5b664c2c2cdc02ff3a52f0",
+  "legacy_revision": "fb1c5e76d3ac0a51cbe00b277de9b51a19db17e9",
+  "threads": 2,
+  "source_sha256": {
+    "cache": "4a317e3f78336a4c034787db5c6753e21ba3a85e9e67e8a4bfb84dea7cadb3b8",
+    "archived_infer": "eb11f66dd32e0edfc499adcf39f03d715f553d97778738491ae2f0b53ad6a468",
+    "normal_sampler": "28cebb5fbb7d9b556b17340f86622ce3daa02b59244d923953fd99395e0dacf2"
+  },
+  "preprocessing": {
+    "provider": "CPUExecutionProvider",
+    "normal_max_side": 720,
+    "normal_tokens": 1200,
+    "input_resize": "Lanczos",
+    "native_resize": "PIL bilinear per float32 channel",
+    "native_size": [
+      1440,
+      900
+    ],
+    "sample_offset": 2,
+    "sample_stride": 4,
+    "shape": [
+      225,
+      360,
+      3
+    ],
+    "dtype": "float32",
+    "layout": "HWC",
+    "renormalized_after_resize": false
+  },
+  "onnxruntime": "1.23.2",
+  "numpy": "2.3.5",
+  "pillow": "13.0.0",
+  "elapsed_seconds": 140.24382380000316,
+  "frames": [
+    {
+      "id": "repeated-arcade-03-v0-p0-near-frontal-morning",
+      "family": "repeated-arcade",
+      "frame_sha256": "26766e1133de2ff0f75c2561d72ab8a14ea29352cb4213ee9950c09be81a486d",
+      "rgb_sha256": "98179f347a90f2363cb28026a4e115bdc4a0eec84ba230cafa2ed3a40bf88afe",
+      "normal_sha256": "f136cd86a5c942b2dedb66f3921d5c9a49a904113942d052b8d8385aece43395",
+      "raw_shape": [
+        450,
+        720,
+        3
+      ],
+      "seconds": 3.0257322000106797
+    },
+    {
+      "id": "repeated-arcade-12-v1-p1-left-afternoon",
+      "family": "repeated-arcade",
+      "frame_sha256": "9b09a73ecd8795719082e4062b70cb125c2c945fa22df45d111177d233c89f9d",
+      "rgb_sha256": "add0f462ff29d8172da002fb67b99b9344dccc6684e4eb34408d215fa33cd6ff",
+      "normal_sha256": "0dff1125cf041f17523377808bb720d040393661d042aefa060bf54e7bcee5a1",
+      "raw_shape": [
+        450,
+        720,
+        3
+      ],
+      "seconds": 3.0866634999983944
+    },
+    {
+      "id": "staggered-windows-03-v0-p0-near-frontal-afternoon",
+      "family": "staggered-windows",
+      "frame_sha256": "9d8e47567154cb39b48da16ca04aa274d9bc9d4865a5250b46b4c41554dd2153",
+      "rgb_sha256": "3f4581401c3f7ac6bdf72194ba8b2a451da67c9df06a4cd00b450cd8dfc5be7b",
+      "normal_sha256": "a6e76fb6bde306908c9cb89486efed96c7f8e70a1390896bd964670824c5b9ae",
+      "raw_shape": [
+        450,
+        720,
+        3
+      ],
+      "seconds": 3.1268831999914255
+    },
+    {
+      "id": "staggered-windows-12-v1-p1-left-afternoon",
+      "family": "staggered-windows",
+      "frame_sha256": "6daddb5212efbf6d17f3136f0083a54348738761eab7fc80be1f9c1f1f385496",
+      "rgb_sha256": "dbbfba25eeacf39ecfde7a45d52b88f81defb40183c703f9b44c00d5b8ab7740",
+      "normal_sha256": "1d192a106650b715015d2b31b40f5e32c14b4bba0445dc042bfd1d90bb523994",
+      "raw_shape": [
+        450,
+        720,
+        3
+      ],
+      "seconds": 3.1842232999915723
+    },
+    {
+      "id": "stepped-opening-03-v0-p0-near-frontal-afternoon",
+      "family": "stepped-opening",
+      "frame_sha256": "72a3156ce76522ca0a28cd362739bf35a8fdba119f97ed5163ff7aeebbed3425",
+      "rgb_sha256": "d52b2504a078c9134cc7741cb7bb3d9f55936069c88c5fc72b7190f54f788f38",
+      "normal_sha256": "f824efacbf45f80d83733dfd3c84c37734b5e5aa83e73ff63136df102573c6c5",
+      "raw_shape": [
+        450,
+        720,
+        3
+      ],
+      "seconds": 3.0857011000043713
+    },
+    {
+      "id": "stepped-opening-12-v1-p1-left-morning",
+      "family": "stepped-opening",
+      "frame_sha256": "98cc77e020a77323e48ae0cb312c89db4e553ef255669579229b2efd96b0b224",
+      "rgb_sha256": "86e2f59371f9ebe2de847a8821a37b3c98efb6032ee44769ee334a83c9479fbb",
+      "normal_sha256": "2cf3b44f584a54b7034c6be83b4d2842598e0ecdf82a4c3ceae389e60227b7c6",
+      "raw_shape": [
+        450,
+        720,
+        3
+      ],
+      "seconds": 2.7086370999750216
+    },
+    {
+      "id": "stepped-return-03-v0-p0-near-frontal-morning",
+      "family": "stepped-return",
+      "frame_sha256": "979a208e63835f1cb89c4efb5dcd1bf6715a0c129e7d231102a7dd2654412dd4",
+      "rgb_sha256": "6d39c0816d5c5c885280654e8d4d7b5a49ea4e7004a7fc16ac1b44e92457c924",
+      "normal_sha256": "d5e1f2e79acab09680e9476b12691dc77b3c6e1d84c5a3e536991f18b69399b5",
+      "raw_shape": [
+        450,
+        720,
+        3
+      ],
+      "seconds": 2.7189323999918997
+    },
+    {
+      "id": "stepped-return-12-v1-p1-left-afternoon",
+      "family": "stepped-return",
+      "frame_sha256": "744c27766691b2c034dfba969bf941474d9846e1599f761318341add4d55f4f7",
+      "rgb_sha256": "94f5ae4fa8180d6a7b10301d64d9959f4a97e428784ac1854169959a2a815dfa",
+      "normal_sha256": "cae16b44a1e6ed2db6ff0c3feeecf64d49b15f7599ced6575d69d24eb2755575",
+      "raw_shape": [
+        450,
+        720,
+        3
+      ],
+      "seconds": 2.559619300009217
+    },
+    {
+      "id": "deep-l-corner-03-v0-p0-near-frontal-afternoon",
+      "family": "deep-l-corner",
+      "frame_sha256": "5db08b2d3fdde9fe96efba80986ebc3587a7ddef157d3cd3e17883cf05f2a78c",
+      "rgb_sha256": "187401e1ae9f7010b184fb7a85d99edecaee96fc3fb8a4eb329efde563bec3fa",
+      "normal_sha256": "b56ca45baf86f488c86cfeffd543a9fc96c47d1323c9f13f5f06917b82f874e1",
+      "raw_shape": [
+        450,
+        720,
+        3
+      ],
+      "seconds": 2.940621400019154
+    },
+    {
+      "id": "deep-l-corner-12-v1-p1-left-afternoon",
+      "family": "deep-l-corner",
+      "frame_sha256": "f8daa6d258157f075edb6bb4c0566b391d23ae761a5ca742e7ee660af2b11b08",
+      "rgb_sha256": "c1a59c0701ce70f48054deeb48ef4a2e933fedddca763e7e3467f97db0c4f24f",
+      "normal_sha256": "37cf8ffccaebd835999185d926a0d3b3ee23285e839d2a863c0f6739aedd6a07",
+      "raw_shape": [
+        450,
+        720,
+        3
+      ],
+      "seconds": 2.8408732999814674
+    },
+    {
+      "id": "courtyard-u-03-v0-p0-near-frontal-afternoon",
+      "family": "courtyard-u",
+      "frame_sha256": "c63f6858ad0148a077678542077aeb343c6c1d9516fb6b7a2e813d94889127e9",
+      "rgb_sha256": "c630b114bfcde724a1d35876e25877584b63982d85486600875c17788b2e22aa",
+      "normal_sha256": "33df09e76d562ae1e842197dd52393620e81b7949f9db26fef5a8584019a0935",
+      "raw_shape": [
+        450,
+        720,
+        3
+      ],
+      "seconds": 3.1460490000026766
+    },
+    {
+      "id": "courtyard-u-12-v1-p1-left-morning",
+      "family": "courtyard-u",
+      "frame_sha256": "79eb3650e09878acd51911c37c508f64f0815509f975783d33504105af680867",
+      "rgb_sha256": "c03ca98bd54d263d66a4866c9d14ab1a8474d31182db067ccfafd2631377bd13",
+      "normal_sha256": "cc20ef9ed61c49f65b2b509e1cab6118473a3c1c6941420b91eb2af85454320d",
+      "raw_shape": [
+        450,
+        720,
+        3
+      ],
+      "seconds": 3.1003766000212636
+    },
+    {
+      "id": "recessed-bays-03-v0-p0-near-frontal-morning",
+      "family": "recessed-bays",
+      "frame_sha256": "73a37b16c7586785a75c2991c972775bc6904cae6044bf0bc0e5b9c80be09e55",
+      "rgb_sha256": "56bab7066f34cbd6d702c494e0a51e9d746ce6cdbb5ead2615fefa04bcdebe10",
+      "normal_sha256": "bcd09a386ebef57817b6061b47993f76116ce2a86ba3587c8cacb0dbf1a7e38e",
+      "raw_shape": [
+        450,
+        720,
+        3
+      ],
+      "seconds": 3.206547000008868
+    },
+    {
+      "id": "recessed-bays-12-v1-p1-left-afternoon",
+      "family": "recessed-bays",
+      "frame_sha256": "6d0b5f493a740b679a2bd08ea23fd571c6313709db1481b868c36cdc091a2979",
+      "rgb_sha256": "371087ee65e271efe3b0fd308f86b124e0c78380118b431ae29593c7dfe93fc3",
+      "normal_sha256": "bdaac999b4796d4d5ad8cc6f6b61a880e990d02ce5b222dffd0d30c0b32ffd25",
+      "raw_shape": [
+        450,
+        720,
+        3
+      ],
+      "seconds": 2.4929409000033047
+    },
+    {
+      "id": "projecting-oriel-03-v0-p0-near-frontal-afternoon",
+      "family": "projecting-oriel",
+      "frame_sha256": "80b1e5f17271fdb47508d5a4f62d707af46c1d2911d08905f4ea70feea1e7812",
+      "rgb_sha256": "6fdcaee0bb0a0310181065578b92f02df900d0af7313b57a042c4ef9b7cdeec1",
+      "normal_sha256": "847c291511573d780baf601ab15f0c7ef298a2461ee9508b71a974c97825b240",
+      "raw_shape": [
+        450,
+        720,
+        3
+      ],
+      "seconds": 2.7343793000036385
+    },
+    {
+      "id": "projecting-oriel-12-v1-p1-left-afternoon",
+      "family": "projecting-oriel",
+      "frame_sha256": "e69acd1468a64e0119582618ca175c1d6f7e6ac3abf49a6f2184b29968e3dce9",
+      "rgb_sha256": "0ade21eb896948bff4e78fcdc19148c8aa3eabd946659081b4fe6553c16ed5d0",
+      "normal_sha256": "656e7ba5ea2a62df09a5fdecd1b4d84e94139b0707346bf8c58964b05c13db2b",
+      "raw_shape": [
+        450,
+        720,
+        3
+      ],
+      "seconds": 2.6430299000057857
+    },
+    {
+      "id": "tiered-terrace-03-v0-p0-near-frontal-afternoon",
+      "family": "tiered-terrace",
+      "frame_sha256": "20c53ba5d82b33e75cf3f7601e3608f8b3cd732fc11f944dc4272924d9aefb8e",
+      "rgb_sha256": "0ab0c97cd35007728d9c06c0d4c7dfd03ce67b40d9468ff56cec60b058229909",
+      "normal_sha256": "5dd678acfd21e09c3a04f0f1be1d1abea61a0353b0b2cdaabeabb45a427d53a3",
+      "raw_shape": [
+        450,
+        720,
+        3
+      ],
+      "seconds": 2.7543087000085507
+    },
+    {
+      "id": "tiered-terrace-12-v1-p1-left-morning",
+      "family": "tiered-terrace",
+      "frame_sha256": "02f924d78211a0c5b3eeb81a56f749beccf12db41b9475d1ae6882b01a4eaa2f",
+      "rgb_sha256": "1f9f8c421c5614cdd63d2fb1e39f5fbd145e478e358f34eadfeb38ef8280540f",
+      "normal_sha256": "666bf8e7a707fc61b877beda62489c0adccc7145c7c3351084ea667aedcd924d",
+      "raw_shape": [
+        450,
+        720,
+        3
+      ],
+      "seconds": 3.0290782999945804
+    },
+    {
+      "id": "columned-porch-03-v0-p0-near-frontal-morning",
+      "family": "columned-porch",
+      "frame_sha256": "b33247dc75f363f62b59eda066ce27db1343eaa88498bb232dd216197452caa8",
+      "rgb_sha256": "78883ff83dac81434cf630e8ebddc8b083411df5db89ee86da462ffdafa3416f",
+      "normal_sha256": "746ce6fe55d01be1952281fc46f7b76d97c9b96acd93d5ec58193b6e77b1d808",
+      "raw_shape": [
+        450,
+        720,
+        3
+      ],
+      "seconds": 3.727470200014068
+    },
+    {
+      "id": "columned-porch-12-v1-p1-left-afternoon",
+      "family": "columned-porch",
+      "frame_sha256": "4a6d2785265b97888c34cd07e63ca503654f6f9bb4d2165126e69765cf9794d2",
+      "rgb_sha256": "ae5ed93ad5d7f705de059332b9a0c2b18d6f72c6725dc53540ee09c26b26ef86",
+      "normal_sha256": "1d6c9c6f2984de5832109e294921f07ea3af8c39b079279aae141fa579659c06",
+      "raw_shape": [
+        450,
+        720,
+        3
+      ],
+      "seconds": 2.97777369999676
+    },
+    {
+      "id": "stacked-balconies-03-v0-p0-near-frontal-afternoon",
+      "family": "stacked-balconies",
+      "frame_sha256": "be81f15661a706f0927e9a1b953a82706ffb19fd8d65f71ac0ae7fb3ad49f4e6",
+      "rgb_sha256": "0dc0e56f1df10988b29b7ec005a85fe22fd5b40486fccad54e9e14c19d2de9a0",
+      "normal_sha256": "0ca6aa8f67f88faf1a7b47ea47b44cded738f728f9cde595028fe3b4b61a14d3",
+      "raw_shape": [
+        450,
+        720,
+        3
+      ],
+      "seconds": 2.775192300003255
+    },
+    {
+      "id": "stacked-balconies-12-v1-p1-left-afternoon",
+      "family": "stacked-balconies",
+      "frame_sha256": "408de91d9525733049f8a201587b2710846ac77c49925704ce777ab13ed866c1",
+      "rgb_sha256": "9e0fed4eb294ac85fdc575401cd07910b373eb2f510aaf537b9d92e561dbb967",
+      "normal_sha256": "ca788ffff5a40bed51f96e07252117722fe6daaef8a5a4b8297efd029810129b",
+      "raw_shape": [
+        450,
+        720,
+        3
+      ],
+      "seconds": 2.7334753000177443
+    },
+    {
+      "id": "side-veranda-03-v0-p0-near-frontal-afternoon",
+      "family": "side-veranda",
+      "frame_sha256": "69c1bd7b7658228e0f772e870035701bffeeff0f65ce3143a0d3e62d719a94ac",
+      "rgb_sha256": "75aadab46f107ec7c10fd6e7eeb1b300d3850d49a81b0e0e97cf9a37e1f37937",
+      "normal_sha256": "6cfc83a34d14c63103fc4358f740c698381de9607c208795e0ee74269eb8953c",
+      "raw_shape": [
+        450,
+        720,
+        3
+      ],
+      "seconds": 2.9190788000123575
+    },
+    {
+      "id": "side-veranda-12-v1-p1-left-morning",
+      "family": "side-veranda",
+      "frame_sha256": "81c834df4ad55e31ae124b838552792c67a26cdabc171b7101d41c7140850bae",
+      "rgb_sha256": "5d20b2e60ae47acba3ad0dde367ad99def6f6fbe41d6d88e099b0d8ab981492e",
+      "normal_sha256": "8292e2905759138419b0479ef66386a1a7a3fda6a4a1367bb86bc9307f2390c1",
+      "raw_shape": [
+        450,
+        720,
+        3
+      ],
+      "seconds": 2.787077099987073
+    },
+    {
+      "id": "gable-eaves-03-v0-p0-near-frontal-morning",
+      "family": "gable-eaves",
+      "frame_sha256": "152d1efa2ee0ef3d4313dd399962445863dad251e4c791e1d20b60291e42a7de",
+      "rgb_sha256": "2930a1f9e5a542df411e104bef24067c537ae90bc4465853c0980b1967da8822",
+      "normal_sha256": "d6aa8291903ecab1280a180addef0acb079a89888218c0a5b6eec4505fa2d14e",
+      "raw_shape": [
+        450,
+        720,
+        3
+      ],
+      "seconds": 2.679485400003614
+    },
+    {
+      "id": "gable-eaves-12-v1-p1-left-afternoon",
+      "family": "gable-eaves",
+      "frame_sha256": "27d908509f2ec49f8be4de273b6af97eb24b48bc2dcb5dd2635209a96ae96b5c",
+      "rgb_sha256": "08b702c3734505a39da498768861f2cfa5376efe573612968f3a21c11a6db0ff",
+      "normal_sha256": "62f461cba648253218c533699786b9e1fb62d7cda8607c6ba9f8ae1b82466159",
+      "raw_shape": [
+        450,
+        720,
+        3
+      ],
+      "seconds": 2.8933532999944873
+    },
+    {
+      "id": "lean-to-03-v0-p0-near-frontal-afternoon",
+      "family": "lean-to",
+      "frame_sha256": "660638debd39df26585d19804489473000f291c0d694d7ed51ca481e155c172c",
+      "rgb_sha256": "5fbb1ce3e7570602570bd2812d4d5f8e9ee1050d753795167fe88c6a9e931e97",
+      "normal_sha256": "0b24f8a23c94f0a521df58e27f431f8348868b720f34b1e8a51828eacdf34c9e",
+      "raw_shape": [
+        450,
+        720,
+        3
+      ],
+      "seconds": 2.9058006999839563
+    },
+    {
+      "id": "lean-to-12-v1-p1-left-afternoon",
+      "family": "lean-to",
+      "frame_sha256": "c169171e1fc797f5bad240a5f223a88e852ac540793acb2c558186377dde67b5",
+      "rgb_sha256": "8bb1dd85087837772b57e91ad0cc169d93f3b21f4f5730a5f207dc585743c9ef",
+      "normal_sha256": "ca6e06696bb7d0909ef290fc967d1598008dec18fb8b974ae4b3a421e66ae039",
+      "raw_shape": [
+        450,
+        720,
+        3
+      ],
+      "seconds": 2.6687514999939594
+    },
+    {
+      "id": "sawtooth-roof-03-v0-p0-near-frontal-afternoon",
+      "family": "sawtooth-roof",
+      "frame_sha256": "426569020117b98c74344feae7237f51b612ea321b32e0bfae02b27111b31bab",
+      "rgb_sha256": "0ad6cd218beb6c77b631c98f15a8d3fe84b64d047e4b6b2734f89d9b160d6adb",
+      "normal_sha256": "6aae73f969a8d4175c4e2c728d9487b8dc7b121631358856add872063a28ae5b",
+      "raw_shape": [
+        450,
+        720,
+        3
+      ],
+      "seconds": 2.5975312999798916
+    },
+    {
+      "id": "sawtooth-roof-12-v1-p1-left-morning",
+      "family": "sawtooth-roof",
+      "frame_sha256": "cc8d1a3dd5210cddee88410ee1a158fb59ce4d3eb2cf76fb26ab0287d3734f71",
+      "rgb_sha256": "dbf61046103a021de9563e203a53c0f4a8a2a4cff5597290c66e0e39bfb647b0",
+      "normal_sha256": "24462f72d1c6ce85f63bc782ffcf0c373c0d5ad451eef7d52f57fcdead40e2d6",
+      "raw_shape": [
+        450,
+        720,
+        3
+      ],
+      "seconds": 2.848711099999491
+    },
+    {
+      "id": "deck-bridge-03-v0-p0-near-frontal-morning",
+      "family": "deck-bridge",
+      "frame_sha256": "c35d0d8b2d3ae74ede1b462922eb78407daa0097a06fd06f6abd70fe505002b1",
+      "rgb_sha256": "f0b5610124a9305ffaa56871523aebb5e38a2b15a30db89793621d262819a9f1",
+      "normal_sha256": "6f43dcd9d9d0f04d57674455031167169b807559924a604a2fa5ddca39032a34",
+      "raw_shape": [
+        450,
+        720,
+        3
+      ],
+      "seconds": 3.373334199975943
+    },
+    {
+      "id": "deck-bridge-12-v1-p1-left-afternoon",
+      "family": "deck-bridge",
+      "frame_sha256": "b22ffd4d3e3de7cee23f79d3699146638512d99169c152eec980f3d8004fba6e",
+      "rgb_sha256": "f356edbced4036383956c8c84a5d5cd52ba381cb9e742d9eec081b4b03a32b3c",
+      "normal_sha256": "902cc05d1355cde47e784c873e0eb865998d3e7dc66dae6f33ea656e6cb818d3",
+      "raw_shape": [
+        450,
+        720,
+        3
+      ],
+      "seconds": 3.390363799990155
+    },
+    {
+      "id": "pier-viaduct-03-v0-p0-near-frontal-afternoon",
+      "family": "pier-viaduct",
+      "frame_sha256": "ccbe5ef32d07048640207f122517bbd2d722ca2f609d4df6ce834fd72cca032b",
+      "rgb_sha256": "c5cc306166c7fd64131a027320551eb40d84f15bcf67a87c10599d9e80f4ac29",
+      "normal_sha256": "1b5bde3131b4dd51f96c7bb84948cb72412d0cfd7c92f6669f99ad8a6fd16d9f",
+      "raw_shape": [
+        450,
+        720,
+        3
+      ],
+      "seconds": 3.6718103000021074
+    },
+    {
+      "id": "pier-viaduct-12-v1-p1-left-afternoon",
+      "family": "pier-viaduct",
+      "frame_sha256": "c2b0f1fda6c1e2838a8929b4d8c6f17a958c1cd1f5e466b276528c3955e1b89a",
+      "rgb_sha256": "a51b16caadca161e974c59a303992bf0c0e927d460e9df262824098570dbb50a",
+      "normal_sha256": "efcd0fcd3735c49392a47a66f284d9431c113ed201835106468037ed1a4d937f",
+      "raw_shape": [
+        450,
+        720,
+        3
+      ],
+      "seconds": 2.9698410000128206
+    },
+    {
+      "id": "paired-colonnades-03-v0-p0-near-frontal-afternoon",
+      "family": "paired-colonnades",
+      "frame_sha256": "102aeced6c1dfe5e9b6b1d84c808e2af63a402b99d55402a0f868e1afd059af1",
+      "rgb_sha256": "2ef21155db124e894f296e01dbfb1bd3c9f1ced970107085243354d43d6a2438",
+      "normal_sha256": "6f6390a99d5b155f9fd827f17b131d3c8af463ebecfc6f85ee14ba6c49577d22",
+      "raw_shape": [
+        450,
+        720,
+        3
+      ],
+      "seconds": 2.9563938999781385
+    },
+    {
+      "id": "paired-colonnades-12-v1-p1-left-morning",
+      "family": "paired-colonnades",
+      "frame_sha256": "1f5cb917093ada2278c62fe1f81eec86e99baa2bfcbb0235c6ed57f31035f596",
+      "rgb_sha256": "61f1606e8c7ae0ca3e5bf6d7bad58e3de2f13636f80953526c3bee3eb2e8ad19",
+      "normal_sha256": "ce4a6f24d922a8c9ef801ae4b51ad57c9e6182e897ffd387ba3aa153585b07e2",
+      "raw_shape": [
+        450,
+        720,
+        3
+      ],
+      "seconds": 2.7956576000142377
+    },
+    {
+      "id": "offset-keep-03-v0-p0-near-frontal-morning",
+      "family": "offset-keep",
+      "frame_sha256": "e4800c225a464d51c596ef8e8a60f6e731b584152c70e3ac0a551a904895cb58",
+      "rgb_sha256": "cd4891f405ed45b0d3fa9d8d2aba4ab37793302ff881e719c8c0d389a12c3eea",
+      "normal_sha256": "6f93a9dc2cf0d505061b73e4d2fd810568775eb05fb55be232418e6cbdad536f",
+      "raw_shape": [
+        450,
+        720,
+        3
+      ],
+      "seconds": 2.6418432999926154
+    },
+    {
+      "id": "offset-keep-12-v1-p1-left-afternoon",
+      "family": "offset-keep",
+      "frame_sha256": "274c3008226118e1da1dad9a207f51509fb3c0235e1780472d440e18d65357fa",
+      "rgb_sha256": "847fd8e84d8fa8d646df3750d6115e8a17225d9ac7182249bd58735b5859b8da",
+      "normal_sha256": "49e3501fcbfeac23aee992afdb18c26a0e1e1c39d22cc213fe7970e2ed775edc",
+      "raw_shape": [
+        450,
+        720,
+        3
+      ],
+      "seconds": 2.8341879000072367
+    },
+    {
+      "id": "paired-spires-03-v0-p0-near-frontal-afternoon",
+      "family": "paired-spires",
+      "frame_sha256": "a40f98598e48213f3a5abb76ada2c398d92e7dd90cd838a532a918ed8950f40f",
+      "rgb_sha256": "4afd9e105813e8cf79bcf232b975b2ce97d22e8351a9430efafd38267ba4d052",
+      "normal_sha256": "1fb5399a91f10b2e3fe7ba8595ca1dd878d8a76840af3a0f4c65e2492d32a7e3",
+      "raw_shape": [
+        450,
+        720,
+        3
+      ],
+      "seconds": 2.7822704999998678
+    },
+    {
+      "id": "paired-spires-12-v1-p1-left-afternoon",
+      "family": "paired-spires",
+      "frame_sha256": "84178582b2c29cbc4cc8370ddfb4b8b906a7d5be78fa9e51b8c33db469d71b8a",
+      "rgb_sha256": "d7eb0cea6c4a4fcc3ac868d7aa1dec2821dcbc99c90dd21f47c99f6684b90a15",
+      "normal_sha256": "e1d4dfa5b7d086dc6cf2b0dbaea9525238295a2fb9a23d6f53aed3e100f6c38f",
+      "raw_shape": [
+        450,
+        720,
+        3
+      ],
+      "seconds": 2.7080119000165723
+    },
+    {
+      "id": "tall-core-low-wings-03-v0-p0-near-frontal-afternoon",
+      "family": "tall-core-low-wings",
+      "frame_sha256": "83ab18738d0a9057e00a3df7bb6520bae60e00ce4ed69f774674da4ff12852cc",
+      "rgb_sha256": "5d054f2a7c44f912524465770bb57fd40abc2222e9343fcade2d7134e9fd7b41",
+      "normal_sha256": "97a8a853700dccf5aa368f725068e92209ca0a7299d74842913fb8561fe271c7",
+      "raw_shape": [
+        450,
+        720,
+        3
+      ],
+      "seconds": 2.7496359999931883
+    },
+    {
+      "id": "tall-core-low-wings-12-v1-p1-left-morning",
+      "family": "tall-core-low-wings",
+      "frame_sha256": "5f4aaf1c9f160c3432f97a35f92a9387818020a22ac5146f8b4ab04c56eb1d2f",
+      "rgb_sha256": "9a6e0cecd78de0b35649df8f51297c59dc22aee040024e346a29f624aedfeb18",
+      "normal_sha256": "ba9366fff2508d6e43fcb9abb58361cfc66510101ba40d90520132ca04eb8893",
+      "raw_shape": [
+        450,
+        720,
+        3
+      ],
+      "seconds": 2.5180308999842964
+    },
+    {
+      "id": "garden-pavilions-03-v0-p0-near-frontal-morning",
+      "family": "garden-pavilions",
+      "frame_sha256": "219306caf8891555b348922956ff3fd4452cee624c23f6f38d683df74ead0c11",
+      "rgb_sha256": "9566e90034e6ebb1250210090d8b3ede1716099775e698bbdeba5de4d48272f4",
+      "normal_sha256": "1d1d574091ebb0d22259fd03ea7c07b13f61ff61f0d0c82953667743b50462cf",
+      "raw_shape": [
+        450,
+        720,
+        3
+      ],
+      "seconds": 2.642519799992442
+    },
+    {
+      "id": "garden-pavilions-12-v1-p1-left-afternoon",
+      "family": "garden-pavilions",
+      "frame_sha256": "85b0c2f442ddb32b764fc0b789e65176751c17fcd7ef5c3a39dea94be5a226cb",
+      "rgb_sha256": "c346e3081bb293b95f64704cbd12b6e02f70ba4247ed0cd76440f9109695e8dc",
+      "normal_sha256": "5385f64075e77ffb80c01e9adebeacd8518d2c0932fb15e83a6bbbd736605e80",
+      "raw_shape": [
+        450,
+        720,
+        3
+      ],
+      "seconds": 2.7526368999970146
+    },
+    {
+      "id": "yard-and-gateway-03-v0-p0-near-frontal-afternoon",
+      "family": "yard-and-gateway",
+      "frame_sha256": "cf85012e0a2c959296d65334dc0e7101c015d77c6cb9de6cdf3283e397805590",
+      "rgb_sha256": "96424ac1e22655130819d34b09965a511c2b7f9da1db805ec3216633102285dc",
+      "normal_sha256": "25ff28365d57928326b0ce6053841f4694e9c443716d442c438f4788cfe09252",
+      "raw_shape": [
+        450,
+        720,
+        3
+      ],
+      "seconds": 2.5177725000248756
+    },
+    {
+      "id": "yard-and-gateway-12-v1-p1-left-afternoon",
+      "family": "yard-and-gateway",
+      "frame_sha256": "751699ffa0b6df0dc3cfea2beb7ffb169540805b968711c217b6a99cd663e56b",
+      "rgb_sha256": "8e0b76fc95a43675a17158bf4309f91d52ea600630f0c5add4d101fbe740fc2e",
+      "normal_sha256": "d98041297decc89c769355d2d84b0bf032052bb34b11901cf08b125367f11126",
+      "raw_shape": [
+        450,
+        720,
+        3
+      ],
+      "seconds": 2.643791299982695
+    },
+    {
+      "id": "parallel-sheds-03-v0-p0-near-frontal-afternoon",
+      "family": "parallel-sheds",
+      "frame_sha256": "be20757cbe78202102eff9fdfe38469b30dd0c99cdb375e48ea58c4ef3aaa16a",
+      "rgb_sha256": "fbb56da733682a68d6e29b82e5e653b5411d86fbe0d5c9f376235ed0d80dd4a6",
+      "normal_sha256": "491fa7de78fa3335399291feebf58657c35aa5c5a14969763564784ac4c4697d",
+      "raw_shape": [
+        450,
+        720,
+        3
+      ],
+      "seconds": 2.901971899991622
+    },
+    {
+      "id": "parallel-sheds-12-v1-p1-left-morning",
+      "family": "parallel-sheds",
+      "frame_sha256": "2f405b84dfb25822b23a24c3c63aca0ae9d120a0796915559282d1cca8415cf0",
+      "rgb_sha256": "08d0648a2c7534dec5813c69617dff737cb3b41a59ac019013a580ca342664b1",
+      "normal_sha256": "aaa488e0a52d026acf03e71489448e78fb1e37f52dae68ebd52a90e405b5a822",
+      "raw_shape": [
+        450,
+        720,
+        3
+      ],
+      "seconds": 2.654005499993218
+    }
+  ]
+}

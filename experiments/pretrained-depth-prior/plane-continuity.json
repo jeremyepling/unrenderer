@@ -1,0 +1,5274 @@
+{
+  "scope": "Reference-visible adjacent pixels define classes for fitting and evaluation. During scoring models consume RGB and optional frozen source-only maps. These scores are conditional on both samples having visible face labels, and do not measure surface proposal or final block placement accuracy.",
+  "provenance": {
+    "train": "e9a61164ddc1024ca535bfb65849b75fe7f6fe95353e6db813e5dfd693986c75",
+    "primary": "9675952400e72361f7d10cf5732316dcf13dc6f60151903f5413aa78844cc69e",
+    "secondary": "e413583f535ea2d907784b5e52d40a354c2876486d2cfc51e8f57fc3439e459d",
+    "train_normal_receipt": "e8155b3ca7aebdbaba818341b6070498b7084c223a65172d50e780878bfbeda5",
+    "train_depth_receipt": "ff0e176031051f2889cbd4dd348536cb92833098ccb9d113762ba13f6d5e8e90",
+    "screen-wall-07-v0-p0-near-frontal-afternoon": "e28810590feb6c81eedb68c49651a0814f27c94cd3362e17940f555362fd6abe",
+    "screen-wall-18-v1-p1-left-afternoon": "b6cd7123d530785256041cb7d8376cba1156e9744beb48843ee33bae3d9bc32e",
+    "zigzag-wall-07-v0-p0-near-frontal-afternoon": "b15c4972d1d4f3a90f9a46ba865e3791e8f1817b47a45524b8b3b27b9f211a5a",
+    "zigzag-wall-18-v1-p1-left-afternoon": "3241ea7388ab4efb92e0408dd72fce2c53e6c37dc44634e69d97ae8fca158cf9",
+    "offset-piers-07-v0-p0-near-frontal-afternoon": "22376e1c776e34494cac487d8221ddf6bd9d242bfbc59dfbc66e98e24e053abe",
+    "offset-piers-18-v1-p1-left-afternoon": "5fdce5fc44513b69e63ffc92566792f0bc96cb43391c8ae5ef6df714a4faf96b",
+    "cantilever-balcony-07-v0-p0-near-frontal-afternoon": "7eb84847a99149169b4fff46f9f19fb4f95219e26d13ab8a40af38543c63febe",
+    "cantilever-balcony-18-v1-p1-left-afternoon": "ae5a692123373baf6e315efbae1e524e41c40faaee90468cb966d19dd54b0d93",
+    "hip-roof-07-v0-p0-near-frontal-afternoon": "006f5e95c9f7db0b4f9d32cec990773100c60837da1e343e5bb998eaaee58c04",
+    "hip-roof-18-v1-p1-left-afternoon": "08029b2a990557f253dd183f1af2491747a4e4baa561824370576a105f5b3d78",
+    "covered-bridge-07-v0-p0-near-frontal-afternoon": "22e2bff5bd6c16abadb368b4baa38f07c3c3376f9f91ad29772e380235a5631b",
+    "covered-bridge-18-v1-p1-left-afternoon": "7784ab66c640302ffacc1261a0f06301f7fc6642d67eec919324215673a108bb",
+    "staggered-pavilions-07-v0-p0-near-frontal-afternoon": "455526aa4d70ad784fe8c8aec4b44c7ee3141c0eb05a16d11c49a2f57b962e96",
+    "staggered-pavilions-18-v1-p1-left-afternoon": "b1cb924382e6c59e18f78eda05096691004e6e5237eda98c85b28c27c93a46fb",
+    "staggered-monuments-07-v0-p0-near-frontal-afternoon": "2fb31c951d12b34a8d85aa86e1b5d3f77b9c7dab9d56b49f90653059cfc584ff",
+    "staggered-monuments-18-v1-p1-left-afternoon": "cdfb81e07ef2429a93b212f82e9bf89ae635bcec3dc7fb04038a80d8faf9cc32",
+    "secondary_normal_receipt": "b1119d2b1689b9eb3079645b90b3af9ceb2c7b3ed517ce8d27821ef05630ae91",
+    "secondary_depth_receipt": "e7ee957913780ca70e582d6668d1f6d1e186ee0a9fc635368b73ea954d5461a9"
+  },
+  "evaluator_sha256": "e863d37bfe6f3db72605f73035a78a6a205d75348b06133be5c95ea10ae1759c",
+  "seed": 17,
+  "updates": 160,
+  "boundary_false_join_target": 0.05,
+  "training": {
+    "mean": [
+      1.2651044130325317,
+      0.9009573459625244,
+      0.6819329261779785
+    ],
+    "stdev": [
+      0.7244760394096375,
+      0.9328007102012634,
+      0.9094696640968323
+    ],
+    "heads": {
+      "rgb": {
+        "mask": [
+          1,
+          0,
+          0
+        ],
+        "weights": [
+          [
+            -0.7521650195121765,
+            0.0,
+            0.0
+          ],
+          [
+            0.7874215245246887,
+            0.0,
+            0.0
+          ],
+          [
+            0.40497589111328125,
+            0.0,
+            0.0
+          ]
+        ],
+        "bias": [
+          -0.09816998988389969,
+          -0.02535887062549591,
+          0.12383411079645157
+        ],
+        "threshold": 0.6319010257720947
+      },
+      "rgb_depth": {
+        "mask": [
+          1,
+          1,
+          0
+        ],
+        "weights": [
+          [
+            -0.6905775666236877,
+            -0.8682770133018494,
+            0.0
+          ],
+          [
+            0.7473783493041992,
+            0.1251613050699234,
+            0.0
+          ],
+          [
+            0.16750265657901764,
+            0.829547107219696,
+            0.0
+          ]
+        ],
+        "bias": [
+          -0.19138039648532867,
+          0.1393599957227707,
+          0.053038738667964935
+        ],
+        "threshold": 0.6785956621170044
+      },
+      "rgb_normals": {
+        "mask": [
+          1,
+          0,
+          1
+        ],
+        "weights": [
+          [
+            -0.6064722537994385,
+            0.0,
+            -1.5023761987686157
+          ],
+          [
+            0.5809304118156433,
+            0.0,
+            1.1830554008483887
+          ],
+          [
+            0.5103235840797424,
+            0.0,
+            -0.5744271874427795
+          ]
+        ],
+        "bias": [
+          -0.4302341639995575,
+          0.15362422168254852,
+          0.2899015247821808
+        ],
+        "threshold": 0.6280127167701721
+      },
+      "rgb_depth_normals": {
+        "mask": [
+          1,
+          1,
+          1
+        ],
+        "weights": [
+          [
+            -0.5516948103904724,
+            -0.822934091091156,
+            -1.2944172620773315
+          ],
+          [
+            0.5784931182861328,
+            -0.16498273611068726,
+            1.1590545177459717
+          ],
+          [
+            0.2914585769176483,
+            0.818392813205719,
+            -0.8577718138694763
+          ]
+        ],
+        "bias": [
+          -0.38254842162132263,
+          0.2998264729976654,
+          0.08520343899726868
+        ],
+        "threshold": 0.6748247742652893
+      }
+    },
+    "training_pairs": 89222,
+    "training_class_counts": [
+      36864,
+      35982,
+      16376
+    ]
+  },
+  "folds": {
+    "primary": {
+      "frames": [
+        {
+          "id": "screen-wall-07-v0-p0-near-frontal-afternoon",
+          "family": "screen-wall",
+          "arms": {
+            "rgb": {
+              "classes": {
+                "same_plane": {
+                  "count": 66650,
+                  "accepted_as_same": 61631
+                },
+                "facing_change": {
+                  "count": 2932,
+                  "accepted_as_same": 8
+                },
+                "parallel_plane_change": {
+                  "count": 296,
+                  "accepted_as_same": 0
+                }
+              },
+              "facing_change_auc": 0.9972420884893802,
+              "parallel_plane_change_auc": 1.0,
+              "same_plane_strata": {
+                "within_owner": {
+                  "count": 62839,
+                  "accepted_as_same": 58176
+                },
+                "across_same_material": {
+                  "count": 3666,
+                  "accepted_as_same": 3455
+                },
+                "across_different_material": {
+                  "count": 145,
+                  "accepted_as_same": 0
+                },
+                "smooth_to_textured": {
+                  "count": 0,
+                  "accepted_as_same": 0
+                }
+              }
+            },
+            "rgb_depth": {
+              "classes": {
+                "same_plane": {
+                  "count": 66650,
+                  "accepted_as_same": 57617
+                },
+                "facing_change": {
+                  "count": 2932,
+                  "accepted_as_same": 20
+                },
+                "parallel_plane_change": {
+                  "count": 296,
+                  "accepted_as_same": 0
+                }
+              },
+              "facing_change_auc": 0.9893835054943818,
+              "parallel_plane_change_auc": 0.9999917377993147,
+              "same_plane_strata": {
+                "within_owner": {
+                  "count": 62839,
+                  "accepted_as_same": 54660
+                },
+                "across_same_material": {
+                  "count": 3666,
+                  "accepted_as_same": 2957
+                },
+                "across_different_material": {
+                  "count": 145,
+                  "accepted_as_same": 0
+                },
+                "smooth_to_textured": {
+                  "count": 0,
+                  "accepted_as_same": 0
+                }
+              }
+            },
+            "rgb_normals": {
+              "classes": {
+                "same_plane": {
+                  "count": 66650,
+                  "accepted_as_same": 62178
+                },
+                "facing_change": {
+                  "count": 2932,
+                  "accepted_as_same": 7
+                },
+                "parallel_plane_change": {
+                  "count": 296,
+                  "accepted_as_same": 0
+                }
+              },
+              "facing_change_auc": 0.994306450077731,
+              "parallel_plane_change_auc": 0.9871052391476248,
+              "same_plane_strata": {
+                "within_owner": {
+                  "count": 62839,
+                  "accepted_as_same": 58698
+                },
+                "across_same_material": {
+                  "count": 3666,
+                  "accepted_as_same": 3480
+                },
+                "across_different_material": {
+                  "count": 145,
+                  "accepted_as_same": 0
+                },
+                "smooth_to_textured": {
+                  "count": 0,
+                  "accepted_as_same": 0
+                }
+              }
+            },
+            "rgb_depth_normals": {
+              "classes": {
+                "same_plane": {
+                  "count": 66650,
+                  "accepted_as_same": 58828
+                },
+                "facing_change": {
+                  "count": 2932,
+                  "accepted_as_same": 3
+                },
+                "parallel_plane_change": {
+                  "count": 296,
+                  "accepted_as_same": 0
+                }
+              },
+              "facing_change_auc": 0.9943198930701298,
+              "parallel_plane_change_auc": 0.9997310983151193,
+              "same_plane_strata": {
+                "within_owner": {
+                  "count": 62839,
+                  "accepted_as_same": 55659
+                },
+                "across_same_material": {
+                  "count": 3666,
+                  "accepted_as_same": 3169
+                },
+                "across_different_material": {
+                  "count": 145,
+                  "accepted_as_same": 0
+                },
+                "smooth_to_textured": {
+                  "count": 0,
+                  "accepted_as_same": 0
+                }
+              }
+            }
+          }
+        },
+        {
+          "id": "screen-wall-18-v1-p1-left-afternoon",
+          "family": "screen-wall",
+          "arms": {
+            "rgb": {
+              "classes": {
+                "same_plane": {
+                  "count": 39889,
+                  "accepted_as_same": 8276
+                },
+                "facing_change": {
+                  "count": 4295,
+                  "accepted_as_same": 280
+                },
+                "parallel_plane_change": {
+                  "count": 621,
+                  "accepted_as_same": 29
+                }
+              },
+              "facing_change_auc": 0.7246437093434864,
+              "parallel_plane_change_auc": 0.8218770453548049,
+              "same_plane_strata": {
+                "within_owner": {
+                  "count": 36916,
+                  "accepted_as_same": 7850
+                },
+                "across_same_material": {
+                  "count": 2614,
+                  "accepted_as_same": 391
+                },
+                "across_different_material": {
+                  "count": 359,
+                  "accepted_as_same": 35
+                },
+                "smooth_to_textured": {
+                  "count": 0,
+                  "accepted_as_same": 0
+                }
+              }
+            },
+            "rgb_depth": {
+              "classes": {
+                "same_plane": {
+                  "count": 39889,
+                  "accepted_as_same": 9957
+                },
+                "facing_change": {
+                  "count": 4295,
+                  "accepted_as_same": 365
+                },
+                "parallel_plane_change": {
+                  "count": 621,
+                  "accepted_as_same": 11
+                }
+              },
+              "facing_change_auc": 0.7356881732138466,
+              "parallel_plane_change_auc": 0.9244515042931736,
+              "same_plane_strata": {
+                "within_owner": {
+                  "count": 36916,
+                  "accepted_as_same": 9486
+                },
+                "across_same_material": {
+                  "count": 2614,
+                  "accepted_as_same": 435
+                },
+                "across_different_material": {
+                  "count": 359,
+                  "accepted_as_same": 36
+                },
+                "smooth_to_textured": {
+                  "count": 0,
+                  "accepted_as_same": 0
+                }
+              }
+            },
+            "rgb_normals": {
+              "classes": {
+                "same_plane": {
+                  "count": 39889,
+                  "accepted_as_same": 10761
+                },
+                "facing_change": {
+                  "count": 4295,
+                  "accepted_as_same": 256
+                },
+                "parallel_plane_change": {
+                  "count": 621,
+                  "accepted_as_same": 26
+                }
+              },
+              "facing_change_auc": 0.8189181731341726,
+              "parallel_plane_change_auc": 0.8422432233344471,
+              "same_plane_strata": {
+                "within_owner": {
+                  "count": 36916,
+                  "accepted_as_same": 10197
+                },
+                "across_same_material": {
+                  "count": 2614,
+                  "accepted_as_same": 519
+                },
+                "across_different_material": {
+                  "count": 359,
+                  "accepted_as_same": 45
+                },
+                "smooth_to_textured": {
+                  "count": 0,
+                  "accepted_as_same": 0
+                }
+              }
+            },
+            "rgb_depth_normals": {
+              "classes": {
+                "same_plane": {
+                  "count": 39889,
+                  "accepted_as_same": 13592
+                },
+                "facing_change": {
+                  "count": 4295,
+                  "accepted_as_same": 403
+                },
+                "parallel_plane_change": {
+                  "count": 621,
+                  "accepted_as_same": 8
+                }
+              },
+              "facing_change_auc": 0.8103162293992138,
+              "parallel_plane_change_auc": 0.9194793329266492,
+              "same_plane_strata": {
+                "within_owner": {
+                  "count": 36916,
+                  "accepted_as_same": 12868
+                },
+                "across_same_material": {
+                  "count": 2614,
+                  "accepted_as_same": 667
+                },
+                "across_different_material": {
+                  "count": 359,
+                  "accepted_as_same": 57
+                },
+                "smooth_to_textured": {
+                  "count": 0,
+                  "accepted_as_same": 0
+                }
+              }
+            }
+          }
+        },
+        {
+          "id": "zigzag-wall-07-v0-p0-near-frontal-afternoon",
+          "family": "zigzag-wall",
+          "arms": {
+            "rgb": {
+              "classes": {
+                "same_plane": {
+                  "count": 66098,
+                  "accepted_as_same": 23237
+                },
+                "facing_change": {
+                  "count": 237,
+                  "accepted_as_same": 36
+                },
+                "parallel_plane_change": {
+                  "count": 290,
+                  "accepted_as_same": 19
+                }
+              },
+              "facing_change_auc": 0.6818338911931433,
+              "parallel_plane_change_auc": 0.8224066720157426,
+              "same_plane_strata": {
+                "within_owner": {
+                  "count": 62514,
+                  "accepted_as_same": 23205
+                },
+                "across_same_material": {
+                  "count": 3584,
+                  "accepted_as_same": 32
+                },
+                "across_different_material": {
+                  "count": 0,
+                  "accepted_as_same": 0
+                },
+                "smooth_to_textured": {
+                  "count": 0,
+                  "accepted_as_same": 0
+                }
+              }
+            },
+            "rgb_depth": {
+              "classes": {
+                "same_plane": {
+                  "count": 66098,
+                  "accepted_as_same": 28685
+                },
+                "facing_change": {
+                  "count": 237,
+                  "accepted_as_same": 41
+                },
+                "parallel_plane_change": {
+                  "count": 290,
+                  "accepted_as_same": 7
+                }
+              },
+              "facing_change_auc": 0.7326831735462993,
+              "parallel_plane_change_auc": 0.9451492611284603,
+              "same_plane_strata": {
+                "within_owner": {
+                  "count": 62514,
+                  "accepted_as_same": 28634
+                },
+                "across_same_material": {
+                  "count": 3584,
+                  "accepted_as_same": 51
+                },
+                "across_different_material": {
+                  "count": 0,
+                  "accepted_as_same": 0
+                },
+                "smooth_to_textured": {
+                  "count": 0,
+                  "accepted_as_same": 0
+                }
+              }
+            },
+            "rgb_normals": {
+              "classes": {
+                "same_plane": {
+                  "count": 66098,
+                  "accepted_as_same": 27456
+                },
+                "facing_change": {
+                  "count": 237,
+                  "accepted_as_same": 15
+                },
+                "parallel_plane_change": {
+                  "count": 290,
+                  "accepted_as_same": 20
+                }
+              },
+              "facing_change_auc": 0.8966584969792328,
+              "parallel_plane_change_auc": 0.8594139214395343,
+              "same_plane_strata": {
+                "within_owner": {
+                  "count": 62514,
+                  "accepted_as_same": 27408
+                },
+                "across_same_material": {
+                  "count": 3584,
+                  "accepted_as_same": 48
+                },
+                "across_different_material": {
+                  "count": 0,
+                  "accepted_as_same": 0
+                },
+                "smooth_to_textured": {
+                  "count": 0,
+                  "accepted_as_same": 0
+                }
+              }
+            },
+            "rgb_depth_normals": {
+              "classes": {
+                "same_plane": {
+                  "count": 66098,
+                  "accepted_as_same": 39757
+                },
+                "facing_change": {
+                  "count": 237,
+                  "accepted_as_same": 17
+                },
+                "parallel_plane_change": {
+                  "count": 290,
+                  "accepted_as_same": 9
+                }
+              },
+              "facing_change_auc": 0.9241384069403148,
+              "parallel_plane_change_auc": 0.9562449069876391,
+              "same_plane_strata": {
+                "within_owner": {
+                  "count": 62514,
+                  "accepted_as_same": 39648
+                },
+                "across_same_material": {
+                  "count": 3584,
+                  "accepted_as_same": 109
+                },
+                "across_different_material": {
+                  "count": 0,
+                  "accepted_as_same": 0
+                },
+                "smooth_to_textured": {
+                  "count": 0,
+                  "accepted_as_same": 0
+                }
+              }
+            }
+          }
+        },
+        {
+          "id": "zigzag-wall-18-v1-p1-left-afternoon",
+          "family": "zigzag-wall",
+          "arms": {
+            "rgb": {
+              "classes": {
+                "same_plane": {
+                  "count": 65788,
+                  "accepted_as_same": 55737
+                },
+                "facing_change": {
+                  "count": 3034,
+                  "accepted_as_same": 12
+                },
+                "parallel_plane_change": {
+                  "count": 152,
+                  "accepted_as_same": 20
+                }
+              },
+              "facing_change_auc": 0.9902038715357402,
+              "parallel_plane_change_auc": 0.9094022206097417,
+              "same_plane_strata": {
+                "within_owner": {
+                  "count": 60532,
+                  "accepted_as_same": 51358
+                },
+                "across_same_material": {
+                  "count": 4603,
+                  "accepted_as_same": 4151
+                },
+                "across_different_material": {
+                  "count": 653,
+                  "accepted_as_same": 228
+                },
+                "smooth_to_textured": {
+                  "count": 0,
+                  "accepted_as_same": 0
+                }
+              }
+            },
+            "rgb_depth": {
+              "classes": {
+                "same_plane": {
+                  "count": 65788,
+                  "accepted_as_same": 52683
+                },
+                "facing_change": {
+                  "count": 3034,
+                  "accepted_as_same": 11
+                },
+                "parallel_plane_change": {
+                  "count": 152,
+                  "accepted_as_same": 23
+                }
+              },
+              "facing_change_auc": 0.981915056729835,
+              "parallel_plane_change_auc": 0.8946859409650777,
+              "same_plane_strata": {
+                "within_owner": {
+                  "count": 60532,
+                  "accepted_as_same": 48794
+                },
+                "across_same_material": {
+                  "count": 4603,
+                  "accepted_as_same": 3700
+                },
+                "across_different_material": {
+                  "count": 653,
+                  "accepted_as_same": 189
+                },
+                "smooth_to_textured": {
+                  "count": 0,
+                  "accepted_as_same": 0
+                }
+              }
+            },
+            "rgb_normals": {
+              "classes": {
+                "same_plane": {
+                  "count": 65788,
+                  "accepted_as_same": 56925
+                },
+                "facing_change": {
+                  "count": 3034,
+                  "accepted_as_same": 2
+                },
+                "parallel_plane_change": {
+                  "count": 152,
+                  "accepted_as_same": 21
+                }
+              },
+              "facing_change_auc": 0.9876409207835207,
+              "parallel_plane_change_auc": 0.9180614145756865,
+              "same_plane_strata": {
+                "within_owner": {
+                  "count": 60532,
+                  "accepted_as_same": 52438
+                },
+                "across_same_material": {
+                  "count": 4603,
+                  "accepted_as_same": 4263
+                },
+                "across_different_material": {
+                  "count": 653,
+                  "accepted_as_same": 224
+                },
+                "smooth_to_textured": {
+                  "count": 0,
+                  "accepted_as_same": 0
+                }
+              }
+            },
+            "rgb_depth_normals": {
+              "classes": {
+                "same_plane": {
+                  "count": 65788,
+                  "accepted_as_same": 55699
+                },
+                "facing_change": {
+                  "count": 3034,
+                  "accepted_as_same": 12
+                },
+                "parallel_plane_change": {
+                  "count": 152,
+                  "accepted_as_same": 15
+                }
+              },
+              "facing_change_auc": 0.9839009506535424,
+              "parallel_plane_change_auc": 0.9101930883251785,
+              "same_plane_strata": {
+                "within_owner": {
+                  "count": 60532,
+                  "accepted_as_same": 51526
+                },
+                "across_same_material": {
+                  "count": 4603,
+                  "accepted_as_same": 3954
+                },
+                "across_different_material": {
+                  "count": 653,
+                  "accepted_as_same": 219
+                },
+                "smooth_to_textured": {
+                  "count": 0,
+                  "accepted_as_same": 0
+                }
+              }
+            }
+          }
+        },
+        {
+          "id": "offset-piers-07-v0-p0-near-frontal-afternoon",
+          "family": "offset-piers",
+          "arms": {
+            "rgb": {
+              "classes": {
+                "same_plane": {
+                  "count": 73102,
+                  "accepted_as_same": 67319
+                },
+                "facing_change": {
+                  "count": 1365,
+                  "accepted_as_same": 2
+                },
+                "parallel_plane_change": {
+                  "count": 565,
+                  "accepted_as_same": 0
+                }
+              },
+              "facing_change_auc": 0.9997785020739249,
+              "parallel_plane_change_auc": 1.0,
+              "same_plane_strata": {
+                "within_owner": {
+                  "count": 69833,
+                  "accepted_as_same": 64235
+                },
+                "across_same_material": {
+                  "count": 3269,
+                  "accepted_as_same": 3084
+                },
+                "across_different_material": {
+                  "count": 0,
+                  "accepted_as_same": 0
+                },
+                "smooth_to_textured": {
+                  "count": 0,
+                  "accepted_as_same": 0
+                }
+              }
+            },
+            "rgb_depth": {
+              "classes": {
+                "same_plane": {
+                  "count": 73102,
+                  "accepted_as_same": 68209
+                },
+                "facing_change": {
+                  "count": 1365,
+                  "accepted_as_same": 6
+                },
+                "parallel_plane_change": {
+                  "count": 565,
+                  "accepted_as_same": 0
+                }
+              },
+              "facing_change_auc": 0.9958625426081856,
+              "parallel_plane_change_auc": 0.9999809939463903,
+              "same_plane_strata": {
+                "within_owner": {
+                  "count": 69833,
+                  "accepted_as_same": 65357
+                },
+                "across_same_material": {
+                  "count": 3269,
+                  "accepted_as_same": 2852
+                },
+                "across_different_material": {
+                  "count": 0,
+                  "accepted_as_same": 0
+                },
+                "smooth_to_textured": {
+                  "count": 0,
+                  "accepted_as_same": 0
+                }
+              }
+            },
+            "rgb_normals": {
+              "classes": {
+                "same_plane": {
+                  "count": 73102,
+                  "accepted_as_same": 70663
+                },
+                "facing_change": {
+                  "count": 1365,
+                  "accepted_as_same": 2
+                },
+                "parallel_plane_change": {
+                  "count": 565,
+                  "accepted_as_same": 0
+                }
+              },
+              "facing_change_auc": 0.9963071018336264,
+              "parallel_plane_change_auc": 0.9941772230969311,
+              "same_plane_strata": {
+                "within_owner": {
+                  "count": 69833,
+                  "accepted_as_same": 67506
+                },
+                "across_same_material": {
+                  "count": 3269,
+                  "accepted_as_same": 3157
+                },
+                "across_different_material": {
+                  "count": 0,
+                  "accepted_as_same": 0
+                },
+                "smooth_to_textured": {
+                  "count": 0,
+                  "accepted_as_same": 0
+                }
+              }
+            },
+            "rgb_depth_normals": {
+              "classes": {
+                "same_plane": {
+                  "count": 73102,
+                  "accepted_as_same": 68547
+                },
+                "facing_change": {
+                  "count": 1365,
+                  "accepted_as_same": 0
+                },
+                "parallel_plane_change": {
+                  "count": 565,
+                  "accepted_as_same": 0
+                }
+              },
+              "facing_change_auc": 0.9962453786535207,
+              "parallel_plane_change_auc": 0.9995818426090541,
+              "same_plane_strata": {
+                "within_owner": {
+                  "count": 69833,
+                  "accepted_as_same": 65676
+                },
+                "across_same_material": {
+                  "count": 3269,
+                  "accepted_as_same": 2871
+                },
+                "across_different_material": {
+                  "count": 0,
+                  "accepted_as_same": 0
+                },
+                "smooth_to_textured": {
+                  "count": 0,
+                  "accepted_as_same": 0
+                }
+              }
+            }
+          }
+        },
+        {
+          "id": "offset-piers-18-v1-p1-left-afternoon",
+          "family": "offset-piers",
+          "arms": {
+            "rgb": {
+              "classes": {
+                "same_plane": {
+                  "count": 49539,
+                  "accepted_as_same": 16502
+                },
+                "facing_change": {
+                  "count": 4853,
+                  "accepted_as_same": 503
+                },
+                "parallel_plane_change": {
+                  "count": 439,
+                  "accepted_as_same": 25
+                }
+              },
+              "facing_change_auc": 0.7628526816132023,
+              "parallel_plane_change_auc": 0.8891492775232748,
+              "same_plane_strata": {
+                "within_owner": {
+                  "count": 45333,
+                  "accepted_as_same": 16061
+                },
+                "across_same_material": {
+                  "count": 3521,
+                  "accepted_as_same": 366
+                },
+                "across_different_material": {
+                  "count": 685,
+                  "accepted_as_same": 75
+                },
+                "smooth_to_textured": {
+                  "count": 0,
+                  "accepted_as_same": 0
+                }
+              }
+            },
+            "rgb_depth": {
+              "classes": {
+                "same_plane": {
+                  "count": 49539,
+                  "accepted_as_same": 19351
+                },
+                "facing_change": {
+                  "count": 4853,
+                  "accepted_as_same": 701
+                },
+                "parallel_plane_change": {
+                  "count": 439,
+                  "accepted_as_same": 12
+                }
+              },
+              "facing_change_auc": 0.7424885322333984,
+              "parallel_plane_change_auc": 0.9251186141233564,
+              "same_plane_strata": {
+                "within_owner": {
+                  "count": 45333,
+                  "accepted_as_same": 18948
+                },
+                "across_same_material": {
+                  "count": 3521,
+                  "accepted_as_same": 310
+                },
+                "across_different_material": {
+                  "count": 685,
+                  "accepted_as_same": 93
+                },
+                "smooth_to_textured": {
+                  "count": 0,
+                  "accepted_as_same": 0
+                }
+              }
+            },
+            "rgb_normals": {
+              "classes": {
+                "same_plane": {
+                  "count": 49539,
+                  "accepted_as_same": 22374
+                },
+                "facing_change": {
+                  "count": 4853,
+                  "accepted_as_same": 454
+                },
+                "parallel_plane_change": {
+                  "count": 439,
+                  "accepted_as_same": 31
+                }
+              },
+              "facing_change_auc": 0.8277621046639342,
+              "parallel_plane_change_auc": 0.8620367947372267,
+              "same_plane_strata": {
+                "within_owner": {
+                  "count": 45333,
+                  "accepted_as_same": 21699
+                },
+                "across_same_material": {
+                  "count": 3521,
+                  "accepted_as_same": 574
+                },
+                "across_different_material": {
+                  "count": 685,
+                  "accepted_as_same": 101
+                },
+                "smooth_to_textured": {
+                  "count": 0,
+                  "accepted_as_same": 0
+                }
+              }
+            },
+            "rgb_depth_normals": {
+              "classes": {
+                "same_plane": {
+                  "count": 49539,
+                  "accepted_as_same": 25405
+                },
+                "facing_change": {
+                  "count": 4853,
+                  "accepted_as_same": 739
+                },
+                "parallel_plane_change": {
+                  "count": 439,
+                  "accepted_as_same": 15
+                }
+              },
+              "facing_change_auc": 0.8016527841052634,
+              "parallel_plane_change_auc": 0.9036643594257965,
+              "same_plane_strata": {
+                "within_owner": {
+                  "count": 45333,
+                  "accepted_as_same": 24671
+                },
+                "across_same_material": {
+                  "count": 3521,
+                  "accepted_as_same": 586
+                },
+                "across_different_material": {
+                  "count": 685,
+                  "accepted_as_same": 148
+                },
+                "smooth_to_textured": {
+                  "count": 0,
+                  "accepted_as_same": 0
+                }
+              }
+            }
+          }
+        },
+        {
+          "id": "cantilever-balcony-07-v0-p0-near-frontal-afternoon",
+          "family": "cantilever-balcony",
+          "arms": {
+            "rgb": {
+              "classes": {
+                "same_plane": {
+                  "count": 74598,
+                  "accepted_as_same": 29104
+                },
+                "facing_change": {
+                  "count": 1266,
+                  "accepted_as_same": 75
+                },
+                "parallel_plane_change": {
+                  "count": 360,
+                  "accepted_as_same": 39
+                }
+              },
+              "facing_change_auc": 0.7919156632154987,
+              "parallel_plane_change_auc": 0.7255753058616407,
+              "same_plane_strata": {
+                "within_owner": {
+                  "count": 69152,
+                  "accepted_as_same": 28368
+                },
+                "across_same_material": {
+                  "count": 5446,
+                  "accepted_as_same": 736
+                },
+                "across_different_material": {
+                  "count": 0,
+                  "accepted_as_same": 0
+                },
+                "smooth_to_textured": {
+                  "count": 0,
+                  "accepted_as_same": 0
+                }
+              }
+            },
+            "rgb_depth": {
+              "classes": {
+                "same_plane": {
+                  "count": 74598,
+                  "accepted_as_same": 35653
+                },
+                "facing_change": {
+                  "count": 1266,
+                  "accepted_as_same": 75
+                },
+                "parallel_plane_change": {
+                  "count": 360,
+                  "accepted_as_same": 8
+                }
+              },
+              "facing_change_auc": 0.8208643087348398,
+              "parallel_plane_change_auc": 0.9115836438867888,
+              "same_plane_strata": {
+                "within_owner": {
+                  "count": 69152,
+                  "accepted_as_same": 34948
+                },
+                "across_same_material": {
+                  "count": 5446,
+                  "accepted_as_same": 705
+                },
+                "across_different_material": {
+                  "count": 0,
+                  "accepted_as_same": 0
+                },
+                "smooth_to_textured": {
+                  "count": 0,
+                  "accepted_as_same": 0
+                }
+              }
+            },
+            "rgb_normals": {
+              "classes": {
+                "same_plane": {
+                  "count": 74598,
+                  "accepted_as_same": 36377
+                },
+                "facing_change": {
+                  "count": 1266,
+                  "accepted_as_same": 18
+                },
+                "parallel_plane_change": {
+                  "count": 360,
+                  "accepted_as_same": 91
+                }
+              },
+              "facing_change_auc": 0.95592716613497,
+              "parallel_plane_change_auc": 0.7220274746716474,
+              "same_plane_strata": {
+                "within_owner": {
+                  "count": 69152,
+                  "accepted_as_same": 35284
+                },
+                "across_same_material": {
+                  "count": 5446,
+                  "accepted_as_same": 1093
+                },
+                "across_different_material": {
+                  "count": 0,
+                  "accepted_as_same": 0
+                },
+                "smooth_to_textured": {
+                  "count": 0,
+                  "accepted_as_same": 0
+                }
+              }
+            },
+            "rgb_depth_normals": {
+              "classes": {
+                "same_plane": {
+                  "count": 74598,
+                  "accepted_as_same": 46859
+                },
+                "facing_change": {
+                  "count": 1266,
+                  "accepted_as_same": 32
+                },
+                "parallel_plane_change": {
+                  "count": 360,
+                  "accepted_as_same": 18
+                }
+              },
+              "facing_change_auc": 0.9477237063858702,
+              "parallel_plane_change_auc": 0.9134444697653498,
+              "same_plane_strata": {
+                "within_owner": {
+                  "count": 69152,
+                  "accepted_as_same": 45671
+                },
+                "across_same_material": {
+                  "count": 5446,
+                  "accepted_as_same": 1188
+                },
+                "across_different_material": {
+                  "count": 0,
+                  "accepted_as_same": 0
+                },
+                "smooth_to_textured": {
+                  "count": 0,
+                  "accepted_as_same": 0
+                }
+              }
+            }
+          }
+        },
+        {
+          "id": "cantilever-balcony-18-v1-p1-left-afternoon",
+          "family": "cantilever-balcony",
+          "arms": {
+            "rgb": {
+              "classes": {
+                "same_plane": {
+                  "count": 43081,
+                  "accepted_as_same": 26278
+                },
+                "facing_change": {
+                  "count": 3886,
+                  "accepted_as_same": 179
+                },
+                "parallel_plane_change": {
+                  "count": 764,
+                  "accepted_as_same": 30
+                }
+              },
+              "facing_change_auc": 0.9146703991498474,
+              "parallel_plane_change_auc": 0.8997724486116558,
+              "same_plane_strata": {
+                "within_owner": {
+                  "count": 38036,
+                  "accepted_as_same": 22698
+                },
+                "across_same_material": {
+                  "count": 4592,
+                  "accepted_as_same": 3543
+                },
+                "across_different_material": {
+                  "count": 453,
+                  "accepted_as_same": 37
+                },
+                "smooth_to_textured": {
+                  "count": 0,
+                  "accepted_as_same": 0
+                }
+              }
+            },
+            "rgb_depth": {
+              "classes": {
+                "same_plane": {
+                  "count": 43081,
+                  "accepted_as_same": 23274
+                },
+                "facing_change": {
+                  "count": 3886,
+                  "accepted_as_same": 261
+                },
+                "parallel_plane_change": {
+                  "count": 764,
+                  "accepted_as_same": 30
+                }
+              },
+              "facing_change_auc": 0.8794659602004306,
+              "parallel_plane_change_auc": 0.9200148180627968,
+              "same_plane_strata": {
+                "within_owner": {
+                  "count": 38036,
+                  "accepted_as_same": 21092
+                },
+                "across_same_material": {
+                  "count": 4592,
+                  "accepted_as_same": 2138
+                },
+                "across_different_material": {
+                  "count": 453,
+                  "accepted_as_same": 44
+                },
+                "smooth_to_textured": {
+                  "count": 0,
+                  "accepted_as_same": 0
+                }
+              }
+            },
+            "rgb_normals": {
+              "classes": {
+                "same_plane": {
+                  "count": 43081,
+                  "accepted_as_same": 28394
+                },
+                "facing_change": {
+                  "count": 3886,
+                  "accepted_as_same": 120
+                },
+                "parallel_plane_change": {
+                  "count": 764,
+                  "accepted_as_same": 40
+                }
+              },
+              "facing_change_auc": 0.9385034591686993,
+              "parallel_plane_change_auc": 0.8740188183199528,
+              "same_plane_strata": {
+                "within_owner": {
+                  "count": 38036,
+                  "accepted_as_same": 24583
+                },
+                "across_same_material": {
+                  "count": 4592,
+                  "accepted_as_same": 3763
+                },
+                "across_different_material": {
+                  "count": 453,
+                  "accepted_as_same": 48
+                },
+                "smooth_to_textured": {
+                  "count": 0,
+                  "accepted_as_same": 0
+                }
+              }
+            },
+            "rgb_depth_normals": {
+              "classes": {
+                "same_plane": {
+                  "count": 43081,
+                  "accepted_as_same": 26599
+                },
+                "facing_change": {
+                  "count": 3886,
+                  "accepted_as_same": 211
+                },
+                "parallel_plane_change": {
+                  "count": 764,
+                  "accepted_as_same": 35
+                }
+              },
+              "facing_change_auc": 0.9189038606530161,
+              "parallel_plane_change_auc": 0.9038699291763926,
+              "same_plane_strata": {
+                "within_owner": {
+                  "count": 38036,
+                  "accepted_as_same": 23989
+                },
+                "across_same_material": {
+                  "count": 4592,
+                  "accepted_as_same": 2547
+                },
+                "across_different_material": {
+                  "count": 453,
+                  "accepted_as_same": 63
+                },
+                "smooth_to_textured": {
+                  "count": 0,
+                  "accepted_as_same": 0
+                }
+              }
+            }
+          }
+        },
+        {
+          "id": "hip-roof-07-v0-p0-near-frontal-afternoon",
+          "family": "hip-roof",
+          "arms": {
+            "rgb": {
+              "classes": {
+                "same_plane": {
+                  "count": 62241,
+                  "accepted_as_same": 60658
+                },
+                "facing_change": {
+                  "count": 1725,
+                  "accepted_as_same": 61
+                },
+                "parallel_plane_change": {
+                  "count": 552,
+                  "accepted_as_same": 0
+                }
+              },
+              "facing_change_auc": 0.9857711015317039,
+              "parallel_plane_change_auc": 0.9981631853415045,
+              "same_plane_strata": {
+                "within_owner": {
+                  "count": 57856,
+                  "accepted_as_same": 56595
+                },
+                "across_same_material": {
+                  "count": 4278,
+                  "accepted_as_same": 4063
+                },
+                "across_different_material": {
+                  "count": 107,
+                  "accepted_as_same": 0
+                },
+                "smooth_to_textured": {
+                  "count": 0,
+                  "accepted_as_same": 0
+                }
+              }
+            },
+            "rgb_depth": {
+              "classes": {
+                "same_plane": {
+                  "count": 62241,
+                  "accepted_as_same": 57796
+                },
+                "facing_change": {
+                  "count": 1725,
+                  "accepted_as_same": 18
+                },
+                "parallel_plane_change": {
+                  "count": 552,
+                  "accepted_as_same": 0
+                }
+              },
+              "facing_change_auc": 0.9815370454584086,
+              "parallel_plane_change_auc": 0.9983253501059114,
+              "same_plane_strata": {
+                "within_owner": {
+                  "count": 57856,
+                  "accepted_as_same": 54152
+                },
+                "across_same_material": {
+                  "count": 4278,
+                  "accepted_as_same": 3644
+                },
+                "across_different_material": {
+                  "count": 107,
+                  "accepted_as_same": 0
+                },
+                "smooth_to_textured": {
+                  "count": 0,
+                  "accepted_as_same": 0
+                }
+              }
+            },
+            "rgb_normals": {
+              "classes": {
+                "same_plane": {
+                  "count": 62241,
+                  "accepted_as_same": 58477
+                },
+                "facing_change": {
+                  "count": 1725,
+                  "accepted_as_same": 4
+                },
+                "parallel_plane_change": {
+                  "count": 552,
+                  "accepted_as_same": 0
+                }
+              },
+              "facing_change_auc": 0.9922963962661269,
+              "parallel_plane_change_auc": 0.9837075856843513,
+              "same_plane_strata": {
+                "within_owner": {
+                  "count": 57856,
+                  "accepted_as_same": 54398
+                },
+                "across_same_material": {
+                  "count": 4278,
+                  "accepted_as_same": 4079
+                },
+                "across_different_material": {
+                  "count": 107,
+                  "accepted_as_same": 0
+                },
+                "smooth_to_textured": {
+                  "count": 0,
+                  "accepted_as_same": 0
+                }
+              }
+            },
+            "rgb_depth_normals": {
+              "classes": {
+                "same_plane": {
+                  "count": 62241,
+                  "accepted_as_same": 57510
+                },
+                "facing_change": {
+                  "count": 1725,
+                  "accepted_as_same": 10
+                },
+                "parallel_plane_change": {
+                  "count": 552,
+                  "accepted_as_same": 0
+                }
+              },
+              "facing_change_auc": 0.9925262554693316,
+              "parallel_plane_change_auc": 0.9949276468351516,
+              "same_plane_strata": {
+                "within_owner": {
+                  "count": 57856,
+                  "accepted_as_same": 53653
+                },
+                "across_same_material": {
+                  "count": 4278,
+                  "accepted_as_same": 3857
+                },
+                "across_different_material": {
+                  "count": 107,
+                  "accepted_as_same": 0
+                },
+                "smooth_to_textured": {
+                  "count": 0,
+                  "accepted_as_same": 0
+                }
+              }
+            }
+          }
+        },
+        {
+          "id": "hip-roof-18-v1-p1-left-afternoon",
+          "family": "hip-roof",
+          "arms": {
+            "rgb": {
+              "classes": {
+                "same_plane": {
+                  "count": 46820,
+                  "accepted_as_same": 15768
+                },
+                "facing_change": {
+                  "count": 5193,
+                  "accepted_as_same": 730
+                },
+                "parallel_plane_change": {
+                  "count": 558,
+                  "accepted_as_same": 62
+                }
+              },
+              "facing_change_auc": 0.722623213419504,
+              "parallel_plane_change_auc": 0.7961910290152633,
+              "same_plane_strata": {
+                "within_owner": {
+                  "count": 41727,
+                  "accepted_as_same": 14744
+                },
+                "across_same_material": {
+                  "count": 4447,
+                  "accepted_as_same": 929
+                },
+                "across_different_material": {
+                  "count": 646,
+                  "accepted_as_same": 95
+                },
+                "smooth_to_textured": {
+                  "count": 0,
+                  "accepted_as_same": 0
+                }
+              }
+            },
+            "rgb_depth": {
+              "classes": {
+                "same_plane": {
+                  "count": 46820,
+                  "accepted_as_same": 20926
+                },
+                "facing_change": {
+                  "count": 5193,
+                  "accepted_as_same": 1108
+                },
+                "parallel_plane_change": {
+                  "count": 558,
+                  "accepted_as_same": 40
+                }
+              },
+              "facing_change_auc": 0.7062868142333028,
+              "parallel_plane_change_auc": 0.8720600438803991,
+              "same_plane_strata": {
+                "within_owner": {
+                  "count": 41727,
+                  "accepted_as_same": 19931
+                },
+                "across_same_material": {
+                  "count": 4447,
+                  "accepted_as_same": 866
+                },
+                "across_different_material": {
+                  "count": 646,
+                  "accepted_as_same": 129
+                },
+                "smooth_to_textured": {
+                  "count": 0,
+                  "accepted_as_same": 0
+                }
+              }
+            },
+            "rgb_normals": {
+              "classes": {
+                "same_plane": {
+                  "count": 46820,
+                  "accepted_as_same": 21274
+                },
+                "facing_change": {
+                  "count": 5193,
+                  "accepted_as_same": 762
+                },
+                "parallel_plane_change": {
+                  "count": 558,
+                  "accepted_as_same": 80
+                }
+              },
+              "facing_change_auc": 0.7831411365791346,
+              "parallel_plane_change_auc": 0.791435073544835,
+              "same_plane_strata": {
+                "within_owner": {
+                  "count": 41727,
+                  "accepted_as_same": 19710
+                },
+                "across_same_material": {
+                  "count": 4447,
+                  "accepted_as_same": 1446
+                },
+                "across_different_material": {
+                  "count": 646,
+                  "accepted_as_same": 118
+                },
+                "smooth_to_textured": {
+                  "count": 0,
+                  "accepted_as_same": 0
+                }
+              }
+            },
+            "rgb_depth_normals": {
+              "classes": {
+                "same_plane": {
+                  "count": 46820,
+                  "accepted_as_same": 26610
+                },
+                "facing_change": {
+                  "count": 5193,
+                  "accepted_as_same": 1215
+                },
+                "parallel_plane_change": {
+                  "count": 558,
+                  "accepted_as_same": 50
+                }
+              },
+              "facing_change_auc": 0.7620441722678468,
+              "parallel_plane_change_auc": 0.8643222193131936,
+              "same_plane_strata": {
+                "within_owner": {
+                  "count": 41727,
+                  "accepted_as_same": 25148
+                },
+                "across_same_material": {
+                  "count": 4447,
+                  "accepted_as_same": 1289
+                },
+                "across_different_material": {
+                  "count": 646,
+                  "accepted_as_same": 173
+                },
+                "smooth_to_textured": {
+                  "count": 0,
+                  "accepted_as_same": 0
+                }
+              }
+            }
+          }
+        },
+        {
+          "id": "covered-bridge-07-v0-p0-near-frontal-afternoon",
+          "family": "covered-bridge",
+          "arms": {
+            "rgb": {
+              "classes": {
+                "same_plane": {
+                  "count": 44890,
+                  "accepted_as_same": 16468
+                },
+                "facing_change": {
+                  "count": 1650,
+                  "accepted_as_same": 195
+                },
+                "parallel_plane_change": {
+                  "count": 131,
+                  "accepted_as_same": 15
+                }
+              },
+              "facing_change_auc": 0.7446122710733983,
+              "parallel_plane_change_auc": 0.5934704680992894,
+              "same_plane_strata": {
+                "within_owner": {
+                  "count": 42717,
+                  "accepted_as_same": 16059
+                },
+                "across_same_material": {
+                  "count": 2096,
+                  "accepted_as_same": 381
+                },
+                "across_different_material": {
+                  "count": 77,
+                  "accepted_as_same": 28
+                },
+                "smooth_to_textured": {
+                  "count": 0,
+                  "accepted_as_same": 0
+                }
+              }
+            },
+            "rgb_depth": {
+              "classes": {
+                "same_plane": {
+                  "count": 44890,
+                  "accepted_as_same": 19917
+                },
+                "facing_change": {
+                  "count": 1650,
+                  "accepted_as_same": 86
+                },
+                "parallel_plane_change": {
+                  "count": 131,
+                  "accepted_as_same": 1
+                }
+              },
+              "facing_change_auc": 0.8654620520194145,
+              "parallel_plane_change_auc": 0.9376157834503,
+              "same_plane_strata": {
+                "within_owner": {
+                  "count": 42717,
+                  "accepted_as_same": 19455
+                },
+                "across_same_material": {
+                  "count": 2096,
+                  "accepted_as_same": 418
+                },
+                "across_different_material": {
+                  "count": 77,
+                  "accepted_as_same": 44
+                },
+                "smooth_to_textured": {
+                  "count": 0,
+                  "accepted_as_same": 0
+                }
+              }
+            },
+            "rgb_normals": {
+              "classes": {
+                "same_plane": {
+                  "count": 44890,
+                  "accepted_as_same": 20485
+                },
+                "facing_change": {
+                  "count": 1650,
+                  "accepted_as_same": 103
+                },
+                "parallel_plane_change": {
+                  "count": 131,
+                  "accepted_as_same": 10
+                }
+              },
+              "facing_change_auc": 0.8776939792219365,
+              "parallel_plane_change_auc": 0.7661162400371391,
+              "same_plane_strata": {
+                "within_owner": {
+                  "count": 42717,
+                  "accepted_as_same": 19943
+                },
+                "across_same_material": {
+                  "count": 2096,
+                  "accepted_as_same": 522
+                },
+                "across_different_material": {
+                  "count": 77,
+                  "accepted_as_same": 20
+                },
+                "smooth_to_textured": {
+                  "count": 0,
+                  "accepted_as_same": 0
+                }
+              }
+            },
+            "rgb_depth_normals": {
+              "classes": {
+                "same_plane": {
+                  "count": 44890,
+                  "accepted_as_same": 26773
+                },
+                "facing_change": {
+                  "count": 1650,
+                  "accepted_as_same": 98
+                },
+                "parallel_plane_change": {
+                  "count": 131,
+                  "accepted_as_same": 3
+                }
+              },
+              "facing_change_auc": 0.9115968866657216,
+              "parallel_plane_change_auc": 0.9375615371926966,
+              "same_plane_strata": {
+                "within_owner": {
+                  "count": 42717,
+                  "accepted_as_same": 26129
+                },
+                "across_same_material": {
+                  "count": 2096,
+                  "accepted_as_same": 607
+                },
+                "across_different_material": {
+                  "count": 77,
+                  "accepted_as_same": 37
+                },
+                "smooth_to_textured": {
+                  "count": 0,
+                  "accepted_as_same": 0
+                }
+              }
+            }
+          }
+        },
+        {
+          "id": "covered-bridge-18-v1-p1-left-afternoon",
+          "family": "covered-bridge",
+          "arms": {
+            "rgb": {
+              "classes": {
+                "same_plane": {
+                  "count": 33027,
+                  "accepted_as_same": 21418
+                },
+                "facing_change": {
+                  "count": 3750,
+                  "accepted_as_same": 203
+                },
+                "parallel_plane_change": {
+                  "count": 357,
+                  "accepted_as_same": 39
+                }
+              },
+              "facing_change_auc": 0.9076795228146668,
+              "parallel_plane_change_auc": 0.8515315836571707,
+              "same_plane_strata": {
+                "within_owner": {
+                  "count": 30439,
+                  "accepted_as_same": 19569
+                },
+                "across_same_material": {
+                  "count": 2302,
+                  "accepted_as_same": 1830
+                },
+                "across_different_material": {
+                  "count": 286,
+                  "accepted_as_same": 19
+                },
+                "smooth_to_textured": {
+                  "count": 0,
+                  "accepted_as_same": 0
+                }
+              }
+            },
+            "rgb_depth": {
+              "classes": {
+                "same_plane": {
+                  "count": 33027,
+                  "accepted_as_same": 20494
+                },
+                "facing_change": {
+                  "count": 3750,
+                  "accepted_as_same": 349
+                },
+                "parallel_plane_change": {
+                  "count": 357,
+                  "accepted_as_same": 53
+                }
+              },
+              "facing_change_auc": 0.8817225663850788,
+              "parallel_plane_change_auc": 0.8472857153882839,
+              "same_plane_strata": {
+                "within_owner": {
+                  "count": 30439,
+                  "accepted_as_same": 19113
+                },
+                "across_same_material": {
+                  "count": 2302,
+                  "accepted_as_same": 1364
+                },
+                "across_different_material": {
+                  "count": 286,
+                  "accepted_as_same": 17
+                },
+                "smooth_to_textured": {
+                  "count": 0,
+                  "accepted_as_same": 0
+                }
+              }
+            },
+            "rgb_normals": {
+              "classes": {
+                "same_plane": {
+                  "count": 33027,
+                  "accepted_as_same": 21612
+                },
+                "facing_change": {
+                  "count": 3750,
+                  "accepted_as_same": 187
+                },
+                "parallel_plane_change": {
+                  "count": 357,
+                  "accepted_as_same": 67
+                }
+              },
+              "facing_change_auc": 0.9146771389065511,
+              "parallel_plane_change_auc": 0.8061661034656392,
+              "same_plane_strata": {
+                "within_owner": {
+                  "count": 30439,
+                  "accepted_as_same": 19822
+                },
+                "across_same_material": {
+                  "count": 2302,
+                  "accepted_as_same": 1764
+                },
+                "across_different_material": {
+                  "count": 286,
+                  "accepted_as_same": 26
+                },
+                "smooth_to_textured": {
+                  "count": 0,
+                  "accepted_as_same": 0
+                }
+              }
+            },
+            "rgb_depth_normals": {
+              "classes": {
+                "same_plane": {
+                  "count": 33027,
+                  "accepted_as_same": 21468
+                },
+                "facing_change": {
+                  "count": 3750,
+                  "accepted_as_same": 308
+                },
+                "parallel_plane_change": {
+                  "count": 357,
+                  "accepted_as_same": 69
+                }
+              },
+              "facing_change_auc": 0.8996527689466195,
+              "parallel_plane_change_auc": 0.818364212490943,
+              "same_plane_strata": {
+                "within_owner": {
+                  "count": 30439,
+                  "accepted_as_same": 19957
+                },
+                "across_same_material": {
+                  "count": 2302,
+                  "accepted_as_same": 1477
+                },
+                "across_different_material": {
+                  "count": 286,
+                  "accepted_as_same": 34
+                },
+                "smooth_to_textured": {
+                  "count": 0,
+                  "accepted_as_same": 0
+                }
+              }
+            }
+          }
+        },
+        {
+          "id": "staggered-pavilions-07-v0-p0-near-frontal-afternoon",
+          "family": "staggered-pavilions",
+          "arms": {
+            "rgb": {
+              "classes": {
+                "same_plane": {
+                  "count": 62099,
+                  "accepted_as_same": 57183
+                },
+                "facing_change": {
+                  "count": 1416,
+                  "accepted_as_same": 34
+                },
+                "parallel_plane_change": {
+                  "count": 522,
+                  "accepted_as_same": 2
+                }
+              },
+              "facing_change_auc": 0.9928870241639852,
+              "parallel_plane_change_auc": 0.9953297753019387,
+              "same_plane_strata": {
+                "within_owner": {
+                  "count": 56264,
+                  "accepted_as_same": 51761
+                },
+                "across_same_material": {
+                  "count": 5740,
+                  "accepted_as_same": 5422
+                },
+                "across_different_material": {
+                  "count": 95,
+                  "accepted_as_same": 0
+                },
+                "smooth_to_textured": {
+                  "count": 0,
+                  "accepted_as_same": 0
+                }
+              }
+            },
+            "rgb_depth": {
+              "classes": {
+                "same_plane": {
+                  "count": 62099,
+                  "accepted_as_same": 56432
+                },
+                "facing_change": {
+                  "count": 1416,
+                  "accepted_as_same": 20
+                },
+                "parallel_plane_change": {
+                  "count": 522,
+                  "accepted_as_same": 0
+                }
+              },
+              "facing_change_auc": 0.9872639635562788,
+              "parallel_plane_change_auc": 0.9984252373188061,
+              "same_plane_strata": {
+                "within_owner": {
+                  "count": 56264,
+                  "accepted_as_same": 52220
+                },
+                "across_same_material": {
+                  "count": 5740,
+                  "accepted_as_same": 4212
+                },
+                "across_different_material": {
+                  "count": 95,
+                  "accepted_as_same": 0
+                },
+                "smooth_to_textured": {
+                  "count": 0,
+                  "accepted_as_same": 0
+                }
+              }
+            },
+            "rgb_normals": {
+              "classes": {
+                "same_plane": {
+                  "count": 62099,
+                  "accepted_as_same": 59623
+                },
+                "facing_change": {
+                  "count": 1416,
+                  "accepted_as_same": 1
+                },
+                "parallel_plane_change": {
+                  "count": 522,
+                  "accepted_as_same": 9
+                }
+              },
+              "facing_change_auc": 0.9959078919272607,
+              "parallel_plane_change_auc": 0.9889545423051155,
+              "same_plane_strata": {
+                "within_owner": {
+                  "count": 56264,
+                  "accepted_as_same": 54273
+                },
+                "across_same_material": {
+                  "count": 5740,
+                  "accepted_as_same": 5350
+                },
+                "across_different_material": {
+                  "count": 95,
+                  "accepted_as_same": 0
+                },
+                "smooth_to_textured": {
+                  "count": 0,
+                  "accepted_as_same": 0
+                }
+              }
+            },
+            "rgb_depth_normals": {
+              "classes": {
+                "same_plane": {
+                  "count": 62099,
+                  "accepted_as_same": 57284
+                },
+                "facing_change": {
+                  "count": 1416,
+                  "accepted_as_same": 10
+                },
+                "parallel_plane_change": {
+                  "count": 522,
+                  "accepted_as_same": 0
+                }
+              },
+              "facing_change_auc": 0.9948850127502803,
+              "parallel_plane_change_auc": 0.9954321177548716,
+              "same_plane_strata": {
+                "within_owner": {
+                  "count": 56264,
+                  "accepted_as_same": 52915
+                },
+                "across_same_material": {
+                  "count": 5740,
+                  "accepted_as_same": 4369
+                },
+                "across_different_material": {
+                  "count": 95,
+                  "accepted_as_same": 0
+                },
+                "smooth_to_textured": {
+                  "count": 0,
+                  "accepted_as_same": 0
+                }
+              }
+            }
+          }
+        },
+        {
+          "id": "staggered-pavilions-18-v1-p1-left-afternoon",
+          "family": "staggered-pavilions",
+          "arms": {
+            "rgb": {
+              "classes": {
+                "same_plane": {
+                  "count": 43478,
+                  "accepted_as_same": 11872
+                },
+                "facing_change": {
+                  "count": 4822,
+                  "accepted_as_same": 672
+                },
+                "parallel_plane_change": {
+                  "count": 821,
+                  "accepted_as_same": 60
+                }
+              },
+              "facing_change_auc": 0.687106387362505,
+              "parallel_plane_change_auc": 0.7907665119559536,
+              "same_plane_strata": {
+                "within_owner": {
+                  "count": 36142,
+                  "accepted_as_same": 10466
+                },
+                "across_same_material": {
+                  "count": 6910,
+                  "accepted_as_same": 1358
+                },
+                "across_different_material": {
+                  "count": 426,
+                  "accepted_as_same": 48
+                },
+                "smooth_to_textured": {
+                  "count": 0,
+                  "accepted_as_same": 0
+                }
+              }
+            },
+            "rgb_depth": {
+              "classes": {
+                "same_plane": {
+                  "count": 43478,
+                  "accepted_as_same": 13346
+                },
+                "facing_change": {
+                  "count": 4822,
+                  "accepted_as_same": 885
+                },
+                "parallel_plane_change": {
+                  "count": 821,
+                  "accepted_as_same": 44
+                }
+              },
+              "facing_change_auc": 0.6511804866142346,
+              "parallel_plane_change_auc": 0.8513659784760169,
+              "same_plane_strata": {
+                "within_owner": {
+                  "count": 36142,
+                  "accepted_as_same": 12400
+                },
+                "across_same_material": {
+                  "count": 6910,
+                  "accepted_as_same": 895
+                },
+                "across_different_material": {
+                  "count": 426,
+                  "accepted_as_same": 51
+                },
+                "smooth_to_textured": {
+                  "count": 0,
+                  "accepted_as_same": 0
+                }
+              }
+            },
+            "rgb_normals": {
+              "classes": {
+                "same_plane": {
+                  "count": 43478,
+                  "accepted_as_same": 17382
+                },
+                "facing_change": {
+                  "count": 4822,
+                  "accepted_as_same": 764
+                },
+                "parallel_plane_change": {
+                  "count": 821,
+                  "accepted_as_same": 79
+                }
+              },
+              "facing_change_auc": 0.7464044206704062,
+              "parallel_plane_change_auc": 0.7972020542232876,
+              "same_plane_strata": {
+                "within_owner": {
+                  "count": 36142,
+                  "accepted_as_same": 15100
+                },
+                "across_same_material": {
+                  "count": 6910,
+                  "accepted_as_same": 2214
+                },
+                "across_different_material": {
+                  "count": 426,
+                  "accepted_as_same": 68
+                },
+                "smooth_to_textured": {
+                  "count": 0,
+                  "accepted_as_same": 0
+                }
+              }
+            },
+            "rgb_depth_normals": {
+              "classes": {
+                "same_plane": {
+                  "count": 43478,
+                  "accepted_as_same": 18832
+                },
+                "facing_change": {
+                  "count": 4822,
+                  "accepted_as_same": 1092
+                },
+                "parallel_plane_change": {
+                  "count": 821,
+                  "accepted_as_same": 61
+                }
+              },
+              "facing_change_auc": 0.7029811927938344,
+              "parallel_plane_change_auc": 0.8458422614116684,
+              "same_plane_strata": {
+                "within_owner": {
+                  "count": 36142,
+                  "accepted_as_same": 17350
+                },
+                "across_same_material": {
+                  "count": 6910,
+                  "accepted_as_same": 1405
+                },
+                "across_different_material": {
+                  "count": 426,
+                  "accepted_as_same": 77
+                },
+                "smooth_to_textured": {
+                  "count": 0,
+                  "accepted_as_same": 0
+                }
+              }
+            }
+          }
+        },
+        {
+          "id": "staggered-monuments-07-v0-p0-near-frontal-afternoon",
+          "family": "staggered-monuments",
+          "arms": {
+            "rgb": {
+              "classes": {
+                "same_plane": {
+                  "count": 20862,
+                  "accepted_as_same": 7036
+                },
+                "facing_change": {
+                  "count": 798,
+                  "accepted_as_same": 80
+                },
+                "parallel_plane_change": {
+                  "count": 12,
+                  "accepted_as_same": 3
+                }
+              },
+              "facing_change_auc": 0.7443811150443456,
+              "parallel_plane_change_auc": 0.42586401112069794,
+              "same_plane_strata": {
+                "within_owner": {
+                  "count": 19946,
+                  "accepted_as_same": 6901
+                },
+                "across_same_material": {
+                  "count": 916,
+                  "accepted_as_same": 135
+                },
+                "across_different_material": {
+                  "count": 0,
+                  "accepted_as_same": 0
+                },
+                "smooth_to_textured": {
+                  "count": 0,
+                  "accepted_as_same": 0
+                }
+              }
+            },
+            "rgb_depth": {
+              "classes": {
+                "same_plane": {
+                  "count": 20862,
+                  "accepted_as_same": 7961
+                },
+                "facing_change": {
+                  "count": 798,
+                  "accepted_as_same": 30
+                },
+                "parallel_plane_change": {
+                  "count": 12,
+                  "accepted_as_same": 0
+                }
+              },
+              "facing_change_auc": 0.812435141876357,
+              "parallel_plane_change_auc": 0.8202992682069472,
+              "same_plane_strata": {
+                "within_owner": {
+                  "count": 19946,
+                  "accepted_as_same": 7828
+                },
+                "across_same_material": {
+                  "count": 916,
+                  "accepted_as_same": 133
+                },
+                "across_different_material": {
+                  "count": 0,
+                  "accepted_as_same": 0
+                },
+                "smooth_to_textured": {
+                  "count": 0,
+                  "accepted_as_same": 0
+                }
+              }
+            },
+            "rgb_normals": {
+              "classes": {
+                "same_plane": {
+                  "count": 20862,
+                  "accepted_as_same": 8803
+                },
+                "facing_change": {
+                  "count": 798,
+                  "accepted_as_same": 38
+                },
+                "parallel_plane_change": {
+                  "count": 12,
+                  "accepted_as_same": 4
+                }
+              },
+              "facing_change_auc": 0.8782765441068878,
+              "parallel_plane_change_auc": 0.5290320518965903,
+              "same_plane_strata": {
+                "within_owner": {
+                  "count": 19946,
+                  "accepted_as_same": 8627
+                },
+                "across_same_material": {
+                  "count": 916,
+                  "accepted_as_same": 176
+                },
+                "across_different_material": {
+                  "count": 0,
+                  "accepted_as_same": 0
+                },
+                "smooth_to_textured": {
+                  "count": 0,
+                  "accepted_as_same": 0
+                }
+              }
+            },
+            "rgb_depth_normals": {
+              "classes": {
+                "same_plane": {
+                  "count": 20862,
+                  "accepted_as_same": 10950
+                },
+                "facing_change": {
+                  "count": 798,
+                  "accepted_as_same": 34
+                },
+                "parallel_plane_change": {
+                  "count": 12,
+                  "accepted_as_same": 0
+                }
+              },
+              "facing_change_auc": 0.888423003631214,
+              "parallel_plane_change_auc": 0.8708217492730004,
+              "same_plane_strata": {
+                "within_owner": {
+                  "count": 19946,
+                  "accepted_as_same": 10761
+                },
+                "across_same_material": {
+                  "count": 916,
+                  "accepted_as_same": 189
+                },
+                "across_different_material": {
+                  "count": 0,
+                  "accepted_as_same": 0
+                },
+                "smooth_to_textured": {
+                  "count": 0,
+                  "accepted_as_same": 0
+                }
+              }
+            }
+          }
+        },
+        {
+          "id": "staggered-monuments-18-v1-p1-left-afternoon",
+          "family": "staggered-monuments",
+          "arms": {
+            "rgb": {
+              "classes": {
+                "same_plane": {
+                  "count": 11947,
+                  "accepted_as_same": 7959
+                },
+                "facing_change": {
+                  "count": 1222,
+                  "accepted_as_same": 56
+                },
+                "parallel_plane_change": {
+                  "count": 135,
+                  "accepted_as_same": 6
+                }
+              },
+              "facing_change_auc": 0.9281882528905284,
+              "parallel_plane_change_auc": 0.8731170695262098,
+              "same_plane_strata": {
+                "within_owner": {
+                  "count": 11081,
+                  "accepted_as_same": 7400
+                },
+                "across_same_material": {
+                  "count": 678,
+                  "accepted_as_same": 552
+                },
+                "across_different_material": {
+                  "count": 188,
+                  "accepted_as_same": 7
+                },
+                "smooth_to_textured": {
+                  "count": 0,
+                  "accepted_as_same": 0
+                }
+              }
+            },
+            "rgb_depth": {
+              "classes": {
+                "same_plane": {
+                  "count": 11947,
+                  "accepted_as_same": 6043
+                },
+                "facing_change": {
+                  "count": 1222,
+                  "accepted_as_same": 72
+                },
+                "parallel_plane_change": {
+                  "count": 135,
+                  "accepted_as_same": 11
+                }
+              },
+              "facing_change_auc": 0.8784238268939315,
+              "parallel_plane_change_auc": 0.8466703247987253,
+              "same_plane_strata": {
+                "within_owner": {
+                  "count": 11081,
+                  "accepted_as_same": 5741
+                },
+                "across_same_material": {
+                  "count": 678,
+                  "accepted_as_same": 295
+                },
+                "across_different_material": {
+                  "count": 188,
+                  "accepted_as_same": 7
+                },
+                "smooth_to_textured": {
+                  "count": 0,
+                  "accepted_as_same": 0
+                }
+              }
+            },
+            "rgb_normals": {
+              "classes": {
+                "same_plane": {
+                  "count": 11947,
+                  "accepted_as_same": 7802
+                },
+                "facing_change": {
+                  "count": 1222,
+                  "accepted_as_same": 49
+                },
+                "parallel_plane_change": {
+                  "count": 135,
+                  "accepted_as_same": 14
+                }
+              },
+              "facing_change_auc": 0.9260946841457572,
+              "parallel_plane_change_auc": 0.818376223381664,
+              "same_plane_strata": {
+                "within_owner": {
+                  "count": 11081,
+                  "accepted_as_same": 7242
+                },
+                "across_same_material": {
+                  "count": 678,
+                  "accepted_as_same": 534
+                },
+                "across_different_material": {
+                  "count": 188,
+                  "accepted_as_same": 26
+                },
+                "smooth_to_textured": {
+                  "count": 0,
+                  "accepted_as_same": 0
+                }
+              }
+            },
+            "rgb_depth_normals": {
+              "classes": {
+                "same_plane": {
+                  "count": 11947,
+                  "accepted_as_same": 6665
+                },
+                "facing_change": {
+                  "count": 1222,
+                  "accepted_as_same": 76
+                },
+                "parallel_plane_change": {
+                  "count": 135,
+                  "accepted_as_same": 15
+                }
+              },
+              "facing_change_auc": 0.8924985379369903,
+              "parallel_plane_change_auc": 0.7881340116378202,
+              "same_plane_strata": {
+                "within_owner": {
+                  "count": 11081,
+                  "accepted_as_same": 6308
+                },
+                "across_same_material": {
+                  "count": 678,
+                  "accepted_as_same": 340
+                },
+                "across_different_material": {
+                  "count": 188,
+                  "accepted_as_same": 17
+                },
+                "smooth_to_textured": {
+                  "count": 0,
+                  "accepted_as_same": 0
+                }
+              }
+            }
+          }
+        }
+      ],
+      "arms": {
+        "rgb": {
+          "classes": {
+            "same_plane": {
+              "count": 804109,
+              "accepted_as_same": 486446
+            },
+            "facing_change": {
+              "count": 42444,
+              "accepted_as_same": 3126
+            },
+            "parallel_plane_change": {
+              "count": 6575,
+              "accepted_as_same": 349
+            }
+          },
+          "facing_change_auc": 0.8746190402440338,
+          "parallel_plane_change_auc": 0.9052987560323895,
+          "same_plane_strata": {
+            "within_owner": {
+              "count": 741327,
+              "accepted_as_same": 455446
+            },
+            "across_same_material": {
+              "count": 58662,
+              "accepted_as_same": 30428
+            },
+            "across_different_material": {
+              "count": 4120,
+              "accepted_as_same": 572
+            },
+            "smooth_to_textured": {
+              "count": 0,
+              "accepted_as_same": 0
+            }
+          }
+        },
+        "rgb_depth": {
+          "classes": {
+            "same_plane": {
+              "count": 804109,
+              "accepted_as_same": 498344
+            },
+            "facing_change": {
+              "count": 42444,
+              "accepted_as_same": 4048
+            },
+            "parallel_plane_change": {
+              "count": 6575,
+              "accepted_as_same": 240
+            }
+          },
+          "facing_change_auc": 0.8700936221272936,
+          "parallel_plane_change_auc": 0.9432444825795826,
+          "same_plane_strata": {
+            "within_owner": {
+              "count": 741327,
+              "accepted_as_same": 472759
+            },
+            "across_same_material": {
+              "count": 58662,
+              "accepted_as_same": 24975
+            },
+            "across_different_material": {
+              "count": 4120,
+              "accepted_as_same": 610
+            },
+            "smooth_to_textured": {
+              "count": 0,
+              "accepted_as_same": 0
+            }
+          }
+        },
+        "rgb_normals": {
+          "classes": {
+            "same_plane": {
+              "count": 804109,
+              "accepted_as_same": 530586
+            },
+            "facing_change": {
+              "count": 42444,
+              "accepted_as_same": 2782
+            },
+            "parallel_plane_change": {
+              "count": 6575,
+              "accepted_as_same": 492
+            }
+          },
+          "facing_change_auc": 0.9197484061425513,
+          "parallel_plane_change_auc": 0.9027868492584241,
+          "same_plane_strata": {
+            "within_owner": {
+              "count": 741327,
+              "accepted_as_same": 496928
+            },
+            "across_same_material": {
+              "count": 58662,
+              "accepted_as_same": 32982
+            },
+            "across_different_material": {
+              "count": 4120,
+              "accepted_as_same": 676
+            },
+            "smooth_to_textured": {
+              "count": 0,
+              "accepted_as_same": 0
+            }
+          }
+        },
+        "rgb_depth_normals": {
+          "classes": {
+            "same_plane": {
+              "count": 804109,
+              "accepted_as_same": 561378
+            },
+            "facing_change": {
+              "count": 42444,
+              "accepted_as_same": 4260
+            },
+            "parallel_plane_change": {
+              "count": 6575,
+              "accepted_as_same": 298
+            }
+          },
+          "facing_change_auc": 0.9090316771060927,
+          "parallel_plane_change_auc": 0.9398090109106758,
+          "same_plane_strata": {
+            "within_owner": {
+              "count": 741327,
+              "accepted_as_same": 531929
+            },
+            "across_same_material": {
+              "count": 58662,
+              "accepted_as_same": 28624
+            },
+            "across_different_material": {
+              "count": 4120,
+              "accepted_as_same": 825
+            },
+            "smooth_to_textured": {
+              "count": 0,
+              "accepted_as_same": 0
+            }
+          }
+        }
+      }
+    },
+    "secondary": {
+      "frames": [
+        {
+          "id": "split-doorway-07-v0-p0-near-frontal-afternoon",
+          "family": "split-doorway",
+          "arms": {
+            "rgb": {
+              "classes": {
+                "same_plane": {
+                  "count": 95788,
+                  "accepted_as_same": 34594
+                },
+                "facing_change": {
+                  "count": 1028,
+                  "accepted_as_same": 35
+                },
+                "parallel_plane_change": {
+                  "count": 426,
+                  "accepted_as_same": 42
+                }
+              },
+              "facing_change_auc": 0.8311940215657827,
+              "parallel_plane_change_auc": 0.7793712484396783,
+              "same_plane_strata": {
+                "within_owner": {
+                  "count": 90794,
+                  "accepted_as_same": 34051
+                },
+                "across_same_material": {
+                  "count": 4994,
+                  "accepted_as_same": 543
+                },
+                "across_different_material": {
+                  "count": 0,
+                  "accepted_as_same": 0
+                },
+                "smooth_to_textured": {
+                  "count": 0,
+                  "accepted_as_same": 0
+                }
+              }
+            },
+            "rgb_depth": {
+              "classes": {
+                "same_plane": {
+                  "count": 95788,
+                  "accepted_as_same": 43566
+                },
+                "facing_change": {
+                  "count": 1028,
+                  "accepted_as_same": 43
+                },
+                "parallel_plane_change": {
+                  "count": 426,
+                  "accepted_as_same": 5
+                }
+              },
+              "facing_change_auc": 0.8757338473954887,
+              "parallel_plane_change_auc": 0.9779835595468945,
+              "same_plane_strata": {
+                "within_owner": {
+                  "count": 90794,
+                  "accepted_as_same": 42878
+                },
+                "across_same_material": {
+                  "count": 4994,
+                  "accepted_as_same": 688
+                },
+                "across_different_material": {
+                  "count": 0,
+                  "accepted_as_same": 0
+                },
+                "smooth_to_textured": {
+                  "count": 0,
+                  "accepted_as_same": 0
+                }
+              }
+            },
+            "rgb_normals": {
+              "classes": {
+                "same_plane": {
+                  "count": 95788,
+                  "accepted_as_same": 45744
+                },
+                "facing_change": {
+                  "count": 1028,
+                  "accepted_as_same": 8
+                },
+                "parallel_plane_change": {
+                  "count": 426,
+                  "accepted_as_same": 44
+                }
+              },
+              "facing_change_auc": 0.9790450019408944,
+              "parallel_plane_change_auc": 0.8346945651302338,
+              "same_plane_strata": {
+                "within_owner": {
+                  "count": 90794,
+                  "accepted_as_same": 45044
+                },
+                "across_same_material": {
+                  "count": 4994,
+                  "accepted_as_same": 700
+                },
+                "across_different_material": {
+                  "count": 0,
+                  "accepted_as_same": 0
+                },
+                "smooth_to_textured": {
+                  "count": 0,
+                  "accepted_as_same": 0
+                }
+              }
+            },
+            "rgb_depth_normals": {
+              "classes": {
+                "same_plane": {
+                  "count": 95788,
+                  "accepted_as_same": 58664
+                },
+                "facing_change": {
+                  "count": 1028,
+                  "accepted_as_same": 12
+                },
+                "parallel_plane_change": {
+                  "count": 426,
+                  "accepted_as_same": 8
+                }
+              },
+              "facing_change_auc": 0.9794836428663234,
+              "parallel_plane_change_auc": 0.9795349854167389,
+              "same_plane_strata": {
+                "within_owner": {
+                  "count": 90794,
+                  "accepted_as_same": 57628
+                },
+                "across_same_material": {
+                  "count": 4994,
+                  "accepted_as_same": 1036
+                },
+                "across_different_material": {
+                  "count": 0,
+                  "accepted_as_same": 0
+                },
+                "smooth_to_textured": {
+                  "count": 0,
+                  "accepted_as_same": 0
+                }
+              }
+            }
+          }
+        },
+        {
+          "id": "split-doorway-18-v1-p1-left-afternoon",
+          "family": "split-doorway",
+          "arms": {
+            "rgb": {
+              "classes": {
+                "same_plane": {
+                  "count": 42519,
+                  "accepted_as_same": 10144
+                },
+                "facing_change": {
+                  "count": 2220,
+                  "accepted_as_same": 156
+                },
+                "parallel_plane_change": {
+                  "count": 346,
+                  "accepted_as_same": 0
+                }
+              },
+              "facing_change_auc": 0.7629798835030615,
+              "parallel_plane_change_auc": 0.9653864025698405,
+              "same_plane_strata": {
+                "within_owner": {
+                  "count": 39038,
+                  "accepted_as_same": 9825
+                },
+                "across_same_material": {
+                  "count": 2996,
+                  "accepted_as_same": 283
+                },
+                "across_different_material": {
+                  "count": 485,
+                  "accepted_as_same": 36
+                },
+                "smooth_to_textured": {
+                  "count": 0,
+                  "accepted_as_same": 0
+                }
+              }
+            },
+            "rgb_depth": {
+              "classes": {
+                "same_plane": {
+                  "count": 42519,
+                  "accepted_as_same": 13272
+                },
+                "facing_change": {
+                  "count": 2220,
+                  "accepted_as_same": 206
+                },
+                "parallel_plane_change": {
+                  "count": 346,
+                  "accepted_as_same": 0
+                }
+              },
+              "facing_change_auc": 0.7888624513174713,
+              "parallel_plane_change_auc": 0.9859163268321935,
+              "same_plane_strata": {
+                "within_owner": {
+                  "count": 39038,
+                  "accepted_as_same": 12901
+                },
+                "across_same_material": {
+                  "count": 2996,
+                  "accepted_as_same": 329
+                },
+                "across_different_material": {
+                  "count": 485,
+                  "accepted_as_same": 42
+                },
+                "smooth_to_textured": {
+                  "count": 0,
+                  "accepted_as_same": 0
+                }
+              }
+            },
+            "rgb_normals": {
+              "classes": {
+                "same_plane": {
+                  "count": 42519,
+                  "accepted_as_same": 14559
+                },
+                "facing_change": {
+                  "count": 2220,
+                  "accepted_as_same": 94
+                },
+                "parallel_plane_change": {
+                  "count": 346,
+                  "accepted_as_same": 1
+                }
+              },
+              "facing_change_auc": 0.8831711853672625,
+              "parallel_plane_change_auc": 0.9454954649991905,
+              "same_plane_strata": {
+                "within_owner": {
+                  "count": 39038,
+                  "accepted_as_same": 14085
+                },
+                "across_same_material": {
+                  "count": 2996,
+                  "accepted_as_same": 417
+                },
+                "across_different_material": {
+                  "count": 485,
+                  "accepted_as_same": 57
+                },
+                "smooth_to_textured": {
+                  "count": 0,
+                  "accepted_as_same": 0
+                }
+              }
+            },
+            "rgb_depth_normals": {
+              "classes": {
+                "same_plane": {
+                  "count": 42519,
+                  "accepted_as_same": 19142
+                },
+                "facing_change": {
+                  "count": 2220,
+                  "accepted_as_same": 157
+                },
+                "parallel_plane_change": {
+                  "count": 346,
+                  "accepted_as_same": 0
+                }
+              },
+              "facing_change_auc": 0.8855215760458123,
+              "parallel_plane_change_auc": 0.972351021039625,
+              "same_plane_strata": {
+                "within_owner": {
+                  "count": 39038,
+                  "accepted_as_same": 18517
+                },
+                "across_same_material": {
+                  "count": 2996,
+                  "accepted_as_same": 530
+                },
+                "across_different_material": {
+                  "count": 485,
+                  "accepted_as_same": 95
+                },
+                "smooth_to_textured": {
+                  "count": 0,
+                  "accepted_as_same": 0
+                }
+              }
+            }
+          }
+        },
+        {
+          "id": "corner-pavilion-07-v0-p0-near-frontal-afternoon",
+          "family": "corner-pavilion",
+          "arms": {
+            "rgb": {
+              "classes": {
+                "same_plane": {
+                  "count": 57440,
+                  "accepted_as_same": 55634
+                },
+                "facing_change": {
+                  "count": 1411,
+                  "accepted_as_same": 66
+                },
+                "parallel_plane_change": {
+                  "count": 223,
+                  "accepted_as_same": 0
+                }
+              },
+              "facing_change_auc": 0.9817299696080735,
+              "parallel_plane_change_auc": 0.9992079471501556,
+              "same_plane_strata": {
+                "within_owner": {
+                  "count": 53957,
+                  "accepted_as_same": 52325
+                },
+                "across_same_material": {
+                  "count": 3399,
+                  "accepted_as_same": 3309
+                },
+                "across_different_material": {
+                  "count": 84,
+                  "accepted_as_same": 0
+                },
+                "smooth_to_textured": {
+                  "count": 0,
+                  "accepted_as_same": 0
+                }
+              }
+            },
+            "rgb_depth": {
+              "classes": {
+                "same_plane": {
+                  "count": 57440,
+                  "accepted_as_same": 54488
+                },
+                "facing_change": {
+                  "count": 1411,
+                  "accepted_as_same": 57
+                },
+                "parallel_plane_change": {
+                  "count": 223,
+                  "accepted_as_same": 0
+                }
+              },
+              "facing_change_auc": 0.9854784285429445,
+              "parallel_plane_change_auc": 0.9999311428107474,
+              "same_plane_strata": {
+                "within_owner": {
+                  "count": 53957,
+                  "accepted_as_same": 51335
+                },
+                "across_same_material": {
+                  "count": 3399,
+                  "accepted_as_same": 3153
+                },
+                "across_different_material": {
+                  "count": 84,
+                  "accepted_as_same": 0
+                },
+                "smooth_to_textured": {
+                  "count": 0,
+                  "accepted_as_same": 0
+                }
+              }
+            },
+            "rgb_normals": {
+              "classes": {
+                "same_plane": {
+                  "count": 57440,
+                  "accepted_as_same": 55516
+                },
+                "facing_change": {
+                  "count": 1411,
+                  "accepted_as_same": 6
+                },
+                "parallel_plane_change": {
+                  "count": 223,
+                  "accepted_as_same": 0
+                }
+              },
+              "facing_change_auc": 0.9941230265976243,
+              "parallel_plane_change_auc": 0.9836966161609854,
+              "same_plane_strata": {
+                "within_owner": {
+                  "count": 53957,
+                  "accepted_as_same": 52252
+                },
+                "across_same_material": {
+                  "count": 3399,
+                  "accepted_as_same": 3264
+                },
+                "across_different_material": {
+                  "count": 84,
+                  "accepted_as_same": 0
+                },
+                "smooth_to_textured": {
+                  "count": 0,
+                  "accepted_as_same": 0
+                }
+              }
+            },
+            "rgb_depth_normals": {
+              "classes": {
+                "same_plane": {
+                  "count": 57440,
+                  "accepted_as_same": 54754
+                },
+                "facing_change": {
+                  "count": 1411,
+                  "accepted_as_same": 4
+                },
+                "parallel_plane_change": {
+                  "count": 223,
+                  "accepted_as_same": 0
+                }
+              },
+              "facing_change_auc": 0.9940396190694287,
+              "parallel_plane_change_auc": 0.9992535787001762,
+              "same_plane_strata": {
+                "within_owner": {
+                  "count": 53957,
+                  "accepted_as_same": 51529
+                },
+                "across_same_material": {
+                  "count": 3399,
+                  "accepted_as_same": 3225
+                },
+                "across_different_material": {
+                  "count": 84,
+                  "accepted_as_same": 0
+                },
+                "smooth_to_textured": {
+                  "count": 0,
+                  "accepted_as_same": 0
+                }
+              }
+            }
+          }
+        },
+        {
+          "id": "corner-pavilion-18-v1-p1-left-afternoon",
+          "family": "corner-pavilion",
+          "arms": {
+            "rgb": {
+              "classes": {
+                "same_plane": {
+                  "count": 31648,
+                  "accepted_as_same": 7246
+                },
+                "facing_change": {
+                  "count": 2748,
+                  "accepted_as_same": 173
+                },
+                "parallel_plane_change": {
+                  "count": 895,
+                  "accepted_as_same": 36
+                }
+              },
+              "facing_change_auc": 0.719609378104565,
+              "parallel_plane_change_auc": 0.7229596970304636,
+              "same_plane_strata": {
+                "within_owner": {
+                  "count": 28749,
+                  "accepted_as_same": 6840
+                },
+                "across_same_material": {
+                  "count": 2426,
+                  "accepted_as_same": 383
+                },
+                "across_different_material": {
+                  "count": 473,
+                  "accepted_as_same": 23
+                },
+                "smooth_to_textured": {
+                  "count": 0,
+                  "accepted_as_same": 0
+                }
+              }
+            },
+            "rgb_depth": {
+              "classes": {
+                "same_plane": {
+                  "count": 31648,
+                  "accepted_as_same": 8858
+                },
+                "facing_change": {
+                  "count": 2748,
+                  "accepted_as_same": 283
+                },
+                "parallel_plane_change": {
+                  "count": 895,
+                  "accepted_as_same": 49
+                }
+              },
+              "facing_change_auc": 0.7043416215561864,
+              "parallel_plane_change_auc": 0.8112487184447922,
+              "same_plane_strata": {
+                "within_owner": {
+                  "count": 28749,
+                  "accepted_as_same": 8515
+                },
+                "across_same_material": {
+                  "count": 2426,
+                  "accepted_as_same": 313
+                },
+                "across_different_material": {
+                  "count": 473,
+                  "accepted_as_same": 30
+                },
+                "smooth_to_textured": {
+                  "count": 0,
+                  "accepted_as_same": 0
+                }
+              }
+            },
+            "rgb_normals": {
+              "classes": {
+                "same_plane": {
+                  "count": 31648,
+                  "accepted_as_same": 10678
+                },
+                "facing_change": {
+                  "count": 2748,
+                  "accepted_as_same": 208
+                },
+                "parallel_plane_change": {
+                  "count": 895,
+                  "accepted_as_same": 104
+                }
+              },
+              "facing_change_auc": 0.8046078966521106,
+              "parallel_plane_change_auc": 0.6941787561218092,
+              "same_plane_strata": {
+                "within_owner": {
+                  "count": 28749,
+                  "accepted_as_same": 9997
+                },
+                "across_same_material": {
+                  "count": 2426,
+                  "accepted_as_same": 645
+                },
+                "across_different_material": {
+                  "count": 473,
+                  "accepted_as_same": 36
+                },
+                "smooth_to_textured": {
+                  "count": 0,
+                  "accepted_as_same": 0
+                }
+              }
+            },
+            "rgb_depth_normals": {
+              "classes": {
+                "same_plane": {
+                  "count": 31648,
+                  "accepted_as_same": 12598
+                },
+                "facing_change": {
+                  "count": 2748,
+                  "accepted_as_same": 348
+                },
+                "parallel_plane_change": {
+                  "count": 895,
+                  "accepted_as_same": 103
+                }
+              },
+              "facing_change_auc": 0.7785410715100457,
+              "parallel_plane_change_auc": 0.7892238506250318,
+              "same_plane_strata": {
+                "within_owner": {
+                  "count": 28749,
+                  "accepted_as_same": 11983
+                },
+                "across_same_material": {
+                  "count": 2426,
+                  "accepted_as_same": 560
+                },
+                "across_different_material": {
+                  "count": 473,
+                  "accepted_as_same": 55
+                },
+                "smooth_to_textured": {
+                  "count": 0,
+                  "accepted_as_same": 0
+                }
+              }
+            }
+          }
+        },
+        {
+          "id": "recessed-loggia-07-v0-p0-near-frontal-afternoon",
+          "family": "recessed-loggia",
+          "arms": {
+            "rgb": {
+              "classes": {
+                "same_plane": {
+                  "count": 70308,
+                  "accepted_as_same": 25178
+                },
+                "facing_change": {
+                  "count": 1363,
+                  "accepted_as_same": 203
+                },
+                "parallel_plane_change": {
+                  "count": 646,
+                  "accepted_as_same": 79
+                }
+              },
+              "facing_change_auc": 0.6950071451674888,
+              "parallel_plane_change_auc": 0.7473760852514306,
+              "same_plane_strata": {
+                "within_owner": {
+                  "count": 65002,
+                  "accepted_as_same": 24049
+                },
+                "across_same_material": {
+                  "count": 4665,
+                  "accepted_as_same": 1067
+                },
+                "across_different_material": {
+                  "count": 641,
+                  "accepted_as_same": 62
+                },
+                "smooth_to_textured": {
+                  "count": 0,
+                  "accepted_as_same": 0
+                }
+              }
+            },
+            "rgb_depth": {
+              "classes": {
+                "same_plane": {
+                  "count": 70308,
+                  "accepted_as_same": 31667
+                },
+                "facing_change": {
+                  "count": 1363,
+                  "accepted_as_same": 245
+                },
+                "parallel_plane_change": {
+                  "count": 646,
+                  "accepted_as_same": 57
+                }
+              },
+              "facing_change_auc": 0.7609052450947307,
+              "parallel_plane_change_auc": 0.896400266073857,
+              "same_plane_strata": {
+                "within_owner": {
+                  "count": 65002,
+                  "accepted_as_same": 30544
+                },
+                "across_same_material": {
+                  "count": 4665,
+                  "accepted_as_same": 995
+                },
+                "across_different_material": {
+                  "count": 641,
+                  "accepted_as_same": 128
+                },
+                "smooth_to_textured": {
+                  "count": 0,
+                  "accepted_as_same": 0
+                }
+              }
+            },
+            "rgb_normals": {
+              "classes": {
+                "same_plane": {
+                  "count": 70308,
+                  "accepted_as_same": 34831
+                },
+                "facing_change": {
+                  "count": 1363,
+                  "accepted_as_same": 81
+                },
+                "parallel_plane_change": {
+                  "count": 646,
+                  "accepted_as_same": 126
+                }
+              },
+              "facing_change_auc": 0.9092450089953227,
+              "parallel_plane_change_auc": 0.7493067543938912,
+              "same_plane_strata": {
+                "within_owner": {
+                  "count": 65002,
+                  "accepted_as_same": 33102
+                },
+                "across_same_material": {
+                  "count": 4665,
+                  "accepted_as_same": 1631
+                },
+                "across_different_material": {
+                  "count": 641,
+                  "accepted_as_same": 98
+                },
+                "smooth_to_textured": {
+                  "count": 0,
+                  "accepted_as_same": 0
+                }
+              }
+            },
+            "rgb_depth_normals": {
+              "classes": {
+                "same_plane": {
+                  "count": 70308,
+                  "accepted_as_same": 43002
+                },
+                "facing_change": {
+                  "count": 1363,
+                  "accepted_as_same": 100
+                },
+                "parallel_plane_change": {
+                  "count": 646,
+                  "accepted_as_same": 73
+                }
+              },
+              "facing_change_auc": 0.9182143062715646,
+              "parallel_plane_change_auc": 0.9029822738376618,
+              "same_plane_strata": {
+                "within_owner": {
+                  "count": 65002,
+                  "accepted_as_same": 41296
+                },
+                "across_same_material": {
+                  "count": 4665,
+                  "accepted_as_same": 1558
+                },
+                "across_different_material": {
+                  "count": 641,
+                  "accepted_as_same": 148
+                },
+                "smooth_to_textured": {
+                  "count": 0,
+                  "accepted_as_same": 0
+                }
+              }
+            }
+          }
+        },
+        {
+          "id": "recessed-loggia-18-v1-p1-left-afternoon",
+          "family": "recessed-loggia",
+          "arms": {
+            "rgb": {
+              "classes": {
+                "same_plane": {
+                  "count": 43312,
+                  "accepted_as_same": 13454
+                },
+                "facing_change": {
+                  "count": 3695,
+                  "accepted_as_same": 442
+                },
+                "parallel_plane_change": {
+                  "count": 789,
+                  "accepted_as_same": 25
+                }
+              },
+              "facing_change_auc": 0.751227722143713,
+              "parallel_plane_change_auc": 0.9265622666297721,
+              "same_plane_strata": {
+                "within_owner": {
+                  "count": 37866,
+                  "accepted_as_same": 12443
+                },
+                "across_same_material": {
+                  "count": 4746,
+                  "accepted_as_same": 863
+                },
+                "across_different_material": {
+                  "count": 700,
+                  "accepted_as_same": 148
+                },
+                "smooth_to_textured": {
+                  "count": 0,
+                  "accepted_as_same": 0
+                }
+              }
+            },
+            "rgb_depth": {
+              "classes": {
+                "same_plane": {
+                  "count": 43312,
+                  "accepted_as_same": 16382
+                },
+                "facing_change": {
+                  "count": 3695,
+                  "accepted_as_same": 546
+                },
+                "parallel_plane_change": {
+                  "count": 789,
+                  "accepted_as_same": 4
+                }
+              },
+              "facing_change_auc": 0.7416987944851043,
+              "parallel_plane_change_auc": 0.9614237989290311,
+              "same_plane_strata": {
+                "within_owner": {
+                  "count": 37866,
+                  "accepted_as_same": 15526
+                },
+                "across_same_material": {
+                  "count": 4746,
+                  "accepted_as_same": 697
+                },
+                "across_different_material": {
+                  "count": 700,
+                  "accepted_as_same": 159
+                },
+                "smooth_to_textured": {
+                  "count": 0,
+                  "accepted_as_same": 0
+                }
+              }
+            },
+            "rgb_normals": {
+              "classes": {
+                "same_plane": {
+                  "count": 43312,
+                  "accepted_as_same": 19663
+                },
+                "facing_change": {
+                  "count": 3695,
+                  "accepted_as_same": 503
+                },
+                "parallel_plane_change": {
+                  "count": 789,
+                  "accepted_as_same": 32
+                }
+              },
+              "facing_change_auc": 0.809527568605025,
+              "parallel_plane_change_auc": 0.9225241277015932,
+              "same_plane_strata": {
+                "within_owner": {
+                  "count": 37866,
+                  "accepted_as_same": 18058
+                },
+                "across_same_material": {
+                  "count": 4746,
+                  "accepted_as_same": 1417
+                },
+                "across_different_material": {
+                  "count": 700,
+                  "accepted_as_same": 188
+                },
+                "smooth_to_textured": {
+                  "count": 0,
+                  "accepted_as_same": 0
+                }
+              }
+            },
+            "rgb_depth_normals": {
+              "classes": {
+                "same_plane": {
+                  "count": 43312,
+                  "accepted_as_same": 22829
+                },
+                "facing_change": {
+                  "count": 3695,
+                  "accepted_as_same": 654
+                },
+                "parallel_plane_change": {
+                  "count": 789,
+                  "accepted_as_same": 3
+                }
+              },
+              "facing_change_auc": 0.7889608420108645,
+              "parallel_plane_change_auc": 0.9517500982057033,
+              "same_plane_strata": {
+                "within_owner": {
+                  "count": 37866,
+                  "accepted_as_same": 21356
+                },
+                "across_same_material": {
+                  "count": 4746,
+                  "accepted_as_same": 1223
+                },
+                "across_different_material": {
+                  "count": 700,
+                  "accepted_as_same": 250
+                },
+                "smooth_to_textured": {
+                  "count": 0,
+                  "accepted_as_same": 0
+                }
+              }
+            }
+          }
+        },
+        {
+          "id": "log-cabin-stoop-07-v0-p0-near-frontal-afternoon",
+          "family": "log-cabin-stoop",
+          "arms": {
+            "rgb": {
+              "classes": {
+                "same_plane": {
+                  "count": 50778,
+                  "accepted_as_same": 41539
+                },
+                "facing_change": {
+                  "count": 1659,
+                  "accepted_as_same": 181
+                },
+                "parallel_plane_change": {
+                  "count": 423,
+                  "accepted_as_same": 17
+                }
+              },
+              "facing_change_auc": 0.9306932473093588,
+              "parallel_plane_change_auc": 0.9718146631324394,
+              "same_plane_strata": {
+                "within_owner": {
+                  "count": 45376,
+                  "accepted_as_same": 37653
+                },
+                "across_same_material": {
+                  "count": 5139,
+                  "accepted_as_same": 3886
+                },
+                "across_different_material": {
+                  "count": 263,
+                  "accepted_as_same": 0
+                },
+                "smooth_to_textured": {
+                  "count": 0,
+                  "accepted_as_same": 0
+                }
+              }
+            },
+            "rgb_depth": {
+              "classes": {
+                "same_plane": {
+                  "count": 50778,
+                  "accepted_as_same": 36190
+                },
+                "facing_change": {
+                  "count": 1659,
+                  "accepted_as_same": 147
+                },
+                "parallel_plane_change": {
+                  "count": 423,
+                  "accepted_as_same": 0
+                }
+              },
+              "facing_change_auc": 0.9152023329530184,
+              "parallel_plane_change_auc": 0.9952484494923297,
+              "same_plane_strata": {
+                "within_owner": {
+                  "count": 45376,
+                  "accepted_as_same": 33581
+                },
+                "across_same_material": {
+                  "count": 5139,
+                  "accepted_as_same": 2608
+                },
+                "across_different_material": {
+                  "count": 263,
+                  "accepted_as_same": 1
+                },
+                "smooth_to_textured": {
+                  "count": 0,
+                  "accepted_as_same": 0
+                }
+              }
+            },
+            "rgb_normals": {
+              "classes": {
+                "same_plane": {
+                  "count": 50778,
+                  "accepted_as_same": 43829
+                },
+                "facing_change": {
+                  "count": 1659,
+                  "accepted_as_same": 41
+                },
+                "parallel_plane_change": {
+                  "count": 423,
+                  "accepted_as_same": 18
+                }
+              },
+              "facing_change_auc": 0.9844834863793039,
+              "parallel_plane_change_auc": 0.9541704831684241,
+              "same_plane_strata": {
+                "within_owner": {
+                  "count": 45376,
+                  "accepted_as_same": 39566
+                },
+                "across_same_material": {
+                  "count": 5139,
+                  "accepted_as_same": 4262
+                },
+                "across_different_material": {
+                  "count": 263,
+                  "accepted_as_same": 1
+                },
+                "smooth_to_textured": {
+                  "count": 0,
+                  "accepted_as_same": 0
+                }
+              }
+            },
+            "rgb_depth_normals": {
+              "classes": {
+                "same_plane": {
+                  "count": 50778,
+                  "accepted_as_same": 40212
+                },
+                "facing_change": {
+                  "count": 1659,
+                  "accepted_as_same": 32
+                },
+                "parallel_plane_change": {
+                  "count": 423,
+                  "accepted_as_same": 0
+                }
+              },
+              "facing_change_auc": 0.9810951836559957,
+              "parallel_plane_change_auc": 0.9893745518316555,
+              "same_plane_strata": {
+                "within_owner": {
+                  "count": 45376,
+                  "accepted_as_same": 37017
+                },
+                "across_same_material": {
+                  "count": 5139,
+                  "accepted_as_same": 3193
+                },
+                "across_different_material": {
+                  "count": 263,
+                  "accepted_as_same": 2
+                },
+                "smooth_to_textured": {
+                  "count": 0,
+                  "accepted_as_same": 0
+                }
+              }
+            }
+          }
+        },
+        {
+          "id": "log-cabin-stoop-18-v1-p1-left-afternoon",
+          "family": "log-cabin-stoop",
+          "arms": {
+            "rgb": {
+              "classes": {
+                "same_plane": {
+                  "count": 33358,
+                  "accepted_as_same": 12615
+                },
+                "facing_change": {
+                  "count": 2780,
+                  "accepted_as_same": 333
+                },
+                "parallel_plane_change": {
+                  "count": 770,
+                  "accepted_as_same": 60
+                }
+              },
+              "facing_change_auc": 0.7623472209701512,
+              "parallel_plane_change_auc": 0.8264269829936237,
+              "same_plane_strata": {
+                "within_owner": {
+                  "count": 29135,
+                  "accepted_as_same": 11052
+                },
+                "across_same_material": {
+                  "count": 3630,
+                  "accepted_as_same": 1530
+                },
+                "across_different_material": {
+                  "count": 593,
+                  "accepted_as_same": 33
+                },
+                "smooth_to_textured": {
+                  "count": 0,
+                  "accepted_as_same": 0
+                }
+              }
+            },
+            "rgb_depth": {
+              "classes": {
+                "same_plane": {
+                  "count": 33358,
+                  "accepted_as_same": 13362
+                },
+                "facing_change": {
+                  "count": 2780,
+                  "accepted_as_same": 457
+                },
+                "parallel_plane_change": {
+                  "count": 770,
+                  "accepted_as_same": 76
+                }
+              },
+              "facing_change_auc": 0.7195515965667421,
+              "parallel_plane_change_auc": 0.8260359087521988,
+              "same_plane_strata": {
+                "within_owner": {
+                  "count": 29135,
+                  "accepted_as_same": 12208
+                },
+                "across_same_material": {
+                  "count": 3630,
+                  "accepted_as_same": 1113
+                },
+                "across_different_material": {
+                  "count": 593,
+                  "accepted_as_same": 41
+                },
+                "smooth_to_textured": {
+                  "count": 0,
+                  "accepted_as_same": 0
+                }
+              }
+            },
+            "rgb_normals": {
+              "classes": {
+                "same_plane": {
+                  "count": 33358,
+                  "accepted_as_same": 17812
+                },
+                "facing_change": {
+                  "count": 2780,
+                  "accepted_as_same": 391
+                },
+                "parallel_plane_change": {
+                  "count": 770,
+                  "accepted_as_same": 91
+                }
+              },
+              "facing_change_auc": 0.8007586867732266,
+              "parallel_plane_change_auc": 0.8155312730916784,
+              "same_plane_strata": {
+                "within_owner": {
+                  "count": 29135,
+                  "accepted_as_same": 15643
+                },
+                "across_same_material": {
+                  "count": 3630,
+                  "accepted_as_same": 2128
+                },
+                "across_different_material": {
+                  "count": 593,
+                  "accepted_as_same": 41
+                },
+                "smooth_to_textured": {
+                  "count": 0,
+                  "accepted_as_same": 0
+                }
+              }
+            },
+            "rgb_depth_normals": {
+              "classes": {
+                "same_plane": {
+                  "count": 33358,
+                  "accepted_as_same": 17415
+                },
+                "facing_change": {
+                  "count": 2780,
+                  "accepted_as_same": 553
+                },
+                "parallel_plane_change": {
+                  "count": 770,
+                  "accepted_as_same": 119
+                }
+              },
+              "facing_change_auc": 0.7555700508242605,
+              "parallel_plane_change_auc": 0.8093173778676506,
+              "same_plane_strata": {
+                "within_owner": {
+                  "count": 29135,
+                  "accepted_as_same": 15845
+                },
+                "across_same_material": {
+                  "count": 3630,
+                  "accepted_as_same": 1503
+                },
+                "across_different_material": {
+                  "count": 593,
+                  "accepted_as_same": 67
+                },
+                "smooth_to_textured": {
+                  "count": 0,
+                  "accepted_as_same": 0
+                }
+              }
+            }
+          }
+        },
+        {
+          "id": "cross-gable-07-v0-p0-near-frontal-afternoon",
+          "family": "cross-gable",
+          "arms": {
+            "rgb": {
+              "classes": {
+                "same_plane": {
+                  "count": 52821,
+                  "accepted_as_same": 17911
+                },
+                "facing_change": {
+                  "count": 2086,
+                  "accepted_as_same": 156
+                },
+                "parallel_plane_change": {
+                  "count": 466,
+                  "accepted_as_same": 63
+                }
+              },
+              "facing_change_auc": 0.800824132365641,
+              "parallel_plane_change_auc": 0.707891836978286,
+              "same_plane_strata": {
+                "within_owner": {
+                  "count": 48421,
+                  "accepted_as_same": 16852
+                },
+                "across_same_material": {
+                  "count": 4336,
+                  "accepted_as_same": 1051
+                },
+                "across_different_material": {
+                  "count": 64,
+                  "accepted_as_same": 8
+                },
+                "smooth_to_textured": {
+                  "count": 0,
+                  "accepted_as_same": 0
+                }
+              }
+            },
+            "rgb_depth": {
+              "classes": {
+                "same_plane": {
+                  "count": 52821,
+                  "accepted_as_same": 21459
+                },
+                "facing_change": {
+                  "count": 2086,
+                  "accepted_as_same": 93
+                },
+                "parallel_plane_change": {
+                  "count": 466,
+                  "accepted_as_same": 18
+                }
+              },
+              "facing_change_auc": 0.894736615929815,
+              "parallel_plane_change_auc": 0.9078680421437924,
+              "same_plane_strata": {
+                "within_owner": {
+                  "count": 48421,
+                  "accepted_as_same": 20547
+                },
+                "across_same_material": {
+                  "count": 4336,
+                  "accepted_as_same": 895
+                },
+                "across_different_material": {
+                  "count": 64,
+                  "accepted_as_same": 17
+                },
+                "smooth_to_textured": {
+                  "count": 0,
+                  "accepted_as_same": 0
+                }
+              }
+            },
+            "rgb_normals": {
+              "classes": {
+                "same_plane": {
+                  "count": 52821,
+                  "accepted_as_same": 26067
+                },
+                "facing_change": {
+                  "count": 2086,
+                  "accepted_as_same": 73
+                },
+                "parallel_plane_change": {
+                  "count": 466,
+                  "accepted_as_same": 87
+                }
+              },
+              "facing_change_auc": 0.9286651757868971,
+              "parallel_plane_change_auc": 0.7444151203680615,
+              "same_plane_strata": {
+                "within_owner": {
+                  "count": 48421,
+                  "accepted_as_same": 24442
+                },
+                "across_same_material": {
+                  "count": 4336,
+                  "accepted_as_same": 1624
+                },
+                "across_different_material": {
+                  "count": 64,
+                  "accepted_as_same": 1
+                },
+                "smooth_to_textured": {
+                  "count": 0,
+                  "accepted_as_same": 0
+                }
+              }
+            },
+            "rgb_depth_normals": {
+              "classes": {
+                "same_plane": {
+                  "count": 52821,
+                  "accepted_as_same": 30120
+                },
+                "facing_change": {
+                  "count": 2086,
+                  "accepted_as_same": 69
+                },
+                "parallel_plane_change": {
+                  "count": 466,
+                  "accepted_as_same": 30
+                }
+              },
+              "facing_change_auc": 0.9453677585415153,
+              "parallel_plane_change_auc": 0.9059699399372388,
+              "same_plane_strata": {
+                "within_owner": {
+                  "count": 48421,
+                  "accepted_as_same": 28772
+                },
+                "across_same_material": {
+                  "count": 4336,
+                  "accepted_as_same": 1345
+                },
+                "across_different_material": {
+                  "count": 64,
+                  "accepted_as_same": 3
+                },
+                "smooth_to_textured": {
+                  "count": 0,
+                  "accepted_as_same": 0
+                }
+              }
+            }
+          }
+        },
+        {
+          "id": "cross-gable-18-v1-p1-left-afternoon",
+          "family": "cross-gable",
+          "arms": {
+            "rgb": {
+              "classes": {
+                "same_plane": {
+                  "count": 30627,
+                  "accepted_as_same": 9819
+                },
+                "facing_change": {
+                  "count": 3219,
+                  "accepted_as_same": 442
+                },
+                "parallel_plane_change": {
+                  "count": 978,
+                  "accepted_as_same": 34
+                }
+              },
+              "facing_change_auc": 0.7469580141816607,
+              "parallel_plane_change_auc": 0.8956036625929124,
+              "same_plane_strata": {
+                "within_owner": {
+                  "count": 27012,
+                  "accepted_as_same": 9083
+                },
+                "across_same_material": {
+                  "count": 3144,
+                  "accepted_as_same": 669
+                },
+                "across_different_material": {
+                  "count": 471,
+                  "accepted_as_same": 67
+                },
+                "smooth_to_textured": {
+                  "count": 0,
+                  "accepted_as_same": 0
+                }
+              }
+            },
+            "rgb_depth": {
+              "classes": {
+                "same_plane": {
+                  "count": 30627,
+                  "accepted_as_same": 12064
+                },
+                "facing_change": {
+                  "count": 3219,
+                  "accepted_as_same": 511
+                },
+                "parallel_plane_change": {
+                  "count": 978,
+                  "accepted_as_same": 42
+                }
+              },
+              "facing_change_auc": 0.7345303950986564,
+              "parallel_plane_change_auc": 0.9061515652114168,
+              "same_plane_strata": {
+                "within_owner": {
+                  "count": 27012,
+                  "accepted_as_same": 11307
+                },
+                "across_same_material": {
+                  "count": 3144,
+                  "accepted_as_same": 650
+                },
+                "across_different_material": {
+                  "count": 471,
+                  "accepted_as_same": 107
+                },
+                "smooth_to_textured": {
+                  "count": 0,
+                  "accepted_as_same": 0
+                }
+              }
+            },
+            "rgb_normals": {
+              "classes": {
+                "same_plane": {
+                  "count": 30627,
+                  "accepted_as_same": 14538
+                },
+                "facing_change": {
+                  "count": 3219,
+                  "accepted_as_same": 443
+                },
+                "parallel_plane_change": {
+                  "count": 978,
+                  "accepted_as_same": 59
+                }
+              },
+              "facing_change_auc": 0.8078414172681907,
+              "parallel_plane_change_auc": 0.8726633636479514,
+              "same_plane_strata": {
+                "within_owner": {
+                  "count": 27012,
+                  "accepted_as_same": 13254
+                },
+                "across_same_material": {
+                  "count": 3144,
+                  "accepted_as_same": 1178
+                },
+                "across_different_material": {
+                  "count": 471,
+                  "accepted_as_same": 106
+                },
+                "smooth_to_textured": {
+                  "count": 0,
+                  "accepted_as_same": 0
+                }
+              }
+            },
+            "rgb_depth_normals": {
+              "classes": {
+                "same_plane": {
+                  "count": 30627,
+                  "accepted_as_same": 16156
+                },
+                "facing_change": {
+                  "count": 3219,
+                  "accepted_as_same": 529
+                },
+                "parallel_plane_change": {
+                  "count": 978,
+                  "accepted_as_same": 74
+                }
+              },
+              "facing_change_auc": 0.7891309895930566,
+              "parallel_plane_change_auc": 0.8891876215187114,
+              "same_plane_strata": {
+                "within_owner": {
+                  "count": 27012,
+                  "accepted_as_same": 14871
+                },
+                "across_same_material": {
+                  "count": 3144,
+                  "accepted_as_same": 1122
+                },
+                "across_different_material": {
+                  "count": 471,
+                  "accepted_as_same": 163
+                },
+                "smooth_to_textured": {
+                  "count": 0,
+                  "accepted_as_same": 0
+                }
+              }
+            }
+          }
+        },
+        {
+          "id": "offset-span-07-v0-p0-near-frontal-afternoon",
+          "family": "offset-span",
+          "arms": {
+            "rgb": {
+              "classes": {
+                "same_plane": {
+                  "count": 37792,
+                  "accepted_as_same": 36123
+                },
+                "facing_change": {
+                  "count": 629,
+                  "accepted_as_same": 12
+                },
+                "parallel_plane_change": {
+                  "count": 199,
+                  "accepted_as_same": 0
+                }
+              },
+              "facing_change_auc": 0.9924261820033412,
+              "parallel_plane_change_auc": 0.9996187808219762,
+              "same_plane_strata": {
+                "within_owner": {
+                  "count": 36371,
+                  "accepted_as_same": 34756
+                },
+                "across_same_material": {
+                  "count": 1400,
+                  "accepted_as_same": 1367
+                },
+                "across_different_material": {
+                  "count": 21,
+                  "accepted_as_same": 0
+                },
+                "smooth_to_textured": {
+                  "count": 0,
+                  "accepted_as_same": 0
+                }
+              }
+            },
+            "rgb_depth": {
+              "classes": {
+                "same_plane": {
+                  "count": 37792,
+                  "accepted_as_same": 34287
+                },
+                "facing_change": {
+                  "count": 629,
+                  "accepted_as_same": 2
+                },
+                "parallel_plane_change": {
+                  "count": 199,
+                  "accepted_as_same": 0
+                }
+              },
+              "facing_change_auc": 0.9908831993446852,
+              "parallel_plane_change_auc": 0.9990954188810266,
+              "same_plane_strata": {
+                "within_owner": {
+                  "count": 36371,
+                  "accepted_as_same": 33347
+                },
+                "across_same_material": {
+                  "count": 1400,
+                  "accepted_as_same": 940
+                },
+                "across_different_material": {
+                  "count": 21,
+                  "accepted_as_same": 0
+                },
+                "smooth_to_textured": {
+                  "count": 0,
+                  "accepted_as_same": 0
+                }
+              }
+            },
+            "rgb_normals": {
+              "classes": {
+                "same_plane": {
+                  "count": 37792,
+                  "accepted_as_same": 36627
+                },
+                "facing_change": {
+                  "count": 629,
+                  "accepted_as_same": 2
+                },
+                "parallel_plane_change": {
+                  "count": 199,
+                  "accepted_as_same": 0
+                }
+              },
+              "facing_change_auc": 0.9963348035738084,
+              "parallel_plane_change_auc": 0.9908799926814428,
+              "same_plane_strata": {
+                "within_owner": {
+                  "count": 36371,
+                  "accepted_as_same": 35294
+                },
+                "across_same_material": {
+                  "count": 1400,
+                  "accepted_as_same": 1333
+                },
+                "across_different_material": {
+                  "count": 21,
+                  "accepted_as_same": 0
+                },
+                "smooth_to_textured": {
+                  "count": 0,
+                  "accepted_as_same": 0
+                }
+              }
+            },
+            "rgb_depth_normals": {
+              "classes": {
+                "same_plane": {
+                  "count": 37792,
+                  "accepted_as_same": 34734
+                },
+                "facing_change": {
+                  "count": 629,
+                  "accepted_as_same": 2
+                },
+                "parallel_plane_change": {
+                  "count": 199,
+                  "accepted_as_same": 0
+                }
+              },
+              "facing_change_auc": 0.9931543119799583,
+              "parallel_plane_change_auc": 0.9960941987669082,
+              "same_plane_strata": {
+                "within_owner": {
+                  "count": 36371,
+                  "accepted_as_same": 33776
+                },
+                "across_same_material": {
+                  "count": 1400,
+                  "accepted_as_same": 958
+                },
+                "across_different_material": {
+                  "count": 21,
+                  "accepted_as_same": 0
+                },
+                "smooth_to_textured": {
+                  "count": 0,
+                  "accepted_as_same": 0
+                }
+              }
+            }
+          }
+        },
+        {
+          "id": "offset-span-18-v1-p1-left-afternoon",
+          "family": "offset-span",
+          "arms": {
+            "rgb": {
+              "classes": {
+                "same_plane": {
+                  "count": 19527,
+                  "accepted_as_same": 5705
+                },
+                "facing_change": {
+                  "count": 1545,
+                  "accepted_as_same": 125
+                },
+                "parallel_plane_change": {
+                  "count": 252,
+                  "accepted_as_same": 24
+                }
+              },
+              "facing_change_auc": 0.7594773347599532,
+              "parallel_plane_change_auc": 0.7580170842000616,
+              "same_plane_strata": {
+                "within_owner": {
+                  "count": 18297,
+                  "accepted_as_same": 5474
+                },
+                "across_same_material": {
+                  "count": 1077,
+                  "accepted_as_same": 217
+                },
+                "across_different_material": {
+                  "count": 153,
+                  "accepted_as_same": 14
+                },
+                "smooth_to_textured": {
+                  "count": 0,
+                  "accepted_as_same": 0
+                }
+              }
+            },
+            "rgb_depth": {
+              "classes": {
+                "same_plane": {
+                  "count": 19527,
+                  "accepted_as_same": 6631
+                },
+                "facing_change": {
+                  "count": 1545,
+                  "accepted_as_same": 135
+                },
+                "parallel_plane_change": {
+                  "count": 252,
+                  "accepted_as_same": 39
+                }
+              },
+              "facing_change_auc": 0.7635436321428979,
+              "parallel_plane_change_auc": 0.7618151424035584,
+              "same_plane_strata": {
+                "within_owner": {
+                  "count": 18297,
+                  "accepted_as_same": 6464
+                },
+                "across_same_material": {
+                  "count": 1077,
+                  "accepted_as_same": 151
+                },
+                "across_different_material": {
+                  "count": 153,
+                  "accepted_as_same": 16
+                },
+                "smooth_to_textured": {
+                  "count": 0,
+                  "accepted_as_same": 0
+                }
+              }
+            },
+            "rgb_normals": {
+              "classes": {
+                "same_plane": {
+                  "count": 19527,
+                  "accepted_as_same": 7861
+                },
+                "facing_change": {
+                  "count": 1545,
+                  "accepted_as_same": 100
+                },
+                "parallel_plane_change": {
+                  "count": 252,
+                  "accepted_as_same": 41
+                }
+              },
+              "facing_change_auc": 0.8408247612674046,
+              "parallel_plane_change_auc": 0.7458281207705083,
+              "same_plane_strata": {
+                "within_owner": {
+                  "count": 18297,
+                  "accepted_as_same": 7524
+                },
+                "across_same_material": {
+                  "count": 1077,
+                  "accepted_as_same": 319
+                },
+                "across_different_material": {
+                  "count": 153,
+                  "accepted_as_same": 18
+                },
+                "smooth_to_textured": {
+                  "count": 0,
+                  "accepted_as_same": 0
+                }
+              }
+            },
+            "rgb_depth_normals": {
+              "classes": {
+                "same_plane": {
+                  "count": 19527,
+                  "accepted_as_same": 8905
+                },
+                "facing_change": {
+                  "count": 1545,
+                  "accepted_as_same": 148
+                },
+                "parallel_plane_change": {
+                  "count": 252,
+                  "accepted_as_same": 45
+                }
+              },
+              "facing_change_auc": 0.8268511461103645,
+              "parallel_plane_change_auc": 0.7450829173444015,
+              "same_plane_strata": {
+                "within_owner": {
+                  "count": 18297,
+                  "accepted_as_same": 8643
+                },
+                "across_same_material": {
+                  "count": 1077,
+                  "accepted_as_same": 230
+                },
+                "across_different_material": {
+                  "count": 153,
+                  "accepted_as_same": 32
+                },
+                "smooth_to_textured": {
+                  "count": 0,
+                  "accepted_as_same": 0
+                }
+              }
+            }
+          }
+        },
+        {
+          "id": "open-belfry-07-v0-p0-near-frontal-afternoon",
+          "family": "open-belfry",
+          "arms": {
+            "rgb": {
+              "classes": {
+                "same_plane": {
+                  "count": 31665,
+                  "accepted_as_same": 9486
+                },
+                "facing_change": {
+                  "count": 1203,
+                  "accepted_as_same": 90
+                },
+                "parallel_plane_change": {
+                  "count": 235,
+                  "accepted_as_same": 21
+                }
+              },
+              "facing_change_auc": 0.733683555204835,
+              "parallel_plane_change_auc": 0.708924075511253,
+              "same_plane_strata": {
+                "within_owner": {
+                  "count": 27774,
+                  "accepted_as_same": 8639
+                },
+                "across_same_material": {
+                  "count": 3844,
+                  "accepted_as_same": 842
+                },
+                "across_different_material": {
+                  "count": 47,
+                  "accepted_as_same": 5
+                },
+                "smooth_to_textured": {
+                  "count": 0,
+                  "accepted_as_same": 0
+                }
+              }
+            },
+            "rgb_depth": {
+              "classes": {
+                "same_plane": {
+                  "count": 31665,
+                  "accepted_as_same": 11214
+                },
+                "facing_change": {
+                  "count": 1203,
+                  "accepted_as_same": 90
+                },
+                "parallel_plane_change": {
+                  "count": 235,
+                  "accepted_as_same": 4
+                }
+              },
+              "facing_change_auc": 0.794114889102314,
+              "parallel_plane_change_auc": 0.8606314106117566,
+              "same_plane_strata": {
+                "within_owner": {
+                  "count": 27774,
+                  "accepted_as_same": 10773
+                },
+                "across_same_material": {
+                  "count": 3844,
+                  "accepted_as_same": 435
+                },
+                "across_different_material": {
+                  "count": 47,
+                  "accepted_as_same": 6
+                },
+                "smooth_to_textured": {
+                  "count": 0,
+                  "accepted_as_same": 0
+                }
+              }
+            },
+            "rgb_normals": {
+              "classes": {
+                "same_plane": {
+                  "count": 31665,
+                  "accepted_as_same": 13979
+                },
+                "facing_change": {
+                  "count": 1203,
+                  "accepted_as_same": 45
+                },
+                "parallel_plane_change": {
+                  "count": 235,
+                  "accepted_as_same": 31
+                }
+              },
+              "facing_change_auc": 0.9068936559070769,
+              "parallel_plane_change_auc": 0.7603029050801106,
+              "same_plane_strata": {
+                "within_owner": {
+                  "count": 27774,
+                  "accepted_as_same": 12618
+                },
+                "across_same_material": {
+                  "count": 3844,
+                  "accepted_as_same": 1361
+                },
+                "across_different_material": {
+                  "count": 47,
+                  "accepted_as_same": 0
+                },
+                "smooth_to_textured": {
+                  "count": 0,
+                  "accepted_as_same": 0
+                }
+              }
+            },
+            "rgb_depth_normals": {
+              "classes": {
+                "same_plane": {
+                  "count": 31665,
+                  "accepted_as_same": 15866
+                },
+                "facing_change": {
+                  "count": 1203,
+                  "accepted_as_same": 69
+                },
+                "parallel_plane_change": {
+                  "count": 235,
+                  "accepted_as_same": 3
+                }
+              },
+              "facing_change_auc": 0.9052372227492219,
+              "parallel_plane_change_auc": 0.8988494579221974,
+              "same_plane_strata": {
+                "within_owner": {
+                  "count": 27774,
+                  "accepted_as_same": 15111
+                },
+                "across_same_material": {
+                  "count": 3844,
+                  "accepted_as_same": 755
+                },
+                "across_different_material": {
+                  "count": 47,
+                  "accepted_as_same": 0
+                },
+                "smooth_to_textured": {
+                  "count": 0,
+                  "accepted_as_same": 0
+                }
+              }
+            }
+          }
+        },
+        {
+          "id": "open-belfry-18-v1-p1-left-afternoon",
+          "family": "open-belfry",
+          "arms": {
+            "rgb": {
+              "classes": {
+                "same_plane": {
+                  "count": 25287,
+                  "accepted_as_same": 6588
+                },
+                "facing_change": {
+                  "count": 2583,
+                  "accepted_as_same": 345
+                },
+                "parallel_plane_change": {
+                  "count": 559,
+                  "accepted_as_same": 21
+                }
+              },
+              "facing_change_auc": 0.7188525514166666,
+              "parallel_plane_change_auc": 0.8955146970029145,
+              "same_plane_strata": {
+                "within_owner": {
+                  "count": 20802,
+                  "accepted_as_same": 5890
+                },
+                "across_same_material": {
+                  "count": 4051,
+                  "accepted_as_same": 652
+                },
+                "across_different_material": {
+                  "count": 434,
+                  "accepted_as_same": 46
+                },
+                "smooth_to_textured": {
+                  "count": 0,
+                  "accepted_as_same": 0
+                }
+              }
+            },
+            "rgb_depth": {
+              "classes": {
+                "same_plane": {
+                  "count": 25287,
+                  "accepted_as_same": 7715
+                },
+                "facing_change": {
+                  "count": 2583,
+                  "accepted_as_same": 374
+                },
+                "parallel_plane_change": {
+                  "count": 559,
+                  "accepted_as_same": 9
+                }
+              },
+              "facing_change_auc": 0.6998487560253126,
+              "parallel_plane_change_auc": 0.9216551060020588,
+              "same_plane_strata": {
+                "within_owner": {
+                  "count": 20802,
+                  "accepted_as_same": 7195
+                },
+                "across_same_material": {
+                  "count": 4051,
+                  "accepted_as_same": 468
+                },
+                "across_different_material": {
+                  "count": 434,
+                  "accepted_as_same": 52
+                },
+                "smooth_to_textured": {
+                  "count": 0,
+                  "accepted_as_same": 0
+                }
+              }
+            },
+            "rgb_normals": {
+              "classes": {
+                "same_plane": {
+                  "count": 25287,
+                  "accepted_as_same": 10487
+                },
+                "facing_change": {
+                  "count": 2583,
+                  "accepted_as_same": 377
+                },
+                "parallel_plane_change": {
+                  "count": 559,
+                  "accepted_as_same": 41
+                }
+              },
+              "facing_change_auc": 0.7763135342543251,
+              "parallel_plane_change_auc": 0.8774920089112234,
+              "same_plane_strata": {
+                "within_owner": {
+                  "count": 20802,
+                  "accepted_as_same": 9193
+                },
+                "across_same_material": {
+                  "count": 4051,
+                  "accepted_as_same": 1227
+                },
+                "across_different_material": {
+                  "count": 434,
+                  "accepted_as_same": 67
+                },
+                "smooth_to_textured": {
+                  "count": 0,
+                  "accepted_as_same": 0
+                }
+              }
+            },
+            "rgb_depth_normals": {
+              "classes": {
+                "same_plane": {
+                  "count": 25287,
+                  "accepted_as_same": 11211
+                },
+                "facing_change": {
+                  "count": 2583,
+                  "accepted_as_same": 458
+                },
+                "parallel_plane_change": {
+                  "count": 559,
+                  "accepted_as_same": 15
+                }
+              },
+              "facing_change_auc": 0.7446277477875706,
+              "parallel_plane_change_auc": 0.9068967324877845,
+              "same_plane_strata": {
+                "within_owner": {
+                  "count": 20802,
+                  "accepted_as_same": 10196
+                },
+                "across_same_material": {
+                  "count": 4051,
+                  "accepted_as_same": 924
+                },
+                "across_different_material": {
+                  "count": 434,
+                  "accepted_as_same": 91
+                },
+                "smooth_to_textured": {
+                  "count": 0,
+                  "accepted_as_same": 0
+                }
+              }
+            }
+          }
+        },
+        {
+          "id": "market-court-07-v0-p0-near-frontal-afternoon",
+          "family": "market-court",
+          "arms": {
+            "rgb": {
+              "classes": {
+                "same_plane": {
+                  "count": 46484,
+                  "accepted_as_same": 44465
+                },
+                "facing_change": {
+                  "count": 1693,
+                  "accepted_as_same": 78
+                },
+                "parallel_plane_change": {
+                  "count": 248,
+                  "accepted_as_same": 0
+                }
+              },
+              "facing_change_auc": 0.9847579041099852,
+              "parallel_plane_change_auc": 1.0,
+              "same_plane_strata": {
+                "within_owner": {
+                  "count": 44723,
+                  "accepted_as_same": 42742
+                },
+                "across_same_material": {
+                  "count": 1761,
+                  "accepted_as_same": 1723
+                },
+                "across_different_material": {
+                  "count": 0,
+                  "accepted_as_same": 0
+                },
+                "smooth_to_textured": {
+                  "count": 0,
+                  "accepted_as_same": 0
+                }
+              }
+            },
+            "rgb_depth": {
+              "classes": {
+                "same_plane": {
+                  "count": 46484,
+                  "accepted_as_same": 41862
+                },
+                "facing_change": {
+                  "count": 1693,
+                  "accepted_as_same": 62
+                },
+                "parallel_plane_change": {
+                  "count": 248,
+                  "accepted_as_same": 0
+                }
+              },
+              "facing_change_auc": 0.9758092807422943,
+              "parallel_plane_change_auc": 0.9992826182300674,
+              "same_plane_strata": {
+                "within_owner": {
+                  "count": 44723,
+                  "accepted_as_same": 40427
+                },
+                "across_same_material": {
+                  "count": 1761,
+                  "accepted_as_same": 1435
+                },
+                "across_different_material": {
+                  "count": 0,
+                  "accepted_as_same": 0
+                },
+                "smooth_to_textured": {
+                  "count": 0,
+                  "accepted_as_same": 0
+                }
+              }
+            },
+            "rgb_normals": {
+              "classes": {
+                "same_plane": {
+                  "count": 46484,
+                  "accepted_as_same": 44035
+                },
+                "facing_change": {
+                  "count": 1693,
+                  "accepted_as_same": 42
+                },
+                "parallel_plane_change": {
+                  "count": 248,
+                  "accepted_as_same": 0
+                }
+              },
+              "facing_change_auc": 0.9774301917323533,
+              "parallel_plane_change_auc": 0.9850637992677327,
+              "same_plane_strata": {
+                "within_owner": {
+                  "count": 44723,
+                  "accepted_as_same": 42445
+                },
+                "across_same_material": {
+                  "count": 1761,
+                  "accepted_as_same": 1590
+                },
+                "across_different_material": {
+                  "count": 0,
+                  "accepted_as_same": 0
+                },
+                "smooth_to_textured": {
+                  "count": 0,
+                  "accepted_as_same": 0
+                }
+              }
+            },
+            "rgb_depth_normals": {
+              "classes": {
+                "same_plane": {
+                  "count": 46484,
+                  "accepted_as_same": 41981
+                },
+                "facing_change": {
+                  "count": 1693,
+                  "accepted_as_same": 52
+                },
+                "parallel_plane_change": {
+                  "count": 248,
+                  "accepted_as_same": 0
+                }
+              },
+              "facing_change_auc": 0.9715491025295724,
+              "parallel_plane_change_auc": 0.9952326641702591,
+              "same_plane_strata": {
+                "within_owner": {
+                  "count": 44723,
+                  "accepted_as_same": 40541
+                },
+                "across_same_material": {
+                  "count": 1761,
+                  "accepted_as_same": 1440
+                },
+                "across_different_material": {
+                  "count": 0,
+                  "accepted_as_same": 0
+                },
+                "smooth_to_textured": {
+                  "count": 0,
+                  "accepted_as_same": 0
+                }
+              }
+            }
+          }
+        },
+        {
+          "id": "market-court-18-v1-p1-left-afternoon",
+          "family": "market-court",
+          "arms": {
+            "rgb": {
+              "classes": {
+                "same_plane": {
+                  "count": 28631,
+                  "accepted_as_same": 7470
+                },
+                "facing_change": {
+                  "count": 3243,
+                  "accepted_as_same": 202
+                },
+                "parallel_plane_change": {
+                  "count": 444,
+                  "accepted_as_same": 22
+                }
+              },
+              "facing_change_auc": 0.7756972718665425,
+              "parallel_plane_change_auc": 0.8084400893506408,
+              "same_plane_strata": {
+                "within_owner": {
+                  "count": 26947,
+                  "accepted_as_same": 7290
+                },
+                "across_same_material": {
+                  "count": 1461,
+                  "accepted_as_same": 167
+                },
+                "across_different_material": {
+                  "count": 223,
+                  "accepted_as_same": 13
+                },
+                "smooth_to_textured": {
+                  "count": 0,
+                  "accepted_as_same": 0
+                }
+              }
+            },
+            "rgb_depth": {
+              "classes": {
+                "same_plane": {
+                  "count": 28631,
+                  "accepted_as_same": 8641
+                },
+                "facing_change": {
+                  "count": 3243,
+                  "accepted_as_same": 207
+                },
+                "parallel_plane_change": {
+                  "count": 444,
+                  "accepted_as_same": 33
+                }
+              },
+              "facing_change_auc": 0.7813306065364354,
+              "parallel_plane_change_auc": 0.8286044767830245,
+              "same_plane_strata": {
+                "within_owner": {
+                  "count": 26947,
+                  "accepted_as_same": 8483
+                },
+                "across_same_material": {
+                  "count": 1461,
+                  "accepted_as_same": 140
+                },
+                "across_different_material": {
+                  "count": 223,
+                  "accepted_as_same": 18
+                },
+                "smooth_to_textured": {
+                  "count": 0,
+                  "accepted_as_same": 0
+                }
+              }
+            },
+            "rgb_normals": {
+              "classes": {
+                "same_plane": {
+                  "count": 28631,
+                  "accepted_as_same": 10108
+                },
+                "facing_change": {
+                  "count": 3243,
+                  "accepted_as_same": 169
+                },
+                "parallel_plane_change": {
+                  "count": 444,
+                  "accepted_as_same": 43
+                }
+              },
+              "facing_change_auc": 0.8370940252847558,
+              "parallel_plane_change_auc": 0.7883252607502547,
+              "same_plane_strata": {
+                "within_owner": {
+                  "count": 26947,
+                  "accepted_as_same": 9860
+                },
+                "across_same_material": {
+                  "count": 1461,
+                  "accepted_as_same": 223
+                },
+                "across_different_material": {
+                  "count": 223,
+                  "accepted_as_same": 25
+                },
+                "smooth_to_textured": {
+                  "count": 0,
+                  "accepted_as_same": 0
+                }
+              }
+            },
+            "rgb_depth_normals": {
+              "classes": {
+                "same_plane": {
+                  "count": 28631,
+                  "accepted_as_same": 11682
+                },
+                "facing_change": {
+                  "count": 3243,
+                  "accepted_as_same": 241
+                },
+                "parallel_plane_change": {
+                  "count": 444,
+                  "accepted_as_same": 52
+                }
+              },
+              "facing_change_auc": 0.831777587701274,
+              "parallel_plane_change_auc": 0.8107905939539484,
+              "same_plane_strata": {
+                "within_owner": {
+                  "count": 26947,
+                  "accepted_as_same": 11365
+                },
+                "across_same_material": {
+                  "count": 1461,
+                  "accepted_as_same": 267
+                },
+                "across_different_material": {
+                  "count": 223,
+                  "accepted_as_same": 50
+                },
+                "smooth_to_textured": {
+                  "count": 0,
+                  "accepted_as_same": 0
+                }
+              }
+            }
+          }
+        }
+      ],
+      "arms": {
+        "rgb": {
+          "classes": {
+            "same_plane": {
+              "count": 697985,
+              "accepted_as_same": 337971
+            },
+            "facing_change": {
+              "count": 33105,
+              "accepted_as_same": 3039
+            },
+            "parallel_plane_change": {
+              "count": 7899,
+              "accepted_as_same": 444
+            }
+          },
+          "facing_change_auc": 0.8134064600094982,
+          "parallel_plane_change_auc": 0.8668102825602184,
+          "same_plane_strata": {
+            "within_owner": {
+              "count": 640264,
+              "accepted_as_same": 318964
+            },
+            "across_same_material": {
+              "count": 53069,
+              "accepted_as_same": 18552
+            },
+            "across_different_material": {
+              "count": 4652,
+              "accepted_as_same": 455
+            },
+            "smooth_to_textured": {
+              "count": 0,
+              "accepted_as_same": 0
+            }
+          }
+        },
+        "rgb_depth": {
+          "classes": {
+            "same_plane": {
+              "count": 697985,
+              "accepted_as_same": 361658
+            },
+            "facing_change": {
+              "count": 33105,
+              "accepted_as_same": 3458
+            },
+            "parallel_plane_change": {
+              "count": 7899,
+              "accepted_as_same": 336
+            }
+          },
+          "facing_change_auc": 0.8299823141514063,
+          "parallel_plane_change_auc": 0.9264594530025181,
+          "same_plane_strata": {
+            "within_owner": {
+              "count": 640264,
+              "accepted_as_same": 346031
+            },
+            "across_same_material": {
+              "count": 53069,
+              "accepted_as_same": 15010
+            },
+            "across_different_material": {
+              "count": 4652,
+              "accepted_as_same": 617
+            },
+            "smooth_to_textured": {
+              "count": 0,
+              "accepted_as_same": 0
+            }
+          }
+        },
+        "rgb_normals": {
+          "classes": {
+            "same_plane": {
+              "count": 697985,
+              "accepted_as_same": 406334
+            },
+            "facing_change": {
+              "count": 33105,
+              "accepted_as_same": 2583
+            },
+            "parallel_plane_change": {
+              "count": 7899,
+              "accepted_as_same": 718
+            }
+          },
+          "facing_change_auc": 0.8903239141023307,
+          "parallel_plane_change_auc": 0.8656679613371682,
+          "same_plane_strata": {
+            "within_owner": {
+              "count": 640264,
+              "accepted_as_same": 382377
+            },
+            "across_same_material": {
+              "count": 53069,
+              "accepted_as_same": 23319
+            },
+            "across_different_material": {
+              "count": 4652,
+              "accepted_as_same": 638
+            },
+            "smooth_to_textured": {
+              "count": 0,
+              "accepted_as_same": 0
+            }
+          }
+        },
+        "rgb_depth_normals": {
+          "classes": {
+            "same_plane": {
+              "count": 697985,
+              "accepted_as_same": 439271
+            },
+            "facing_change": {
+              "count": 33105,
+              "accepted_as_same": 3428
+            },
+            "parallel_plane_change": {
+              "count": 7899,
+              "accepted_as_same": 525
+            }
+          },
+          "facing_change_auc": 0.887102707869558,
+          "parallel_plane_change_auc": 0.9213520449248124,
+          "same_plane_strata": {
+            "within_owner": {
+              "count": 640264,
+              "accepted_as_same": 418446
+            },
+            "across_same_material": {
+              "count": 53069,
+              "accepted_as_same": 19869
+            },
+            "across_different_material": {
+              "count": 4652,
+              "accepted_as_same": 956
+            },
+            "smooth_to_textured": {
+              "count": 0,
+              "accepted_as_same": 0
+            }
+          }
+        }
+      }
+    }
+  }
+}

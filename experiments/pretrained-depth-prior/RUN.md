@@ -2,6 +2,8 @@
 
 The question is whether a small Minecraft-specific geometry head can turn a frozen Depth Anything V2 map into more exact visible placements. This follows the [camera-relative pilot](../camera-relative/RUN.md), where directly substituting the archived model's relative-depth field improved position F1 while increasing false placements. The runtime comparison remains experimental.
 
+An older V1 result reinforces the need to measure the consumer. Depth Anything 3 improved a reference-assisted same-facing wall order probe from 90.82% to 97.73% against Depth Anything V2. Replacing the entire V1 map still lost 1,004 net correct output coordinates and lowered placement F1 on both reported follow-up splits. This round uses the pinned local V2 field, the simpler competitor already measured on these screenshots. [Archived Front 100 pretrained cue pilot](https://github.com/jeremyepling/minecraft-image-reconstruction/blob/fdade28/benchmark/reviews/front100-pretrained-pilot/README.md)
+
 ## Matched design and decision criteria
 
 Train two small residual depth heads with the same initialization, frozen RGB features, owner-balanced supervision, fitting images and update order. One head can also see a frozen Depth Anything V2 depth map. The control receives zero in the added channel. Both arms keep the existing camera pose estimate, ray, foreground, material evidence and voxel decoder fixed. Retain unmodified camera depth and the previous training-only affine conversion of the archived map as separate baselines.
@@ -67,4 +69,34 @@ $common = @('--root',$data,'--baseline',"$prior/baseline.pt",'--challenger',"$pr
 python -m training.depth_prior_pilot @common --snapshot "$snapshots/train.json" --train-cache "$prior/source-depth-train" --epochs 20 --seed 17 --shuffle-seed 17 --out "$out/depth-heads.pt"
 python -m evaluation.depth_prior_pilot @common --train "$snapshots/train.json" --primary "$snapshots/development.json" --secondary "$snapshots/secondary.json" --primary-cache "$prior/v1-full" --secondary-cache "$prior/source-depth-secondary" --secondary-control "$prior/secondary-depth.json" --head-checkpoint "$out/depth-heads.pt" --out "$out/depth-scores.json"
 python -m evaluation.depth_prior_vote_spread --root $data --camera-run $prior --scores "$out/depth-scores.json" --heads "$out/depth-heads.pt" --out "$out/vote-spread.json"
+```
+
+## Complementary pretrained cues at visible plane boundaries
+
+The useful role for MoGe here is selecting where local depth evidence can be shared. Fit four matched three-class linear scorers on the same 89,222 sampled adjacent pairs from 48 fitting images. The input measures color changes, normalized depth-map jumps and angular normal changes. Each scorer gets identical capacity and uses zeros for unavailable features. Supervision separates first-visible samples on the same signed plane, a change of facing, and a step between parallel planes. Held-out analysis uses the true visible foreground only as the grading population. The source scorer itself only consumes RGB and the optional maps.
+
+| Fold and input | Same-plane pairs accepted | Facing-change AUC | Parallel-plane-change AUC | False accepts across facing / parallel changes |
+| --- | ---: | ---: | ---: | ---: |
+| Primary · RGB | 60.5% | 0.875 | 0.905 | 7.4% / 5.3% |
+| Primary · RGB + depth | 62.0% | 0.870 | 0.943 | 9.5% / 3.7% |
+| Primary · RGB + normals | 66.0% | 0.920 | 0.903 | 6.6% / 7.5% |
+| Primary · RGB + both | 69.8% | 0.909 | 0.940 | 10.0% / 4.5% |
+| Secondary · RGB | 48.4% | 0.813 | 0.867 | 9.2% / 5.6% |
+| Secondary · RGB + depth | 51.8% | 0.830 | 0.926 | 10.4% / 4.3% |
+| Secondary · RGB + normals | 58.2% | 0.890 | 0.866 | 7.8% / 9.1% |
+| Secondary · RGB + both | 62.9% | 0.887 | 0.921 | 10.4% / 6.6% |
+
+Thresholds target a 5% false-join rate among fitting boundaries and stay fixed on evaluation. The combined head accepts more useful same-plane links and also admits more false links under several comparisons. AUC describes ranking, and the threshold still needs to earn its place at the placement consumer. The cue roles differ consistently by boundary type. The next decoder check lets the scores share local depth evidence only across immediate foreground neighbors, with a bounded correction. It will test whether better boundary evidence actually protects or improves exact placements.
+
+More than 91% of the held-out same-plane neighbor pairs are inside one photographed owner. Across different materials on the same plane, RGB plus both maps retained 825 of 4,120 links on primary and 956 of 4,652 on secondary, compared with 572 and 455 for RGB. For same-material links between different owners, the RGB-plus-normals arm was best on both folds, at 56.2% and 43.9% retention. No direct smooth-to-textured links qualifying for the material proxies occurred in these folds. The aggregate gain neither measures ruler transfer over a smooth face nor guarantees that links between separate blocks improve. [Continuity model and held-out strata](plane-continuity.json)
+
+Use the pinned cached runtime with Python 3.12 to infer MoGe fields and the PyTorch environment for the small classifier. Existing primary normal maps come from the archived replay. The fresh private caches add 48 training and 16 secondary maps, with one ONNX inference per screenshot and all raster/model hashes in the receipts. The split-guard check changed between the two cache runs. Numerical preprocessing is identical. [Training normals](normal-cache-train.receipt.json) · [Secondary normals](normal-cache-secondary.receipt.json)
+
+```powershell
+$legacy = '../../minecraft-image-reconstruction'
+$runtime = '../../workspace/artifacts/reconstruction-fixtures/runtime'
+foreach ($fold in 'train','secondary') {
+    & $scorePython -m evaluation.cache_pretrained_normals --root $data --snapshot "$snapshots/$fold.json" --legacy $legacy --runtime $runtime --threads 2 --out "$out/normal-cache-$fold"
+}
+python -m evaluation.pretrained_plane_continuity --root $data --train "$snapshots/train.json" --primary "$snapshots/development.json" --secondary "$snapshots/secondary.json" --train-depth "$prior/source-depth-train" --secondary-depth "$prior/source-depth-secondary" --train-normals "$out/normal-cache-train" --secondary-normals "$out/normal-cache-secondary" --primary-replay "$prior/v1-full" --out "$out/plane-continuity.json"
 ```
