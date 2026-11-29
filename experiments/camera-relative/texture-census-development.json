@@ -1,0 +1,450 @@
+{
+  "snapshot_sha256": "9675952400e72361f7d10cf5732316dcf13dc6f60151903f5413aa78844cc69e",
+  "producer_split": "train",
+  "script_sha256": "b7651d70cb1788cf4d4a856df95a6680ffc33e7684f518fb6dc18f24dced93eb",
+  "scope": "Reference-only census of visible full-cube unit faces. Material IDs are proxies for available texture. Connectivity follows observed face neighbors on one signed plane. No inference accuracy or shadow robustness is measured.",
+  "min_visible_pixels": 64,
+  "smooth_suffixes": [
+    "_terracotta",
+    "_concrete"
+  ],
+  "textured_suffixes": [
+    "_planks",
+    "_bricks",
+    "_tiles"
+  ],
+  "totals": {
+    "full_cube_owners_with_1_faces": 2669,
+    "full_cube_owners_with_2_faces": 880,
+    "eligible_full_cube_faces": 4534,
+    "smooth_faces": 2291,
+    "smooth_with_textured_on_plane": 0,
+    "smooth_with_textured_connected": 0,
+    "smooth_with_textured_one_step": 0,
+    "smooth_with_textured_three_steps": 0,
+    "frames_with_smooth": 8,
+    "frames_with_connected": 0,
+    "exact_lighting_pairs": 16,
+    "full_cube_owners_with_3_faces": 35,
+    "other_faces": 1613,
+    "textured_faces": 630
+  },
+  "frames": [
+    {
+      "id": "screen-wall-07-v0-p0-near-frontal-afternoon",
+      "family": "screen-wall",
+      "counts": {
+        "full_cube_owners_with_1_faces": 185,
+        "full_cube_owners_with_2_faces": 105,
+        "eligible_full_cube_faces": 395,
+        "smooth_faces": 395,
+        "smooth_with_textured_on_plane": 0,
+        "smooth_with_textured_connected": 0,
+        "smooth_with_textured_one_step": 0,
+        "smooth_with_textured_three_steps": 0,
+        "frames_with_smooth": 1,
+        "frames_with_connected": 0,
+        "exact_lighting_pairs": 1
+      },
+      "lighting_pair": {
+        "id": "screen-wall-07-v0-p0-near-frontal-noon",
+        "available": true,
+        "lighting": "noon",
+        "exact_label_and_world_hashes": true,
+        "exact_camera": true,
+        "different_rgb": true,
+        "frame_sha256": "14f5ec5fa31a4cf91e32c8c656b01d21e1e39865984434eae0138552317f41f9",
+        "measured_rgb_change": 3.507847644229889
+      }
+    },
+    {
+      "id": "screen-wall-18-v1-p1-left-afternoon",
+      "family": "screen-wall",
+      "counts": {
+        "full_cube_owners_with_1_faces": 104,
+        "full_cube_owners_with_2_faces": 101,
+        "full_cube_owners_with_3_faces": 3,
+        "eligible_full_cube_faces": 315,
+        "other_faces": 243,
+        "textured_faces": 72,
+        "frames_with_smooth": 0,
+        "frames_with_connected": 0,
+        "exact_lighting_pairs": 1
+      },
+      "lighting_pair": {
+        "id": "screen-wall-18-v1-p1-left-noon",
+        "available": true,
+        "lighting": "noon",
+        "exact_label_and_world_hashes": true,
+        "exact_camera": true,
+        "different_rgb": true,
+        "frame_sha256": "f85f3f959da379276f4e3a52470415b5ce889d3fd16bc468dd0c5984fb5daa59",
+        "measured_rgb_change": 2.1951533282646305
+      }
+    },
+    {
+      "id": "zigzag-wall-07-v0-p0-near-frontal-afternoon",
+      "family": "zigzag-wall",
+      "counts": {
+        "full_cube_owners_with_1_faces": 136,
+        "full_cube_owners_with_2_faces": 9,
+        "eligible_full_cube_faces": 154,
+        "other_faces": 139,
+        "textured_faces": 15,
+        "frames_with_smooth": 0,
+        "frames_with_connected": 0,
+        "exact_lighting_pairs": 1
+      },
+      "lighting_pair": {
+        "id": "zigzag-wall-07-v0-p0-near-frontal-noon",
+        "available": true,
+        "lighting": "noon",
+        "exact_label_and_world_hashes": true,
+        "exact_camera": true,
+        "different_rgb": true,
+        "frame_sha256": "ecd0fe2aa4c132a6f1ddaf2d4e01994cec84c44f05d35c37e5eb7ec016ba88b9",
+        "measured_rgb_change": 1.732180957419592
+      }
+    },
+    {
+      "id": "zigzag-wall-18-v1-p1-left-afternoon",
+      "family": "zigzag-wall",
+      "counts": {
+        "full_cube_owners_with_1_faces": 123,
+        "full_cube_owners_with_2_faces": 36,
+        "full_cube_owners_with_3_faces": 5,
+        "eligible_full_cube_faces": 210,
+        "smooth_faces": 210,
+        "smooth_with_textured_on_plane": 0,
+        "smooth_with_textured_connected": 0,
+        "smooth_with_textured_one_step": 0,
+        "smooth_with_textured_three_steps": 0,
+        "frames_with_smooth": 1,
+        "frames_with_connected": 0,
+        "exact_lighting_pairs": 1
+      },
+      "lighting_pair": {
+        "id": "zigzag-wall-18-v1-p1-left-noon",
+        "available": true,
+        "lighting": "noon",
+        "exact_label_and_world_hashes": true,
+        "exact_camera": true,
+        "different_rgb": true,
+        "frame_sha256": "189c52097cc74a7ec4d5ef442f8d1a6816e7a68cea819ee19870b6e4d550eefe",
+        "measured_rgb_change": 2.394756338147661
+      }
+    },
+    {
+      "id": "offset-piers-07-v0-p0-near-frontal-afternoon",
+      "family": "offset-piers",
+      "counts": {
+        "full_cube_owners_with_1_faces": 121,
+        "full_cube_owners_with_2_faces": 39,
+        "full_cube_owners_with_3_faces": 2,
+        "eligible_full_cube_faces": 205,
+        "smooth_faces": 205,
+        "smooth_with_textured_on_plane": 0,
+        "smooth_with_textured_connected": 0,
+        "smooth_with_textured_one_step": 0,
+        "smooth_with_textured_three_steps": 0,
+        "frames_with_smooth": 1,
+        "frames_with_connected": 0,
+        "exact_lighting_pairs": 1
+      },
+      "lighting_pair": {
+        "id": "offset-piers-07-v0-p0-near-frontal-noon",
+        "available": true,
+        "lighting": "noon",
+        "exact_label_and_world_hashes": true,
+        "exact_camera": true,
+        "different_rgb": true,
+        "frame_sha256": "ce1791041bc824111518349a35fa4bd5b089fadbf43037f2c0d99e9a29efdfda",
+        "measured_rgb_change": 2.6181200928675845
+      }
+    },
+    {
+      "id": "offset-piers-18-v1-p1-left-afternoon",
+      "family": "offset-piers",
+      "counts": {
+        "full_cube_owners_with_1_faces": 124,
+        "full_cube_owners_with_2_faces": 52,
+        "full_cube_owners_with_3_faces": 3,
+        "eligible_full_cube_faces": 237,
+        "other_faces": 183,
+        "textured_faces": 54,
+        "frames_with_smooth": 0,
+        "frames_with_connected": 0,
+        "exact_lighting_pairs": 1
+      },
+      "lighting_pair": {
+        "id": "offset-piers-18-v1-p1-left-noon",
+        "available": true,
+        "lighting": "noon",
+        "exact_label_and_world_hashes": true,
+        "exact_camera": true,
+        "different_rgb": true,
+        "frame_sha256": "03233f064f72816e9a4f3c01645dc2826c864ae9095b614e7f17f4967bffa2f8",
+        "measured_rgb_change": 1.858414119152887
+      }
+    },
+    {
+      "id": "cantilever-balcony-07-v0-p0-near-frontal-afternoon",
+      "family": "cantilever-balcony",
+      "counts": {
+        "full_cube_owners_with_1_faces": 232,
+        "full_cube_owners_with_2_faces": 36,
+        "eligible_full_cube_faces": 304,
+        "textured_faces": 206,
+        "other_faces": 98,
+        "frames_with_smooth": 0,
+        "frames_with_connected": 0,
+        "exact_lighting_pairs": 1
+      },
+      "lighting_pair": {
+        "id": "cantilever-balcony-07-v0-p0-near-frontal-noon",
+        "available": true,
+        "lighting": "noon",
+        "exact_label_and_world_hashes": true,
+        "exact_camera": true,
+        "different_rgb": true,
+        "frame_sha256": "4d23afb2f6e66b1d4aad90796fe72abdcf68e5de2921b6842918aa8bb01dda3e",
+        "measured_rgb_change": 1.6378037866233872
+      }
+    },
+    {
+      "id": "cantilever-balcony-18-v1-p1-left-afternoon",
+      "family": "cantilever-balcony",
+      "counts": {
+        "full_cube_owners_with_2_faces": 45,
+        "full_cube_owners_with_3_faces": 4,
+        "full_cube_owners_with_1_faces": 201,
+        "eligible_full_cube_faces": 303,
+        "smooth_faces": 303,
+        "smooth_with_textured_on_plane": 0,
+        "smooth_with_textured_connected": 0,
+        "smooth_with_textured_one_step": 0,
+        "smooth_with_textured_three_steps": 0,
+        "frames_with_smooth": 1,
+        "frames_with_connected": 0,
+        "exact_lighting_pairs": 1
+      },
+      "lighting_pair": {
+        "id": "cantilever-balcony-18-v1-p1-left-noon",
+        "available": true,
+        "lighting": "noon",
+        "exact_label_and_world_hashes": true,
+        "exact_camera": true,
+        "different_rgb": true,
+        "frame_sha256": "7b35f8d7a391a1e9b97907a88340fbd3223cc8a2ac3c467505e871b8ed3e320d",
+        "measured_rgb_change": 2.8666322697067357
+      }
+    },
+    {
+      "id": "hip-roof-07-v0-p0-near-frontal-afternoon",
+      "family": "hip-roof",
+      "counts": {
+        "full_cube_owners_with_1_faces": 227,
+        "full_cube_owners_with_2_faces": 66,
+        "eligible_full_cube_faces": 359,
+        "smooth_faces": 359,
+        "smooth_with_textured_on_plane": 0,
+        "smooth_with_textured_connected": 0,
+        "smooth_with_textured_one_step": 0,
+        "smooth_with_textured_three_steps": 0,
+        "frames_with_smooth": 1,
+        "frames_with_connected": 0,
+        "exact_lighting_pairs": 1
+      },
+      "lighting_pair": {
+        "id": "hip-roof-07-v0-p0-near-frontal-noon",
+        "available": true,
+        "lighting": "noon",
+        "exact_label_and_world_hashes": true,
+        "exact_camera": true,
+        "different_rgb": true,
+        "frame_sha256": "7728ab2457ec50fd69ba224b924107599fba991e39b4fdf599a84fa307a60315",
+        "measured_rgb_change": 2.5955423960101487
+      }
+    },
+    {
+      "id": "hip-roof-18-v1-p1-left-afternoon",
+      "family": "hip-roof",
+      "counts": {
+        "full_cube_owners_with_2_faces": 62,
+        "full_cube_owners_with_3_faces": 3,
+        "full_cube_owners_with_1_faces": 201,
+        "eligible_full_cube_faces": 334,
+        "other_faces": 334,
+        "frames_with_smooth": 0,
+        "frames_with_connected": 0,
+        "exact_lighting_pairs": 1
+      },
+      "lighting_pair": {
+        "id": "hip-roof-18-v1-p1-left-noon",
+        "available": true,
+        "lighting": "noon",
+        "exact_label_and_world_hashes": true,
+        "exact_camera": true,
+        "different_rgb": true,
+        "frame_sha256": "2165fa5e438c4c6f887a975e5097c79e24bff88a7f597f7095f436377152f4ac",
+        "measured_rgb_change": 1.8139072240341814
+      }
+    },
+    {
+      "id": "covered-bridge-07-v0-p0-near-frontal-afternoon",
+      "family": "covered-bridge",
+      "counts": {
+        "full_cube_owners_with_1_faces": 71,
+        "full_cube_owners_with_2_faces": 71,
+        "eligible_full_cube_faces": 213,
+        "textured_faces": 213,
+        "frames_with_smooth": 0,
+        "frames_with_connected": 0,
+        "exact_lighting_pairs": 1
+      },
+      "lighting_pair": {
+        "id": "covered-bridge-07-v0-p0-near-frontal-noon",
+        "available": true,
+        "lighting": "noon",
+        "exact_label_and_world_hashes": true,
+        "exact_camera": true,
+        "different_rgb": true,
+        "frame_sha256": "5cee26b4d0eb5b9e4e770777455b3ce1e7ff449cf4dc708639faf7d32bfe54b6",
+        "measured_rgb_change": 1.9013111402202827
+      }
+    },
+    {
+      "id": "covered-bridge-18-v1-p1-left-afternoon",
+      "family": "covered-bridge",
+      "counts": {
+        "full_cube_owners_with_2_faces": 66,
+        "full_cube_owners_with_3_faces": 2,
+        "full_cube_owners_with_1_faces": 89,
+        "eligible_full_cube_faces": 227,
+        "smooth_faces": 227,
+        "smooth_with_textured_on_plane": 0,
+        "smooth_with_textured_connected": 0,
+        "smooth_with_textured_one_step": 0,
+        "smooth_with_textured_three_steps": 0,
+        "frames_with_smooth": 1,
+        "frames_with_connected": 0,
+        "exact_lighting_pairs": 1
+      },
+      "lighting_pair": {
+        "id": "covered-bridge-18-v1-p1-left-noon",
+        "available": true,
+        "lighting": "noon",
+        "exact_label_and_world_hashes": true,
+        "exact_camera": true,
+        "different_rgb": true,
+        "frame_sha256": "dcc41f41eaf89c2cd7800a2b167d666a62a9d9071185d7d982782e39dac6a353",
+        "measured_rgb_change": 3.086402326734136
+      }
+    },
+    {
+      "id": "staggered-pavilions-07-v0-p0-near-frontal-afternoon",
+      "family": "staggered-pavilions",
+      "counts": {
+        "full_cube_owners_with_1_faces": 357,
+        "full_cube_owners_with_2_faces": 64,
+        "full_cube_owners_with_3_faces": 1,
+        "eligible_full_cube_faces": 488,
+        "smooth_faces": 488,
+        "smooth_with_textured_on_plane": 0,
+        "smooth_with_textured_connected": 0,
+        "smooth_with_textured_one_step": 0,
+        "smooth_with_textured_three_steps": 0,
+        "frames_with_smooth": 1,
+        "frames_with_connected": 0,
+        "exact_lighting_pairs": 1
+      },
+      "lighting_pair": {
+        "id": "staggered-pavilions-07-v0-p0-near-frontal-noon",
+        "available": true,
+        "lighting": "noon",
+        "exact_label_and_world_hashes": true,
+        "exact_camera": true,
+        "different_rgb": true,
+        "frame_sha256": "170d88268b9f2f9b8a7257944925da03000f9053dd8f7cb274cbde182264f098",
+        "measured_rgb_change": 4.503085511834999
+      }
+    },
+    {
+      "id": "staggered-pavilions-18-v1-p1-left-afternoon",
+      "family": "staggered-pavilions",
+      "counts": {
+        "full_cube_owners_with_2_faces": 56,
+        "full_cube_owners_with_3_faces": 3,
+        "full_cube_owners_with_1_faces": 453,
+        "eligible_full_cube_faces": 574,
+        "other_faces": 574,
+        "frames_with_smooth": 0,
+        "frames_with_connected": 0,
+        "exact_lighting_pairs": 1
+      },
+      "lighting_pair": {
+        "id": "staggered-pavilions-18-v1-p1-left-noon",
+        "available": true,
+        "lighting": "noon",
+        "exact_label_and_world_hashes": true,
+        "exact_camera": true,
+        "different_rgb": true,
+        "frame_sha256": "47da8e739982dc25461e44830da5ca705c08700f89e82fc4d183ed1c022f4db1",
+        "measured_rgb_change": 2.0179276968526896
+      }
+    },
+    {
+      "id": "staggered-monuments-07-v0-p0-near-frontal-afternoon",
+      "family": "staggered-monuments",
+      "counts": {
+        "full_cube_owners_with_1_faces": 26,
+        "full_cube_owners_with_2_faces": 37,
+        "full_cube_owners_with_3_faces": 4,
+        "eligible_full_cube_faces": 112,
+        "textured_faces": 70,
+        "other_faces": 42,
+        "frames_with_smooth": 0,
+        "frames_with_connected": 0,
+        "exact_lighting_pairs": 1
+      },
+      "lighting_pair": {
+        "id": "staggered-monuments-07-v0-p0-near-frontal-noon",
+        "available": true,
+        "lighting": "noon",
+        "exact_label_and_world_hashes": true,
+        "exact_camera": true,
+        "different_rgb": true,
+        "frame_sha256": "4db2bb835fe8e71ece6eee63cb42fd6542d6470a084c0ef5770086b52a7ebfb6",
+        "measured_rgb_change": 1.8215760899983209
+      }
+    },
+    {
+      "id": "staggered-monuments-18-v1-p1-left-afternoon",
+      "family": "staggered-monuments",
+      "counts": {
+        "full_cube_owners_with_2_faces": 35,
+        "full_cube_owners_with_3_faces": 5,
+        "full_cube_owners_with_1_faces": 19,
+        "eligible_full_cube_faces": 104,
+        "smooth_faces": 104,
+        "smooth_with_textured_on_plane": 0,
+        "smooth_with_textured_connected": 0,
+        "smooth_with_textured_one_step": 0,
+        "smooth_with_textured_three_steps": 0,
+        "frames_with_smooth": 1,
+        "frames_with_connected": 0,
+        "exact_lighting_pairs": 1
+      },
+      "lighting_pair": {
+        "id": "staggered-monuments-18-v1-p1-left-noon",
+        "available": true,
+        "lighting": "noon",
+        "exact_label_and_world_hashes": true,
+        "exact_camera": true,
+        "different_rgb": true,
+        "frame_sha256": "186ab2672d753dd764ab4d7afa974bb44ad3dc96d4d6c7890f5a11f8d1225995",
+        "measured_rgb_change": 3.0705905016464694
+      }
+    }
+  ]
+}

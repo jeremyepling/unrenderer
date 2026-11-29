@@ -1,0 +1,2062 @@
+{
+  "scope": "development",
+  "captured_split": "train",
+  "train_sha256": "e9a61164ddc1024ca535bfb65849b75fe7f6fe95353e6db813e5dfd693986c75",
+  "snapshot_sha256": "9675952400e72361f7d10cf5732316dcf13dc6f60151903f5413aa78844cc69e",
+  "baseline_sha256": "be56fc5b7698c44c0f3e5329cb382dc513f45aa1ae8be92c106bfdb1a9709810",
+  "challenger_sha256": "64794783a96493ebab27b5a8f170bc9615778e5cdd2b9c92ac099f6da2578c54",
+  "depth_calibration_sha256": "83df5b031a6940fbada27cf967ee63170b94f710977cdb665e1ca99d71981c33",
+  "v1_scores_sha256": "2714a48a1fd3965129b0429fb2e1707f720e873a7b79979e4238ab1410a3f706",
+  "legacy_revision": "fb1c5e76d3ac0a51cbe00b277de9b51a19db17e9",
+  "evaluator_sha256": "6c130b55aae6e912e017fabe83c3940b4dd82167e665f40dfd0d5b0f2943d879",
+  "alignment": {
+    "pixel_radius": 6,
+    "turns_degrees": [
+      0,
+      90,
+      180,
+      270
+    ],
+    "minimum_support": 4,
+    "minimum_margin": 2,
+    "noncollinear": true,
+    "matching": "Nearest native winner to each unique decoded V1 cell center"
+  },
+  "admission": "Keep every decoded V1 voxel and ID. Extras require a noncolliding transformed position, a winner outside the V1 selected chart-cell projections, and exact-XYZ vote support.",
+  "scoring": "Source-aligned candidates inherit the original V1 registration. The oracle independently registers the native build against visible truth with translation only. It estimates opportunity for the same frozen evidence and gate and is not used to make source decisions.",
+  "v1": {
+    "correct": 480,
+    "missing": 4085,
+    "extras": 651,
+    "correct_id": 268,
+    "own": 205,
+    "own_id": 183,
+    "placement_f1": 0.16853932584269662,
+    "typed_f1": 0.09410112359550561,
+    "frames": [
+      {
+        "id": "screen-wall-07-v0-p0-near-frontal-afternoon",
+        "family": "screen-wall",
+        "correct": 5,
+        "missing": 301,
+        "extras": 0,
+        "correct_id": 4,
+        "own": 0,
+        "own_id": 0,
+        "registration": [
+          4992,
+          148,
+          18
+        ]
+      },
+      {
+        "id": "screen-wall-18-v1-p1-left-afternoon",
+        "family": "screen-wall",
+        "correct": 0,
+        "missing": 312,
+        "extras": 0,
+        "correct_id": 0,
+        "own": 0,
+        "own_id": 0,
+        "registration": [
+          0,
+          0,
+          0
+        ]
+      },
+      {
+        "id": "zigzag-wall-07-v0-p0-near-frontal-afternoon",
+        "family": "zigzag-wall",
+        "correct": 48,
+        "missing": 101,
+        "extras": 0,
+        "correct_id": 48,
+        "own": 48,
+        "own_id": 48,
+        "registration": [
+          394,
+          153,
+          18
+        ]
+      },
+      {
+        "id": "zigzag-wall-18-v1-p1-left-afternoon",
+        "family": "zigzag-wall",
+        "correct": 79,
+        "missing": 159,
+        "extras": 0,
+        "correct_id": 51,
+        "own": 0,
+        "own_id": 0,
+        "registration": [
+          1537,
+          149,
+          10
+        ]
+      },
+      {
+        "id": "offset-piers-07-v0-p0-near-frontal-afternoon",
+        "family": "offset-piers",
+        "correct": 12,
+        "missing": 151,
+        "extras": 0,
+        "correct_id": 8,
+        "own": 12,
+        "own_id": 8,
+        "registration": [
+          8064,
+          155,
+          12
+        ]
+      },
+      {
+        "id": "offset-piers-18-v1-p1-left-afternoon",
+        "family": "offset-piers",
+        "correct": 42,
+        "missing": 254,
+        "extras": 7,
+        "correct_id": 5,
+        "own": 0,
+        "own_id": 0,
+        "registration": [
+          9218,
+          148,
+          10
+        ]
+      },
+      {
+        "id": "cantilever-balcony-07-v0-p0-near-frontal-afternoon",
+        "family": "cantilever-balcony",
+        "correct": 25,
+        "missing": 246,
+        "extras": 158,
+        "correct_id": 0,
+        "own": 0,
+        "own_id": 0,
+        "registration": [
+          3397,
+          156,
+          16
+        ]
+      },
+      {
+        "id": "cantilever-balcony-18-v1-p1-left-afternoon",
+        "family": "cantilever-balcony",
+        "correct": 33,
+        "missing": 343,
+        "extras": 44,
+        "correct_id": 0,
+        "own": 2,
+        "own_id": 0,
+        "registration": [
+          4599,
+          161,
+          16
+        ]
+      },
+      {
+        "id": "hip-roof-07-v0-p0-near-frontal-afternoon",
+        "family": "hip-roof",
+        "correct": 56,
+        "missing": 246,
+        "extras": 0,
+        "correct_id": 51,
+        "own": 56,
+        "own_id": 51,
+        "registration": [
+          11149,
+          150,
+          16
+        ]
+      },
+      {
+        "id": "hip-roof-18-v1-p1-left-afternoon",
+        "family": "hip-roof",
+        "correct": 0,
+        "missing": 425,
+        "extras": 0,
+        "correct_id": 0,
+        "own": 0,
+        "own_id": 0,
+        "registration": [
+          0,
+          0,
+          0
+        ]
+      },
+      {
+        "id": "covered-bridge-07-v0-p0-near-frontal-afternoon",
+        "family": "covered-bridge",
+        "correct": 43,
+        "missing": 121,
+        "extras": 0,
+        "correct_id": 43,
+        "own": 43,
+        "own_id": 43,
+        "registration": [
+          6537,
+          154,
+          18
+        ]
+      },
+      {
+        "id": "covered-bridge-18-v1-p1-left-afternoon",
+        "family": "covered-bridge",
+        "correct": 15,
+        "missing": 217,
+        "extras": 0,
+        "correct_id": 15,
+        "own": 0,
+        "own_id": 0,
+        "registration": [
+          7691,
+          160,
+          13
+        ]
+      },
+      {
+        "id": "staggered-pavilions-07-v0-p0-near-frontal-afternoon",
+        "family": "staggered-pavilions",
+        "correct": 44,
+        "missing": 403,
+        "extras": 0,
+        "correct_id": 33,
+        "own": 44,
+        "own_id": 33,
+        "registration": [
+          1920,
+          151,
+          15
+        ]
+      },
+      {
+        "id": "staggered-pavilions-18-v1-p1-left-afternoon",
+        "family": "staggered-pavilions",
+        "correct": 59,
+        "missing": 665,
+        "extras": 35,
+        "correct_id": 6,
+        "own": 0,
+        "own_id": 0,
+        "registration": [
+          3080,
+          161,
+          20
+        ]
+      },
+      {
+        "id": "staggered-monuments-07-v0-p0-near-frontal-afternoon",
+        "family": "staggered-monuments",
+        "correct": 14,
+        "missing": 59,
+        "extras": 407,
+        "correct_id": 0,
+        "own": 0,
+        "own_id": 0,
+        "registration": [
+          9598,
+          154,
+          7
+        ]
+      },
+      {
+        "id": "staggered-monuments-18-v1-p1-left-afternoon",
+        "family": "staggered-monuments",
+        "correct": 5,
+        "missing": 82,
+        "extras": 0,
+        "correct_id": 4,
+        "own": 0,
+        "own_id": 0,
+        "registration": [
+          10753,
+          147,
+          19
+        ]
+      }
+    ],
+    "families": {
+      "cantilever-balcony": {
+        "correct": 58,
+        "missing": 589,
+        "extras": 202,
+        "correct_id": 0,
+        "own": 2,
+        "own_id": 0,
+        "placement_f1": 0.1278941565600882,
+        "typed_f1": 0.0
+      },
+      "covered-bridge": {
+        "correct": 58,
+        "missing": 338,
+        "extras": 0,
+        "correct_id": 58,
+        "own": 43,
+        "own_id": 43,
+        "placement_f1": 0.2555066079295154,
+        "typed_f1": 0.2555066079295154
+      },
+      "hip-roof": {
+        "correct": 56,
+        "missing": 671,
+        "extras": 0,
+        "correct_id": 51,
+        "own": 56,
+        "own_id": 51,
+        "placement_f1": 0.14303959131545338,
+        "typed_f1": 0.13026819923371646
+      },
+      "offset-piers": {
+        "correct": 54,
+        "missing": 405,
+        "extras": 7,
+        "correct_id": 13,
+        "own": 12,
+        "own_id": 8,
+        "placement_f1": 0.2076923076923077,
+        "typed_f1": 0.05
+      },
+      "screen-wall": {
+        "correct": 5,
+        "missing": 613,
+        "extras": 0,
+        "correct_id": 4,
+        "own": 0,
+        "own_id": 0,
+        "placement_f1": 0.016051364365971106,
+        "typed_f1": 0.012841091492776886
+      },
+      "staggered-monuments": {
+        "correct": 19,
+        "missing": 141,
+        "extras": 407,
+        "correct_id": 4,
+        "own": 0,
+        "own_id": 0,
+        "placement_f1": 0.06484641638225255,
+        "typed_f1": 0.013651877133105802
+      },
+      "staggered-pavilions": {
+        "correct": 103,
+        "missing": 1068,
+        "extras": 35,
+        "correct_id": 39,
+        "own": 44,
+        "own_id": 33,
+        "placement_f1": 0.1573720397249809,
+        "typed_f1": 0.059587471352177235
+      },
+      "zigzag-wall": {
+        "correct": 127,
+        "missing": 260,
+        "extras": 0,
+        "correct_id": 99,
+        "own": 48,
+        "own_id": 48,
+        "placement_f1": 0.49416342412451364,
+        "typed_f1": 0.3852140077821012
+      }
+    }
+  },
+  "frames": [
+    {
+      "id": "screen-wall-07-v0-p0-near-frontal-afternoon",
+      "family": "screen-wall",
+      "rgb_sha256": "8992af8c94c78b59704696f7d1a5e36efe0b4b33e0d7a959c166524c5d27d2cd",
+      "v1_artifacts": {
+        "pack": "080fb8dedd50771451eb753b29884f1d6404a470fa13b8a66a6c6ca5ab05dd44",
+        "assembly": "679287119a96b2ee116bba9d42b47db4fb871a5534d0a6c94a468d978311dbf4",
+        "charts": "1417aa858f01de4d1a58836b8a68ddae1e0647cbfd7787207202b8d966d7a4c3"
+      },
+      "depth_sha256": "12292c80aa134432f9f31233df17b8bb39be1e00788aa87fb0f42514ae8dae10",
+      "v1_selected_projection_cells": 5,
+      "footprint_patches": 383,
+      "arms": {
+        "v1_global_affine": {
+          "accepted": false,
+          "correspondence_count": 2,
+          "support": 1,
+          "next_support": 1,
+          "noncollinear": false,
+          "turn": 0,
+          "translation": [
+            8,
+            -7,
+            12
+          ],
+          "agreement_audit": {
+            "same_photographed_owner": 1,
+            "same_owner_at_correct_coordinate": 0,
+            "same_owner_at_wrong_coordinate": 1,
+            "different_photographed_owners": 0,
+            "missing_photographed_owner": 0,
+            "v1_chart_center_at_correct_coordinate": 0,
+            "native_winner_at_correct_coordinate": 0,
+            "shared_coordinate_hit": 1
+          },
+          "camera_independent_reference_registration": [
+            5009,
+            143,
+            18
+          ],
+          "camera_winners": 916,
+          "camera_build_sha256": "7f7f4d22712cd355dbb19606c3b3004d0364a8a199b4e1cedce2eeec465030ef"
+        }
+      }
+    },
+    {
+      "id": "screen-wall-18-v1-p1-left-afternoon",
+      "family": "screen-wall",
+      "rgb_sha256": "0f58b30dd0950160ca78c99e49113b361db56132818a767898cbf8e8dc69568a",
+      "v1_artifacts": {
+        "pack": "4eb7880dc9930c6ee96f5b8fbaf0543746c2c1430e46918692fa43eb7aa6b803",
+        "assembly": "6af71ea7da97a65446f9021af411b89d0355bf720b01a8a5f1f7292c5467e407",
+        "charts": "052110e641960dc07ddac4d664ef561bae5cac2d166dabf8ca97551c634fe739"
+      },
+      "depth_sha256": "5da79ee7f54ff9fde930dc849aeea2e384b7319e13e22f0c1d6ce230d9a2b05f",
+      "v1_selected_projection_cells": 0,
+      "footprint_patches": 0,
+      "arms": {
+        "v1_global_affine": {
+          "accepted": false,
+          "correspondence_count": 0,
+          "support": 0,
+          "next_support": 0,
+          "noncollinear": false,
+          "turn": null,
+          "translation": null,
+          "agreement_audit": {
+            "same_photographed_owner": 0,
+            "same_owner_at_correct_coordinate": 0,
+            "same_owner_at_wrong_coordinate": 0,
+            "different_photographed_owners": 0,
+            "missing_photographed_owner": 0,
+            "v1_chart_center_at_correct_coordinate": 0,
+            "native_winner_at_correct_coordinate": 0,
+            "shared_coordinate_hit": 0
+          },
+          "camera_independent_reference_registration": [
+            6143,
+            158,
+            15
+          ],
+          "camera_winners": 824,
+          "camera_build_sha256": "496cbe6004d0a244d0ae98a9d324833d13267f8633fad7a4b4a4e669a97029ea"
+        }
+      }
+    },
+    {
+      "id": "zigzag-wall-07-v0-p0-near-frontal-afternoon",
+      "family": "zigzag-wall",
+      "rgb_sha256": "49558335b6e79eaad10d95e11193483a7d84d82803ffd4461e9cd9ac047ee872",
+      "v1_artifacts": {
+        "pack": "22fa38fa27984c8512de674626683f64802d07518987750a103b2efc60c1f2ed",
+        "assembly": "f38d371b0003069626463a8806266d3b0074e540e962cf4fed82e8678a39a711",
+        "charts": "612949a27a76fae71881a9174c78c8dcbab7f8b69c42cc8bf894dcf45fc05508"
+      },
+      "depth_sha256": "1e04722935de6ee29d0cf9786eeb981f19a2272231261d1c83d0b4db1daef960",
+      "v1_selected_projection_cells": 48,
+      "footprint_patches": 18698,
+      "arms": {
+        "v1_global_affine": {
+          "accepted": false,
+          "correspondence_count": 2,
+          "support": 1,
+          "next_support": 1,
+          "noncollinear": false,
+          "turn": 0,
+          "translation": [
+            -1,
+            3,
+            -4
+          ],
+          "agreement_audit": {
+            "same_photographed_owner": 1,
+            "same_owner_at_correct_coordinate": 1,
+            "same_owner_at_wrong_coordinate": 0,
+            "different_photographed_owners": 0,
+            "missing_photographed_owner": 0,
+            "v1_chart_center_at_correct_coordinate": 1,
+            "native_winner_at_correct_coordinate": 1,
+            "shared_coordinate_hit": 1
+          },
+          "camera_independent_reference_registration": [
+            394,
+            155,
+            14
+          ],
+          "camera_winners": 507,
+          "camera_build_sha256": "c18e394e8821b3fe04ff7066cc414a0f6d19d7bff6c47c7d75954eb976844175"
+        }
+      }
+    },
+    {
+      "id": "zigzag-wall-18-v1-p1-left-afternoon",
+      "family": "zigzag-wall",
+      "rgb_sha256": "72435b2921e60cf3285f255095cd378dc0f2c988020c97b315ff3a7ee44aa693",
+      "v1_artifacts": {
+        "pack": "8d2e525cb3506db7395e92a747b913ab70bf78d3e46f62ebfe6f946b25d80cae",
+        "assembly": "21a47a0f4dd469befc212be14741284cd2b8a5561be559dbba175133b147c6ea",
+        "charts": "e52e8db921988da722868f484cf10463353f3b1559b918a5e0a19affa8e8a82e"
+      },
+      "depth_sha256": "856fc4dc514b7da05f7de0c799819ea594a9b04bc6ec79ae9776d2244206b8a4",
+      "v1_selected_projection_cells": 79,
+      "footprint_patches": 11116,
+      "arms": {
+        "v1_global_affine": {
+          "accepted": false,
+          "correspondence_count": 12,
+          "support": 3,
+          "next_support": 2,
+          "noncollinear": true,
+          "turn": 0,
+          "translation": [
+            -7,
+            10,
+            -3
+          ],
+          "agreement_audit": {
+            "same_photographed_owner": 3,
+            "same_owner_at_correct_coordinate": 0,
+            "same_owner_at_wrong_coordinate": 3,
+            "different_photographed_owners": 0,
+            "missing_photographed_owner": 0,
+            "v1_chart_center_at_correct_coordinate": 0,
+            "native_winner_at_correct_coordinate": 0,
+            "shared_coordinate_hit": 3
+          },
+          "camera_independent_reference_registration": [
+            1534,
+            156,
+            10
+          ],
+          "camera_winners": 841,
+          "camera_build_sha256": "5650d50393fbe52ecf35e4b3f21b85be9ec4ef2df4173cf8cd47192ad93aa848"
+        }
+      }
+    },
+    {
+      "id": "offset-piers-07-v0-p0-near-frontal-afternoon",
+      "family": "offset-piers",
+      "rgb_sha256": "99313e0fbfe2789635693e0ca3316251da2657c16a4bdfbc7e7adeeed9ae1595",
+      "v1_artifacts": {
+        "pack": "46caccdaf04bcc6f8bd24b0407a6ba2bf5042147ea8bb636a07930b5dd24fae6",
+        "assembly": "e4db27aed385584551d144e379181372c71b9cce18da368704e27bcf59092343",
+        "charts": "411920b0e82ada96a46ba0f66592a86c07c33ed96c142a9891c05d59d9d8778f"
+      },
+      "depth_sha256": "2e6f7b2d654e0a5f33ab9f5cd6374482ef0b2d7fddc0ec3019ab3d09a5527965",
+      "v1_selected_projection_cells": 12,
+      "footprint_patches": 4264,
+      "arms": {
+        "v1_global_affine": {
+          "accepted": false,
+          "correspondence_count": 0,
+          "support": 0,
+          "next_support": 0,
+          "noncollinear": false,
+          "turn": null,
+          "translation": null,
+          "agreement_audit": {
+            "same_photographed_owner": 0,
+            "same_owner_at_correct_coordinate": 0,
+            "same_owner_at_wrong_coordinate": 0,
+            "different_photographed_owners": 0,
+            "missing_photographed_owner": 0,
+            "v1_chart_center_at_correct_coordinate": 0,
+            "native_winner_at_correct_coordinate": 0,
+            "shared_coordinate_hit": 0
+          },
+          "camera_independent_reference_registration": [
+            8072,
+            153,
+            14
+          ],
+          "camera_winners": 821,
+          "camera_build_sha256": "977f2cac2c8fed8ffcbebffeeb41b6ab8052ebdda3daac06097a0e0fea5eb2c5"
+        }
+      }
+    },
+    {
+      "id": "offset-piers-18-v1-p1-left-afternoon",
+      "family": "offset-piers",
+      "rgb_sha256": "02e74c6cb21d4b36b204fcffaecf51b46ce77fd0d8a07f309447b71164aeefeb",
+      "v1_artifacts": {
+        "pack": "c096fccc4e94c23c3e78a7bab62c496651867a58be2fc7f32e33fc338a84797c",
+        "assembly": "959b533a03159fa6d9fddf6541b9b03c75a8655829db2876d29e018a1d702652",
+        "charts": "11ce721ac7cf4bb243232d735323ce7fb684966d6cde32d97d40556b9da7cc16"
+      },
+      "depth_sha256": "aca557a479fd9b31ff72d72689362f5a942b5ba47d7f4eb94743eff10da2d50a",
+      "v1_selected_projection_cells": 49,
+      "footprint_patches": 4079,
+      "arms": {
+        "v1_global_affine": {
+          "accepted": false,
+          "correspondence_count": 11,
+          "support": 3,
+          "next_support": 3,
+          "noncollinear": true,
+          "turn": 0,
+          "translation": [
+            0,
+            14,
+            2
+          ],
+          "agreement_audit": {
+            "same_photographed_owner": 3,
+            "same_owner_at_correct_coordinate": 0,
+            "same_owner_at_wrong_coordinate": 3,
+            "different_photographed_owners": 0,
+            "missing_photographed_owner": 0,
+            "v1_chart_center_at_correct_coordinate": 0,
+            "native_winner_at_correct_coordinate": 0,
+            "shared_coordinate_hit": 2
+          },
+          "camera_independent_reference_registration": [
+            9225,
+            158,
+            13
+          ],
+          "camera_winners": 867,
+          "camera_build_sha256": "c15534228fed02e18bf5fba635ad325857ab515737e6ef1463f80e549b219e02"
+        }
+      }
+    },
+    {
+      "id": "cantilever-balcony-07-v0-p0-near-frontal-afternoon",
+      "family": "cantilever-balcony",
+      "rgb_sha256": "e43e1482768adaa5ab60a9e1181df4083df99f19380208a65c61f7b79ad94fe6",
+      "v1_artifacts": {
+        "pack": "82ca9fb7fdad58f8f8c06e569e7e95b1654a3b7c956fbc347f2d5748c06829d2",
+        "assembly": "077dca8a73fa65dd8782b73f47e8b896b43fcad3af4ad84fc0124732977e060b",
+        "charts": "72ec4519edbeab141a00ab4f0d2986b7d47db595a137acb68f22f5addcff4b3c"
+      },
+      "depth_sha256": "34cbc384666ad6d4990fa7aa97ca37e10600adfeba5c6757d701909593cd13d1",
+      "v1_selected_projection_cells": 183,
+      "footprint_patches": 5011,
+      "arms": {
+        "v1_global_affine": {
+          "accepted": false,
+          "correspondence_count": 5,
+          "support": 2,
+          "next_support": 2,
+          "noncollinear": false,
+          "turn": 0,
+          "translation": [
+            37,
+            -12,
+            -4
+          ],
+          "agreement_audit": {
+            "same_photographed_owner": 2,
+            "same_owner_at_correct_coordinate": 0,
+            "same_owner_at_wrong_coordinate": 2,
+            "different_photographed_owners": 0,
+            "missing_photographed_owner": 0,
+            "v1_chart_center_at_correct_coordinate": 0,
+            "native_winner_at_correct_coordinate": 0,
+            "shared_coordinate_hit": 0
+          },
+          "camera_independent_reference_registration": [
+            3455,
+            143,
+            15
+          ],
+          "camera_winners": 997,
+          "camera_build_sha256": "b3c5b84f9cd52288b44fb9c118b9eac06029c86e2f2c35b12532a1d4c71b773c"
+        }
+      }
+    },
+    {
+      "id": "cantilever-balcony-18-v1-p1-left-afternoon",
+      "family": "cantilever-balcony",
+      "rgb_sha256": "84b449ebd1accaea53a831c74f262a5ee2932ea610e12d14c060f9ce045c7f88",
+      "v1_artifacts": {
+        "pack": "71c32eb165f72b2dde9187b4b1062ffa2b360aa49c34488b391fb3cb915a2cdd",
+        "assembly": "30168d199c3579a3707bf1403ef893b99345195d398b073dce9e349d954cd464",
+        "charts": "e2bea4a0f938bb23c9467b46f05fa47b7b2b123c8644e2c86fc321008a2de111"
+      },
+      "depth_sha256": "2641114100c07d0e197b8a90fc859d0e7b8edb5d14c160712a3ad1d8cfbb6f8c",
+      "v1_selected_projection_cells": 77,
+      "footprint_patches": 1487,
+      "arms": {
+        "v1_global_affine": {
+          "accepted": false,
+          "correspondence_count": 2,
+          "support": 1,
+          "next_support": 1,
+          "noncollinear": false,
+          "turn": 0,
+          "translation": [
+            2,
+            -11,
+            0
+          ],
+          "agreement_audit": {
+            "same_photographed_owner": 1,
+            "same_owner_at_correct_coordinate": 0,
+            "same_owner_at_wrong_coordinate": 1,
+            "different_photographed_owners": 0,
+            "missing_photographed_owner": 0,
+            "v1_chart_center_at_correct_coordinate": 0,
+            "native_winner_at_correct_coordinate": 0,
+            "shared_coordinate_hit": 0
+          },
+          "camera_independent_reference_registration": [
+            4609,
+            152,
+            14
+          ],
+          "camera_winners": 740,
+          "camera_build_sha256": "7618c1e918b74b33e655cb88d4c7f9e572c62e6c2e74020bd17caab754157c7f"
+        }
+      }
+    },
+    {
+      "id": "hip-roof-07-v0-p0-near-frontal-afternoon",
+      "family": "hip-roof",
+      "rgb_sha256": "76732da9c16e9772d77620e1eb18f6b7a7da022357c66a06c5429532866f1578",
+      "v1_artifacts": {
+        "pack": "56b5cb023e41bc0fa575b6e814a4e7da7de3f98cd9a417739b50157e453373ff",
+        "assembly": "a2c0422d04187958bfb50a9e604363ccbeec59ae21ab43856da62bbfad11980d",
+        "charts": "036d4a1b3d2b80fa47222e19455dcc4d2648105c15fe1c9144f29b3d763fac46"
+      },
+      "depth_sha256": "1d2a705cb9cbec95b12bc3cf2581013f4765de8b4f5785094e6cbe1f3f6e5373",
+      "v1_selected_projection_cells": 56,
+      "footprint_patches": 6929,
+      "arms": {
+        "v1_global_affine": {
+          "accepted": false,
+          "correspondence_count": 5,
+          "support": 3,
+          "next_support": 3,
+          "noncollinear": false,
+          "turn": 0,
+          "translation": [
+            -6,
+            7,
+            -7
+          ],
+          "agreement_audit": {
+            "same_photographed_owner": 3,
+            "same_owner_at_correct_coordinate": 3,
+            "same_owner_at_wrong_coordinate": 0,
+            "different_photographed_owners": 0,
+            "missing_photographed_owner": 0,
+            "v1_chart_center_at_correct_coordinate": 3,
+            "native_winner_at_correct_coordinate": 3,
+            "shared_coordinate_hit": 3
+          },
+          "camera_independent_reference_registration": [
+            11142,
+            157,
+            9
+          ],
+          "camera_winners": 562,
+          "camera_build_sha256": "abf4295ab007b4efd102a4ceb53f5d2463af5c022741172c0206e3391303e0f6"
+        }
+      }
+    },
+    {
+      "id": "hip-roof-18-v1-p1-left-afternoon",
+      "family": "hip-roof",
+      "rgb_sha256": "48b9af23929d16767474a32632cab94e58f8f86eabce60d57b91a52aac9498d1",
+      "v1_artifacts": {
+        "pack": "ea510ce33c4eb822e0a9bd817c3cc2671ad7a685868017aa3951c860b47aba07",
+        "assembly": "6af71ea7da97a65446f9021af411b89d0355bf720b01a8a5f1f7292c5467e407",
+        "charts": "052110e641960dc07ddac4d664ef561bae5cac2d166dabf8ca97551c634fe739"
+      },
+      "depth_sha256": "c374c824e74e4d6b6853ac7a73f50049dd496ce2363ae744572a45ca78d2e973",
+      "v1_selected_projection_cells": 0,
+      "footprint_patches": 0,
+      "arms": {
+        "v1_global_affine": {
+          "accepted": false,
+          "correspondence_count": 0,
+          "support": 0,
+          "next_support": 0,
+          "noncollinear": false,
+          "turn": null,
+          "translation": null,
+          "agreement_audit": {
+            "same_photographed_owner": 0,
+            "same_owner_at_correct_coordinate": 0,
+            "same_owner_at_wrong_coordinate": 0,
+            "different_photographed_owners": 0,
+            "missing_photographed_owner": 0,
+            "v1_chart_center_at_correct_coordinate": 0,
+            "native_winner_at_correct_coordinate": 0,
+            "shared_coordinate_hit": 0
+          },
+          "camera_independent_reference_registration": [
+            12299,
+            161,
+            16
+          ],
+          "camera_winners": 725,
+          "camera_build_sha256": "325c00f4382d3878ef60073d91fbdc6d03488ec8a5246de4d3da7b060e0630c4"
+        }
+      }
+    },
+    {
+      "id": "covered-bridge-07-v0-p0-near-frontal-afternoon",
+      "family": "covered-bridge",
+      "rgb_sha256": "35b1b20c668aa733cdc3eb04f83b02d860f453fec3f9d216ee69598b54485356",
+      "v1_artifacts": {
+        "pack": "97c511447aaaba1007a444347a96cacb95c56cf38788f5bf8f862a94a8a86c9c",
+        "assembly": "a5b1952467cd1a2c33d48a91ed25cdb53ce749911e554f60e78076fde65289cb",
+        "charts": "4ab78bc2947cc789b86ea3d73c2e0cb497b976de8c348d54fa9d86356638b158"
+      },
+      "depth_sha256": "fefa2df13a54ec92a996cb6ce11a1db24453acbb956711ee91857278e23a84a0",
+      "v1_selected_projection_cells": 43,
+      "footprint_patches": 9092,
+      "arms": {
+        "v1_global_affine": {
+          "accepted": false,
+          "correspondence_count": 2,
+          "support": 1,
+          "next_support": 1,
+          "noncollinear": false,
+          "turn": 0,
+          "translation": [
+            -9,
+            -4,
+            -9
+          ],
+          "agreement_audit": {
+            "same_photographed_owner": 1,
+            "same_owner_at_correct_coordinate": 1,
+            "same_owner_at_wrong_coordinate": 0,
+            "different_photographed_owners": 0,
+            "missing_photographed_owner": 0,
+            "v1_chart_center_at_correct_coordinate": 1,
+            "native_winner_at_correct_coordinate": 1,
+            "shared_coordinate_hit": 1
+          },
+          "camera_independent_reference_registration": [
+            6528,
+            149,
+            12
+          ],
+          "camera_winners": 702,
+          "camera_build_sha256": "6a4cceef3c5b3a211e63b1424db82822b3b2e6d95d24b0f2bffb04972387e558"
+        }
+      }
+    },
+    {
+      "id": "covered-bridge-18-v1-p1-left-afternoon",
+      "family": "covered-bridge",
+      "rgb_sha256": "9585ebf78eaab7c555a54ce8e8b80deffe15955b84915e256c7235f1dfe1996c",
+      "v1_artifacts": {
+        "pack": "48cc63fa7e55f5b9f61279ef408ff3aaf284fb8ff4a4e616ffea0dbcaa293994",
+        "assembly": "73c84a555784cd026961ecad5fd09e1653478ca1b63e0b08777f4ea2c03b80ab",
+        "charts": "3ae363feac516a08fed2757fd1c8a6ca47efb67aa0a87b9452df5002e9a8b357"
+      },
+      "depth_sha256": "03df03686a125e59381fc5430348e1b5534a4453e8daf140dbdb316e6d868bb2",
+      "v1_selected_projection_cells": 15,
+      "footprint_patches": 3282,
+      "arms": {
+        "v1_global_affine": {
+          "accepted": false,
+          "correspondence_count": 1,
+          "support": 1,
+          "next_support": 1,
+          "noncollinear": false,
+          "turn": 0,
+          "translation": [
+            -8,
+            -9,
+            -8
+          ],
+          "agreement_audit": {
+            "same_photographed_owner": 1,
+            "same_owner_at_correct_coordinate": 0,
+            "same_owner_at_wrong_coordinate": 1,
+            "different_photographed_owners": 0,
+            "missing_photographed_owner": 0,
+            "v1_chart_center_at_correct_coordinate": 0,
+            "native_winner_at_correct_coordinate": 0,
+            "shared_coordinate_hit": 1
+          },
+          "camera_independent_reference_registration": [
+            7680,
+            151,
+            13
+          ],
+          "camera_winners": 799,
+          "camera_build_sha256": "8e7e671d7308ec82ca2164b09bb23b2748ae7dc2bf8b0623b0fab47e6847139a"
+        }
+      }
+    },
+    {
+      "id": "staggered-pavilions-07-v0-p0-near-frontal-afternoon",
+      "family": "staggered-pavilions",
+      "rgb_sha256": "4eed6868cb127b6ca78f922643b0eb68288cbe1b1639cc7ef43fdf729a4a7217",
+      "v1_artifacts": {
+        "pack": "17b3a5f59790bb0b92073f5119b1239f317257b97180367de3c24410c1dd387f",
+        "assembly": "87b55948774811973af4e3e8b82d0987d67c5466d3de087e049a70c4797924d3",
+        "charts": "b25b25268157c7a483326e332de51946717d70c25d0631527f3127f24f543173"
+      },
+      "depth_sha256": "b658c91cc582f979b11d9d9356e18f308a9f80e98c2e2a53f5eca4bd58293aa9",
+      "v1_selected_projection_cells": 44,
+      "footprint_patches": 5032,
+      "arms": {
+        "v1_global_affine": {
+          "accepted": false,
+          "correspondence_count": 2,
+          "support": 1,
+          "next_support": 1,
+          "noncollinear": false,
+          "turn": 0,
+          "translation": [
+            7,
+            7,
+            1
+          ],
+          "agreement_audit": {
+            "same_photographed_owner": 1,
+            "same_owner_at_correct_coordinate": 1,
+            "same_owner_at_wrong_coordinate": 0,
+            "different_photographed_owners": 0,
+            "missing_photographed_owner": 0,
+            "v1_chart_center_at_correct_coordinate": 1,
+            "native_winner_at_correct_coordinate": 1,
+            "shared_coordinate_hit": 1
+          },
+          "camera_independent_reference_registration": [
+            1926,
+            158,
+            16
+          ],
+          "camera_winners": 657,
+          "camera_build_sha256": "0eb845a4a0ae6115e989b452065088d0a5ec5252385d80e8ee72e884a1caf3de"
+        }
+      }
+    },
+    {
+      "id": "staggered-pavilions-18-v1-p1-left-afternoon",
+      "family": "staggered-pavilions",
+      "rgb_sha256": "2a98cde4f6b5f187430195b5b8e48a4e16c5f3c83141b0b7e6d13235c7e0d14e",
+      "v1_artifacts": {
+        "pack": "2b3f08ce4bc7a48ba8822ef779a6f4d424119b353923b1b13ff5e62cc0ea805c",
+        "assembly": "bc724830f77561189f9162e3cef4e9ba4fee0f2d50e3407931319bbed9c7a38e",
+        "charts": "64097dc528cff4a656202a92e846d00d6788cf3dd90ff6648ee6abdee7bbc2c9"
+      },
+      "depth_sha256": "3c3631f14c6dd055531e9b54aeb52b6108c4519fbd474648494244cd1c03e72e",
+      "v1_selected_projection_cells": 94,
+      "footprint_patches": 3419,
+      "arms": {
+        "v1_global_affine": {
+          "accepted": false,
+          "correspondence_count": 18,
+          "support": 3,
+          "next_support": 3,
+          "noncollinear": true,
+          "turn": 0,
+          "translation": [
+            3,
+            -13,
+            -5
+          ],
+          "agreement_audit": {
+            "same_photographed_owner": 3,
+            "same_owner_at_correct_coordinate": 0,
+            "same_owner_at_wrong_coordinate": 3,
+            "different_photographed_owners": 0,
+            "missing_photographed_owner": 0,
+            "v1_chart_center_at_correct_coordinate": 0,
+            "native_winner_at_correct_coordinate": 0,
+            "shared_coordinate_hit": 2
+          },
+          "camera_independent_reference_registration": [
+            3076,
+            147,
+            12
+          ],
+          "camera_winners": 744,
+          "camera_build_sha256": "65f654fd4722130f3b1f3e1e8fd90faad806e3912bffed20e5eda2fa082709c6"
+        }
+      }
+    },
+    {
+      "id": "staggered-monuments-07-v0-p0-near-frontal-afternoon",
+      "family": "staggered-monuments",
+      "rgb_sha256": "78246e1b256746c96e8ae6f830821984ebd229cf3559ffd3fcf00faa89bd489f",
+      "v1_artifacts": {
+        "pack": "f3e39fcf1ed2e712826a6f5a8630310286ed7ddb1840260d36574fa79a50b2c6",
+        "assembly": "15362264c856d35aa118a78e154c01a0294fe052de773e5f395669a07edd5100",
+        "charts": "43a97bf9ba4307224f63994e16e109a398091055001c328ca87e6c9155d44e6a"
+      },
+      "depth_sha256": "17cc19d013f3573fce0e6029d43df26990b94951f11e9a6b773694b0bb5431f3",
+      "v1_selected_projection_cells": 421,
+      "footprint_patches": 1561,
+      "arms": {
+        "v1_global_affine": {
+          "accepted": false,
+          "correspondence_count": 36,
+          "support": 2,
+          "next_support": 2,
+          "noncollinear": false,
+          "turn": 1,
+          "translation": [
+            12,
+            -9,
+            -3
+          ],
+          "agreement_audit": {
+            "same_photographed_owner": 2,
+            "same_owner_at_correct_coordinate": 0,
+            "same_owner_at_wrong_coordinate": 2,
+            "different_photographed_owners": 0,
+            "missing_photographed_owner": 0,
+            "v1_chart_center_at_correct_coordinate": 0,
+            "native_winner_at_correct_coordinate": 0,
+            "shared_coordinate_hit": 0
+          },
+          "camera_independent_reference_registration": [
+            9598,
+            155,
+            18
+          ],
+          "camera_winners": 329,
+          "camera_build_sha256": "23e7547df37159a3ea02d9dc561e35ac8b8c2d57eb59e89bf2f781ac3c186680"
+        }
+      }
+    },
+    {
+      "id": "staggered-monuments-18-v1-p1-left-afternoon",
+      "family": "staggered-monuments",
+      "rgb_sha256": "3ea8a03dbbaedd47b2cf915c6732a552ebd4d3fdfe07d0a636f11112366cd237",
+      "v1_artifacts": {
+        "pack": "f52e6c85a1df0f9bacadcdef7feb129332243a39e4451611789bb74b8a727a23",
+        "assembly": "bc4a999d238ef0038db421fc0b7078194c6038ccb8b0cddb2535ee6f04913391",
+        "charts": "9866b4e7005fe4d9e26e1cb3b5dc01ac83c3b06e4604f8bfda7c0035573af9c5"
+      },
+      "depth_sha256": "ff50f0575135e75cca07d31922b51a139d3a374aeda0e3f64a72bf77840f5a2f",
+      "v1_selected_projection_cells": 5,
+      "footprint_patches": 395,
+      "arms": {
+        "v1_global_affine": {
+          "accepted": false,
+          "correspondence_count": 0,
+          "support": 0,
+          "next_support": 0,
+          "noncollinear": false,
+          "turn": null,
+          "translation": null,
+          "agreement_audit": {
+            "same_photographed_owner": 0,
+            "same_owner_at_correct_coordinate": 0,
+            "same_owner_at_wrong_coordinate": 0,
+            "different_photographed_owners": 0,
+            "missing_photographed_owner": 0,
+            "v1_chart_center_at_correct_coordinate": 0,
+            "native_winner_at_correct_coordinate": 0,
+            "shared_coordinate_hit": 0
+          },
+          "camera_independent_reference_registration": [
+            10754,
+            155,
+            19
+          ],
+          "camera_winners": 285,
+          "camera_build_sha256": "d2b0d1865b15829b2fed3b841b7bfa21f445bc8ddea86baa150ba9e988cfd500"
+        }
+      }
+    }
+  ],
+  "arms": {
+    "v1_global_affine": {
+      "16": {
+        "source_aligned": {
+          "correct": 480,
+          "missing": 4085,
+          "extras": 651,
+          "correct_id": 268,
+          "own": 205,
+          "own_id": 183,
+          "placement_f1": 0.16853932584269662,
+          "typed_f1": 0.09410112359550561,
+          "added": 0,
+          "added_correct": 0,
+          "added_extras": 0,
+          "added_correct_id": 0,
+          "added_own": 0,
+          "added_own_id": 0,
+          "added_coordinate_hits_from_other_evidence": 0,
+          "frames": [
+            {
+              "id": "screen-wall-07-v0-p0-near-frontal-afternoon",
+              "family": "screen-wall",
+              "correct": 5,
+              "missing": 301,
+              "extras": 0,
+              "correct_id": 4,
+              "own": 0,
+              "own_id": 0,
+              "vote_supported": 0,
+              "outside_v1_footprint": 0,
+              "colliding_v1_voxels": 0,
+              "added": 0,
+              "added_correct": 0,
+              "added_extras": 0,
+              "added_correct_id": 0,
+              "added_own": 0,
+              "added_own_id": 0,
+              "added_coordinate_hits_from_other_evidence": 0,
+              "additions_sha256": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945"
+            },
+            {
+              "id": "screen-wall-18-v1-p1-left-afternoon",
+              "family": "screen-wall",
+              "correct": 0,
+              "missing": 312,
+              "extras": 0,
+              "correct_id": 0,
+              "own": 0,
+              "own_id": 0,
+              "vote_supported": 0,
+              "outside_v1_footprint": 0,
+              "colliding_v1_voxels": 0,
+              "added": 0,
+              "added_correct": 0,
+              "added_extras": 0,
+              "added_correct_id": 0,
+              "added_own": 0,
+              "added_own_id": 0,
+              "added_coordinate_hits_from_other_evidence": 0,
+              "additions_sha256": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945"
+            },
+            {
+              "id": "zigzag-wall-07-v0-p0-near-frontal-afternoon",
+              "family": "zigzag-wall",
+              "correct": 48,
+              "missing": 101,
+              "extras": 0,
+              "correct_id": 48,
+              "own": 48,
+              "own_id": 48,
+              "vote_supported": 0,
+              "outside_v1_footprint": 0,
+              "colliding_v1_voxels": 0,
+              "added": 0,
+              "added_correct": 0,
+              "added_extras": 0,
+              "added_correct_id": 0,
+              "added_own": 0,
+              "added_own_id": 0,
+              "added_coordinate_hits_from_other_evidence": 0,
+              "additions_sha256": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945"
+            },
+            {
+              "id": "zigzag-wall-18-v1-p1-left-afternoon",
+              "family": "zigzag-wall",
+              "correct": 79,
+              "missing": 159,
+              "extras": 0,
+              "correct_id": 51,
+              "own": 0,
+              "own_id": 0,
+              "vote_supported": 0,
+              "outside_v1_footprint": 0,
+              "colliding_v1_voxels": 0,
+              "added": 0,
+              "added_correct": 0,
+              "added_extras": 0,
+              "added_correct_id": 0,
+              "added_own": 0,
+              "added_own_id": 0,
+              "added_coordinate_hits_from_other_evidence": 0,
+              "additions_sha256": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945"
+            },
+            {
+              "id": "offset-piers-07-v0-p0-near-frontal-afternoon",
+              "family": "offset-piers",
+              "correct": 12,
+              "missing": 151,
+              "extras": 0,
+              "correct_id": 8,
+              "own": 12,
+              "own_id": 8,
+              "vote_supported": 0,
+              "outside_v1_footprint": 0,
+              "colliding_v1_voxels": 0,
+              "added": 0,
+              "added_correct": 0,
+              "added_extras": 0,
+              "added_correct_id": 0,
+              "added_own": 0,
+              "added_own_id": 0,
+              "added_coordinate_hits_from_other_evidence": 0,
+              "additions_sha256": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945"
+            },
+            {
+              "id": "offset-piers-18-v1-p1-left-afternoon",
+              "family": "offset-piers",
+              "correct": 42,
+              "missing": 254,
+              "extras": 7,
+              "correct_id": 5,
+              "own": 0,
+              "own_id": 0,
+              "vote_supported": 0,
+              "outside_v1_footprint": 0,
+              "colliding_v1_voxels": 0,
+              "added": 0,
+              "added_correct": 0,
+              "added_extras": 0,
+              "added_correct_id": 0,
+              "added_own": 0,
+              "added_own_id": 0,
+              "added_coordinate_hits_from_other_evidence": 0,
+              "additions_sha256": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945"
+            },
+            {
+              "id": "cantilever-balcony-07-v0-p0-near-frontal-afternoon",
+              "family": "cantilever-balcony",
+              "correct": 25,
+              "missing": 246,
+              "extras": 158,
+              "correct_id": 0,
+              "own": 0,
+              "own_id": 0,
+              "vote_supported": 0,
+              "outside_v1_footprint": 0,
+              "colliding_v1_voxels": 0,
+              "added": 0,
+              "added_correct": 0,
+              "added_extras": 0,
+              "added_correct_id": 0,
+              "added_own": 0,
+              "added_own_id": 0,
+              "added_coordinate_hits_from_other_evidence": 0,
+              "additions_sha256": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945"
+            },
+            {
+              "id": "cantilever-balcony-18-v1-p1-left-afternoon",
+              "family": "cantilever-balcony",
+              "correct": 33,
+              "missing": 343,
+              "extras": 44,
+              "correct_id": 0,
+              "own": 2,
+              "own_id": 0,
+              "vote_supported": 0,
+              "outside_v1_footprint": 0,
+              "colliding_v1_voxels": 0,
+              "added": 0,
+              "added_correct": 0,
+              "added_extras": 0,
+              "added_correct_id": 0,
+              "added_own": 0,
+              "added_own_id": 0,
+              "added_coordinate_hits_from_other_evidence": 0,
+              "additions_sha256": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945"
+            },
+            {
+              "id": "hip-roof-07-v0-p0-near-frontal-afternoon",
+              "family": "hip-roof",
+              "correct": 56,
+              "missing": 246,
+              "extras": 0,
+              "correct_id": 51,
+              "own": 56,
+              "own_id": 51,
+              "vote_supported": 0,
+              "outside_v1_footprint": 0,
+              "colliding_v1_voxels": 0,
+              "added": 0,
+              "added_correct": 0,
+              "added_extras": 0,
+              "added_correct_id": 0,
+              "added_own": 0,
+              "added_own_id": 0,
+              "added_coordinate_hits_from_other_evidence": 0,
+              "additions_sha256": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945"
+            },
+            {
+              "id": "hip-roof-18-v1-p1-left-afternoon",
+              "family": "hip-roof",
+              "correct": 0,
+              "missing": 425,
+              "extras": 0,
+              "correct_id": 0,
+              "own": 0,
+              "own_id": 0,
+              "vote_supported": 0,
+              "outside_v1_footprint": 0,
+              "colliding_v1_voxels": 0,
+              "added": 0,
+              "added_correct": 0,
+              "added_extras": 0,
+              "added_correct_id": 0,
+              "added_own": 0,
+              "added_own_id": 0,
+              "added_coordinate_hits_from_other_evidence": 0,
+              "additions_sha256": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945"
+            },
+            {
+              "id": "covered-bridge-07-v0-p0-near-frontal-afternoon",
+              "family": "covered-bridge",
+              "correct": 43,
+              "missing": 121,
+              "extras": 0,
+              "correct_id": 43,
+              "own": 43,
+              "own_id": 43,
+              "vote_supported": 0,
+              "outside_v1_footprint": 0,
+              "colliding_v1_voxels": 0,
+              "added": 0,
+              "added_correct": 0,
+              "added_extras": 0,
+              "added_correct_id": 0,
+              "added_own": 0,
+              "added_own_id": 0,
+              "added_coordinate_hits_from_other_evidence": 0,
+              "additions_sha256": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945"
+            },
+            {
+              "id": "covered-bridge-18-v1-p1-left-afternoon",
+              "family": "covered-bridge",
+              "correct": 15,
+              "missing": 217,
+              "extras": 0,
+              "correct_id": 15,
+              "own": 0,
+              "own_id": 0,
+              "vote_supported": 0,
+              "outside_v1_footprint": 0,
+              "colliding_v1_voxels": 0,
+              "added": 0,
+              "added_correct": 0,
+              "added_extras": 0,
+              "added_correct_id": 0,
+              "added_own": 0,
+              "added_own_id": 0,
+              "added_coordinate_hits_from_other_evidence": 0,
+              "additions_sha256": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945"
+            },
+            {
+              "id": "staggered-pavilions-07-v0-p0-near-frontal-afternoon",
+              "family": "staggered-pavilions",
+              "correct": 44,
+              "missing": 403,
+              "extras": 0,
+              "correct_id": 33,
+              "own": 44,
+              "own_id": 33,
+              "vote_supported": 0,
+              "outside_v1_footprint": 0,
+              "colliding_v1_voxels": 0,
+              "added": 0,
+              "added_correct": 0,
+              "added_extras": 0,
+              "added_correct_id": 0,
+              "added_own": 0,
+              "added_own_id": 0,
+              "added_coordinate_hits_from_other_evidence": 0,
+              "additions_sha256": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945"
+            },
+            {
+              "id": "staggered-pavilions-18-v1-p1-left-afternoon",
+              "family": "staggered-pavilions",
+              "correct": 59,
+              "missing": 665,
+              "extras": 35,
+              "correct_id": 6,
+              "own": 0,
+              "own_id": 0,
+              "vote_supported": 0,
+              "outside_v1_footprint": 0,
+              "colliding_v1_voxels": 0,
+              "added": 0,
+              "added_correct": 0,
+              "added_extras": 0,
+              "added_correct_id": 0,
+              "added_own": 0,
+              "added_own_id": 0,
+              "added_coordinate_hits_from_other_evidence": 0,
+              "additions_sha256": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945"
+            },
+            {
+              "id": "staggered-monuments-07-v0-p0-near-frontal-afternoon",
+              "family": "staggered-monuments",
+              "correct": 14,
+              "missing": 59,
+              "extras": 407,
+              "correct_id": 0,
+              "own": 0,
+              "own_id": 0,
+              "vote_supported": 0,
+              "outside_v1_footprint": 0,
+              "colliding_v1_voxels": 0,
+              "added": 0,
+              "added_correct": 0,
+              "added_extras": 0,
+              "added_correct_id": 0,
+              "added_own": 0,
+              "added_own_id": 0,
+              "added_coordinate_hits_from_other_evidence": 0,
+              "additions_sha256": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945"
+            },
+            {
+              "id": "staggered-monuments-18-v1-p1-left-afternoon",
+              "family": "staggered-monuments",
+              "correct": 5,
+              "missing": 82,
+              "extras": 0,
+              "correct_id": 4,
+              "own": 0,
+              "own_id": 0,
+              "vote_supported": 0,
+              "outside_v1_footprint": 0,
+              "colliding_v1_voxels": 0,
+              "added": 0,
+              "added_correct": 0,
+              "added_extras": 0,
+              "added_correct_id": 0,
+              "added_own": 0,
+              "added_own_id": 0,
+              "added_coordinate_hits_from_other_evidence": 0,
+              "additions_sha256": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945"
+            }
+          ],
+          "families": {
+            "cantilever-balcony": {
+              "correct": 58,
+              "missing": 589,
+              "extras": 202,
+              "correct_id": 0,
+              "own": 2,
+              "own_id": 0,
+              "placement_f1": 0.1278941565600882,
+              "typed_f1": 0.0,
+              "added": 0,
+              "added_correct": 0,
+              "added_extras": 0,
+              "added_correct_id": 0,
+              "added_own": 0,
+              "added_own_id": 0,
+              "added_coordinate_hits_from_other_evidence": 0
+            },
+            "covered-bridge": {
+              "correct": 58,
+              "missing": 338,
+              "extras": 0,
+              "correct_id": 58,
+              "own": 43,
+              "own_id": 43,
+              "placement_f1": 0.2555066079295154,
+              "typed_f1": 0.2555066079295154,
+              "added": 0,
+              "added_correct": 0,
+              "added_extras": 0,
+              "added_correct_id": 0,
+              "added_own": 0,
+              "added_own_id": 0,
+              "added_coordinate_hits_from_other_evidence": 0
+            },
+            "hip-roof": {
+              "correct": 56,
+              "missing": 671,
+              "extras": 0,
+              "correct_id": 51,
+              "own": 56,
+              "own_id": 51,
+              "placement_f1": 0.14303959131545338,
+              "typed_f1": 0.13026819923371646,
+              "added": 0,
+              "added_correct": 0,
+              "added_extras": 0,
+              "added_correct_id": 0,
+              "added_own": 0,
+              "added_own_id": 0,
+              "added_coordinate_hits_from_other_evidence": 0
+            },
+            "offset-piers": {
+              "correct": 54,
+              "missing": 405,
+              "extras": 7,
+              "correct_id": 13,
+              "own": 12,
+              "own_id": 8,
+              "placement_f1": 0.2076923076923077,
+              "typed_f1": 0.05,
+              "added": 0,
+              "added_correct": 0,
+              "added_extras": 0,
+              "added_correct_id": 0,
+              "added_own": 0,
+              "added_own_id": 0,
+              "added_coordinate_hits_from_other_evidence": 0
+            },
+            "screen-wall": {
+              "correct": 5,
+              "missing": 613,
+              "extras": 0,
+              "correct_id": 4,
+              "own": 0,
+              "own_id": 0,
+              "placement_f1": 0.016051364365971106,
+              "typed_f1": 0.012841091492776886,
+              "added": 0,
+              "added_correct": 0,
+              "added_extras": 0,
+              "added_correct_id": 0,
+              "added_own": 0,
+              "added_own_id": 0,
+              "added_coordinate_hits_from_other_evidence": 0
+            },
+            "staggered-monuments": {
+              "correct": 19,
+              "missing": 141,
+              "extras": 407,
+              "correct_id": 4,
+              "own": 0,
+              "own_id": 0,
+              "placement_f1": 0.06484641638225255,
+              "typed_f1": 0.013651877133105802,
+              "added": 0,
+              "added_correct": 0,
+              "added_extras": 0,
+              "added_correct_id": 0,
+              "added_own": 0,
+              "added_own_id": 0,
+              "added_coordinate_hits_from_other_evidence": 0
+            },
+            "staggered-pavilions": {
+              "correct": 103,
+              "missing": 1068,
+              "extras": 35,
+              "correct_id": 39,
+              "own": 44,
+              "own_id": 33,
+              "placement_f1": 0.1573720397249809,
+              "typed_f1": 0.059587471352177235,
+              "added": 0,
+              "added_correct": 0,
+              "added_extras": 0,
+              "added_correct_id": 0,
+              "added_own": 0,
+              "added_own_id": 0,
+              "added_coordinate_hits_from_other_evidence": 0
+            },
+            "zigzag-wall": {
+              "correct": 127,
+              "missing": 260,
+              "extras": 0,
+              "correct_id": 99,
+              "own": 48,
+              "own_id": 48,
+              "placement_f1": 0.49416342412451364,
+              "typed_f1": 0.3852140077821012,
+              "added": 0,
+              "added_correct": 0,
+              "added_extras": 0,
+              "added_correct_id": 0,
+              "added_own": 0,
+              "added_own_id": 0,
+              "added_coordinate_hits_from_other_evidence": 0
+            }
+          }
+        },
+        "independent_reference_alignment": {
+          "correct": 1599,
+          "missing": 2966,
+          "extras": 4473,
+          "correct_id": 457,
+          "own": 355,
+          "own_id": 206,
+          "placement_f1": 0.30064867913885496,
+          "typed_f1": 0.08592648303092977,
+          "added": 4941,
+          "added_correct": 1119,
+          "added_extras": 3822,
+          "added_correct_id": 189,
+          "added_own": 150,
+          "added_own_id": 23,
+          "added_coordinate_hits_from_other_evidence": 969,
+          "frames": [
+            {
+              "id": "screen-wall-07-v0-p0-near-frontal-afternoon",
+              "family": "screen-wall",
+              "correct": 45,
+              "missing": 261,
+              "extras": 284,
+              "correct_id": 22,
+              "own": 6,
+              "own_id": 5,
+              "vote_supported": 336,
+              "outside_v1_footprint": 326,
+              "colliding_v1_voxels": 2,
+              "added": 324,
+              "added_correct": 40,
+              "added_extras": 284,
+              "added_correct_id": 18,
+              "added_own": 6,
+              "added_own_id": 5,
+              "added_coordinate_hits_from_other_evidence": 34,
+              "additions_sha256": "7af81495f99068069fac070819a1203ec16a9291a1de39c5888e136da5505d37"
+            },
+            {
+              "id": "screen-wall-18-v1-p1-left-afternoon",
+              "family": "screen-wall",
+              "correct": 76,
+              "missing": 236,
+              "extras": 304,
+              "correct_id": 28,
+              "own": 11,
+              "own_id": 6,
+              "vote_supported": 380,
+              "outside_v1_footprint": 380,
+              "colliding_v1_voxels": 0,
+              "added": 380,
+              "added_correct": 76,
+              "added_extras": 304,
+              "added_correct_id": 28,
+              "added_own": 11,
+              "added_own_id": 6,
+              "added_coordinate_hits_from_other_evidence": 65,
+              "additions_sha256": "66f00b3096d3efee2dddede4deee58dba0f777c08d7245c8962a473dd8bdfa5c"
+            },
+            {
+              "id": "zigzag-wall-07-v0-p0-near-frontal-afternoon",
+              "family": "zigzag-wall",
+              "correct": 78,
+              "missing": 71,
+              "extras": 152,
+              "correct_id": 59,
+              "own": 53,
+              "own_id": 51,
+              "vote_supported": 343,
+              "outside_v1_footprint": 188,
+              "colliding_v1_voxels": 6,
+              "added": 182,
+              "added_correct": 30,
+              "added_extras": 152,
+              "added_correct_id": 11,
+              "added_own": 5,
+              "added_own_id": 3,
+              "added_coordinate_hits_from_other_evidence": 25,
+              "additions_sha256": "9a6b33b1db24ffdf7436fe0c744a95855d77fafd7a2f9001609bcef9cc793a84"
+            },
+            {
+              "id": "zigzag-wall-18-v1-p1-left-afternoon",
+              "family": "zigzag-wall",
+              "correct": 131,
+              "missing": 107,
+              "extras": 243,
+              "correct_id": 51,
+              "own": 4,
+              "own_id": 0,
+              "vote_supported": 450,
+              "outside_v1_footprint": 321,
+              "colliding_v1_voxels": 26,
+              "added": 295,
+              "added_correct": 52,
+              "added_extras": 243,
+              "added_correct_id": 0,
+              "added_own": 4,
+              "added_own_id": 0,
+              "added_coordinate_hits_from_other_evidence": 48,
+              "additions_sha256": "81bf846f366e24c34e4217a4afb761d15665bcfd875961d24287fe026c0a023f"
+            },
+            {
+              "id": "offset-piers-07-v0-p0-near-frontal-afternoon",
+              "family": "offset-piers",
+              "correct": 74,
+              "missing": 89,
+              "extras": 390,
+              "correct_id": 52,
+              "own": 21,
+              "own_id": 12,
+              "vote_supported": 485,
+              "outside_v1_footprint": 456,
+              "colliding_v1_voxels": 4,
+              "added": 452,
+              "added_correct": 62,
+              "added_extras": 390,
+              "added_correct_id": 44,
+              "added_own": 9,
+              "added_own_id": 4,
+              "added_coordinate_hits_from_other_evidence": 53,
+              "additions_sha256": "3b06e8bb7aced03d30ee5349fef51ce06d672134431a08d362b86c4c88b547a6"
+            },
+            {
+              "id": "offset-piers-18-v1-p1-left-afternoon",
+              "family": "offset-piers",
+              "correct": 114,
+              "missing": 182,
+              "extras": 272,
+              "correct_id": 5,
+              "own": 0,
+              "own_id": 0,
+              "vote_supported": 422,
+              "outside_v1_footprint": 368,
+              "colliding_v1_voxels": 31,
+              "added": 337,
+              "added_correct": 72,
+              "added_extras": 265,
+              "added_correct_id": 0,
+              "added_own": 0,
+              "added_own_id": 0,
+              "added_coordinate_hits_from_other_evidence": 72,
+              "additions_sha256": "3a7b7b38341edb96def1381b579d5dd6f75bfd71fb878b75a48589dc71d3d93d"
+            },
+            {
+              "id": "cantilever-balcony-07-v0-p0-near-frontal-afternoon",
+              "family": "cantilever-balcony",
+              "correct": 138,
+              "missing": 133,
+              "extras": 584,
+              "correct_id": 0,
+              "own": 15,
+              "own_id": 0,
+              "vote_supported": 593,
+              "outside_v1_footprint": 557,
+              "colliding_v1_voxels": 18,
+              "added": 539,
+              "added_correct": 113,
+              "added_extras": 426,
+              "added_correct_id": 0,
+              "added_own": 15,
+              "added_own_id": 0,
+              "added_coordinate_hits_from_other_evidence": 98,
+              "additions_sha256": "ff84d53e14eb1f6f91ec26914aa9e0baa58b4c7b7bcff15409df93df3b9da74a"
+            },
+            {
+              "id": "cantilever-balcony-18-v1-p1-left-afternoon",
+              "family": "cantilever-balcony",
+              "correct": 183,
+              "missing": 193,
+              "extras": 260,
+              "correct_id": 15,
+              "own": 14,
+              "own_id": 1,
+              "vote_supported": 388,
+              "outside_v1_footprint": 378,
+              "colliding_v1_voxels": 12,
+              "added": 366,
+              "added_correct": 150,
+              "added_extras": 216,
+              "added_correct_id": 15,
+              "added_own": 12,
+              "added_own_id": 1,
+              "added_coordinate_hits_from_other_evidence": 138,
+              "additions_sha256": "edf96e65f3504fdfea6691b44eafb2ce8567ea375b2a4bd1c03dc80f92dd6974"
+            },
+            {
+              "id": "hip-roof-07-v0-p0-near-frontal-afternoon",
+              "family": "hip-roof",
+              "correct": 156,
+              "missing": 146,
+              "extras": 236,
+              "correct_id": 75,
+              "own": 79,
+              "own_id": 53,
+              "vote_supported": 417,
+              "outside_v1_footprint": 344,
+              "colliding_v1_voxels": 8,
+              "added": 336,
+              "added_correct": 100,
+              "added_extras": 236,
+              "added_correct_id": 24,
+              "added_own": 23,
+              "added_own_id": 2,
+              "added_coordinate_hits_from_other_evidence": 77,
+              "additions_sha256": "d9040b57dca241c2a519d7e3c9d354834fb206f1fa57516d7ed422f590f14893"
+            },
+            {
+              "id": "hip-roof-18-v1-p1-left-afternoon",
+              "family": "hip-roof",
+              "correct": 132,
+              "missing": 293,
+              "extras": 257,
+              "correct_id": 23,
+              "own": 23,
+              "own_id": 0,
+              "vote_supported": 389,
+              "outside_v1_footprint": 389,
+              "colliding_v1_voxels": 0,
+              "added": 389,
+              "added_correct": 132,
+              "added_extras": 257,
+              "added_correct_id": 23,
+              "added_own": 23,
+              "added_own_id": 0,
+              "added_coordinate_hits_from_other_evidence": 109,
+              "additions_sha256": "dc3ca53d63a815fe05800d68c80c9442b7b436593250ee6271666a18c786c76b"
+            },
+            {
+              "id": "covered-bridge-07-v0-p0-near-frontal-afternoon",
+              "family": "covered-bridge",
+              "correct": 76,
+              "missing": 88,
+              "extras": 173,
+              "correct_id": 43,
+              "own": 50,
+              "own_id": 43,
+              "vote_supported": 336,
+              "outside_v1_footprint": 218,
+              "colliding_v1_voxels": 12,
+              "added": 206,
+              "added_correct": 33,
+              "added_extras": 173,
+              "added_correct_id": 0,
+              "added_own": 7,
+              "added_own_id": 0,
+              "added_coordinate_hits_from_other_evidence": 26,
+              "additions_sha256": "f2b56deac64f480886d80b39d50bc3951831683af36cc4b2ea868c20e3f5860f"
+            },
+            {
+              "id": "covered-bridge-18-v1-p1-left-afternoon",
+              "family": "covered-bridge",
+              "correct": 61,
+              "missing": 171,
+              "extras": 196,
+              "correct_id": 15,
+              "own": 2,
+              "own_id": 0,
+              "vote_supported": 267,
+              "outside_v1_footprint": 242,
+              "colliding_v1_voxels": 0,
+              "added": 242,
+              "added_correct": 46,
+              "added_extras": 196,
+              "added_correct_id": 0,
+              "added_own": 2,
+              "added_own_id": 0,
+              "added_coordinate_hits_from_other_evidence": 44,
+              "additions_sha256": "e3aa19da9a54415dd1951cb751d195f6caea4956b9e220ff720fdfdf4123abc1"
+            },
+            {
+              "id": "staggered-pavilions-07-v0-p0-near-frontal-afternoon",
+              "family": "staggered-pavilions",
+              "correct": 112,
+              "missing": 335,
+              "extras": 269,
+              "correct_id": 48,
+              "own": 53,
+              "own_id": 33,
+              "vote_supported": 390,
+              "outside_v1_footprint": 343,
+              "colliding_v1_voxels": 6,
+              "added": 337,
+              "added_correct": 68,
+              "added_extras": 269,
+              "added_correct_id": 15,
+              "added_own": 9,
+              "added_own_id": 0,
+              "added_coordinate_hits_from_other_evidence": 59,
+              "additions_sha256": "7c120f5aa21aecbaca7bebf25f9cf45cf8262ceb3a7065c0109a4a081c9df774"
+            },
+            {
+              "id": "staggered-pavilions-18-v1-p1-left-afternoon",
+              "family": "staggered-pavilions",
+              "correct": 179,
+              "missing": 545,
+              "extras": 249,
+              "correct_id": 15,
+              "own": 15,
+              "own_id": 0,
+              "vote_supported": 407,
+              "outside_v1_footprint": 350,
+              "colliding_v1_voxels": 16,
+              "added": 334,
+              "added_correct": 120,
+              "added_extras": 214,
+              "added_correct_id": 9,
+              "added_own": 15,
+              "added_own_id": 0,
+              "added_coordinate_hits_from_other_evidence": 105,
+              "additions_sha256": "5fd91489cbf6d54ca8813ee82374d98bd1738d0ca939ef70318ae64eb1153e15"
+            },
+            {
+              "id": "staggered-monuments-07-v0-p0-near-frontal-afternoon",
+              "family": "staggered-monuments",
+              "correct": 25,
+              "missing": 48,
+              "extras": 524,
+              "correct_id": 0,
+              "own": 5,
+              "own_id": 0,
+              "vote_supported": 149,
+              "outside_v1_footprint": 139,
+              "colliding_v1_voxels": 11,
+              "added": 128,
+              "added_correct": 11,
+              "added_extras": 117,
+              "added_correct_id": 0,
+              "added_own": 5,
+              "added_own_id": 0,
+              "added_coordinate_hits_from_other_evidence": 6,
+              "additions_sha256": "7e614ae3ec401e60b454cce6b45dab6855f874d85bbdffc43f978fee9f6fc2f9"
+            },
+            {
+              "id": "staggered-monuments-18-v1-p1-left-afternoon",
+              "family": "staggered-monuments",
+              "correct": 19,
+              "missing": 68,
+              "extras": 80,
+              "correct_id": 6,
+              "own": 4,
+              "own_id": 2,
+              "vote_supported": 99,
+              "outside_v1_footprint": 95,
+              "colliding_v1_voxels": 1,
+              "added": 94,
+              "added_correct": 14,
+              "added_extras": 80,
+              "added_correct_id": 2,
+              "added_own": 4,
+              "added_own_id": 2,
+              "added_coordinate_hits_from_other_evidence": 10,
+              "additions_sha256": "1521f5754d0627b0c8d312440d37109d0dd305fa90c1ffcd18b2a848afa9d434"
+            }
+          ],
+          "families": {
+            "cantilever-balcony": {
+              "correct": 321,
+              "missing": 326,
+              "extras": 844,
+              "correct_id": 15,
+              "own": 29,
+              "own_id": 1,
+              "placement_f1": 0.3543046357615894,
+              "typed_f1": 0.016556291390728478,
+              "added": 905,
+              "added_correct": 263,
+              "added_extras": 642,
+              "added_correct_id": 15,
+              "added_own": 27,
+              "added_own_id": 1,
+              "added_coordinate_hits_from_other_evidence": 236
+            },
+            "covered-bridge": {
+              "correct": 137,
+              "missing": 259,
+              "extras": 369,
+              "correct_id": 58,
+              "own": 52,
+              "own_id": 43,
+              "placement_f1": 0.30376940133037694,
+              "typed_f1": 0.1286031042128603,
+              "added": 448,
+              "added_correct": 79,
+              "added_extras": 369,
+              "added_correct_id": 0,
+              "added_own": 9,
+              "added_own_id": 0,
+              "added_coordinate_hits_from_other_evidence": 70
+            },
+            "hip-roof": {
+              "correct": 288,
+              "missing": 439,
+              "extras": 493,
+              "correct_id": 98,
+              "own": 102,
+              "own_id": 53,
+              "placement_f1": 0.3819628647214854,
+              "typed_f1": 0.129973474801061,
+              "added": 725,
+              "added_correct": 232,
+              "added_extras": 493,
+              "added_correct_id": 47,
+              "added_own": 46,
+              "added_own_id": 2,
+              "added_coordinate_hits_from_other_evidence": 186
+            },
+            "offset-piers": {
+              "correct": 188,
+              "missing": 271,
+              "extras": 662,
+              "correct_id": 57,
+              "own": 21,
+              "own_id": 12,
+              "placement_f1": 0.2872421695951108,
+              "typed_f1": 0.08708938120702826,
+              "added": 789,
+              "added_correct": 134,
+              "added_extras": 655,
+              "added_correct_id": 44,
+              "added_own": 9,
+              "added_own_id": 4,
+              "added_coordinate_hits_from_other_evidence": 125
+            },
+            "screen-wall": {
+              "correct": 121,
+              "missing": 497,
+              "extras": 588,
+              "correct_id": 50,
+              "own": 17,
+              "own_id": 11,
+              "placement_f1": 0.18236623963828183,
+              "typed_f1": 0.07535795026375283,
+              "added": 704,
+              "added_correct": 116,
+              "added_extras": 588,
+              "added_correct_id": 46,
+              "added_own": 17,
+              "added_own_id": 11,
+              "added_coordinate_hits_from_other_evidence": 99
+            },
+            "staggered-monuments": {
+              "correct": 44,
+              "missing": 116,
+              "extras": 604,
+              "correct_id": 6,
+              "own": 9,
+              "own_id": 2,
+              "placement_f1": 0.10891089108910891,
+              "typed_f1": 0.01485148514851485,
+              "added": 222,
+              "added_correct": 25,
+              "added_extras": 197,
+              "added_correct_id": 2,
+              "added_own": 9,
+              "added_own_id": 2,
+              "added_coordinate_hits_from_other_evidence": 16
+            },
+            "staggered-pavilions": {
+              "correct": 291,
+              "missing": 880,
+              "extras": 518,
+              "correct_id": 63,
+              "own": 68,
+              "own_id": 33,
+              "placement_f1": 0.29393939393939394,
+              "typed_f1": 0.06363636363636363,
+              "added": 671,
+              "added_correct": 188,
+              "added_extras": 483,
+              "added_correct_id": 24,
+              "added_own": 24,
+              "added_own_id": 0,
+              "added_coordinate_hits_from_other_evidence": 164
+            },
+            "zigzag-wall": {
+              "correct": 209,
+              "missing": 178,
+              "extras": 395,
+              "correct_id": 110,
+              "own": 57,
+              "own_id": 51,
+              "placement_f1": 0.42179616548940463,
+              "typed_f1": 0.22199798183652875,
+              "added": 477,
+              "added_correct": 82,
+              "added_extras": 395,
+              "added_correct_id": 11,
+              "added_own": 9,
+              "added_own_id": 3,
+              "added_coordinate_hits_from_other_evidence": 73
+            }
+          }
+        }
+      }
+    }
+  },
+  "elapsed_seconds": 10.279823299992131,
+  "torch": "2.11.0+cu128",
+  "numpy": "2.2.6"
+}
