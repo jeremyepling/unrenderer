@@ -43,6 +43,27 @@ def coordinate_classification_loss(logits, xyz, mask, coordinate_sizes):
     ]).mean()
 
 
+def relative_position_loss(positions, xyz, owners):
+    errors_by_direction = []
+    counts_by_direction = []
+    for dim, left, right in (
+        (-1, owners[:, :-1], owners[:, 1:]),
+        (-2, owners[:-1, :], owners[1:, :]),
+    ):
+        visible = (left > 0) & (right > 0)
+        same_owner = left == right
+        buckets = torch.stack((visible & same_owner, visible & ~same_owner))
+        error = F.smooth_l1_loss(
+            positions[0].diff(dim=dim), xyz.diff(dim=dim), reduction="none").mean(0)
+        errors_by_direction.append(error.masked_fill(~buckets, 0).sum(dim=(1, 2)))
+        counts_by_direction.append(buckets.sum(dim=(1, 2)))
+
+    # Pool left/right and top/bottom pairs before weighting the two owner buckets equally.
+    errors = sum(errors_by_direction)
+    counts = sum(counts_by_direction)
+    return (errors / counts.clamp_min(1)).sum() / (counts > 0).sum().clamp_min(1)
+
+
 def main():
     parser = argparse.ArgumentParser()
     for arg in ("root", "snapshot", "out"):
@@ -54,6 +75,8 @@ def main():
     parser.add_argument("--native-ownership", action="store_true")
     parser.add_argument("--native-coordinate-classification", action="store_true",
                         help="Classify visible relative XYZ coordinates on the native reader.")
+    parser.add_argument("--native-relative-loss", action="store_true",
+                        help="Supervise adjacent visible coordinate differences on native regression.")
     parser.add_argument("--device", choices=("cpu", "cuda"), default="cpu")
     parser.add_argument("--track", action="store_true",
                         help="Record epoch losses and retain epoch 1 and midpoint weights.")
@@ -62,6 +85,8 @@ def main():
         parser.error("Use positive epochs and a fresh checkpoint path")
     if args.native_coordinate_classification and not args.native_ownership:
         parser.error("--native-coordinate-classification requires --native-ownership")
+    if args.native_relative_loss and (not args.native_ownership or args.native_coordinate_classification):
+        parser.error("--native-relative-loss requires --native-ownership with coordinate regression")
     torch.manual_seed(args.seed)
     torch.set_num_threads(1)
     entries = json.loads(args.snapshot.read_text())["frames"]
@@ -100,7 +125,7 @@ def main():
     args.out.parent.mkdir(parents=True, exist_ok=True)
     curve = []
     for epoch in range(1, args.epochs + 1):
-        totals = [0.0, 0.0, 0.0]
+        totals = [0.0, 0.0, 0.0, 0.0]
         for index in torch.randperm(len(samples), generator=shuffle).tolist():
             image, labels, xyz, owner = (t.to(args.device) for t in samples[index])
             outputs = model(image)
@@ -118,6 +143,10 @@ def main():
                 affinity = ownership_loss(outputs[2], owner)
                 loss = loss + affinity
                 totals[2] += float(affinity.detach())
+            if args.native_relative_loss:
+                relative = relative_position_loss(positions, xyz, owner)
+                loss = loss + relative
+                totals[3] += float(relative.detach())
             optimizer.zero_grad()
             loss.backward()
             optimizer.step()
@@ -127,6 +156,8 @@ def main():
         curve[-1][geometry_metric] = totals[1]/len(samples)
         if args.native_ownership:
             curve[-1]["owner_affinity_bce"] = totals[2]/len(samples)
+        if args.native_relative_loss:
+            curve[-1]["visible_relative_xyz_smooth_l1"] = totals[3]/len(samples)
         if epoch == args.epochs or args.track and epoch in (1, args.epochs // 2):
             path = args.out if epoch == args.epochs else args.out.with_suffix(f".epoch-{epoch}.pt")
             checkpoint = dict(version=version, weights=model.state_dict(), size=list(size),
@@ -136,6 +167,8 @@ def main():
                 checkpoint["coordinate_sizes"] = coordinate_sizes
             if args.shuffle_seed is not None:
                 checkpoint["shuffle_seed"] = args.shuffle_seed
+            if args.native_relative_loss:
+                checkpoint["native_relative_loss"] = True
             torch.save(checkpoint, path)
         if args.track:
             args.out.with_suffix(".curve.json").write_text(json.dumps(curve, indent=2))
