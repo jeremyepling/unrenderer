@@ -1,0 +1,189 @@
+[
+  {
+    "title": "Available votes in the frozen reader",
+    "description": "Uses reference owner and origin labels. This measures candidate coverage before decoding.",
+    "headers": [
+      "Visible blocks",
+      "Sampled",
+      "Any correct ID",
+      "Any exact XYZ",
+      "Any exact XYZ and ID"
+    ],
+    "rows": [
+      [
+        1519,
+        1490,
+        1309,
+        374,
+        346
+      ]
+    ]
+  },
+  {
+    "title": "Where ownership grouping collapsed",
+    "description": "The oracle supplies true owner links while preserving predicted foreground, XYZ and ID votes.",
+    "headers": [
+      "Grouping",
+      "Components",
+      "Largest group by photographed owners",
+      "Coordinate collisions removed",
+      "Correct positions",
+      "Own position + ID",
+      "Extras"
+    ],
+    "rows": [
+      [
+        "affinity",
+        132,
+        482,
+        31,
+        45,
+        1,
+        56
+      ],
+      [
+        "affinity-xyz",
+        394,
+        482,
+        88,
+        81,
+        0,
+        225
+      ],
+      [
+        "oracle-owner",
+        1834,
+        1,
+        639,
+        351,
+        38,
+        844
+      ]
+    ]
+  },
+  {
+    "title": "Filtering positions with few votes",
+    "description": "The fixed-registration column reuses the independent decoder\u2019s translation for each image.",
+    "headers": [
+      "Decoder",
+      "Position + ID F1",
+      "Misses",
+      "Extras",
+      "Own + ID",
+      "Own + ID at fixed registration"
+    ],
+    "rows": [
+      [
+        "independent",
+        "24.16%",
+        703,
+        3261,
+        53,
+        53
+      ],
+      [
+        "min-support-2",
+        "26.71%",
+        756,
+        2773,
+        57,
+        52
+      ],
+      [
+        "min-support-4",
+        "28.02%",
+        814,
+        2244,
+        67,
+        47
+      ],
+      [
+        "min-support-8",
+        "28.05%",
+        910,
+        1672,
+        54,
+        41
+      ]
+    ]
+  },
+  {
+    "title": "Held-out vote coverage with reference labels",
+    "description": "Exact XYZ uses the reference training origin. The last column pools material scores over predicted foreground patches using the true block owner.",
+    "headers": [
+      "Reader",
+      "Visible",
+      "Any correct ID",
+      "Any exact XYZ",
+      "Any exact XYZ + ID",
+      "Correct ID with true owner"
+    ],
+    "rows": [
+      [
+        "Regression",
+        5008,
+        493,
+        50,
+        2,
+        271
+      ],
+      [
+        "Coordinate classification",
+        5008,
+        648,
+        48,
+        2,
+        326
+      ],
+      [
+        "Regression with neighbor offsets",
+        5008,
+        369,
+        73,
+        1,
+        184
+      ]
+    ]
+  },
+  {
+    "title": "Camera back-projection sensitivity",
+    "description": "Reference centres and camera. Each row changes one input and retains the same anchor. This measures tolerance to isolated perturbations.",
+    "headers": [
+      "Reference-assisted input",
+      "Exact relative block positions",
+      "Sampled block owners"
+    ],
+    "rows": [
+      [
+        "Exact",
+        4802,
+        4802
+      ],
+      [
+        "Half-block depth bins",
+        4802,
+        4802
+      ],
+      [
+        "One-block depth bins",
+        3755,
+        4802
+      ],
+      [
+        "Yaw off by 2 degrees",
+        4565,
+        4802
+      ],
+      [
+        "Yaw off by 5 degrees",
+        1840,
+        4802
+      ],
+      [
+        "Projected centres snapped to 16-pixel grid",
+        4802,
+        4802
+      ]
+    ]
+  }
+]

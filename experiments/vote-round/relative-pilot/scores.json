@@ -1,0 +1,278 @@
+{
+  "snapshot": "84340e2333010960571e0a7ed7e9455748eed20b042b78c773e73b19800ac194",
+  "split": "validation",
+  "decoder": "independent",
+  "torch": "2.11.0+cu128",
+  "checkpoints": [
+    {
+      "checkpoint": "relative.pt",
+      "sha256": "15d5c2c6c0644c36e13794094df248821d97ae1dea24abe7ed5807c47407a613",
+      "correct": 1285,
+      "missing": 3723,
+      "extras": 4862,
+      "correct_id": 29,
+      "own": 41,
+      "own_id": 0,
+      "placement_f1": 0.23038995965934558,
+      "typed_f1": 0.005199462124607799,
+      "frames": [
+        {
+          "id": "split-doorway-03-v0-p0-near-frontal-afternoon",
+          "family": "split-doorway",
+          "registration": [
+            6527,
+            144,
+            11
+          ],
+          "correct": 77,
+          "missing": 160,
+          "extras": 268,
+          "correct_id": 0,
+          "position_id_f1": 0.0,
+          "own": 4,
+          "own_id": 0
+        },
+        {
+          "id": "split-doorway-12-v1-p1-left-afternoon",
+          "family": "split-doorway",
+          "registration": [
+            3069,
+            144,
+            11
+          ],
+          "correct": 110,
+          "missing": 205,
+          "extras": 276,
+          "correct_id": 0,
+          "position_id_f1": 0.0,
+          "own": 11,
+          "own_id": 0
+        },
+        {
+          "id": "corner-pavilion-03-v0-p0-near-frontal-afternoon",
+          "family": "corner-pavilion",
+          "registration": [
+            1919,
+            145,
+            3
+          ],
+          "correct": 60,
+          "missing": 154,
+          "extras": 394,
+          "correct_id": 0,
+          "position_id_f1": 0.0,
+          "own": 0,
+          "own_id": 0
+        },
+        {
+          "id": "corner-pavilion-12-v1-p1-left-afternoon",
+          "family": "corner-pavilion",
+          "registration": [
+            12284,
+            144,
+            10
+          ],
+          "correct": 91,
+          "missing": 113,
+          "extras": 300,
+          "correct_id": 18,
+          "position_id_f1": 0.06050420168067227,
+          "own": 1,
+          "own_id": 0
+        },
+        {
+          "id": "recessed-loggia-03-v0-p0-near-frontal-afternoon",
+          "family": "recessed-loggia",
+          "registration": [
+            9599,
+            144,
+            11
+          ],
+          "correct": 102,
+          "missing": 482,
+          "extras": 218,
+          "correct_id": 2,
+          "position_id_f1": 0.004424778761061947,
+          "own": 1,
+          "own_id": 0
+        },
+        {
+          "id": "recessed-loggia-12-v1-p1-left-afternoon",
+          "family": "recessed-loggia",
+          "registration": [
+            7679,
+            145,
+            11
+          ],
+          "correct": 100,
+          "missing": 246,
+          "extras": 266,
+          "correct_id": 0,
+          "position_id_f1": 0.0,
+          "own": 3,
+          "own_id": 0
+        },
+        {
+          "id": "log-cabin-stoop-03-v0-p0-near-frontal-afternoon",
+          "family": "log-cabin-stoop",
+          "registration": [
+            4993,
+            145,
+            2
+          ],
+          "correct": 84,
+          "missing": 317,
+          "extras": 421,
+          "correct_id": 0,
+          "position_id_f1": 0.0,
+          "own": 0,
+          "own_id": 0
+        },
+        {
+          "id": "log-cabin-stoop-12-v1-p1-left-afternoon",
+          "family": "log-cabin-stoop",
+          "registration": [
+            12287,
+            145,
+            10
+          ],
+          "correct": 126,
+          "missing": 365,
+          "extras": 318,
+          "correct_id": 0,
+          "position_id_f1": 0.0,
+          "own": 0,
+          "own_id": 0
+        },
+        {
+          "id": "cross-gable-03-v0-p0-near-frontal-afternoon",
+          "family": "cross-gable",
+          "registration": [
+            383,
+            146,
+            10
+          ],
+          "correct": 71,
+          "missing": 307,
+          "extras": 315,
+          "correct_id": 1,
+          "position_id_f1": 0.002617801047120419,
+          "own": 2,
+          "own_id": 0
+        },
+        {
+          "id": "cross-gable-12-v1-p1-left-afternoon",
+          "family": "cross-gable",
+          "registration": [
+            7678,
+            145,
+            9
+          ],
+          "correct": 106,
+          "missing": 352,
+          "extras": 288,
+          "correct_id": 1,
+          "position_id_f1": 0.002347417840375587,
+          "own": 0,
+          "own_id": 0
+        },
+        {
+          "id": "offset-span-03-v0-p0-near-frontal-afternoon",
+          "family": "offset-span",
+          "registration": [
+            8064,
+            144,
+            10
+          ],
+          "correct": 54,
+          "missing": 76,
+          "extras": 300,
+          "correct_id": 0,
+          "position_id_f1": 0.0,
+          "own": 4,
+          "own_id": 0
+        },
+        {
+          "id": "offset-span-12-v1-p1-left-afternoon",
+          "family": "offset-span",
+          "registration": [
+            3069,
+            144,
+            12
+          ],
+          "correct": 45,
+          "missing": 65,
+          "extras": 295,
+          "correct_id": 3,
+          "position_id_f1": 0.013333333333333334,
+          "own": 7,
+          "own_id": 0
+        },
+        {
+          "id": "open-belfry-03-v0-p0-near-frontal-afternoon",
+          "family": "open-belfry",
+          "registration": [
+            3458,
+            145,
+            11
+          ],
+          "correct": 68,
+          "missing": 288,
+          "extras": 237,
+          "correct_id": 0,
+          "position_id_f1": 0.0,
+          "own": 0,
+          "own_id": 0
+        },
+        {
+          "id": "open-belfry-12-v1-p1-left-afternoon",
+          "family": "open-belfry",
+          "registration": [
+            9216,
+            146,
+            10
+          ],
+          "correct": 95,
+          "missing": 396,
+          "extras": 240,
+          "correct_id": 1,
+          "position_id_f1": 0.002421307506053269,
+          "own": 1,
+          "own_id": 0
+        },
+        {
+          "id": "market-court-03-v0-p0-near-frontal-afternoon",
+          "family": "market-court",
+          "registration": [
+            11141,
+            141,
+            6
+          ],
+          "correct": 41,
+          "missing": 77,
+          "extras": 415,
+          "correct_id": 0,
+          "position_id_f1": 0.0,
+          "own": 7,
+          "own_id": 0
+        },
+        {
+          "id": "market-court-12-v1-p1-left-afternoon",
+          "family": "market-court",
+          "registration": [
+            3062,
+            143,
+            4
+          ],
+          "correct": 55,
+          "missing": 120,
+          "extras": 311,
+          "correct_id": 3,
+          "position_id_f1": 0.011090573012939002,
+          "own": 0,
+          "own_id": 0
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,1710 @@
+{
+  "diagnostic": "Reference foreground, forward surface depth, pose, intrinsics and normals.",
+  "center_control": "Reference owner-centre pixels and camera. Perturb depth, yaw or pixels independently, subtract first sampled centre, round, no fitted translation.",
+  "evidence_size": [
+    360,
+    225
+  ],
+  "inward_step_blocks": 0.0001,
+  "numpy": "2.2.6",
+  "pillow": "11.3.0",
+  "dataset_root": "D:\\MinecraftDatasets\\visible-block-training-v1",
+  "source_sha256": "236be0829d4a4014c654a2982b0f89f12b5bdc4cac806aaff72726b3775ab8bb",
+  "reader_sha256": "01e9c0afef797c0078e629a30b34d3994cb4501ecd0b6e83ffc3c08ee5213266",
+  "tiny_train": {
+    "snapshot": "datasets\\pilot-01\\tiny-train.json",
+    "snapshot_sha256": "b6c0890d7b046bba166c80f9e0e27b2583d6c867ffd619695adae217fda8aec7",
+    "frames": [
+      {
+        "id": "repeated-arcade-03-v0-p0-near-frontal-morning",
+        "family": "repeated-arcade",
+        "frame_sha256": "26766e1133de2ff0f75c2561d72ab8a14ea29352cb4213ee9950c09be81a486d",
+        "surface": {
+          "full_cube": {
+            "samples": 33648,
+            "exact_samples": 33648,
+            "sampled_owners": 264,
+            "exact_owners": 264,
+            "max_plane_residual_blocks": 9.323391374493895e-07,
+            "visible_owners": 264
+          },
+          "decorative": {
+            "samples": 0,
+            "exact_samples": 0,
+            "sampled_owners": 0,
+            "exact_owners": 0,
+            "max_plane_residual_blocks": 0.0,
+            "visible_owners": 0
+          }
+        },
+        "center_depth": {
+          "0": {
+            "sampled_owners": 264,
+            "exact_relative_owners": 264
+          },
+          "0.25": {
+            "sampled_owners": 264,
+            "exact_relative_owners": 264
+          },
+          "0.5": {
+            "sampled_owners": 264,
+            "exact_relative_owners": 264
+          },
+          "1": {
+            "sampled_owners": 264,
+            "exact_relative_owners": 199
+          },
+          "2": {
+            "sampled_owners": 264,
+            "exact_relative_owners": 63
+          },
+          "4": {
+            "sampled_owners": 264,
+            "exact_relative_owners": 24
+          },
+          "yaw-degrees:0.5": {
+            "sampled_owners": 264,
+            "exact_relative_owners": 264
+          },
+          "yaw-degrees:1": {
+            "sampled_owners": 264,
+            "exact_relative_owners": 264
+          },
+          "yaw-degrees:2": {
+            "sampled_owners": 264,
+            "exact_relative_owners": 202
+          },
+          "yaw-degrees:5": {
+            "sampled_owners": 264,
+            "exact_relative_owners": 63
+          },
+          "pixel-step:4": {
+            "sampled_owners": 264,
+            "exact_relative_owners": 264
+          },
+          "pixel-step:8": {
+            "sampled_owners": 264,
+            "exact_relative_owners": 264
+          },
+          "pixel-step:16": {
+            "sampled_owners": 264,
+            "exact_relative_owners": 264
+          }
+        }
+      },
+      {
+        "id": "repeated-arcade-12-v1-p1-left-afternoon",
+        "family": "repeated-arcade",
+        "frame_sha256": "9b09a73ecd8795719082e4062b70cb125c2c945fa22df45d111177d233c89f9d",
+        "surface": {
+          "full_cube": {
+            "samples": 21848,
+            "exact_samples": 21848,
+            "sampled_owners": 261,
+            "exact_owners": 261,
+            "max_plane_residual_blocks": 9.62966304030033e-07,
+            "visible_owners": 269
+          },
+          "decorative": {
+            "samples": 2543,
+            "exact_samples": 2543,
+            "sampled_owners": 27,
+            "exact_owners": 27,
+            "max_plane_residual_blocks": 1.020320894440374e-06,
+            "visible_owners": 27
+          }
+        },
+        "center_depth": {
+          "0": {
+            "sampled_owners": 288,
+            "exact_relative_owners": 288
+          },
+          "0.25": {
+            "sampled_owners": 288,
+            "exact_relative_owners": 288
+          },
+          "0.5": {
+            "sampled_owners": 288,
+            "exact_relative_owners": 288
+          },
+          "1": {
+            "sampled_owners": 288,
+            "exact_relative_owners": 268
+          },
+          "2": {
+            "sampled_owners": 288,
+            "exact_relative_owners": 90
+          },
+          "4": {
+            "sampled_owners": 288,
+            "exact_relative_owners": 29
+          },
+          "yaw-degrees:0.5": {
+            "sampled_owners": 288,
+            "exact_relative_owners": 288
+          },
+          "yaw-degrees:1": {
+            "sampled_owners": 288,
+            "exact_relative_owners": 288
+          },
+          "yaw-degrees:2": {
+            "sampled_owners": 288,
+            "exact_relative_owners": 288
+          },
+          "yaw-degrees:5": {
+            "sampled_owners": 288,
+            "exact_relative_owners": 72
+          },
+          "pixel-step:4": {
+            "sampled_owners": 288,
+            "exact_relative_owners": 288
+          },
+          "pixel-step:8": {
+            "sampled_owners": 288,
+            "exact_relative_owners": 288
+          },
+          "pixel-step:16": {
+            "sampled_owners": 288,
+            "exact_relative_owners": 288
+          }
+        }
+      },
+      {
+        "id": "gable-eaves-03-v0-p0-near-frontal-morning",
+        "family": "gable-eaves",
+        "frame_sha256": "152d1efa2ee0ef3d4313dd399962445863dad251e4c791e1d20b60291e42a7de",
+        "surface": {
+          "full_cube": {
+            "samples": 22317,
+            "exact_samples": 22317,
+            "sampled_owners": 455,
+            "exact_owners": 455,
+            "max_plane_residual_blocks": 9.850440783054637e-07,
+            "visible_owners": 473
+          },
+          "decorative": {
+            "samples": 0,
+            "exact_samples": 0,
+            "sampled_owners": 0,
+            "exact_owners": 0,
+            "max_plane_residual_blocks": 0.0,
+            "visible_owners": 0
+          }
+        },
+        "center_depth": {
+          "0": {
+            "sampled_owners": 455,
+            "exact_relative_owners": 455
+          },
+          "0.25": {
+            "sampled_owners": 455,
+            "exact_relative_owners": 455
+          },
+          "0.5": {
+            "sampled_owners": 455,
+            "exact_relative_owners": 455
+          },
+          "1": {
+            "sampled_owners": 455,
+            "exact_relative_owners": 393
+          },
+          "2": {
+            "sampled_owners": 455,
+            "exact_relative_owners": 255
+          },
+          "4": {
+            "sampled_owners": 455,
+            "exact_relative_owners": 28
+          },
+          "yaw-degrees:0.5": {
+            "sampled_owners": 455,
+            "exact_relative_owners": 455
+          },
+          "yaw-degrees:1": {
+            "sampled_owners": 455,
+            "exact_relative_owners": 455
+          },
+          "yaw-degrees:2": {
+            "sampled_owners": 455,
+            "exact_relative_owners": 340
+          },
+          "yaw-degrees:5": {
+            "sampled_owners": 455,
+            "exact_relative_owners": 96
+          },
+          "pixel-step:4": {
+            "sampled_owners": 455,
+            "exact_relative_owners": 455
+          },
+          "pixel-step:8": {
+            "sampled_owners": 455,
+            "exact_relative_owners": 455
+          },
+          "pixel-step:16": {
+            "sampled_owners": 455,
+            "exact_relative_owners": 455
+          }
+        }
+      },
+      {
+        "id": "gable-eaves-12-v1-p1-left-afternoon",
+        "family": "gable-eaves",
+        "frame_sha256": "27d908509f2ec49f8be4de273b6af97eb24b48bc2dcb5dd2635209a96ae96b5c",
+        "surface": {
+          "full_cube": {
+            "samples": 15834,
+            "exact_samples": 15834,
+            "sampled_owners": 417,
+            "exact_owners": 417,
+            "max_plane_residual_blocks": 1.280762489841436e-06,
+            "visible_owners": 420
+          },
+          "decorative": {
+            "samples": 4926,
+            "exact_samples": 4926,
+            "sampled_owners": 66,
+            "exact_owners": 66,
+            "max_plane_residual_blocks": 9.17303850656026e-07,
+            "visible_owners": 66
+          }
+        },
+        "center_depth": {
+          "0": {
+            "sampled_owners": 483,
+            "exact_relative_owners": 483
+          },
+          "0.25": {
+            "sampled_owners": 483,
+            "exact_relative_owners": 483
+          },
+          "0.5": {
+            "sampled_owners": 483,
+            "exact_relative_owners": 483
+          },
+          "1": {
+            "sampled_owners": 483,
+            "exact_relative_owners": 352
+          },
+          "2": {
+            "sampled_owners": 483,
+            "exact_relative_owners": 281
+          },
+          "4": {
+            "sampled_owners": 483,
+            "exact_relative_owners": 143
+          },
+          "yaw-degrees:0.5": {
+            "sampled_owners": 483,
+            "exact_relative_owners": 483
+          },
+          "yaw-degrees:1": {
+            "sampled_owners": 483,
+            "exact_relative_owners": 483
+          },
+          "yaw-degrees:2": {
+            "sampled_owners": 483,
+            "exact_relative_owners": 483
+          },
+          "yaw-degrees:5": {
+            "sampled_owners": 483,
+            "exact_relative_owners": 126
+          },
+          "pixel-step:4": {
+            "sampled_owners": 483,
+            "exact_relative_owners": 483
+          },
+          "pixel-step:8": {
+            "sampled_owners": 483,
+            "exact_relative_owners": 483
+          },
+          "pixel-step:16": {
+            "sampled_owners": 483,
+            "exact_relative_owners": 483
+          }
+        }
+      }
+    ],
+    "surface": {
+      "full_cube": {
+        "samples": 93647,
+        "exact_samples": 93647,
+        "sampled_owners": 1397,
+        "exact_owners": 1397,
+        "max_plane_residual_blocks": 1.280762489841436e-06,
+        "visible_owners": 1426
+      },
+      "decorative": {
+        "samples": 7469,
+        "exact_samples": 7469,
+        "sampled_owners": 93,
+        "exact_owners": 93,
+        "max_plane_residual_blocks": 1.020320894440374e-06,
+        "visible_owners": 93
+      }
+    },
+    "center_depth": {
+      "0": {
+        "sampled_owners": 1490,
+        "exact_relative_owners": 1490
+      },
+      "0.25": {
+        "sampled_owners": 1490,
+        "exact_relative_owners": 1490
+      },
+      "0.5": {
+        "sampled_owners": 1490,
+        "exact_relative_owners": 1490
+      },
+      "1": {
+        "sampled_owners": 1490,
+        "exact_relative_owners": 1212
+      },
+      "2": {
+        "sampled_owners": 1490,
+        "exact_relative_owners": 689
+      },
+      "4": {
+        "sampled_owners": 1490,
+        "exact_relative_owners": 224
+      },
+      "yaw-degrees:0.5": {
+        "sampled_owners": 1490,
+        "exact_relative_owners": 1490
+      },
+      "yaw-degrees:1": {
+        "sampled_owners": 1490,
+        "exact_relative_owners": 1490
+      },
+      "yaw-degrees:2": {
+        "sampled_owners": 1490,
+        "exact_relative_owners": 1313
+      },
+      "yaw-degrees:5": {
+        "sampled_owners": 1490,
+        "exact_relative_owners": 357
+      },
+      "pixel-step:4": {
+        "sampled_owners": 1490,
+        "exact_relative_owners": 1490
+      },
+      "pixel-step:8": {
+        "sampled_owners": 1490,
+        "exact_relative_owners": 1490
+      },
+      "pixel-step:16": {
+        "sampled_owners": 1490,
+        "exact_relative_owners": 1490
+      }
+    }
+  },
+  "validation": {
+    "snapshot": "datasets\\pilot-01\\validation.json",
+    "snapshot_sha256": "84340e2333010960571e0a7ed7e9455748eed20b042b78c773e73b19800ac194",
+    "frames": [
+      {
+        "id": "split-doorway-03-v0-p0-near-frontal-afternoon",
+        "family": "split-doorway",
+        "frame_sha256": "4d80760f255f69d2a702bebb7e2ee04f48faf8c7824d13cf3fa7e13afd8c8c66",
+        "surface": {
+          "full_cube": {
+            "samples": 36652,
+            "exact_samples": 36652,
+            "sampled_owners": 232,
+            "exact_owners": 232,
+            "max_plane_residual_blocks": 9.645989145212752e-07,
+            "visible_owners": 237
+          },
+          "decorative": {
+            "samples": 0,
+            "exact_samples": 0,
+            "sampled_owners": 0,
+            "exact_owners": 0,
+            "max_plane_residual_blocks": 0.0,
+            "visible_owners": 0
+          }
+        },
+        "center_depth": {
+          "0": {
+            "sampled_owners": 232,
+            "exact_relative_owners": 232
+          },
+          "0.25": {
+            "sampled_owners": 232,
+            "exact_relative_owners": 232
+          },
+          "0.5": {
+            "sampled_owners": 232,
+            "exact_relative_owners": 232
+          },
+          "1": {
+            "sampled_owners": 232,
+            "exact_relative_owners": 170
+          },
+          "2": {
+            "sampled_owners": 232,
+            "exact_relative_owners": 90
+          },
+          "4": {
+            "sampled_owners": 232,
+            "exact_relative_owners": 18
+          },
+          "yaw-degrees:0.5": {
+            "sampled_owners": 232,
+            "exact_relative_owners": 232
+          },
+          "yaw-degrees:1": {
+            "sampled_owners": 232,
+            "exact_relative_owners": 232
+          },
+          "yaw-degrees:2": {
+            "sampled_owners": 232,
+            "exact_relative_owners": 232
+          },
+          "yaw-degrees:5": {
+            "sampled_owners": 232,
+            "exact_relative_owners": 121
+          },
+          "pixel-step:4": {
+            "sampled_owners": 232,
+            "exact_relative_owners": 232
+          },
+          "pixel-step:8": {
+            "sampled_owners": 232,
+            "exact_relative_owners": 232
+          },
+          "pixel-step:16": {
+            "sampled_owners": 232,
+            "exact_relative_owners": 232
+          }
+        }
+      },
+      {
+        "id": "split-doorway-12-v1-p1-left-afternoon",
+        "family": "split-doorway",
+        "frame_sha256": "d88ea960e037d79a5ec68def400c2615b32e562c2bc352510c7d5b1a1b32acc4",
+        "surface": {
+          "full_cube": {
+            "samples": 19754,
+            "exact_samples": 19754,
+            "sampled_owners": 256,
+            "exact_owners": 256,
+            "max_plane_residual_blocks": 1.0050686825024968e-06,
+            "visible_owners": 265
+          },
+          "decorative": {
+            "samples": 5266,
+            "exact_samples": 5266,
+            "sampled_owners": 50,
+            "exact_owners": 50,
+            "max_plane_residual_blocks": 7.265057320182677e-07,
+            "visible_owners": 50
+          }
+        },
+        "center_depth": {
+          "0": {
+            "sampled_owners": 306,
+            "exact_relative_owners": 306
+          },
+          "0.25": {
+            "sampled_owners": 306,
+            "exact_relative_owners": 306
+          },
+          "0.5": {
+            "sampled_owners": 306,
+            "exact_relative_owners": 306
+          },
+          "1": {
+            "sampled_owners": 306,
+            "exact_relative_owners": 278
+          },
+          "2": {
+            "sampled_owners": 306,
+            "exact_relative_owners": 185
+          },
+          "4": {
+            "sampled_owners": 306,
+            "exact_relative_owners": 76
+          },
+          "yaw-degrees:0.5": {
+            "sampled_owners": 306,
+            "exact_relative_owners": 306
+          },
+          "yaw-degrees:1": {
+            "sampled_owners": 306,
+            "exact_relative_owners": 306
+          },
+          "yaw-degrees:2": {
+            "sampled_owners": 306,
+            "exact_relative_owners": 306
+          },
+          "yaw-degrees:5": {
+            "sampled_owners": 306,
+            "exact_relative_owners": 149
+          },
+          "pixel-step:4": {
+            "sampled_owners": 306,
+            "exact_relative_owners": 306
+          },
+          "pixel-step:8": {
+            "sampled_owners": 306,
+            "exact_relative_owners": 306
+          },
+          "pixel-step:16": {
+            "sampled_owners": 306,
+            "exact_relative_owners": 306
+          }
+        }
+      },
+      {
+        "id": "corner-pavilion-03-v0-p0-near-frontal-afternoon",
+        "family": "corner-pavilion",
+        "frame_sha256": "4928239135177f5f630ae54ada0824e5866e0317e61d614c62fdf0d7168051ab",
+        "surface": {
+          "full_cube": {
+            "samples": 35105,
+            "exact_samples": 35105,
+            "sampled_owners": 209,
+            "exact_owners": 209,
+            "max_plane_residual_blocks": 9.910302338766996e-07,
+            "visible_owners": 214
+          },
+          "decorative": {
+            "samples": 0,
+            "exact_samples": 0,
+            "sampled_owners": 0,
+            "exact_owners": 0,
+            "max_plane_residual_blocks": 0.0,
+            "visible_owners": 0
+          }
+        },
+        "center_depth": {
+          "0": {
+            "sampled_owners": 209,
+            "exact_relative_owners": 209
+          },
+          "0.25": {
+            "sampled_owners": 209,
+            "exact_relative_owners": 209
+          },
+          "0.5": {
+            "sampled_owners": 209,
+            "exact_relative_owners": 209
+          },
+          "1": {
+            "sampled_owners": 209,
+            "exact_relative_owners": 163
+          },
+          "2": {
+            "sampled_owners": 209,
+            "exact_relative_owners": 40
+          },
+          "4": {
+            "sampled_owners": 209,
+            "exact_relative_owners": 12
+          },
+          "yaw-degrees:0.5": {
+            "sampled_owners": 209,
+            "exact_relative_owners": 209
+          },
+          "yaw-degrees:1": {
+            "sampled_owners": 209,
+            "exact_relative_owners": 209
+          },
+          "yaw-degrees:2": {
+            "sampled_owners": 209,
+            "exact_relative_owners": 179
+          },
+          "yaw-degrees:5": {
+            "sampled_owners": 209,
+            "exact_relative_owners": 62
+          },
+          "pixel-step:4": {
+            "sampled_owners": 209,
+            "exact_relative_owners": 209
+          },
+          "pixel-step:8": {
+            "sampled_owners": 209,
+            "exact_relative_owners": 209
+          },
+          "pixel-step:16": {
+            "sampled_owners": 209,
+            "exact_relative_owners": 209
+          }
+        }
+      },
+      {
+        "id": "corner-pavilion-12-v1-p1-left-afternoon",
+        "family": "corner-pavilion",
+        "frame_sha256": "0b32132f7f246b19b87bfb594dea6169ce20c40db6264b288c0a9b9311e83f18",
+        "surface": {
+          "full_cube": {
+            "samples": 12565,
+            "exact_samples": 12565,
+            "sampled_owners": 162,
+            "exact_owners": 162,
+            "max_plane_residual_blocks": 7.47469847794946e-07,
+            "visible_owners": 164
+          },
+          "decorative": {
+            "samples": 6203,
+            "exact_samples": 6203,
+            "sampled_owners": 40,
+            "exact_owners": 40,
+            "max_plane_residual_blocks": 7.236888706074751e-07,
+            "visible_owners": 40
+          }
+        },
+        "center_depth": {
+          "0": {
+            "sampled_owners": 202,
+            "exact_relative_owners": 202
+          },
+          "0.25": {
+            "sampled_owners": 202,
+            "exact_relative_owners": 202
+          },
+          "0.5": {
+            "sampled_owners": 202,
+            "exact_relative_owners": 202
+          },
+          "1": {
+            "sampled_owners": 202,
+            "exact_relative_owners": 146
+          },
+          "2": {
+            "sampled_owners": 202,
+            "exact_relative_owners": 95
+          },
+          "4": {
+            "sampled_owners": 202,
+            "exact_relative_owners": 51
+          },
+          "yaw-degrees:0.5": {
+            "sampled_owners": 202,
+            "exact_relative_owners": 202
+          },
+          "yaw-degrees:1": {
+            "sampled_owners": 202,
+            "exact_relative_owners": 202
+          },
+          "yaw-degrees:2": {
+            "sampled_owners": 202,
+            "exact_relative_owners": 202
+          },
+          "yaw-degrees:5": {
+            "sampled_owners": 202,
+            "exact_relative_owners": 155
+          },
+          "pixel-step:4": {
+            "sampled_owners": 202,
+            "exact_relative_owners": 202
+          },
+          "pixel-step:8": {
+            "sampled_owners": 202,
+            "exact_relative_owners": 202
+          },
+          "pixel-step:16": {
+            "sampled_owners": 202,
+            "exact_relative_owners": 202
+          }
+        }
+      },
+      {
+        "id": "recessed-loggia-03-v0-p0-near-frontal-afternoon",
+        "family": "recessed-loggia",
+        "frame_sha256": "eb7bd0fa29496e930e8c24bef7ab89f83a78de398655554b4e8f37ffd6f792b0",
+        "surface": {
+          "full_cube": {
+            "samples": 30230,
+            "exact_samples": 30230,
+            "sampled_owners": 549,
+            "exact_owners": 549,
+            "max_plane_residual_blocks": 9.244675069908226e-07,
+            "visible_owners": 584
+          },
+          "decorative": {
+            "samples": 0,
+            "exact_samples": 0,
+            "sampled_owners": 0,
+            "exact_owners": 0,
+            "max_plane_residual_blocks": 0.0,
+            "visible_owners": 0
+          }
+        },
+        "center_depth": {
+          "0": {
+            "sampled_owners": 549,
+            "exact_relative_owners": 549
+          },
+          "0.25": {
+            "sampled_owners": 549,
+            "exact_relative_owners": 549
+          },
+          "0.5": {
+            "sampled_owners": 549,
+            "exact_relative_owners": 549
+          },
+          "1": {
+            "sampled_owners": 549,
+            "exact_relative_owners": 369
+          },
+          "2": {
+            "sampled_owners": 549,
+            "exact_relative_owners": 219
+          },
+          "4": {
+            "sampled_owners": 549,
+            "exact_relative_owners": 54
+          },
+          "yaw-degrees:0.5": {
+            "sampled_owners": 549,
+            "exact_relative_owners": 549
+          },
+          "yaw-degrees:1": {
+            "sampled_owners": 549,
+            "exact_relative_owners": 549
+          },
+          "yaw-degrees:2": {
+            "sampled_owners": 549,
+            "exact_relative_owners": 389
+          },
+          "yaw-degrees:5": {
+            "sampled_owners": 549,
+            "exact_relative_owners": 56
+          },
+          "pixel-step:4": {
+            "sampled_owners": 549,
+            "exact_relative_owners": 549
+          },
+          "pixel-step:8": {
+            "sampled_owners": 549,
+            "exact_relative_owners": 549
+          },
+          "pixel-step:16": {
+            "sampled_owners": 549,
+            "exact_relative_owners": 549
+          }
+        }
+      },
+      {
+        "id": "recessed-loggia-12-v1-p1-left-afternoon",
+        "family": "recessed-loggia",
+        "frame_sha256": "710329377f08468c7f84e74a02e601da2593d20eb5028f8d474996d3364eaf4a",
+        "surface": {
+          "full_cube": {
+            "samples": 19304,
+            "exact_samples": 19304,
+            "sampled_owners": 287,
+            "exact_owners": 287,
+            "max_plane_residual_blocks": 8.730185072636232e-07,
+            "visible_owners": 291
+          },
+          "decorative": {
+            "samples": 5173,
+            "exact_samples": 5173,
+            "sampled_owners": 55,
+            "exact_owners": 55,
+            "max_plane_residual_blocks": 8.306888048537076e-07,
+            "visible_owners": 55
+          }
+        },
+        "center_depth": {
+          "0": {
+            "sampled_owners": 342,
+            "exact_relative_owners": 342
+          },
+          "0.25": {
+            "sampled_owners": 342,
+            "exact_relative_owners": 342
+          },
+          "0.5": {
+            "sampled_owners": 342,
+            "exact_relative_owners": 342
+          },
+          "1": {
+            "sampled_owners": 342,
+            "exact_relative_owners": 262
+          },
+          "2": {
+            "sampled_owners": 342,
+            "exact_relative_owners": 133
+          },
+          "4": {
+            "sampled_owners": 342,
+            "exact_relative_owners": 68
+          },
+          "yaw-degrees:0.5": {
+            "sampled_owners": 342,
+            "exact_relative_owners": 342
+          },
+          "yaw-degrees:1": {
+            "sampled_owners": 342,
+            "exact_relative_owners": 342
+          },
+          "yaw-degrees:2": {
+            "sampled_owners": 342,
+            "exact_relative_owners": 340
+          },
+          "yaw-degrees:5": {
+            "sampled_owners": 342,
+            "exact_relative_owners": 111
+          },
+          "pixel-step:4": {
+            "sampled_owners": 342,
+            "exact_relative_owners": 342
+          },
+          "pixel-step:8": {
+            "sampled_owners": 342,
+            "exact_relative_owners": 342
+          },
+          "pixel-step:16": {
+            "sampled_owners": 342,
+            "exact_relative_owners": 342
+          }
+        }
+      },
+      {
+        "id": "log-cabin-stoop-03-v0-p0-near-frontal-afternoon",
+        "family": "log-cabin-stoop",
+        "frame_sha256": "aa729fbf1eaa926cad6edf4988918617eb956053e757cfa457808a5b1308ab81",
+        "surface": {
+          "full_cube": {
+            "samples": 35126,
+            "exact_samples": 35126,
+            "sampled_owners": 397,
+            "exact_owners": 397,
+            "max_plane_residual_blocks": 9.695267095821691e-07,
+            "visible_owners": 401
+          },
+          "decorative": {
+            "samples": 0,
+            "exact_samples": 0,
+            "sampled_owners": 0,
+            "exact_owners": 0,
+            "max_plane_residual_blocks": 0.0,
+            "visible_owners": 0
+          }
+        },
+        "center_depth": {
+          "0": {
+            "sampled_owners": 397,
+            "exact_relative_owners": 397
+          },
+          "0.25": {
+            "sampled_owners": 397,
+            "exact_relative_owners": 397
+          },
+          "0.5": {
+            "sampled_owners": 397,
+            "exact_relative_owners": 397
+          },
+          "1": {
+            "sampled_owners": 397,
+            "exact_relative_owners": 318
+          },
+          "2": {
+            "sampled_owners": 397,
+            "exact_relative_owners": 135
+          },
+          "4": {
+            "sampled_owners": 397,
+            "exact_relative_owners": 56
+          },
+          "yaw-degrees:0.5": {
+            "sampled_owners": 397,
+            "exact_relative_owners": 397
+          },
+          "yaw-degrees:1": {
+            "sampled_owners": 397,
+            "exact_relative_owners": 397
+          },
+          "yaw-degrees:2": {
+            "sampled_owners": 397,
+            "exact_relative_owners": 397
+          },
+          "yaw-degrees:5": {
+            "sampled_owners": 397,
+            "exact_relative_owners": 94
+          },
+          "pixel-step:4": {
+            "sampled_owners": 397,
+            "exact_relative_owners": 397
+          },
+          "pixel-step:8": {
+            "sampled_owners": 397,
+            "exact_relative_owners": 397
+          },
+          "pixel-step:16": {
+            "sampled_owners": 397,
+            "exact_relative_owners": 397
+          }
+        }
+      },
+      {
+        "id": "log-cabin-stoop-12-v1-p1-left-afternoon",
+        "family": "log-cabin-stoop",
+        "frame_sha256": "1bcbaa37589d8779383fb0200f2f4f7de78e47bd658adfb851137c5647fc1079",
+        "surface": {
+          "full_cube": {
+            "samples": 16725,
+            "exact_samples": 16725,
+            "sampled_owners": 410,
+            "exact_owners": 410,
+            "max_plane_residual_blocks": 8.575752872275189e-07,
+            "visible_owners": 417
+          },
+          "decorative": {
+            "samples": 6102,
+            "exact_samples": 6102,
+            "sampled_owners": 73,
+            "exact_owners": 73,
+            "max_plane_residual_blocks": 8.775950846029446e-07,
+            "visible_owners": 74
+          }
+        },
+        "center_depth": {
+          "0": {
+            "sampled_owners": 483,
+            "exact_relative_owners": 483
+          },
+          "0.25": {
+            "sampled_owners": 483,
+            "exact_relative_owners": 483
+          },
+          "0.5": {
+            "sampled_owners": 483,
+            "exact_relative_owners": 483
+          },
+          "1": {
+            "sampled_owners": 483,
+            "exact_relative_owners": 402
+          },
+          "2": {
+            "sampled_owners": 483,
+            "exact_relative_owners": 217
+          },
+          "4": {
+            "sampled_owners": 483,
+            "exact_relative_owners": 122
+          },
+          "yaw-degrees:0.5": {
+            "sampled_owners": 483,
+            "exact_relative_owners": 483
+          },
+          "yaw-degrees:1": {
+            "sampled_owners": 483,
+            "exact_relative_owners": 483
+          },
+          "yaw-degrees:2": {
+            "sampled_owners": 483,
+            "exact_relative_owners": 483
+          },
+          "yaw-degrees:5": {
+            "sampled_owners": 483,
+            "exact_relative_owners": 165
+          },
+          "pixel-step:4": {
+            "sampled_owners": 483,
+            "exact_relative_owners": 483
+          },
+          "pixel-step:8": {
+            "sampled_owners": 483,
+            "exact_relative_owners": 483
+          },
+          "pixel-step:16": {
+            "sampled_owners": 483,
+            "exact_relative_owners": 483
+          }
+        }
+      },
+      {
+        "id": "cross-gable-03-v0-p0-near-frontal-afternoon",
+        "family": "cross-gable",
+        "frame_sha256": "578e7e1add5b31f0742bec1e2b1fcc2a78c7160f336d7b89f9ec4be99b4373c8",
+        "surface": {
+          "full_cube": {
+            "samples": 28860,
+            "exact_samples": 28860,
+            "sampled_owners": 332,
+            "exact_owners": 332,
+            "max_plane_residual_blocks": 9.609958304679367e-07,
+            "visible_owners": 378
+          },
+          "decorative": {
+            "samples": 0,
+            "exact_samples": 0,
+            "sampled_owners": 0,
+            "exact_owners": 0,
+            "max_plane_residual_blocks": 0.0,
+            "visible_owners": 0
+          }
+        },
+        "center_depth": {
+          "0": {
+            "sampled_owners": 332,
+            "exact_relative_owners": 332
+          },
+          "0.25": {
+            "sampled_owners": 332,
+            "exact_relative_owners": 332
+          },
+          "0.5": {
+            "sampled_owners": 332,
+            "exact_relative_owners": 332
+          },
+          "1": {
+            "sampled_owners": 332,
+            "exact_relative_owners": 173
+          },
+          "2": {
+            "sampled_owners": 332,
+            "exact_relative_owners": 153
+          },
+          "4": {
+            "sampled_owners": 332,
+            "exact_relative_owners": 96
+          },
+          "yaw-degrees:0.5": {
+            "sampled_owners": 332,
+            "exact_relative_owners": 332
+          },
+          "yaw-degrees:1": {
+            "sampled_owners": 332,
+            "exact_relative_owners": 332
+          },
+          "yaw-degrees:2": {
+            "sampled_owners": 332,
+            "exact_relative_owners": 287
+          },
+          "yaw-degrees:5": {
+            "sampled_owners": 332,
+            "exact_relative_owners": 110
+          },
+          "pixel-step:4": {
+            "sampled_owners": 332,
+            "exact_relative_owners": 332
+          },
+          "pixel-step:8": {
+            "sampled_owners": 332,
+            "exact_relative_owners": 332
+          },
+          "pixel-step:16": {
+            "sampled_owners": 332,
+            "exact_relative_owners": 332
+          }
+        }
+      },
+      {
+        "id": "cross-gable-12-v1-p1-left-afternoon",
+        "family": "cross-gable",
+        "frame_sha256": "95867221ce764e7c6f9e5e3d024d744c77b61d32b49b857f9fc5e3723daef7e1",
+        "surface": {
+          "full_cube": {
+            "samples": 14980,
+            "exact_samples": 14980,
+            "sampled_owners": 371,
+            "exact_owners": 371,
+            "max_plane_residual_blocks": 1.4627491893293154e-06,
+            "visible_owners": 385
+          },
+          "decorative": {
+            "samples": 5888,
+            "exact_samples": 5888,
+            "sampled_owners": 72,
+            "exact_owners": 72,
+            "max_plane_residual_blocks": 8.783126759226434e-07,
+            "visible_owners": 73
+          }
+        },
+        "center_depth": {
+          "0": {
+            "sampled_owners": 443,
+            "exact_relative_owners": 443
+          },
+          "0.25": {
+            "sampled_owners": 443,
+            "exact_relative_owners": 443
+          },
+          "0.5": {
+            "sampled_owners": 443,
+            "exact_relative_owners": 443
+          },
+          "1": {
+            "sampled_owners": 443,
+            "exact_relative_owners": 355
+          },
+          "2": {
+            "sampled_owners": 443,
+            "exact_relative_owners": 269
+          },
+          "4": {
+            "sampled_owners": 443,
+            "exact_relative_owners": 37
+          },
+          "yaw-degrees:0.5": {
+            "sampled_owners": 443,
+            "exact_relative_owners": 443
+          },
+          "yaw-degrees:1": {
+            "sampled_owners": 443,
+            "exact_relative_owners": 443
+          },
+          "yaw-degrees:2": {
+            "sampled_owners": 443,
+            "exact_relative_owners": 443
+          },
+          "yaw-degrees:5": {
+            "sampled_owners": 443,
+            "exact_relative_owners": 172
+          },
+          "pixel-step:4": {
+            "sampled_owners": 443,
+            "exact_relative_owners": 443
+          },
+          "pixel-step:8": {
+            "sampled_owners": 443,
+            "exact_relative_owners": 443
+          },
+          "pixel-step:16": {
+            "sampled_owners": 443,
+            "exact_relative_owners": 443
+          }
+        }
+      },
+      {
+        "id": "offset-span-03-v0-p0-near-frontal-afternoon",
+        "family": "offset-span",
+        "frame_sha256": "3df2e2b67281562aa4bed7afeb68e94f80bd32a6d99278db0cdf8dd58046f550",
+        "surface": {
+          "full_cube": {
+            "samples": 15386,
+            "exact_samples": 15386,
+            "sampled_owners": 127,
+            "exact_owners": 127,
+            "max_plane_residual_blocks": 8.819848105190431e-07,
+            "visible_owners": 130
+          },
+          "decorative": {
+            "samples": 0,
+            "exact_samples": 0,
+            "sampled_owners": 0,
+            "exact_owners": 0,
+            "max_plane_residual_blocks": 0.0,
+            "visible_owners": 0
+          }
+        },
+        "center_depth": {
+          "0": {
+            "sampled_owners": 127,
+            "exact_relative_owners": 127
+          },
+          "0.25": {
+            "sampled_owners": 127,
+            "exact_relative_owners": 127
+          },
+          "0.5": {
+            "sampled_owners": 127,
+            "exact_relative_owners": 127
+          },
+          "1": {
+            "sampled_owners": 127,
+            "exact_relative_owners": 120
+          },
+          "2": {
+            "sampled_owners": 127,
+            "exact_relative_owners": 26
+          },
+          "4": {
+            "sampled_owners": 127,
+            "exact_relative_owners": 22
+          },
+          "yaw-degrees:0.5": {
+            "sampled_owners": 127,
+            "exact_relative_owners": 127
+          },
+          "yaw-degrees:1": {
+            "sampled_owners": 127,
+            "exact_relative_owners": 127
+          },
+          "yaw-degrees:2": {
+            "sampled_owners": 127,
+            "exact_relative_owners": 127
+          },
+          "yaw-degrees:5": {
+            "sampled_owners": 127,
+            "exact_relative_owners": 65
+          },
+          "pixel-step:4": {
+            "sampled_owners": 127,
+            "exact_relative_owners": 127
+          },
+          "pixel-step:8": {
+            "sampled_owners": 127,
+            "exact_relative_owners": 127
+          },
+          "pixel-step:16": {
+            "sampled_owners": 127,
+            "exact_relative_owners": 127
+          }
+        }
+      },
+      {
+        "id": "offset-span-12-v1-p1-left-afternoon",
+        "family": "offset-span",
+        "frame_sha256": "86b6ae56ea23650845f03e2e57b1442c041ff6011b2f17cd3b3545e926528e35",
+        "surface": {
+          "full_cube": {
+            "samples": 11621,
+            "exact_samples": 11621,
+            "sampled_owners": 87,
+            "exact_owners": 87,
+            "max_plane_residual_blocks": 9.321075467028095e-07,
+            "visible_owners": 91
+          },
+          "decorative": {
+            "samples": 2369,
+            "exact_samples": 2369,
+            "sampled_owners": 19,
+            "exact_owners": 19,
+            "max_plane_residual_blocks": 9.319883247371763e-07,
+            "visible_owners": 19
+          }
+        },
+        "center_depth": {
+          "0": {
+            "sampled_owners": 106,
+            "exact_relative_owners": 106
+          },
+          "0.25": {
+            "sampled_owners": 106,
+            "exact_relative_owners": 106
+          },
+          "0.5": {
+            "sampled_owners": 106,
+            "exact_relative_owners": 106
+          },
+          "1": {
+            "sampled_owners": 106,
+            "exact_relative_owners": 96
+          },
+          "2": {
+            "sampled_owners": 106,
+            "exact_relative_owners": 45
+          },
+          "4": {
+            "sampled_owners": 106,
+            "exact_relative_owners": 20
+          },
+          "yaw-degrees:0.5": {
+            "sampled_owners": 106,
+            "exact_relative_owners": 106
+          },
+          "yaw-degrees:1": {
+            "sampled_owners": 106,
+            "exact_relative_owners": 106
+          },
+          "yaw-degrees:2": {
+            "sampled_owners": 106,
+            "exact_relative_owners": 106
+          },
+          "yaw-degrees:5": {
+            "sampled_owners": 106,
+            "exact_relative_owners": 60
+          },
+          "pixel-step:4": {
+            "sampled_owners": 106,
+            "exact_relative_owners": 106
+          },
+          "pixel-step:8": {
+            "sampled_owners": 106,
+            "exact_relative_owners": 106
+          },
+          "pixel-step:16": {
+            "sampled_owners": 106,
+            "exact_relative_owners": 106
+          }
+        }
+      },
+      {
+        "id": "open-belfry-03-v0-p0-near-frontal-afternoon",
+        "family": "open-belfry",
+        "frame_sha256": "48d48501e84cf745715f6533ba037c753bf9f478654eaa71d54f76f21963174b",
+        "surface": {
+          "full_cube": {
+            "samples": 20359,
+            "exact_samples": 20359,
+            "sampled_owners": 337,
+            "exact_owners": 337,
+            "max_plane_residual_blocks": 9.74143166132535e-07,
+            "visible_owners": 356
+          },
+          "decorative": {
+            "samples": 0,
+            "exact_samples": 0,
+            "sampled_owners": 0,
+            "exact_owners": 0,
+            "max_plane_residual_blocks": 0.0,
+            "visible_owners": 0
+          }
+        },
+        "center_depth": {
+          "0": {
+            "sampled_owners": 337,
+            "exact_relative_owners": 337
+          },
+          "0.25": {
+            "sampled_owners": 337,
+            "exact_relative_owners": 337
+          },
+          "0.5": {
+            "sampled_owners": 337,
+            "exact_relative_owners": 337
+          },
+          "1": {
+            "sampled_owners": 337,
+            "exact_relative_owners": 213
+          },
+          "2": {
+            "sampled_owners": 337,
+            "exact_relative_owners": 177
+          },
+          "4": {
+            "sampled_owners": 337,
+            "exact_relative_owners": 25
+          },
+          "yaw-degrees:0.5": {
+            "sampled_owners": 337,
+            "exact_relative_owners": 337
+          },
+          "yaw-degrees:1": {
+            "sampled_owners": 337,
+            "exact_relative_owners": 337
+          },
+          "yaw-degrees:2": {
+            "sampled_owners": 337,
+            "exact_relative_owners": 337
+          },
+          "yaw-degrees:5": {
+            "sampled_owners": 337,
+            "exact_relative_owners": 176
+          },
+          "pixel-step:4": {
+            "sampled_owners": 337,
+            "exact_relative_owners": 337
+          },
+          "pixel-step:8": {
+            "sampled_owners": 337,
+            "exact_relative_owners": 337
+          },
+          "pixel-step:16": {
+            "sampled_owners": 337,
+            "exact_relative_owners": 337
+          }
+        }
+      },
+      {
+        "id": "open-belfry-12-v1-p1-left-afternoon",
+        "family": "open-belfry",
+        "frame_sha256": "90d7cc1fdd63ddd938066693abafaa065282889301d3425cb3f3290070bbd9f8",
+        "surface": {
+          "full_cube": {
+            "samples": 11758,
+            "exact_samples": 11758,
+            "sampled_owners": 391,
+            "exact_owners": 391,
+            "max_plane_residual_blocks": 1.293185050599277e-06,
+            "visible_owners": 427
+          },
+          "decorative": {
+            "samples": 3262,
+            "exact_samples": 3262,
+            "sampled_owners": 63,
+            "exact_owners": 63,
+            "max_plane_residual_blocks": 1.5235629682308627e-06,
+            "visible_owners": 64
+          }
+        },
+        "center_depth": {
+          "0": {
+            "sampled_owners": 454,
+            "exact_relative_owners": 454
+          },
+          "0.25": {
+            "sampled_owners": 454,
+            "exact_relative_owners": 454
+          },
+          "0.5": {
+            "sampled_owners": 454,
+            "exact_relative_owners": 454
+          },
+          "1": {
+            "sampled_owners": 454,
+            "exact_relative_owners": 444
+          },
+          "2": {
+            "sampled_owners": 454,
+            "exact_relative_owners": 287
+          },
+          "4": {
+            "sampled_owners": 454,
+            "exact_relative_owners": 18
+          },
+          "yaw-degrees:0.5": {
+            "sampled_owners": 454,
+            "exact_relative_owners": 454
+          },
+          "yaw-degrees:1": {
+            "sampled_owners": 454,
+            "exact_relative_owners": 454
+          },
+          "yaw-degrees:2": {
+            "sampled_owners": 454,
+            "exact_relative_owners": 454
+          },
+          "yaw-degrees:5": {
+            "sampled_owners": 454,
+            "exact_relative_owners": 219
+          },
+          "pixel-step:4": {
+            "sampled_owners": 454,
+            "exact_relative_owners": 454
+          },
+          "pixel-step:8": {
+            "sampled_owners": 454,
+            "exact_relative_owners": 454
+          },
+          "pixel-step:16": {
+            "sampled_owners": 454,
+            "exact_relative_owners": 454
+          }
+        }
+      },
+      {
+        "id": "market-court-03-v0-p0-near-frontal-afternoon",
+        "family": "market-court",
+        "frame_sha256": "3a96e28fcc7a20c444c287e4bf57a38d77cbd3a833f29901198ba55d3e37a961",
+        "surface": {
+          "full_cube": {
+            "samples": 24436,
+            "exact_samples": 24436,
+            "sampled_owners": 116,
+            "exact_owners": 116,
+            "max_plane_residual_blocks": 9.86949746817345e-07,
+            "visible_owners": 118
+          },
+          "decorative": {
+            "samples": 0,
+            "exact_samples": 0,
+            "sampled_owners": 0,
+            "exact_owners": 0,
+            "max_plane_residual_blocks": 0.0,
+            "visible_owners": 0
+          }
+        },
+        "center_depth": {
+          "0": {
+            "sampled_owners": 116,
+            "exact_relative_owners": 116
+          },
+          "0.25": {
+            "sampled_owners": 116,
+            "exact_relative_owners": 116
+          },
+          "0.5": {
+            "sampled_owners": 116,
+            "exact_relative_owners": 116
+          },
+          "1": {
+            "sampled_owners": 116,
+            "exact_relative_owners": 115
+          },
+          "2": {
+            "sampled_owners": 116,
+            "exact_relative_owners": 22
+          },
+          "4": {
+            "sampled_owners": 116,
+            "exact_relative_owners": 17
+          },
+          "yaw-degrees:0.5": {
+            "sampled_owners": 116,
+            "exact_relative_owners": 116
+          },
+          "yaw-degrees:1": {
+            "sampled_owners": 116,
+            "exact_relative_owners": 116
+          },
+          "yaw-degrees:2": {
+            "sampled_owners": 116,
+            "exact_relative_owners": 116
+          },
+          "yaw-degrees:5": {
+            "sampled_owners": 116,
+            "exact_relative_owners": 50
+          },
+          "pixel-step:4": {
+            "sampled_owners": 116,
+            "exact_relative_owners": 116
+          },
+          "pixel-step:8": {
+            "sampled_owners": 116,
+            "exact_relative_owners": 116
+          },
+          "pixel-step:16": {
+            "sampled_owners": 116,
+            "exact_relative_owners": 116
+          }
+        }
+      },
+      {
+        "id": "market-court-12-v1-p1-left-afternoon",
+        "family": "market-court",
+        "frame_sha256": "af2ca0281e927c8fa7b2355fe3a429062cf8742a28cba26cf8d1964374769597",
+        "surface": {
+          "full_cube": {
+            "samples": 13925,
+            "exact_samples": 13925,
+            "sampled_owners": 137,
+            "exact_owners": 137,
+            "max_plane_residual_blocks": 1.0493399678068727e-06,
+            "visible_owners": 145
+          },
+          "decorative": {
+            "samples": 4763,
+            "exact_samples": 4763,
+            "sampled_owners": 30,
+            "exact_owners": 30,
+            "max_plane_residual_blocks": 7.578159966215026e-07,
+            "visible_owners": 30
+          }
+        },
+        "center_depth": {
+          "0": {
+            "sampled_owners": 167,
+            "exact_relative_owners": 167
+          },
+          "0.25": {
+            "sampled_owners": 167,
+            "exact_relative_owners": 167
+          },
+          "0.5": {
+            "sampled_owners": 167,
+            "exact_relative_owners": 167
+          },
+          "1": {
+            "sampled_owners": 167,
+            "exact_relative_owners": 131
+          },
+          "2": {
+            "sampled_owners": 167,
+            "exact_relative_owners": 95
+          },
+          "4": {
+            "sampled_owners": 167,
+            "exact_relative_owners": 46
+          },
+          "yaw-degrees:0.5": {
+            "sampled_owners": 167,
+            "exact_relative_owners": 167
+          },
+          "yaw-degrees:1": {
+            "sampled_owners": 167,
+            "exact_relative_owners": 167
+          },
+          "yaw-degrees:2": {
+            "sampled_owners": 167,
+            "exact_relative_owners": 167
+          },
+          "yaw-degrees:5": {
+            "sampled_owners": 167,
+            "exact_relative_owners": 75
+          },
+          "pixel-step:4": {
+            "sampled_owners": 167,
+            "exact_relative_owners": 167
+          },
+          "pixel-step:8": {
+            "sampled_owners": 167,
+            "exact_relative_owners": 167
+          },
+          "pixel-step:16": {
+            "sampled_owners": 167,
+            "exact_relative_owners": 167
+          }
+        }
+      }
+    ],
+    "surface": {
+      "full_cube": {
+        "samples": 346786,
+        "exact_samples": 346786,
+        "sampled_owners": 4400,
+        "exact_owners": 4400,
+        "max_plane_residual_blocks": 1.4627491893293154e-06,
+        "visible_owners": 4603
+      },
+      "decorative": {
+        "samples": 39026,
+        "exact_samples": 39026,
+        "sampled_owners": 402,
+        "exact_owners": 402,
+        "max_plane_residual_blocks": 1.5235629682308627e-06,
+        "visible_owners": 405
+      }
+    },
+    "center_depth": {
+      "0": {
+        "sampled_owners": 4802,
+        "exact_relative_owners": 4802
+      },
+      "0.25": {
+        "sampled_owners": 4802,
+        "exact_relative_owners": 4802
+      },
+      "0.5": {
+        "sampled_owners": 4802,
+        "exact_relative_owners": 4802
+      },
+      "1": {
+        "sampled_owners": 4802,
+        "exact_relative_owners": 3755
+      },
+      "2": {
+        "sampled_owners": 4802,
+        "exact_relative_owners": 2188
+      },
+      "4": {
+        "sampled_owners": 4802,
+        "exact_relative_owners": 738
+      },
+      "yaw-degrees:0.5": {
+        "sampled_owners": 4802,
+        "exact_relative_owners": 4802
+      },
+      "yaw-degrees:1": {
+        "sampled_owners": 4802,
+        "exact_relative_owners": 4802
+      },
+      "yaw-degrees:2": {
+        "sampled_owners": 4802,
+        "exact_relative_owners": 4565
+      },
+      "yaw-degrees:5": {
+        "sampled_owners": 4802,
+        "exact_relative_owners": 1840
+      },
+      "pixel-step:4": {
+        "sampled_owners": 4802,
+        "exact_relative_owners": 4802
+      },
+      "pixel-step:8": {
+        "sampled_owners": 4802,
+        "exact_relative_owners": 4802
+      },
+      "pixel-step:16": {
+        "sampled_owners": 4802,
+        "exact_relative_owners": 4802
+      }
+    }
+  }
+}

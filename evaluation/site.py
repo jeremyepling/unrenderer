@@ -18,7 +18,11 @@ def render(folder):
                      "baseline": "Baseline screenshot panels",
                      "comparison": "Matched four-image checkpoint comparison",
                      "independent": "Independent votes", "affinity": "Ownership grouping",
-                     "affinity-xyz": "Ownership grouping with position check"}
+                     "affinity-xyz": "Ownership grouping with position check",
+                     "coordinate-fit": "Integer coordinate fit on four training images",
+                     "frozen-transfer": "Four-image checkpoints on held-out families",
+                     "coordinate-pilot": "Regression and classification on held-out families",
+                     "relative-pilot": "Neighbor-offset training on held-out families"}
     for cohort, label in cohort_labels.items():
         if not (folder/cohort/"scores.json").exists():
             continue
@@ -42,12 +46,20 @@ def render(folder):
     curve = json.loads(curve_file.read_text()) if curve_file.exists() else []
     if curve:
         fields = {"epoch": "Epoch", "material_background_ce": "Material and background cross-entropy",
-                  "visible_xyz_smooth_l1": "Visible coordinate loss", "owner_affinity_bce": "Block ownership loss"}
+                  "visible_xyz_smooth_l1": "Visible coordinate loss", "visible_xyz_ce": "Coordinate cross-entropy",
+                  "owner_affinity_bce": "Block ownership loss"}
         columns = [key for key in fields if key in curve[0]]
         sections.append("<section><h2>Training losses</h2>"+table(
             [fields[key] for key in columns],
             [[round(row[key], 3) for key in columns] for row in curve])+"</section>")
     finding = folder/"finding.txt"
+    summary_file = folder/"tables.json"
+    if summary_file.exists():
+        summary = json.loads(summary_file.read_text(encoding="utf-8"))
+        sections[:0] = [f"<section><h2>{escape(item['title'])}</h2>"
+                        f"<p>{escape(item['description'])}</p>"
+                        + table(item["headers"], item["rows"]) + "</section>"
+                        for item in summary]
     if decoder_rows:
         sections.insert(0, "<section><h2>Same weights, different decoders</h2>"+table(
             ("Decoder", "Position F1", "Position + ID F1", "Own + ID", "Missing", "Extras"),

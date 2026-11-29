@@ -1,0 +1,81 @@
+{
+  "checkpoint": "e4b9c896dabbabb4ccb86701918a1d7cfce6e2684b3f843594dcd76be311013a",
+  "manifest": "b6c0890d7b046bba166c80f9e0e27b2583d6c867ffd619695adae217fda8aec7",
+  "origin": "reference minimum visible coordinate on each axis",
+  "split": "train",
+  "torch": "2.11.0+cu128",
+  "frames": [
+    {
+      "id": "repeated-arcade-03-v0-p0-near-frontal-morning",
+      "visible_blocks": 264,
+      "sampled_blocks": 264,
+      "any_foreground_vote": 264,
+      "any_correct_id_vote": 215,
+      "any_exact_xyz_vote": 71,
+      "any_exact_xyz_and_id_vote": 69,
+      "foreground_samples": 33973,
+      "foreground_on_reference_background": 360,
+      "true_foreground_samples": 33648,
+      "exact_xyz_on_foreground": 5585,
+      "exact_axis_on_foreground": {
+        "x": 12176,
+        "y": 22890,
+        "z": 24995
+      }
+    },
+    {
+      "id": "repeated-arcade-12-v1-p1-left-afternoon",
+      "visible_blocks": 296,
+      "sampled_blocks": 288,
+      "any_foreground_vote": 288,
+      "any_correct_id_vote": 259,
+      "any_exact_xyz_vote": 118,
+      "any_exact_xyz_and_id_vote": 113,
+      "foreground_samples": 24598,
+      "foreground_on_reference_background": 224,
+      "true_foreground_samples": 24391,
+      "exact_xyz_on_foreground": 6662,
+      "exact_axis_on_foreground": {
+        "x": 12846,
+        "y": 15668,
+        "z": 20841
+      }
+    },
+    {
+      "id": "gable-eaves-03-v0-p0-near-frontal-morning",
+      "visible_blocks": 473,
+      "sampled_blocks": 455,
+      "any_foreground_vote": 455,
+      "any_correct_id_vote": 446,
+      "any_exact_xyz_vote": 62,
+      "any_exact_xyz_and_id_vote": 62,
+      "foreground_samples": 22504,
+      "foreground_on_reference_background": 283,
+      "true_foreground_samples": 22317,
+      "exact_xyz_on_foreground": 2089,
+      "exact_axis_on_foreground": {
+        "x": 6525,
+        "y": 13997,
+        "z": 9775
+      }
+    },
+    {
+      "id": "gable-eaves-12-v1-p1-left-afternoon",
+      "visible_blocks": 486,
+      "sampled_blocks": 483,
+      "any_foreground_vote": 483,
+      "any_correct_id_vote": 438,
+      "any_exact_xyz_vote": 72,
+      "any_exact_xyz_and_id_vote": 67,
+      "foreground_samples": 20926,
+      "foreground_on_reference_background": 210,
+      "true_foreground_samples": 20760,
+      "exact_xyz_on_foreground": 1593,
+      "exact_axis_on_foreground": {
+        "x": 10295,
+        "y": 10321,
+        "z": 7118
+      }
+    }
+  ]
+}

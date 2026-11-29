@@ -1,0 +1,60 @@
+{
+  "checkpoint": "03b17abe82dbe2dbc6b4050cf26f5222b9913acc59e4aca64872cdbc098073f0",
+  "manifest": "b6c0890d7b046bba166c80f9e0e27b2583d6c867ffd619695adae217fda8aec7",
+  "origin": "reference minimum visible coordinate on each axis",
+  "torch": "2.11.0+cu128",
+  "frames": [
+    {
+      "id": "repeated-arcade-03-v0-p0-near-frontal-morning",
+      "visible_blocks": 264,
+      "sampled_blocks": 264,
+      "any_foreground_vote": 264,
+      "any_correct_id_vote": 218,
+      "any_exact_xyz_vote": 77,
+      "any_exact_xyz_and_id_vote": 75,
+      "foreground_samples": 33259,
+      "foreground_on_reference_background": 48,
+      "true_foreground_samples": 33648,
+      "exact_xyz_on_foreground": 2663
+    },
+    {
+      "id": "repeated-arcade-12-v1-p1-left-afternoon",
+      "visible_blocks": 296,
+      "sampled_blocks": 288,
+      "any_foreground_vote": 288,
+      "any_correct_id_vote": 250,
+      "any_exact_xyz_vote": 104,
+      "any_exact_xyz_and_id_vote": 98,
+      "foreground_samples": 24302,
+      "foreground_on_reference_background": 48,
+      "true_foreground_samples": 24391,
+      "exact_xyz_on_foreground": 2871
+    },
+    {
+      "id": "gable-eaves-03-v0-p0-near-frontal-morning",
+      "visible_blocks": 473,
+      "sampled_blocks": 455,
+      "any_foreground_vote": 450,
+      "any_correct_id_vote": 410,
+      "any_exact_xyz_vote": 64,
+      "any_exact_xyz_and_id_vote": 61,
+      "foreground_samples": 22222,
+      "foreground_on_reference_background": 78,
+      "true_foreground_samples": 22317,
+      "exact_xyz_on_foreground": 472
+    },
+    {
+      "id": "gable-eaves-12-v1-p1-left-afternoon",
+      "visible_blocks": 486,
+      "sampled_blocks": 483,
+      "any_foreground_vote": 482,
+      "any_correct_id_vote": 431,
+      "any_exact_xyz_vote": 129,
+      "any_exact_xyz_and_id_vote": 112,
+      "foreground_samples": 20778,
+      "foreground_on_reference_background": 120,
+      "true_foreground_samples": 20760,
+      "exact_xyz_on_foreground": 1525
+    }
+  ]
+}

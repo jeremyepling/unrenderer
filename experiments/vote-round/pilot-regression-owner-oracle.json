@@ -1,0 +1,313 @@
+{
+  "checkpoint": "d6591672b9c90a2c177ea49268fd7df72a5af323de9a050a492e7afc6920ed0b",
+  "manifest": "84340e2333010960571e0a7ed7e9455748eed20b042b78c773e73b19800ac194",
+  "origin": "reference minimum visible coordinate on each axis",
+  "split": "validation",
+  "torch": "2.11.0+cu128",
+  "frames": [
+    {
+      "id": "split-doorway-03-v0-p0-near-frontal-afternoon",
+      "visible_blocks": 237,
+      "sampled_blocks": 232,
+      "any_foreground_vote": 213,
+      "any_correct_id_vote": 6,
+      "any_exact_xyz_vote": 1,
+      "any_exact_xyz_and_id_vote": 0,
+      "correct_id_with_reference_owner": 4,
+      "foreground_samples": 25416,
+      "foreground_on_reference_background": 0,
+      "true_foreground_samples": 36652,
+      "exact_xyz_on_foreground": 4,
+      "exact_axis_on_foreground": {
+        "x": 2527,
+        "y": 7394,
+        "z": 2704
+      }
+    },
+    {
+      "id": "split-doorway-12-v1-p1-left-afternoon",
+      "visible_blocks": 315,
+      "sampled_blocks": 306,
+      "any_foreground_vote": 306,
+      "any_correct_id_vote": 33,
+      "any_exact_xyz_vote": 1,
+      "any_exact_xyz_and_id_vote": 0,
+      "correct_id_with_reference_owner": 4,
+      "foreground_samples": 24656,
+      "foreground_on_reference_background": 45,
+      "true_foreground_samples": 25020,
+      "exact_xyz_on_foreground": 46,
+      "exact_axis_on_foreground": {
+        "x": 2592,
+        "y": 8161,
+        "z": 168
+      }
+    },
+    {
+      "id": "corner-pavilion-03-v0-p0-near-frontal-afternoon",
+      "visible_blocks": 214,
+      "sampled_blocks": 209,
+      "any_foreground_vote": 209,
+      "any_correct_id_vote": 29,
+      "any_exact_xyz_vote": 7,
+      "any_exact_xyz_and_id_vote": 2,
+      "correct_id_with_reference_owner": 11,
+      "foreground_samples": 34966,
+      "foreground_on_reference_background": 22,
+      "true_foreground_samples": 35105,
+      "exact_xyz_on_foreground": 125,
+      "exact_axis_on_foreground": {
+        "x": 11058,
+        "y": 4617,
+        "z": 2647
+      }
+    },
+    {
+      "id": "corner-pavilion-12-v1-p1-left-afternoon",
+      "visible_blocks": 204,
+      "sampled_blocks": 202,
+      "any_foreground_vote": 202,
+      "any_correct_id_vote": 83,
+      "any_exact_xyz_vote": 6,
+      "any_exact_xyz_and_id_vote": 0,
+      "correct_id_with_reference_owner": 61,
+      "foreground_samples": 18457,
+      "foreground_on_reference_background": 36,
+      "true_foreground_samples": 18768,
+      "exact_xyz_on_foreground": 73,
+      "exact_axis_on_foreground": {
+        "x": 727,
+        "y": 8186,
+        "z": 2768
+      }
+    },
+    {
+      "id": "recessed-loggia-03-v0-p0-near-frontal-afternoon",
+      "visible_blocks": 584,
+      "sampled_blocks": 549,
+      "any_foreground_vote": 512,
+      "any_correct_id_vote": 91,
+      "any_exact_xyz_vote": 0,
+      "any_exact_xyz_and_id_vote": 0,
+      "correct_id_with_reference_owner": 65,
+      "foreground_samples": 22862,
+      "foreground_on_reference_background": 0,
+      "true_foreground_samples": 30230,
+      "exact_xyz_on_foreground": 0,
+      "exact_axis_on_foreground": {
+        "x": 540,
+        "y": 6743,
+        "z": 928
+      }
+    },
+    {
+      "id": "recessed-loggia-12-v1-p1-left-afternoon",
+      "visible_blocks": 346,
+      "sampled_blocks": 342,
+      "any_foreground_vote": 342,
+      "any_correct_id_vote": 14,
+      "any_exact_xyz_vote": 8,
+      "any_exact_xyz_and_id_vote": 0,
+      "correct_id_with_reference_owner": 0,
+      "foreground_samples": 24274,
+      "foreground_on_reference_background": 3,
+      "true_foreground_samples": 24477,
+      "exact_xyz_on_foreground": 97,
+      "exact_axis_on_foreground": {
+        "x": 4534,
+        "y": 6505,
+        "z": 4937
+      }
+    },
+    {
+      "id": "log-cabin-stoop-03-v0-p0-near-frontal-afternoon",
+      "visible_blocks": 401,
+      "sampled_blocks": 397,
+      "any_foreground_vote": 397,
+      "any_correct_id_vote": 21,
+      "any_exact_xyz_vote": 0,
+      "any_exact_xyz_and_id_vote": 0,
+      "correct_id_with_reference_owner": 15,
+      "foreground_samples": 35079,
+      "foreground_on_reference_background": 36,
+      "true_foreground_samples": 35126,
+      "exact_xyz_on_foreground": 0,
+      "exact_axis_on_foreground": {
+        "x": 4323,
+        "y": 11152,
+        "z": 1157
+      }
+    },
+    {
+      "id": "log-cabin-stoop-12-v1-p1-left-afternoon",
+      "visible_blocks": 491,
+      "sampled_blocks": 483,
+      "any_foreground_vote": 483,
+      "any_correct_id_vote": 77,
+      "any_exact_xyz_vote": 9,
+      "any_exact_xyz_and_id_vote": 0,
+      "correct_id_with_reference_owner": 35,
+      "foreground_samples": 22076,
+      "foreground_on_reference_background": 19,
+      "true_foreground_samples": 22827,
+      "exact_xyz_on_foreground": 56,
+      "exact_axis_on_foreground": {
+        "x": 2266,
+        "y": 3607,
+        "z": 1415
+      }
+    },
+    {
+      "id": "cross-gable-03-v0-p0-near-frontal-afternoon",
+      "visible_blocks": 378,
+      "sampled_blocks": 332,
+      "any_foreground_vote": 323,
+      "any_correct_id_vote": 18,
+      "any_exact_xyz_vote": 0,
+      "any_exact_xyz_and_id_vote": 0,
+      "correct_id_with_reference_owner": 11,
+      "foreground_samples": 26764,
+      "foreground_on_reference_background": 0,
+      "true_foreground_samples": 28860,
+      "exact_xyz_on_foreground": 0,
+      "exact_axis_on_foreground": {
+        "x": 806,
+        "y": 4289,
+        "z": 3180
+      }
+    },
+    {
+      "id": "cross-gable-12-v1-p1-left-afternoon",
+      "visible_blocks": 458,
+      "sampled_blocks": 443,
+      "any_foreground_vote": 443,
+      "any_correct_id_vote": 9,
+      "any_exact_xyz_vote": 2,
+      "any_exact_xyz_and_id_vote": 0,
+      "correct_id_with_reference_owner": 0,
+      "foreground_samples": 20629,
+      "foreground_on_reference_background": 8,
+      "true_foreground_samples": 20868,
+      "exact_xyz_on_foreground": 3,
+      "exact_axis_on_foreground": {
+        "x": 3900,
+        "y": 2067,
+        "z": 1066
+      }
+    },
+    {
+      "id": "offset-span-03-v0-p0-near-frontal-afternoon",
+      "visible_blocks": 130,
+      "sampled_blocks": 127,
+      "any_foreground_vote": 127,
+      "any_correct_id_vote": 1,
+      "any_exact_xyz_vote": 5,
+      "any_exact_xyz_and_id_vote": 0,
+      "correct_id_with_reference_owner": 0,
+      "foreground_samples": 15322,
+      "foreground_on_reference_background": 34,
+      "true_foreground_samples": 15386,
+      "exact_xyz_on_foreground": 32,
+      "exact_axis_on_foreground": {
+        "x": 1665,
+        "y": 3742,
+        "z": 461
+      }
+    },
+    {
+      "id": "offset-span-12-v1-p1-left-afternoon",
+      "visible_blocks": 110,
+      "sampled_blocks": 106,
+      "any_foreground_vote": 106,
+      "any_correct_id_vote": 37,
+      "any_exact_xyz_vote": 0,
+      "any_exact_xyz_and_id_vote": 0,
+      "correct_id_with_reference_owner": 28,
+      "foreground_samples": 11178,
+      "foreground_on_reference_background": 47,
+      "true_foreground_samples": 13990,
+      "exact_xyz_on_foreground": 0,
+      "exact_axis_on_foreground": {
+        "x": 408,
+        "y": 3615,
+        "z": 731
+      }
+    },
+    {
+      "id": "open-belfry-03-v0-p0-near-frontal-afternoon",
+      "visible_blocks": 356,
+      "sampled_blocks": 337,
+      "any_foreground_vote": 328,
+      "any_correct_id_vote": 23,
+      "any_exact_xyz_vote": 0,
+      "any_exact_xyz_and_id_vote": 0,
+      "correct_id_with_reference_owner": 10,
+      "foreground_samples": 15727,
+      "foreground_on_reference_background": 14,
+      "true_foreground_samples": 20359,
+      "exact_xyz_on_foreground": 0,
+      "exact_axis_on_foreground": {
+        "x": 60,
+        "y": 1069,
+        "z": 700
+      }
+    },
+    {
+      "id": "open-belfry-12-v1-p1-left-afternoon",
+      "visible_blocks": 491,
+      "sampled_blocks": 454,
+      "any_foreground_vote": 445,
+      "any_correct_id_vote": 13,
+      "any_exact_xyz_vote": 3,
+      "any_exact_xyz_and_id_vote": 0,
+      "correct_id_with_reference_owner": 0,
+      "foreground_samples": 14723,
+      "foreground_on_reference_background": 19,
+      "true_foreground_samples": 15020,
+      "exact_xyz_on_foreground": 4,
+      "exact_axis_on_foreground": {
+        "x": 3631,
+        "y": 1217,
+        "z": 1318
+      }
+    },
+    {
+      "id": "market-court-03-v0-p0-near-frontal-afternoon",
+      "visible_blocks": 118,
+      "sampled_blocks": 116,
+      "any_foreground_vote": 116,
+      "any_correct_id_vote": 0,
+      "any_exact_xyz_vote": 0,
+      "any_exact_xyz_and_id_vote": 0,
+      "correct_id_with_reference_owner": 0,
+      "foreground_samples": 24427,
+      "foreground_on_reference_background": 56,
+      "true_foreground_samples": 24436,
+      "exact_xyz_on_foreground": 0,
+      "exact_axis_on_foreground": {
+        "x": 328,
+        "y": 3968,
+        "z": 79
+      }
+    },
+    {
+      "id": "market-court-12-v1-p1-left-afternoon",
+      "visible_blocks": 175,
+      "sampled_blocks": 167,
+      "any_foreground_vote": 167,
+      "any_correct_id_vote": 38,
+      "any_exact_xyz_vote": 8,
+      "any_exact_xyz_and_id_vote": 0,
+      "correct_id_with_reference_owner": 27,
+      "foreground_samples": 17035,
+      "foreground_on_reference_background": 19,
+      "true_foreground_samples": 18688,
+      "exact_xyz_on_foreground": 92,
+      "exact_axis_on_foreground": {
+        "x": 889,
+        "y": 7763,
+        "z": 1057
+      }
+    }
+  ]
+}

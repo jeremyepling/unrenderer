@@ -1,0 +1,1 @@
+Hold larger training. On 16 images from eight unseen families, three matched 64-image native fits recovered zero photographed blocks at their own positions with the correct ID. Neighbor-offset supervision modestly improved placement from 22.36% to 23.04% F1 while lowering position-plus-ID F1. Diagnose camera-relative geometry and materials before spending on a larger fit.

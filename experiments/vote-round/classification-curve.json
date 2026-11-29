@@ -1,0 +1,242 @@
+[
+  {
+    "epoch": 1,
+    "material_background_ce": 1.6315883565694094,
+    "visible_xyz_ce": 3.023136831820011,
+    "owner_affinity_bce": 0.5068755117245018
+  },
+  {
+    "epoch": 2,
+    "material_background_ce": 1.3454760080203414,
+    "visible_xyz_ce": 2.841298695653677,
+    "owner_affinity_bce": 0.43895964743569493
+  },
+  {
+    "epoch": 3,
+    "material_background_ce": 1.262295969761908,
+    "visible_xyz_ce": 2.803715728223324,
+    "owner_affinity_bce": 0.40637501096352935
+  },
+  {
+    "epoch": 4,
+    "material_background_ce": 1.1862495290115476,
+    "visible_xyz_ce": 2.7510582618415356,
+    "owner_affinity_bce": 0.4035635064356029
+  },
+  {
+    "epoch": 5,
+    "material_background_ce": 1.1416989252902567,
+    "visible_xyz_ce": 2.69787872210145,
+    "owner_affinity_bce": 0.39673604164272547
+  },
+  {
+    "epoch": 6,
+    "material_background_ce": 1.100758086424321,
+    "visible_xyz_ce": 2.630044773221016,
+    "owner_affinity_bce": 0.3917102995328605
+  },
+  {
+    "epoch": 7,
+    "material_background_ce": 1.0937419096007943,
+    "visible_xyz_ce": 2.5809383504092693,
+    "owner_affinity_bce": 0.3943651430308819
+  },
+  {
+    "epoch": 8,
+    "material_background_ce": 1.0524338148534298,
+    "visible_xyz_ce": 2.5664741434156895,
+    "owner_affinity_bce": 0.39130657026544213
+  },
+  {
+    "epoch": 9,
+    "material_background_ce": 1.0285659595392644,
+    "visible_xyz_ce": 2.517099179327488,
+    "owner_affinity_bce": 0.38342540012672544
+  },
+  {
+    "epoch": 10,
+    "material_background_ce": 1.0026320568285882,
+    "visible_xyz_ce": 2.517413977533579,
+    "owner_affinity_bce": 0.3881300613284111
+  },
+  {
+    "epoch": 11,
+    "material_background_ce": 0.9981643403880298,
+    "visible_xyz_ce": 2.4803887382149696,
+    "owner_affinity_bce": 0.38587130699306726
+  },
+  {
+    "epoch": 12,
+    "material_background_ce": 0.9971556682139635,
+    "visible_xyz_ce": 2.498535878956318,
+    "owner_affinity_bce": 0.3833269034512341
+  },
+  {
+    "epoch": 13,
+    "material_background_ce": 0.975483963266015,
+    "visible_xyz_ce": 2.4973687641322613,
+    "owner_affinity_bce": 0.38602101569995284
+  },
+  {
+    "epoch": 14,
+    "material_background_ce": 1.0126654072664678,
+    "visible_xyz_ce": 2.4876048266887665,
+    "owner_affinity_bce": 0.38962083449587226
+  },
+  {
+    "epoch": 15,
+    "material_background_ce": 0.9573022974655032,
+    "visible_xyz_ce": 2.4600262157619,
+    "owner_affinity_bce": 0.384026188403368
+  },
+  {
+    "epoch": 16,
+    "material_background_ce": 0.9535582978278399,
+    "visible_xyz_ce": 2.480858728289604,
+    "owner_affinity_bce": 0.38260720134712756
+  },
+  {
+    "epoch": 17,
+    "material_background_ce": 0.9512168248184025,
+    "visible_xyz_ce": 2.4527326487004757,
+    "owner_affinity_bce": 0.38342078449204564
+  },
+  {
+    "epoch": 18,
+    "material_background_ce": 0.9454726511612535,
+    "visible_xyz_ce": 2.4443621169775724,
+    "owner_affinity_bce": 0.3821820290759206
+  },
+  {
+    "epoch": 19,
+    "material_background_ce": 0.9358532419428229,
+    "visible_xyz_ce": 2.4439572766423225,
+    "owner_affinity_bce": 0.38184034544974566
+  },
+  {
+    "epoch": 20,
+    "material_background_ce": 0.9240103214979172,
+    "visible_xyz_ce": 2.4512647353112698,
+    "owner_affinity_bce": 0.37943997886031866
+  },
+  {
+    "epoch": 21,
+    "material_background_ce": 0.9311401383019984,
+    "visible_xyz_ce": 2.4698929712176323,
+    "owner_affinity_bce": 0.3831920155789703
+  },
+  {
+    "epoch": 22,
+    "material_background_ce": 0.9190205298364162,
+    "visible_xyz_ce": 2.4436450246721506,
+    "owner_affinity_bce": 0.37857747357338667
+  },
+  {
+    "epoch": 23,
+    "material_background_ce": 0.9075264562852681,
+    "visible_xyz_ce": 2.4306695107370615,
+    "owner_affinity_bce": 0.37635691184550524
+  },
+  {
+    "epoch": 24,
+    "material_background_ce": 0.9135462795384228,
+    "visible_xyz_ce": 2.4409882389009,
+    "owner_affinity_bce": 0.37763228500261903
+  },
+  {
+    "epoch": 25,
+    "material_background_ce": 0.9062494179233909,
+    "visible_xyz_ce": 2.4124907702207565,
+    "owner_affinity_bce": 0.3790951040573418
+  },
+  {
+    "epoch": 26,
+    "material_background_ce": 0.8786074421368539,
+    "visible_xyz_ce": 2.430071599781513,
+    "owner_affinity_bce": 0.37768252613022923
+  },
+  {
+    "epoch": 27,
+    "material_background_ce": 0.8742072582244873,
+    "visible_xyz_ce": 2.424668388441205,
+    "owner_affinity_bce": 0.378019962226972
+  },
+  {
+    "epoch": 28,
+    "material_background_ce": 0.878378267865628,
+    "visible_xyz_ce": 2.4190663509070873,
+    "owner_affinity_bce": 0.3831717991270125
+  },
+  {
+    "epoch": 29,
+    "material_background_ce": 0.8520815283991396,
+    "visible_xyz_ce": 2.4014575220644474,
+    "owner_affinity_bce": 0.3737393713090569
+  },
+  {
+    "epoch": 30,
+    "material_background_ce": 0.8606782970018685,
+    "visible_xyz_ce": 2.396904641762376,
+    "owner_affinity_bce": 0.3744393880479038
+  },
+  {
+    "epoch": 31,
+    "material_background_ce": 0.8408156614750624,
+    "visible_xyz_ce": 2.4013763666152954,
+    "owner_affinity_bce": 0.3764424482360482
+  },
+  {
+    "epoch": 32,
+    "material_background_ce": 0.8099320214241743,
+    "visible_xyz_ce": 2.40128630772233,
+    "owner_affinity_bce": 0.3740892317146063
+  },
+  {
+    "epoch": 33,
+    "material_background_ce": 0.7975697889924049,
+    "visible_xyz_ce": 2.382357994094491,
+    "owner_affinity_bce": 0.37418642919510603
+  },
+  {
+    "epoch": 34,
+    "material_background_ce": 0.7879469087347388,
+    "visible_xyz_ce": 2.3916240334510803,
+    "owner_affinity_bce": 0.3754621450789273
+  },
+  {
+    "epoch": 35,
+    "material_background_ce": 0.7834291751496494,
+    "visible_xyz_ce": 2.4272024296224117,
+    "owner_affinity_bce": 0.37523950915783644
+  },
+  {
+    "epoch": 36,
+    "material_background_ce": 0.7691353214904666,
+    "visible_xyz_ce": 2.408946154639125,
+    "owner_affinity_bce": 0.37437271792441607
+  },
+  {
+    "epoch": 37,
+    "material_background_ce": 0.8060967088676989,
+    "visible_xyz_ce": 2.399121519178152,
+    "owner_affinity_bce": 0.37622141232714057
+  },
+  {
+    "epoch": 38,
+    "material_background_ce": 0.7713625584729016,
+    "visible_xyz_ce": 2.4029276948422194,
+    "owner_affinity_bce": 0.3719716416671872
+  },
+  {
+    "epoch": 39,
+    "material_background_ce": 0.7380827311426401,
+    "visible_xyz_ce": 2.405745204538107,
+    "owner_affinity_bce": 0.37320646783336997
+  },
+  {
+    "epoch": 40,
+    "material_background_ce": 0.7057964294217527,
+    "visible_xyz_ce": 2.4070690851658583,
+    "owner_affinity_bce": 0.37214619969017804
+  }
+]

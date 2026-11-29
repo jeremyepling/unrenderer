@@ -1,0 +1,424 @@
+{
+  "snapshot_sha256": "84340e2333010960571e0a7ed7e9455748eed20b042b78c773e73b19800ac194",
+  "split": "validation",
+  "checkpoints": [
+    {
+      "checkpoint": "regression.pt",
+      "sha256": "d6591672b9c90a2c177ea49268fd7df72a5af323de9a050a492e7afc6920ed0b",
+      "materials": [
+        "minecraft:acacia_door",
+        "minecraft:acacia_planks",
+        "minecraft:acacia_slab",
+        "minecraft:acacia_stairs",
+        "minecraft:acacia_trapdoor",
+        "minecraft:andesite",
+        "minecraft:birch_fence",
+        "minecraft:birch_fence_gate",
+        "minecraft:birch_planks",
+        "minecraft:birch_slab",
+        "minecraft:birch_stairs",
+        "minecraft:birch_trapdoor",
+        "minecraft:blue_concrete",
+        "minecraft:bricks",
+        "minecraft:calcite",
+        "minecraft:cherry_door",
+        "minecraft:cherry_planks",
+        "minecraft:cherry_slab",
+        "minecraft:cherry_stairs",
+        "minecraft:cherry_trapdoor",
+        "minecraft:cut_sandstone",
+        "minecraft:cyan_terracotta",
+        "minecraft:dark_oak_fence",
+        "minecraft:dark_oak_fence_gate",
+        "minecraft:dark_oak_planks",
+        "minecraft:dark_oak_slab",
+        "minecraft:dark_oak_stairs",
+        "minecraft:dark_oak_trapdoor",
+        "minecraft:deepslate_bricks",
+        "minecraft:deepslate_tiles",
+        "minecraft:green_terracotta",
+        "minecraft:jungle_planks",
+        "minecraft:light_gray_concrete",
+        "minecraft:mangrove_door",
+        "minecraft:mangrove_planks",
+        "minecraft:mangrove_slab",
+        "minecraft:mangrove_stairs",
+        "minecraft:mangrove_trapdoor",
+        "minecraft:mossy_stone_bricks",
+        "minecraft:oak_fence",
+        "minecraft:oak_fence_gate",
+        "minecraft:oak_planks",
+        "minecraft:oak_slab",
+        "minecraft:oak_stairs",
+        "minecraft:oak_trapdoor",
+        "minecraft:orange_terracotta",
+        "minecraft:polished_deepslate",
+        "minecraft:polished_tuff",
+        "minecraft:sandstone",
+        "minecraft:smooth_stone",
+        "minecraft:spruce_door",
+        "minecraft:spruce_planks",
+        "minecraft:spruce_slab",
+        "minecraft:spruce_stairs",
+        "minecraft:spruce_trapdoor",
+        "minecraft:stone",
+        "minecraft:stone_bricks",
+        "minecraft:terracotta",
+        "minecraft:tuff",
+        "minecraft:tuff_bricks",
+        "minecraft:waxed_copper_block",
+        "minecraft:waxed_exposed_cut_copper",
+        "minecraft:waxed_oxidized_copper",
+        "minecraft:waxed_oxidized_cut_copper",
+        "minecraft:waxed_weathered_cut_copper",
+        "minecraft:white_concrete"
+      ],
+      "coordinate_sizes": null,
+      "frames": [
+        {
+          "id": "split-doorway-03-v0-p0-near-frontal-afternoon",
+          "family": "split-doorway",
+          "visible": 237,
+          "visible_in_vocabulary": 237,
+          "absent_ids": [],
+          "in_coordinate_range_at_training_origin": null
+        },
+        {
+          "id": "split-doorway-12-v1-p1-left-afternoon",
+          "family": "split-doorway",
+          "visible": 315,
+          "visible_in_vocabulary": 315,
+          "absent_ids": [],
+          "in_coordinate_range_at_training_origin": null
+        },
+        {
+          "id": "corner-pavilion-03-v0-p0-near-frontal-afternoon",
+          "family": "corner-pavilion",
+          "visible": 214,
+          "visible_in_vocabulary": 214,
+          "absent_ids": [],
+          "in_coordinate_range_at_training_origin": null
+        },
+        {
+          "id": "corner-pavilion-12-v1-p1-left-afternoon",
+          "family": "corner-pavilion",
+          "visible": 204,
+          "visible_in_vocabulary": 204,
+          "absent_ids": [],
+          "in_coordinate_range_at_training_origin": null
+        },
+        {
+          "id": "recessed-loggia-03-v0-p0-near-frontal-afternoon",
+          "family": "recessed-loggia",
+          "visible": 584,
+          "visible_in_vocabulary": 584,
+          "absent_ids": [],
+          "in_coordinate_range_at_training_origin": null
+        },
+        {
+          "id": "recessed-loggia-12-v1-p1-left-afternoon",
+          "family": "recessed-loggia",
+          "visible": 346,
+          "visible_in_vocabulary": 346,
+          "absent_ids": [],
+          "in_coordinate_range_at_training_origin": null
+        },
+        {
+          "id": "log-cabin-stoop-03-v0-p0-near-frontal-afternoon",
+          "family": "log-cabin-stoop",
+          "visible": 401,
+          "visible_in_vocabulary": 277,
+          "absent_ids": [
+            "minecraft:oak_log"
+          ],
+          "in_coordinate_range_at_training_origin": null
+        },
+        {
+          "id": "log-cabin-stoop-12-v1-p1-left-afternoon",
+          "family": "log-cabin-stoop",
+          "visible": 491,
+          "visible_in_vocabulary": 274,
+          "absent_ids": [
+            "minecraft:dark_oak_log"
+          ],
+          "in_coordinate_range_at_training_origin": null
+        },
+        {
+          "id": "cross-gable-03-v0-p0-near-frontal-afternoon",
+          "family": "cross-gable",
+          "visible": 378,
+          "visible_in_vocabulary": 378,
+          "absent_ids": [],
+          "in_coordinate_range_at_training_origin": null
+        },
+        {
+          "id": "cross-gable-12-v1-p1-left-afternoon",
+          "family": "cross-gable",
+          "visible": 458,
+          "visible_in_vocabulary": 458,
+          "absent_ids": [],
+          "in_coordinate_range_at_training_origin": null
+        },
+        {
+          "id": "offset-span-03-v0-p0-near-frontal-afternoon",
+          "family": "offset-span",
+          "visible": 130,
+          "visible_in_vocabulary": 130,
+          "absent_ids": [],
+          "in_coordinate_range_at_training_origin": null
+        },
+        {
+          "id": "offset-span-12-v1-p1-left-afternoon",
+          "family": "offset-span",
+          "visible": 110,
+          "visible_in_vocabulary": 110,
+          "absent_ids": [],
+          "in_coordinate_range_at_training_origin": null
+        },
+        {
+          "id": "open-belfry-03-v0-p0-near-frontal-afternoon",
+          "family": "open-belfry",
+          "visible": 356,
+          "visible_in_vocabulary": 356,
+          "absent_ids": [],
+          "in_coordinate_range_at_training_origin": null
+        },
+        {
+          "id": "open-belfry-12-v1-p1-left-afternoon",
+          "family": "open-belfry",
+          "visible": 491,
+          "visible_in_vocabulary": 491,
+          "absent_ids": [],
+          "in_coordinate_range_at_training_origin": null
+        },
+        {
+          "id": "market-court-03-v0-p0-near-frontal-afternoon",
+          "family": "market-court",
+          "visible": 118,
+          "visible_in_vocabulary": 118,
+          "absent_ids": [],
+          "in_coordinate_range_at_training_origin": null
+        },
+        {
+          "id": "market-court-12-v1-p1-left-afternoon",
+          "family": "market-court",
+          "visible": 175,
+          "visible_in_vocabulary": 175,
+          "absent_ids": [],
+          "in_coordinate_range_at_training_origin": null
+        }
+      ]
+    },
+    {
+      "checkpoint": "classification.pt",
+      "sha256": "d66343fdb12f7275256344173afe0766a74948fadbd13ffc29670efec8cffae2",
+      "materials": [
+        "minecraft:acacia_door",
+        "minecraft:acacia_planks",
+        "minecraft:acacia_slab",
+        "minecraft:acacia_stairs",
+        "minecraft:acacia_trapdoor",
+        "minecraft:andesite",
+        "minecraft:birch_fence",
+        "minecraft:birch_fence_gate",
+        "minecraft:birch_planks",
+        "minecraft:birch_slab",
+        "minecraft:birch_stairs",
+        "minecraft:birch_trapdoor",
+        "minecraft:blue_concrete",
+        "minecraft:bricks",
+        "minecraft:calcite",
+        "minecraft:cherry_door",
+        "minecraft:cherry_planks",
+        "minecraft:cherry_slab",
+        "minecraft:cherry_stairs",
+        "minecraft:cherry_trapdoor",
+        "minecraft:cut_sandstone",
+        "minecraft:cyan_terracotta",
+        "minecraft:dark_oak_fence",
+        "minecraft:dark_oak_fence_gate",
+        "minecraft:dark_oak_planks",
+        "minecraft:dark_oak_slab",
+        "minecraft:dark_oak_stairs",
+        "minecraft:dark_oak_trapdoor",
+        "minecraft:deepslate_bricks",
+        "minecraft:deepslate_tiles",
+        "minecraft:green_terracotta",
+        "minecraft:jungle_planks",
+        "minecraft:light_gray_concrete",
+        "minecraft:mangrove_door",
+        "minecraft:mangrove_planks",
+        "minecraft:mangrove_slab",
+        "minecraft:mangrove_stairs",
+        "minecraft:mangrove_trapdoor",
+        "minecraft:mossy_stone_bricks",
+        "minecraft:oak_fence",
+        "minecraft:oak_fence_gate",
+        "minecraft:oak_planks",
+        "minecraft:oak_slab",
+        "minecraft:oak_stairs",
+        "minecraft:oak_trapdoor",
+        "minecraft:orange_terracotta",
+        "minecraft:polished_deepslate",
+        "minecraft:polished_tuff",
+        "minecraft:sandstone",
+        "minecraft:smooth_stone",
+        "minecraft:spruce_door",
+        "minecraft:spruce_planks",
+        "minecraft:spruce_slab",
+        "minecraft:spruce_stairs",
+        "minecraft:spruce_trapdoor",
+        "minecraft:stone",
+        "minecraft:stone_bricks",
+        "minecraft:terracotta",
+        "minecraft:tuff",
+        "minecraft:tuff_bricks",
+        "minecraft:waxed_copper_block",
+        "minecraft:waxed_exposed_cut_copper",
+        "minecraft:waxed_oxidized_copper",
+        "minecraft:waxed_oxidized_cut_copper",
+        "minecraft:waxed_weathered_cut_copper",
+        "minecraft:white_concrete"
+      ],
+      "coordinate_sizes": [
+        26,
+        23,
+        20
+      ],
+      "frames": [
+        {
+          "id": "split-doorway-03-v0-p0-near-frontal-afternoon",
+          "family": "split-doorway",
+          "visible": 237,
+          "visible_in_vocabulary": 237,
+          "absent_ids": [],
+          "in_coordinate_range_at_training_origin": 237
+        },
+        {
+          "id": "split-doorway-12-v1-p1-left-afternoon",
+          "family": "split-doorway",
+          "visible": 315,
+          "visible_in_vocabulary": 315,
+          "absent_ids": [],
+          "in_coordinate_range_at_training_origin": 315
+        },
+        {
+          "id": "corner-pavilion-03-v0-p0-near-frontal-afternoon",
+          "family": "corner-pavilion",
+          "visible": 214,
+          "visible_in_vocabulary": 214,
+          "absent_ids": [],
+          "in_coordinate_range_at_training_origin": 214
+        },
+        {
+          "id": "corner-pavilion-12-v1-p1-left-afternoon",
+          "family": "corner-pavilion",
+          "visible": 204,
+          "visible_in_vocabulary": 204,
+          "absent_ids": [],
+          "in_coordinate_range_at_training_origin": 204
+        },
+        {
+          "id": "recessed-loggia-03-v0-p0-near-frontal-afternoon",
+          "family": "recessed-loggia",
+          "visible": 584,
+          "visible_in_vocabulary": 584,
+          "absent_ids": [],
+          "in_coordinate_range_at_training_origin": 584
+        },
+        {
+          "id": "recessed-loggia-12-v1-p1-left-afternoon",
+          "family": "recessed-loggia",
+          "visible": 346,
+          "visible_in_vocabulary": 346,
+          "absent_ids": [],
+          "in_coordinate_range_at_training_origin": 346
+        },
+        {
+          "id": "log-cabin-stoop-03-v0-p0-near-frontal-afternoon",
+          "family": "log-cabin-stoop",
+          "visible": 401,
+          "visible_in_vocabulary": 277,
+          "absent_ids": [
+            "minecraft:oak_log"
+          ],
+          "in_coordinate_range_at_training_origin": 401
+        },
+        {
+          "id": "log-cabin-stoop-12-v1-p1-left-afternoon",
+          "family": "log-cabin-stoop",
+          "visible": 491,
+          "visible_in_vocabulary": 274,
+          "absent_ids": [
+            "minecraft:dark_oak_log"
+          ],
+          "in_coordinate_range_at_training_origin": 491
+        },
+        {
+          "id": "cross-gable-03-v0-p0-near-frontal-afternoon",
+          "family": "cross-gable",
+          "visible": 378,
+          "visible_in_vocabulary": 378,
+          "absent_ids": [],
+          "in_coordinate_range_at_training_origin": 378
+        },
+        {
+          "id": "cross-gable-12-v1-p1-left-afternoon",
+          "family": "cross-gable",
+          "visible": 458,
+          "visible_in_vocabulary": 458,
+          "absent_ids": [],
+          "in_coordinate_range_at_training_origin": 458
+        },
+        {
+          "id": "offset-span-03-v0-p0-near-frontal-afternoon",
+          "family": "offset-span",
+          "visible": 130,
+          "visible_in_vocabulary": 130,
+          "absent_ids": [],
+          "in_coordinate_range_at_training_origin": 130
+        },
+        {
+          "id": "offset-span-12-v1-p1-left-afternoon",
+          "family": "offset-span",
+          "visible": 110,
+          "visible_in_vocabulary": 110,
+          "absent_ids": [],
+          "in_coordinate_range_at_training_origin": 110
+        },
+        {
+          "id": "open-belfry-03-v0-p0-near-frontal-afternoon",
+          "family": "open-belfry",
+          "visible": 356,
+          "visible_in_vocabulary": 356,
+          "absent_ids": [],
+          "in_coordinate_range_at_training_origin": 356
+        },
+        {
+          "id": "open-belfry-12-v1-p1-left-afternoon",
+          "family": "open-belfry",
+          "visible": 491,
+          "visible_in_vocabulary": 491,
+          "absent_ids": [],
+          "in_coordinate_range_at_training_origin": 491
+        },
+        {
+          "id": "market-court-03-v0-p0-near-frontal-afternoon",
+          "family": "market-court",
+          "visible": 118,
+          "visible_in_vocabulary": 118,
+          "absent_ids": [],
+          "in_coordinate_range_at_training_origin": 118
+        },
+        {
+          "id": "market-court-12-v1-p1-left-afternoon",
+          "family": "market-court",
+          "visible": 175,
+          "visible_in_vocabulary": 175,
+          "absent_ids": [],
+          "in_coordinate_range_at_training_origin": 175
+        }
+      ]
+    }
+  ]
+}

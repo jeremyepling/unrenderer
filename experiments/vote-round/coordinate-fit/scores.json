@@ -1,0 +1,242 @@
+{
+  "snapshot": "b6c0890d7b046bba166c80f9e0e27b2583d6c867ffd619695adae217fda8aec7",
+  "split": "train",
+  "decoder": "independent",
+  "torch": "2.11.0+cu128",
+  "checkpoints": [
+    {
+      "checkpoint": "reader.pt",
+      "sha256": "03b17abe82dbe2dbc6b4050cf26f5222b9913acc59e4aca64872cdbc098073f0",
+      "correct": 816,
+      "missing": 703,
+      "extras": 3261,
+      "correct_id": 676,
+      "own": 65,
+      "own_id": 53,
+      "placement_f1": 0.2916368834882059,
+      "typed_f1": 0.2416011436740529,
+      "frames": [
+        {
+          "id": "repeated-arcade-03-v0-p0-near-frontal-morning",
+          "family": "repeated-arcade",
+          "registration": [
+            383,
+            144,
+            9
+          ],
+          "correct": 134,
+          "missing": 130,
+          "extras": 528,
+          "correct_id": 125,
+          "position_id_f1": 0.26997840172786175,
+          "own": 15,
+          "own_id": 14
+        },
+        {
+          "id": "repeated-arcade-12-v1-p1-left-afternoon",
+          "family": "repeated-arcade",
+          "registration": [
+            1536,
+            143,
+            7
+          ],
+          "correct": 199,
+          "missing": 97,
+          "extras": 809,
+          "correct_id": 127,
+          "position_id_f1": 0.19478527607361965,
+          "own": 14,
+          "own_id": 5
+        },
+        {
+          "id": "gable-eaves-03-v0-p0-near-frontal-morning",
+          "family": "gable-eaves",
+          "registration": [
+            6524,
+            145,
+            7
+          ],
+          "correct": 190,
+          "missing": 283,
+          "extras": 834,
+          "correct_id": 169,
+          "position_id_f1": 0.22578490313961255,
+          "own": 7,
+          "own_id": 6
+        },
+        {
+          "id": "gable-eaves-12-v1-p1-left-afternoon",
+          "family": "gable-eaves",
+          "registration": [
+            1534,
+            145,
+            6
+          ],
+          "correct": 293,
+          "missing": 193,
+          "extras": 1090,
+          "correct_id": 255,
+          "position_id_f1": 0.27287319422150885,
+          "own": 29,
+          "own_id": 28
+        }
+      ]
+    },
+    {
+      "checkpoint": "reader.epoch-100.pt",
+      "sha256": "caea81f26071cbc4fbed3c0c77e50a14ac2313604749148d0bb38fca7713a1da",
+      "correct": 318,
+      "missing": 1201,
+      "extras": 456,
+      "correct_id": 241,
+      "own": 23,
+      "own_id": 22,
+      "placement_f1": 0.2773658962058439,
+      "typed_f1": 0.2102049716528565,
+      "frames": [
+        {
+          "id": "repeated-arcade-03-v0-p0-near-frontal-morning",
+          "family": "repeated-arcade",
+          "registration": [
+            384,
+            145,
+            9
+          ],
+          "correct": 80,
+          "missing": 184,
+          "extras": 104,
+          "correct_id": 69,
+          "position_id_f1": 0.3080357142857143,
+          "own": 7,
+          "own_id": 7
+        },
+        {
+          "id": "repeated-arcade-12-v1-p1-left-afternoon",
+          "family": "repeated-arcade",
+          "registration": [
+            1536,
+            145,
+            7
+          ],
+          "correct": 99,
+          "missing": 197,
+          "extras": 78,
+          "correct_id": 74,
+          "position_id_f1": 0.3128964059196617,
+          "own": 15,
+          "own_id": 14
+        },
+        {
+          "id": "gable-eaves-03-v0-p0-near-frontal-morning",
+          "family": "gable-eaves",
+          "registration": [
+            6526,
+            145,
+            8
+          ],
+          "correct": 74,
+          "missing": 399,
+          "extras": 131,
+          "correct_id": 67,
+          "position_id_f1": 0.1976401179941003,
+          "own": 1,
+          "own_id": 1
+        },
+        {
+          "id": "gable-eaves-12-v1-p1-left-afternoon",
+          "family": "gable-eaves",
+          "registration": [
+            1534,
+            145,
+            6
+          ],
+          "correct": 65,
+          "missing": 421,
+          "extras": 143,
+          "correct_id": 31,
+          "position_id_f1": 0.0893371757925072,
+          "own": 0,
+          "own_id": 0
+        }
+      ]
+    },
+    {
+      "checkpoint": "reader.pt",
+      "sha256": "e4b9c896dabbabb4ccb86701918a1d7cfce6e2684b3f843594dcd76be311013a",
+      "correct": 541,
+      "missing": 978,
+      "extras": 669,
+      "correct_id": 474,
+      "own": 119,
+      "own_id": 115,
+      "placement_f1": 0.39648222792231586,
+      "typed_f1": 0.34737999267130815,
+      "frames": [
+        {
+          "id": "repeated-arcade-03-v0-p0-near-frontal-morning",
+          "family": "repeated-arcade",
+          "registration": [
+            384,
+            145,
+            9
+          ],
+          "correct": 116,
+          "missing": 148,
+          "extras": 104,
+          "correct_id": 113,
+          "position_id_f1": 0.4669421487603306,
+          "own": 20,
+          "own_id": 20
+        },
+        {
+          "id": "repeated-arcade-12-v1-p1-left-afternoon",
+          "family": "repeated-arcade",
+          "registration": [
+            1536,
+            145,
+            7
+          ],
+          "correct": 166,
+          "missing": 130,
+          "extras": 94,
+          "correct_id": 140,
+          "position_id_f1": 0.5035971223021583,
+          "own": 50,
+          "own_id": 48
+        },
+        {
+          "id": "gable-eaves-03-v0-p0-near-frontal-morning",
+          "family": "gable-eaves",
+          "registration": [
+            6524,
+            145,
+            9
+          ],
+          "correct": 108,
+          "missing": 365,
+          "extras": 209,
+          "correct_id": 103,
+          "position_id_f1": 0.2607594936708861,
+          "own": 27,
+          "own_id": 27
+        },
+        {
+          "id": "gable-eaves-12-v1-p1-left-afternoon",
+          "family": "gable-eaves",
+          "registration": [
+            1534,
+            145,
+            7
+          ],
+          "correct": 151,
+          "missing": 335,
+          "extras": 262,
+          "correct_id": 118,
+          "position_id_f1": 0.2625139043381535,
+          "own": 22,
+          "own_id": 20
+        }
+      ]
+    }
+  ]
+}
