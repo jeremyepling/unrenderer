@@ -1,0 +1,47 @@
+{
+  "role": "v1-training-calibration",
+  "producer_split": "train",
+  "recipe_sha256": "251a6e1edf256afd75513ac531f2b440f8a342f8fe650e291ffb251f54f0619b",
+  "frames": [
+    {
+      "id": "repeated-arcade-03-v0-p0-near-frontal-morning",
+      "family": "repeated-arcade",
+      "frame_sha256": "26766e1133de2ff0f75c2561d72ab8a14ea29352cb4213ee9950c09be81a486d"
+    },
+    {
+      "id": "stepped-return-03-v0-p0-near-frontal-morning",
+      "family": "stepped-return",
+      "frame_sha256": "979a208e63835f1cb89c4efb5dcd1bf6715a0c129e7d231102a7dd2654412dd4"
+    },
+    {
+      "id": "recessed-bays-03-v0-p0-near-frontal-morning",
+      "family": "recessed-bays",
+      "frame_sha256": "73a37b16c7586785a75c2991c972775bc6904cae6044bf0bc0e5b9c80be09e55"
+    },
+    {
+      "id": "columned-porch-03-v0-p0-near-frontal-morning",
+      "family": "columned-porch",
+      "frame_sha256": "b33247dc75f363f62b59eda066ce27db1343eaa88498bb232dd216197452caa8"
+    },
+    {
+      "id": "gable-eaves-03-v0-p0-near-frontal-morning",
+      "family": "gable-eaves",
+      "frame_sha256": "152d1efa2ee0ef3d4313dd399962445863dad251e4c791e1d20b60291e42a7de"
+    },
+    {
+      "id": "deck-bridge-03-v0-p0-near-frontal-morning",
+      "family": "deck-bridge",
+      "frame_sha256": "c35d0d8b2d3ae74ede1b462922eb78407daa0097a06fd06f6abd70fe505002b1"
+    },
+    {
+      "id": "offset-keep-03-v0-p0-near-frontal-morning",
+      "family": "offset-keep",
+      "frame_sha256": "e4800c225a464d51c596ef8e8a60f6e731b584152c70e3ac0a551a904895cb58"
+    },
+    {
+      "id": "garden-pavilions-03-v0-p0-near-frontal-morning",
+      "family": "garden-pavilions",
+      "frame_sha256": "219306caf8891555b348922956ff3fd4452cee624c23f6f38d683df74ead0c11"
+    }
+  ]
+}

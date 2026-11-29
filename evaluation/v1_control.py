@@ -13,10 +13,13 @@ import training
 from training.dataset import digest, frame
 
 
-def replay(root, train, development, legacy, runtime, atlas, out, limit):
+def replay(root, train, development, legacy, runtime, atlas, out, limit, calibration):
     train_rows = json.loads(train.read_text())["frames"]
     dev_rows = json.loads(development.read_text())["frames"]
-    if {r["family"] for r in train_rows} & {r["family"] for r in dev_rows}:
+    if calibration:
+        if not all(row in train_rows for row in dev_rows):
+            raise ValueError("The calibration views must come from the fitting cohort")
+    elif {r["family"] for r in train_rows} & {r["family"] for r in dev_rows}:
         raise ValueError("The camera pilot families must be disjoint")
     revision = subprocess.check_output(["git", "-C", str(legacy), "rev-parse", "HEAD"],
                                        text=True).strip()
@@ -53,6 +56,7 @@ def replay(root, train, development, legacy, runtime, atlas, out, limit):
         rows.append(row)
         print(json.dumps(row), flush=True)
     return dict(revision=revision, train_sha256=digest(train), development_sha256=digest(development),
+                calibration=calibration,
                 atlas_sha256=digest(atlas/"atlas.json"), frames=rows)
 
 
@@ -61,9 +65,10 @@ def main():
     for name in ("root", "train", "development", "legacy", "runtime", "atlas", "out"):
         parser.add_argument("--" + name, type=lambda path: Path(path).resolve(), required=True)
     parser.add_argument("--limit", type=int)
+    parser.add_argument("--calibration", action="store_true")
     args = parser.parse_args()
     result = replay(args.root, args.train, args.development, args.legacy,
-                    args.runtime, args.atlas, args.out, args.limit)
+                    args.runtime, args.atlas, args.out, args.limit, args.calibration)
     (args.out / "scores.json").write_text(json.dumps(result, indent=2) + "\n", encoding="utf-8")
 
 
