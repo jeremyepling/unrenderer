@@ -1,0 +1,436 @@
+{
+  "snapshot_sha256": "9675952400e72361f7d10cf5732316dcf13dc6f60151903f5413aa78844cc69e",
+  "evaluator_sha256": "28cebb5fbb7d9b556b17340f86622ce3daa02b59244d923953fd99395e0dacf2",
+  "normal_sha256": "24eacb5dc7a2c54c7bc98f7de085ffbed79ad006ea5b664c2c2cdc02ff3a52f0",
+  "depth_sha256": "fcf51f1b230362b28690bb9d1809bf0431f29cad20534e3f589bd7285547f20d",
+  "counts": {
+    "visible_native_samples": 431510,
+    "visible_samples_with_nonzero_normal": 431510
+  },
+  "normal_error_degrees": {
+    "0.5": 6.318616652988443,
+    "0.9": 36.544456376272436
+  },
+  "scope": "Both frozen maps consume the same RGB. First-visible face directions and physical plane offsets define diagnostic classes only. AUC compares two adjacent sampled pixels in fold or parallel-plane-change pairs against sampled pairs on the same plane. Counts are correlated within images and exclude transitions to background.",
+  "relations": {
+    "fold": {
+      "pair_count": 42444,
+      "against_same_plane_auc": {
+        "normal_jump": 0.9076031585598083,
+        "relative_depth_jump": 0.6785452488076503
+      }
+    },
+    "parallel_plane_change": {
+      "pair_count": 6575,
+      "against_same_plane_auc": {
+        "normal_jump": 0.8203200730400572,
+        "relative_depth_jump": 0.88871000525074
+      }
+    },
+    "same_plane": {
+      "pair_count": 804109
+    }
+  },
+  "frames": [
+    {
+      "id": "screen-wall-07-v0-p0-near-frontal-afternoon",
+      "family": "screen-wall",
+      "field_receipt_sha256": "e28810590feb6c81eedb68c49651a0814f27c94cd3362e17940f555362fd6abe",
+      "normal_median_angle_degrees": 5.375036483703499,
+      "relations": {
+        "fold": {
+          "pair_count": 2932,
+          "against_same_plane_auc": {
+            "normal_jump": 0.9662030326817721,
+            "relative_depth_jump": 0.8059158914899257
+          }
+        },
+        "parallel_plane_change": {
+          "pair_count": 296,
+          "against_same_plane_auc": {
+            "normal_jump": 0.8498021380345087,
+            "relative_depth_jump": 0.9987966079357677
+          }
+        },
+        "same_plane": {
+          "pair_count": 66650
+        }
+      }
+    },
+    {
+      "id": "screen-wall-18-v1-p1-left-afternoon",
+      "family": "screen-wall",
+      "field_receipt_sha256": "b6cd7123d530785256041cb7d8376cba1156e9744beb48843ee33bae3d9bc32e",
+      "normal_median_angle_degrees": 13.400724964483793,
+      "relations": {
+        "fold": {
+          "pair_count": 4295,
+          "against_same_plane_auc": {
+            "normal_jump": 0.8437901264483914,
+            "relative_depth_jump": 0.5983374060923603
+          }
+        },
+        "parallel_plane_change": {
+          "pair_count": 621,
+          "against_same_plane_auc": {
+            "normal_jump": 0.7745006685016299,
+            "relative_depth_jump": 0.8599488984508501
+          }
+        },
+        "same_plane": {
+          "pair_count": 39889
+        }
+      }
+    },
+    {
+      "id": "zigzag-wall-07-v0-p0-near-frontal-afternoon",
+      "family": "zigzag-wall",
+      "field_receipt_sha256": "b15c4972d1d4f3a90f9a46ba865e3791e8f1817b47a45524b8b3b27b9f211a5a",
+      "normal_median_angle_degrees": 9.82964371942952,
+      "relations": {
+        "fold": {
+          "pair_count": 237,
+          "against_same_plane_auc": {
+            "normal_jump": 0.980773625608721,
+            "relative_depth_jump": 0.7047854272897179
+          }
+        },
+        "parallel_plane_change": {
+          "pair_count": 290,
+          "against_same_plane_auc": {
+            "normal_jump": 0.8922338669540839,
+            "relative_depth_jump": 0.9596595337539557
+          }
+        },
+        "same_plane": {
+          "pair_count": 66098
+        }
+      }
+    },
+    {
+      "id": "zigzag-wall-18-v1-p1-left-afternoon",
+      "family": "zigzag-wall",
+      "field_receipt_sha256": "3241ea7388ab4efb92e0408dd72fce2c53e6c37dc44634e69d97ae8fca158cf9",
+      "normal_median_angle_degrees": 4.691655304993328,
+      "relations": {
+        "fold": {
+          "pair_count": 3034,
+          "against_same_plane_auc": {
+            "normal_jump": 0.9401393557596706,
+            "relative_depth_jump": 0.5993771382430186
+          }
+        },
+        "parallel_plane_change": {
+          "pair_count": 152,
+          "against_same_plane_auc": {
+            "normal_jump": 0.8808682814495045,
+            "relative_depth_jump": 0.648923735891684
+          }
+        },
+        "same_plane": {
+          "pair_count": 65788
+        }
+      }
+    },
+    {
+      "id": "offset-piers-07-v0-p0-near-frontal-afternoon",
+      "family": "offset-piers",
+      "field_receipt_sha256": "22376e1c776e34494cac487d8221ddf6bd9d242bfbc59dfbc66e98e24e053abe",
+      "normal_median_angle_degrees": 6.2083917442054695,
+      "relations": {
+        "fold": {
+          "pair_count": 1365,
+          "against_same_plane_auc": {
+            "normal_jump": 0.9800187815248963,
+            "relative_depth_jump": 0.9338279205040717
+          }
+        },
+        "parallel_plane_change": {
+          "pair_count": 565,
+          "against_same_plane_auc": {
+            "normal_jump": 0.9292488517075063,
+            "relative_depth_jump": 0.997644266236799
+          }
+        },
+        "same_plane": {
+          "pair_count": 73102
+        }
+      }
+    },
+    {
+      "id": "offset-piers-18-v1-p1-left-afternoon",
+      "family": "offset-piers",
+      "field_receipt_sha256": "5fdce5fc44513b69e63ffc92566792f0bc96cb43391c8ae5ef6df714a4faf96b",
+      "normal_median_angle_degrees": 8.03145114047772,
+      "relations": {
+        "fold": {
+          "pair_count": 4853,
+          "against_same_plane_auc": {
+            "normal_jump": 0.8140179448123901,
+            "relative_depth_jump": 0.5786411979526861
+          }
+        },
+        "parallel_plane_change": {
+          "pair_count": 439,
+          "against_same_plane_auc": {
+            "normal_jump": 0.6805998458406095,
+            "relative_depth_jump": 0.866796142897653
+          }
+        },
+        "same_plane": {
+          "pair_count": 49539
+        }
+      }
+    },
+    {
+      "id": "cantilever-balcony-07-v0-p0-near-frontal-afternoon",
+      "family": "cantilever-balcony",
+      "field_receipt_sha256": "7eb84847a99149169b4fff46f9f19fb4f95219e26d13ab8a40af38543c63febe",
+      "normal_median_angle_degrees": 3.0759930622852356,
+      "relations": {
+        "fold": {
+          "pair_count": 1266,
+          "against_same_plane_auc": {
+            "normal_jump": 0.9800252629502242,
+            "relative_depth_jump": 0.6943437520211017
+          }
+        },
+        "parallel_plane_change": {
+          "pair_count": 360,
+          "against_same_plane_auc": {
+            "normal_jump": 0.6866252371973034,
+            "relative_depth_jump": 0.9303657977127775
+          }
+        },
+        "same_plane": {
+          "pair_count": 74598
+        }
+      }
+    },
+    {
+      "id": "cantilever-balcony-18-v1-p1-left-afternoon",
+      "family": "cantilever-balcony",
+      "field_receipt_sha256": "ae5a692123373baf6e315efbae1e524e41c40faaee90468cb966d19dd54b0d93",
+      "normal_median_angle_degrees": 8.670284471000087,
+      "relations": {
+        "fold": {
+          "pair_count": 3886,
+          "against_same_plane_auc": {
+            "normal_jump": 0.9004462568881993,
+            "relative_depth_jump": 0.5833152234041699
+          }
+        },
+        "parallel_plane_change": {
+          "pair_count": 764,
+          "against_same_plane_auc": {
+            "normal_jump": 0.7471637804885014,
+            "relative_depth_jump": 0.7585560549462956
+          }
+        },
+        "same_plane": {
+          "pair_count": 43081
+        }
+      }
+    },
+    {
+      "id": "hip-roof-07-v0-p0-near-frontal-afternoon",
+      "family": "hip-roof",
+      "field_receipt_sha256": "006f5e95c9f7db0b4f9d32cec990773100c60837da1e343e5bb998eaaee58c04",
+      "normal_median_angle_degrees": 2.9457940814331502,
+      "relations": {
+        "fold": {
+          "pair_count": 1725,
+          "against_same_plane_auc": {
+            "normal_jump": 0.9798787788188456,
+            "relative_depth_jump": 0.8760228694958284
+          }
+        },
+        "parallel_plane_change": {
+          "pair_count": 552,
+          "against_same_plane_auc": {
+            "normal_jump": 0.9224345106410822,
+            "relative_depth_jump": 0.9880824542702059
+          }
+        },
+        "same_plane": {
+          "pair_count": 62241
+        }
+      }
+    },
+    {
+      "id": "hip-roof-18-v1-p1-left-afternoon",
+      "family": "hip-roof",
+      "field_receipt_sha256": "08029b2a990557f253dd183f1af2491747a4e4baa561824370576a105f5b3d78",
+      "normal_median_angle_degrees": 13.945080419444844,
+      "relations": {
+        "fold": {
+          "pair_count": 5193,
+          "against_same_plane_auc": {
+            "normal_jump": 0.7802257507785962,
+            "relative_depth_jump": 0.5718965118571784
+          }
+        },
+        "parallel_plane_change": {
+          "pair_count": 558,
+          "against_same_plane_auc": {
+            "normal_jump": 0.7452118921087242,
+            "relative_depth_jump": 0.8479831054339123
+          }
+        },
+        "same_plane": {
+          "pair_count": 46820
+        }
+      }
+    },
+    {
+      "id": "covered-bridge-07-v0-p0-near-frontal-afternoon",
+      "family": "covered-bridge",
+      "field_receipt_sha256": "22e2bff5bd6c16abadb368b4baa38f07c3c3376f9f91ad29772e380235a5631b",
+      "normal_median_angle_degrees": 7.50267292220164,
+      "relations": {
+        "fold": {
+          "pair_count": 1650,
+          "against_same_plane_auc": {
+            "normal_jump": 0.9025455760545982,
+            "relative_depth_jump": 0.818571187481858
+          }
+        },
+        "parallel_plane_change": {
+          "pair_count": 131,
+          "against_same_plane_auc": {
+            "normal_jump": 0.8152016209257914,
+            "relative_depth_jump": 0.9627939543481181
+          }
+        },
+        "same_plane": {
+          "pair_count": 44890
+        }
+      }
+    },
+    {
+      "id": "covered-bridge-18-v1-p1-left-afternoon",
+      "family": "covered-bridge",
+      "field_receipt_sha256": "7784ab66c640302ffacc1261a0f06301f7fc6642d67eec919324215673a108bb",
+      "normal_median_angle_degrees": 10.271938748714517,
+      "relations": {
+        "fold": {
+          "pair_count": 3750,
+          "against_same_plane_auc": {
+            "normal_jump": 0.8376811780260595,
+            "relative_depth_jump": 0.6533104268224987
+          }
+        },
+        "parallel_plane_change": {
+          "pair_count": 357,
+          "against_same_plane_auc": {
+            "normal_jump": 0.6772310644062632,
+            "relative_depth_jump": 0.7607526614969723
+          }
+        },
+        "same_plane": {
+          "pair_count": 33027
+        }
+      }
+    },
+    {
+      "id": "staggered-pavilions-07-v0-p0-near-frontal-afternoon",
+      "family": "staggered-pavilions",
+      "field_receipt_sha256": "455526aa4d70ad784fe8c8aec4b44c7ee3141c0eb05a16d11c49a2f57b962e96",
+      "normal_median_angle_degrees": 3.703770792625744,
+      "relations": {
+        "fold": {
+          "pair_count": 1416,
+          "against_same_plane_auc": {
+            "normal_jump": 0.9816223090740018,
+            "relative_depth_jump": 0.8549421449602571
+          }
+        },
+        "parallel_plane_change": {
+          "pair_count": 522,
+          "against_same_plane_auc": {
+            "normal_jump": 0.9065104700262633,
+            "relative_depth_jump": 0.9743961548482805
+          }
+        },
+        "same_plane": {
+          "pair_count": 62099
+        }
+      }
+    },
+    {
+      "id": "staggered-pavilions-18-v1-p1-left-afternoon",
+      "family": "staggered-pavilions",
+      "field_receipt_sha256": "b1cb924382e6c59e18f78eda05096691004e6e5237eda98c85b28c27c93a46fb",
+      "normal_median_angle_degrees": 11.554954592894692,
+      "relations": {
+        "fold": {
+          "pair_count": 4822,
+          "against_same_plane_auc": {
+            "normal_jump": 0.7774851625260727,
+            "relative_depth_jump": 0.5332815383453894
+          }
+        },
+        "parallel_plane_change": {
+          "pair_count": 821,
+          "against_same_plane_auc": {
+            "normal_jump": 0.7390105004454631,
+            "relative_depth_jump": 0.7817701522530695
+          }
+        },
+        "same_plane": {
+          "pair_count": 43478
+        }
+      }
+    },
+    {
+      "id": "staggered-monuments-07-v0-p0-near-frontal-afternoon",
+      "family": "staggered-monuments",
+      "field_receipt_sha256": "2fb31c951d12b34a8d85aa86e1b5d3f77b9c7dab9d56b49f90653059cfc584ff",
+      "normal_median_angle_degrees": 6.162647399880219,
+      "relations": {
+        "fold": {
+          "pair_count": 798,
+          "against_same_plane_auc": {
+            "normal_jump": 0.9181765289457946,
+            "relative_depth_jump": 0.7267610895227716
+          }
+        },
+        "parallel_plane_change": {
+          "pair_count": 12,
+          "against_same_plane_auc": {
+            "normal_jump": 0.884375099862589,
+            "relative_depth_jump": 0.9636500175758157
+          }
+        },
+        "same_plane": {
+          "pair_count": 20862
+        }
+      }
+    },
+    {
+      "id": "staggered-monuments-18-v1-p1-left-afternoon",
+      "family": "staggered-monuments",
+      "field_receipt_sha256": "cdfb81e07ef2429a93b212f82e9bf89ae635bcec3dc7fb04038a80d8faf9cc32",
+      "normal_median_angle_degrees": 9.384378501693849,
+      "relations": {
+        "fold": {
+          "pair_count": 1222,
+          "against_same_plane_auc": {
+            "normal_jump": 0.8385498513141169,
+            "relative_depth_jump": 0.5579643425127647
+          }
+        },
+        "parallel_plane_change": {
+          "pair_count": 135,
+          "against_same_plane_auc": {
+            "normal_jump": 0.645530723659124,
+            "relative_depth_jump": 0.6640275413942444
+          }
+        },
+        "same_plane": {
+          "pair_count": 11947
+        }
+      }
+    }
+  ]
+}
