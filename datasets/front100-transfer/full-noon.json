@@ -1,0 +1,306 @@
+{
+  "dataset": "floating-front-100-v1",
+  "release_manifest_sha256": "f3e416acdbd6e0fa171260997fcdf62a86bc0c42c001d3a16d13e3f0e3c01187",
+  "selection": "Two lowest salted SHA-256 frame IDs per archive train or validation family. Full-block noon only. Exclude the eight nonsealed views from the targeted Front 100 pretrained pilot.",
+  "hash_salt": "unrenderer-front100-transfer-v1 followed by a zero byte",
+  "excluded_targeted_pilot": [
+    "front-008-observatory-full-noon",
+    "front-034-bell-tower-full-noon",
+    "front-040-water-tower-full-noon",
+    "front-049-viaduct-full-noon",
+    "front-054-water-tower-full-noon",
+    "front-066-gabled-hall-full-noon",
+    "front-081-crane-full-noon",
+    "front-100-sawtooth-full-noon"
+  ],
+  "frames": [
+    {
+      "id": "front-057-arcade-full-noon",
+      "family": "arcade",
+      "split": "train",
+      "files": {
+        "camera.json": "100b4af24b884ba05997eeb0e5300aafc1022a530f58317ee0f30cfa1e06abbe",
+        "labels.json": "e9d96bb2ea4f8e794c5601a2b81ecea9d02b1a33fd3b049e437fffb209da7329",
+        "labels.npz": "dab5d8edec4992d0e36c6120a6886461819ac5d7b9f6ffbc4146b63fe8086347",
+        "rgb.png": "1320c9adb5279ef6ad9c9542e6a1d640caa26df8137506a4d2cc5f643cbb04c4",
+        "world-readback.json": "76ff280f1ed0091ad3ebb234f94f0f3e34ad829e7bec3ade5d6adcfaa7d73d9a"
+      }
+    },
+    {
+      "id": "front-029-arcade-full-noon",
+      "family": "arcade",
+      "split": "train",
+      "files": {
+        "camera.json": "25d637b1f1052b8d8ae90982733a5f9264d7ccb236b009f885ebf5885071f82c",
+        "labels.json": "7fecf60f6dea03d1bd16286bb23ca6c382beca8cf52400d4a7bdc938ab614a9d",
+        "labels.npz": "280eb297def50d0b565e4e035c2ebe59587ff4509d0532a804ea90564ba07936",
+        "rgb.png": "893b75e4c2803f0c47dc1fee45adc27dbe0f4da86cb476662d27692d9b137b17",
+        "world-readback.json": "dddcef17fe04711f3baaf23aa431c6b1eba7b8585d5fddd19244f65df54e6aeb"
+      }
+    },
+    {
+      "id": "front-062-bell-tower-full-noon",
+      "family": "bell-tower",
+      "split": "train",
+      "files": {
+        "camera.json": "034accce9c638d4e6128d29bbc1f63ba695b10aa602ea6ee693c24b623541b23",
+        "labels.json": "3c8ef7fe21562f82a161b25b853e3c7248adae22780fbedb6e291214e943c224",
+        "labels.npz": "56cb4e385feb12013df1c2f666f095092f881e097ba4f5e153f622512aa054ca",
+        "rgb.png": "0e48a2cfc9e6ffd060f1e6eb70060a1dd19ca0512a371ea9ae0d6263ee7bdaf5",
+        "world-readback.json": "8c5915a5c95b1176d4ff5aeacff8a7475e509b26b95a25c92afa7d0112544b75"
+      }
+    },
+    {
+      "id": "front-076-bell-tower-full-noon",
+      "family": "bell-tower",
+      "split": "train",
+      "files": {
+        "camera.json": "9f3c5345ef153063c2ae978a249b7e470acaf96a59dda044a5d0647859531f4d",
+        "labels.json": "1ab3f223f3168bd0a028139ff27be930dde1d2365d927fd5be02943c57c9c46e",
+        "labels.npz": "52b88835d48b7026eaa95d3610c3af05ba293e605f128bf1a8188530159d016b",
+        "rgb.png": "e18ba5c629ecffb6dc4a2dbf3242fae199e9c41ad13db51a538cfdfccbd003dc",
+        "world-readback.json": "ccf8aef4f141f24c1ed998d6550aa04fe53ae6a0937cd2ece1b38db9d55ef5f9"
+      }
+    },
+    {
+      "id": "front-010-gabled-hall-full-noon",
+      "family": "gabled-hall",
+      "split": "train",
+      "files": {
+        "camera.json": "1c229afdff143e8c44f4ad1731fb31c59e5954863a78272b6548cb539413911a",
+        "labels.json": "24ade08f0b3586c87c906bc484bff3267327efb0af0232f82d10d070f1b4e095",
+        "labels.npz": "43a5f8a6751cbef72b835abc7544264958558495ac4ad60e83518b223c591de8",
+        "rgb.png": "1c862a510a663f5fd0484537c7658b298d4a6fe05d21beb956402955080da7d5",
+        "world-readback.json": "a3f6cf1de5a641baf7f8ef9398c98d7f667a36a537ca983e1f7e25f9534c0ea5"
+      }
+    },
+    {
+      "id": "front-038-gabled-hall-full-noon",
+      "family": "gabled-hall",
+      "split": "train",
+      "files": {
+        "camera.json": "b821c7f83b67b1e0ebb69d1280cdb299deddb2e4b761b29e168639aa4ee7e302",
+        "labels.json": "911d9825c22dbd4eda1c51bd4e7d483f9959c6ef3bae08e915fe11fb8d3082c8",
+        "labels.npz": "2c20bd4d24dcbf9d56eded573deec73bb97eecbddc37b617c52e0efff089c648",
+        "rgb.png": "a804e6936bc4cee07f9d44bbde30aded9af150c49441276448de9b89350368eb",
+        "world-readback.json": "0dcccca1522794a952692e31723943713e9ad94aaaec50c3aed5656bebd76b4d"
+      }
+    },
+    {
+      "id": "front-037-gatehouse-full-noon",
+      "family": "gatehouse",
+      "split": "train",
+      "files": {
+        "camera.json": "28d2c5984991c5366a6d3d27b58b8d72abfebb377ab272b74064197d6b0c3e5f",
+        "labels.json": "00f2697298d4d6b377602766ae97b17a04ba36eaf075c0bb8e74d9740e18597e",
+        "labels.npz": "89258984011198ccb97d43a13690f364abe27da6df3164b02ae73c373d21e339",
+        "rgb.png": "fd5470469c54fad55e1fa5d3d1d3817516cb13cf2a3bae56ffc805af64a1b114",
+        "world-readback.json": "9a7db5437031a8317661eb26fb29481cecd03f047504c7333163203d3299f4e7"
+      }
+    },
+    {
+      "id": "front-023-gatehouse-full-noon",
+      "family": "gatehouse",
+      "split": "train",
+      "files": {
+        "camera.json": "994c8f9af5aca10325d042d6bd375499cd0e8e6e0734ea5e02f0456a6a825807",
+        "labels.json": "1b819bf0ec3036f5b631d59c4a0ff890eee41a8354345d3bab9c43f2ebef6328",
+        "labels.npz": "aaa45619ce7066b09efcf9f0104f7279bef367fa65f45b8b171a3ff3347b886a",
+        "rgb.png": "2d1e5655a3b5995f471aafdf849f770c066fa561f52f751ad0644f42c21a0efe",
+        "world-readback.json": "f1f627d84ac2a6ad3e84288cf97779cc9ca765ee5742f3d74ee1e388c8c7e06a"
+      }
+    },
+    {
+      "id": "front-064-observatory-full-noon",
+      "family": "observatory",
+      "split": "train",
+      "files": {
+        "camera.json": "6fd61b3d5abac2e8e5272163b182dfa4e98224b3a5f70148b0455927f188cb62",
+        "labels.json": "732ff7df4d1ac6708baca0ddb8ecbe5f3de644f9fbb6880d3756dccfd7183bf2",
+        "labels.npz": "ccbeed8eb1a63d13a89c14033a2e7d12ed2a287a4ce51f4987b9a101d00526dd",
+        "rgb.png": "fbe927368424a0e899c3e95b734b4623e7501c22d94c2131fa9655036aa0d6c6",
+        "world-readback.json": "4b58a99c151be3adedc386630e765c727611aeda038deb1c4c141ef022b50c3a"
+      }
+    },
+    {
+      "id": "front-050-observatory-full-noon",
+      "family": "observatory",
+      "split": "train",
+      "files": {
+        "camera.json": "b8505ec2316be1d39da3ce52db77fac7fc2c49b551fe05f47e23931bfd8c5cde",
+        "labels.json": "8447f32f550c7172153a87a8a5c8958c97c2d1ab0eb6a51a8a7632b58b6a9679",
+        "labels.npz": "3ccd5848de7883709487c9e4da8778def7e5497aadb4d047bc4382288f70ad52",
+        "rgb.png": "3179849ee72405d56007f93a5f042c3121440d2d1386e60a65c6d4ab1d84b6a7",
+        "world-readback.json": "14d333903a2962202c47edce5d9a202834583908268cc6b79c77a1a59fefa5f1"
+      }
+    },
+    {
+      "id": "front-075-portico-full-noon",
+      "family": "portico",
+      "split": "train",
+      "files": {
+        "camera.json": "82126c6351214532ef462eacebeb79181da53b0f1652f59bb97a2357fa6bda38",
+        "labels.json": "735260cff59b001149ebef2dce1658031ec04eb2ea836dcb4c1c144eb75a3e46",
+        "labels.npz": "c8f715a8df7aa78009dcb952670d8000f868d3bebd169cb93c63ccd477e72b38",
+        "rgb.png": "c328bc330ef3cc37842b1ce6cf52444d68556d90afe4a3bfae6dfb5fc6ab2ccd",
+        "world-readback.json": "5f8beff7d1236422931f0a904773ce37e42d1dd73ab5ff2fd8b180f586e07c15"
+      }
+    },
+    {
+      "id": "front-033-portico-full-noon",
+      "family": "portico",
+      "split": "train",
+      "files": {
+        "camera.json": "5fdd8ca29fd447a7da200aef15a654b7824bd995e5cd2e52e3d7a8cc2441f6de",
+        "labels.json": "b9344d11f9e98ccdd2d9f0534aea45c96a6783b2b6ba651eee7e2b8f92e20731",
+        "labels.npz": "e40db8a6e9eb597c4580106ed7a07a00205af5509af1baf3502db613a6c0e5ba",
+        "rgb.png": "5a168705b699e3208bd800036c9f7faf43b70ec1b739b5d669552d4883b770d2",
+        "world-readback.json": "0bf5bc9f1dc8c4c6fc4162e291d5596333113ef2e38b97ab94db32be7eba1b12"
+      }
+    },
+    {
+      "id": "front-016-sawtooth-full-noon",
+      "family": "sawtooth",
+      "split": "train",
+      "files": {
+        "camera.json": "702fe5ff193d0a35a81ae05ace61ca6b1cfeb1c8919b435b0781942646a4d2a4",
+        "labels.json": "a0d0daa5f6fb6afd4bb9eb905917961c64256b529cd5622dd03f0c3b083858c8",
+        "labels.npz": "e63adfefd7a622b640640220af3bb4862dc7a2386a8ef244127bedd76a5d221d",
+        "rgb.png": "28ee084e67b0f40575489a2352278e4a05d67b5f75eee4385b273bf31a54ce1f",
+        "world-readback.json": "2cb554cb9a64e18e4f09313aec4cc820c5a0c179fe814758f1c10c6fbd7b4ed7"
+      }
+    },
+    {
+      "id": "front-002-sawtooth-full-noon",
+      "family": "sawtooth",
+      "split": "train",
+      "files": {
+        "camera.json": "290168c615ee9add6c288ec8f3417963eb0ff9f3d3efd7fe9057841de4318896",
+        "labels.json": "73f8ea097457d6b530396230eaea192834509e3c26296153912b36155446f316",
+        "labels.npz": "1d184a4a0eb89331b435c5bb1a29f2eb3743c012c5b014fbff84ce077b3a2912",
+        "rgb.png": "766612fac9bd88f46eebb82df0450750afbc895749770f90ed6aed5bcd00423c",
+        "world-readback.json": "09ba052f91c447a50e52c8719e78723d15a5c62fdce95556dcf7aecca51e8886"
+      }
+    },
+    {
+      "id": "front-003-skybridge-full-noon",
+      "family": "skybridge",
+      "split": "train",
+      "files": {
+        "camera.json": "d83c076cda3b8f9c2c3dae1de611a070afc95b4293c1c0dd619c9f9ea66bdb41",
+        "labels.json": "47cd8b05e8bb5242c3ad2a1b738de878a4ce0046c3767ea52c23df141568fe6e",
+        "labels.npz": "577dce052b6b835ca95d8204ab3be32c663c0cf6fe1be17aeda131cbd07aeaa5",
+        "rgb.png": "d704dd27e61d5f9bb22e955ec396336ea236c8ad2f777e7e2a007a0e45626221",
+        "world-readback.json": "1fd86dbb68866193471a81a806e698c4d3a79f7877c4292dddd81209fce69c7d"
+      }
+    },
+    {
+      "id": "front-045-skybridge-full-noon",
+      "family": "skybridge",
+      "split": "train",
+      "files": {
+        "camera.json": "138701917f43f50b239577c4980e2896d0c1e92d15fdd8ea49181fa04d5c6a01",
+        "labels.json": "dce4a35c39190ac4c3ed53d82cdd6ba62e61b8e6798cbcfd0af846ad0836fcb3",
+        "labels.npz": "3084a82fe029a97248e751e4bec4b9061fdeae0ff1faba80b80f1511966f4e3d",
+        "rgb.png": "179489ca95fe1549b3b19ed2a6c794642c7fee8aa9fac3300290bbaa1da17032",
+        "world-readback.json": "a28dfdf338a4f42425d8d2750d651f7698535a501dd6c4f541e7a863c674014b"
+      }
+    },
+    {
+      "id": "front-032-terrace-full-noon",
+      "family": "terrace",
+      "split": "train",
+      "files": {
+        "camera.json": "a771cc22b22b6cf83aca6de6d7d4876b9e9e9a66f8b6a2cc86fe080be64e5541",
+        "labels.json": "b06e4bb0f9cf9f44c61ccde8bd540b673bc2ff70a78a8273bd0564652cf5a984",
+        "labels.npz": "46dc6e1440ca75b57216a5d866c393d8d8b05081e7afdbc7b655a1c1e06c9db9",
+        "rgb.png": "e570eb2b6de6703ce321d5ea5186ecc0f40cdd8114361750711fcdd64c390eb4",
+        "world-readback.json": "186a5e607a691324dd92eda83268f9fae6e38064f23a6a56d47302c2a16c65a8"
+      }
+    },
+    {
+      "id": "front-074-terrace-full-noon",
+      "family": "terrace",
+      "split": "train",
+      "files": {
+        "camera.json": "31914d56e798b29ca4567f617c396b90c3f48aec86891dfe1800ecded1cd7d64",
+        "labels.json": "e8fca975f0475092f2fb54083446da43e3182ef6a074b6fc7664814a6a163cec",
+        "labels.npz": "343c3db75d0444646361882e083a2a033f43b82657255c2402a2ec715ad82d8d",
+        "rgb.png": "e4c4f546420e6791d92773aaf23f14693866b351091de92016ac95627c43df47",
+        "world-readback.json": "32d1940e1d1c8e64738c283de41e81adf8cd1b8f952e0ab01c9683ea6a88eae4"
+      }
+    },
+    {
+      "id": "front-091-viaduct-full-noon",
+      "family": "viaduct",
+      "split": "train",
+      "files": {
+        "camera.json": "6e94c19a50998a176b0cced36141319bd0716d4565b76627a7fa37bcd2b4ae6c",
+        "labels.json": "67c960bbf958565719285c382e0a1acd83faa6442beaf497d3c12f4197856dd9",
+        "labels.npz": "54fcc2f5f134eaae93522c1e0daface33db868671a76deb075386aef1f962f6a",
+        "rgb.png": "3dec22343722dab347ff899e97c14203f2bc616ea2bc1098a078a24df31f56b1",
+        "world-readback.json": "209295660549f691e5be7c644d3de486c120106592aafa3cf526df7ef7841c33"
+      }
+    },
+    {
+      "id": "front-035-viaduct-full-noon",
+      "family": "viaduct",
+      "split": "train",
+      "files": {
+        "camera.json": "a0d77bfe816742da877b656a5dc105c1c695a70ba9476fdc7cf7ee243f8eb763",
+        "labels.json": "3b22a7e1e7b0aa214bcb8071cfeb81ccf5d2ccacfdea52e35fbdbd98bcc20a5f",
+        "labels.npz": "f8a2a5d237d6ce21e1c8f5482138fa70de62b7064a701f61b0f9fb42e9b2d085",
+        "rgb.png": "91698895d92e45feb7ed5426db2595987956123599210a8b710d2d73d9725644",
+        "world-readback.json": "36d776431120ace9e12f17de5297223ff81da9a9563f9706670e8b7e89960cfc"
+      }
+    },
+    {
+      "id": "front-067-crane-full-noon",
+      "family": "crane",
+      "split": "validation",
+      "files": {
+        "camera.json": "73f88ac3527cae35c77b4d332316e9bf9c282daab34e416c550f87c2b3c09af7",
+        "labels.json": "0c8ad4920795f2c1ddecb0b37e5bd20930a612210bcb7db2a607efd15096d32e",
+        "labels.npz": "7358754036c1f682a33662a1a038144327d658a5e6b513bcfe523c8c229c3985",
+        "rgb.png": "818426ab974a54f345e44aa3550e9fe577f5469ef1f94c584ed1e93b42537ba1",
+        "world-readback.json": "a8ce0c75338260b29becc55f41ecbab8cfba8984d0af1c4c8fc87bffca821b5f"
+      }
+    },
+    {
+      "id": "front-095-crane-full-noon",
+      "family": "crane",
+      "split": "validation",
+      "files": {
+        "camera.json": "6709e82aa8c7a4736201cece25f16ecb8c79cdc59b23c60705b293b1bca84898",
+        "labels.json": "0743c0579453eb4ef592af0930d8f8cf5eb6a3ea5ec744dbe8c3372ca4143539",
+        "labels.npz": "447494ac4edb5b967dca73114dcb9071ee3bf7ca130c74c9627164ca7727653f",
+        "rgb.png": "9706151635cc1ea6ff42ea115bc7c5aed222edfc3a85e77acce3d95e72a956ea",
+        "world-readback.json": "8579f766aa18fbaaf58021380032aeb4da811f74b799435d0380adb9136e6de0"
+      }
+    },
+    {
+      "id": "front-026-water-tower-full-noon",
+      "family": "water-tower",
+      "split": "validation",
+      "files": {
+        "camera.json": "9e85a046aaad7a2c579f728b1b7c8e25f856b40e714af5c87f819d06f801b201",
+        "labels.json": "dd7e716a94f54f2802d26484d34d9409600794c98c61ce7c2c83d198a5d1423f",
+        "labels.npz": "10ec711bf817a8beb2ed354f7049ea8756a8fb712c7d3c012f039caee89ec976",
+        "rgb.png": "a059bb9bcb24450019dfc338989bc9414a409d5cd7a01430b85ff10afa98bac4",
+        "world-readback.json": "83c9568c72a5abd1040c75a95d1c81e669a79f5640707fa435c42ada5f4cc86a"
+      }
+    },
+    {
+      "id": "front-096-water-tower-full-noon",
+      "family": "water-tower",
+      "split": "validation",
+      "files": {
+        "camera.json": "2da2c9928ead98ecd99a9d3b75cbfaac63c804f4c987d4022526094a70383de4",
+        "labels.json": "c783d9a3302eeb69c1dbea34151f83939b29f88507476a737d0f3e803702a940",
+        "labels.npz": "524101dc1820eaa49c0dc7418e5733b200345fab6151c568b2a060f0a16d70d5",
+        "rgb.png": "1f5e3b5fdf130c50e1c6e19a24722624c38f9095fa95049b329f45f4c4345604",
+        "world-readback.json": "60c321c941cf7fc711f3c6179e32893e98226ccf06704d6bab38f4c7dd146cf5"
+      }
+    }
+  ]
+}
