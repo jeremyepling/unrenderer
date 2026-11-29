@@ -168,3 +168,15 @@ Using the same saved options, apply a stricter reference policy that rejects any
 python -m evaluation.pretrained_lattice_headroom --root $data --phase-receipt "$out/lattice-phase.json" --out "$out/lattice-headroom.json"
 python -m evaluation.lattice_count_constraints --phase-receipt "$out/lattice-headroom.json" --out "$out/lattice-count-constraints.json"
 ```
+
+### Rank-preserving metric depth calibration
+
+Fit one scalar forward-depth adjustment per image from the difference between the frozen RGB and affine depth medians on identical valid foreground patches. A constrained two-coefficient regression over the 48 fitting images gives slope 0.5924 and intercept 0.3472 blocks. Bound the adjustment by the training residual's 5th–95th percentile interval and positive depth. Every valid patch in an image receives the same scalar. All held-out orderings and ties remain identical.
+
+Primary common-sample median error moves from 2.71 to 2.64 blocks and secondary from 3.56 to 3.62. Half-block counts fall from 347 to 297 and from 598 to 501. At ordinary per-arm translation, exact photographed IDs fall from 35 to 31 and from 52 to 32. At the unmodified affine translation, they fall to 34 and 37. The fitted median cue is too weak to choose a useful correction.
+
+Providing the true bounded median residual as a reference-only diagnostic reduces median depth error to 1.02 and 1.50 blocks. With translations refit it gives 90 and 71 exact photographed IDs and fewer false placements than the frozen baseline. At fixed affine translation it gives 14 and 11, respectively. The diagnostic supports recovering metric camera-to-structure scale and offset as a goal. It gives little guidance on choosing the offset from the tested RGB feature and illustrates how much a global geometry change can depend on registration. Do not sum this opportunity with the phase or pose opportunity. [Calibration, paired metrics, and both registration policies](depth-global-shift.json)
+
+```powershell
+python -m evaluation.pretrained_depth_global_shift @common --train "$snapshots/train.json" --primary "$snapshots/development.json" --secondary "$snapshots/secondary.json" --train-cache "$prior/source-depth-train" --primary-cache "$prior/v1-full" --secondary-cache "$prior/source-depth-secondary" --secondary-control "$prior/secondary-depth.json" --out "$out/depth-global-shift.json"
+```
