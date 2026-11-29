@@ -1,0 +1,658 @@
+{
+  "scope": "Reference-scored discrimination among nonzero phase alternatives within each image. Candidates are fixed and no source parameter is adjusted. The aggregate AUC is an unweighted mean over frames with positive and negative candidates.",
+  "source_sha256": "efbe6c9481f8b311aed591499ae316429184c63fe86acd8651d6c8f17e302b74",
+  "phase_headroom_sha256": "c3b11c285a77002b0afec2d95647d06f9b24f7022fd00f9e45ff247117a40dcf",
+  "evaluator_sha256": "3c1c8fb7235a68eaea3666b1e9c399046a31098e5bb4d16690ffbab5e8e01322",
+  "folds": {
+    "primary": {
+      "switches": 14,
+      "summary": {
+        "any_exact_id_gain": {
+          "frames_with_comparison": 10,
+          "mean_within_frame_auc": 0.48030182847357095,
+          "beneficial": 70,
+          "above_switch_threshold": 27,
+          "selected_frames": 2
+        },
+        "count_preserving_exact_id_gain": {
+          "frames_with_comparison": 5,
+          "mean_within_frame_auc": 0.33066666666666666,
+          "beneficial": 8,
+          "above_switch_threshold": 4,
+          "selected_frames": 0
+        }
+      },
+      "frames": [
+        {
+          "id": "screen-wall-07-v0-p0-near-frontal-afternoon",
+          "family": "screen-wall",
+          "alternate_count": 26,
+          "switched": true,
+          "own_id_gain": 4,
+          "any_exact_id_gain": {
+            "beneficial": 5,
+            "above_switch_threshold": 5,
+            "selected": true,
+            "auc": 0.6761904761904761
+          },
+          "count_preserving_exact_id_gain": {
+            "beneficial": 2,
+            "above_switch_threshold": 2,
+            "selected": false,
+            "auc": 0.20833333333333334
+          }
+        },
+        {
+          "id": "screen-wall-18-v1-p1-left-afternoon",
+          "family": "screen-wall",
+          "alternate_count": 26,
+          "switched": true,
+          "own_id_gain": 4,
+          "any_exact_id_gain": {
+            "beneficial": 16,
+            "above_switch_threshold": 6,
+            "selected": true,
+            "auc": 0.56875
+          },
+          "count_preserving_exact_id_gain": {
+            "beneficial": 0,
+            "above_switch_threshold": 0,
+            "selected": false,
+            "auc": null
+          }
+        },
+        {
+          "id": "zigzag-wall-07-v0-p0-near-frontal-afternoon",
+          "family": "zigzag-wall",
+          "alternate_count": 26,
+          "switched": true,
+          "own_id_gain": 0,
+          "any_exact_id_gain": {
+            "beneficial": 1,
+            "above_switch_threshold": 0,
+            "selected": false,
+            "auc": 0.36
+          },
+          "count_preserving_exact_id_gain": {
+            "beneficial": 0,
+            "above_switch_threshold": 0,
+            "selected": false,
+            "auc": null
+          }
+        },
+        {
+          "id": "zigzag-wall-18-v1-p1-left-afternoon",
+          "family": "zigzag-wall",
+          "alternate_count": 26,
+          "switched": true,
+          "own_id_gain": 0,
+          "any_exact_id_gain": {
+            "beneficial": 3,
+            "above_switch_threshold": 0,
+            "selected": false,
+            "auc": 0.2753623188405797
+          },
+          "count_preserving_exact_id_gain": {
+            "beneficial": 1,
+            "above_switch_threshold": 0,
+            "selected": false,
+            "auc": 0.08
+          }
+        },
+        {
+          "id": "offset-piers-07-v0-p0-near-frontal-afternoon",
+          "family": "offset-piers",
+          "alternate_count": 26,
+          "switched": true,
+          "own_id_gain": -2,
+          "any_exact_id_gain": {
+            "beneficial": 2,
+            "above_switch_threshold": 0,
+            "selected": false,
+            "auc": 0.5208333333333334
+          },
+          "count_preserving_exact_id_gain": {
+            "beneficial": 0,
+            "above_switch_threshold": 0,
+            "selected": false,
+            "auc": null
+          }
+        },
+        {
+          "id": "offset-piers-18-v1-p1-left-afternoon",
+          "family": "offset-piers",
+          "alternate_count": 26,
+          "switched": true,
+          "own_id_gain": 0,
+          "any_exact_id_gain": {
+            "beneficial": 0,
+            "above_switch_threshold": 0,
+            "selected": false,
+            "auc": null
+          },
+          "count_preserving_exact_id_gain": {
+            "beneficial": 0,
+            "above_switch_threshold": 0,
+            "selected": false,
+            "auc": null
+          }
+        },
+        {
+          "id": "cantilever-balcony-07-v0-p0-near-frontal-afternoon",
+          "family": "cantilever-balcony",
+          "alternate_count": 26,
+          "switched": true,
+          "own_id_gain": 0,
+          "any_exact_id_gain": {
+            "beneficial": 0,
+            "above_switch_threshold": 0,
+            "selected": false,
+            "auc": null
+          },
+          "count_preserving_exact_id_gain": {
+            "beneficial": 0,
+            "above_switch_threshold": 0,
+            "selected": false,
+            "auc": null
+          }
+        },
+        {
+          "id": "cantilever-balcony-18-v1-p1-left-afternoon",
+          "family": "cantilever-balcony",
+          "alternate_count": 26,
+          "switched": true,
+          "own_id_gain": 0,
+          "any_exact_id_gain": {
+            "beneficial": 9,
+            "above_switch_threshold": 3,
+            "selected": false,
+            "auc": 0.4183006535947712
+          },
+          "count_preserving_exact_id_gain": {
+            "beneficial": 2,
+            "above_switch_threshold": 2,
+            "selected": false,
+            "auc": 0.875
+          }
+        },
+        {
+          "id": "hip-roof-07-v0-p0-near-frontal-afternoon",
+          "family": "hip-roof",
+          "alternate_count": 26,
+          "switched": false,
+          "own_id_gain": 0,
+          "any_exact_id_gain": {
+            "beneficial": 12,
+            "above_switch_threshold": 0,
+            "selected": false,
+            "auc": 0.36904761904761907
+          },
+          "count_preserving_exact_id_gain": {
+            "beneficial": 2,
+            "above_switch_threshold": 0,
+            "selected": false,
+            "auc": 0.25
+          }
+        },
+        {
+          "id": "hip-roof-18-v1-p1-left-afternoon",
+          "family": "hip-roof",
+          "alternate_count": 26,
+          "switched": false,
+          "own_id_gain": 0,
+          "any_exact_id_gain": {
+            "beneficial": 0,
+            "above_switch_threshold": 0,
+            "selected": false,
+            "auc": null
+          },
+          "count_preserving_exact_id_gain": {
+            "beneficial": 0,
+            "above_switch_threshold": 0,
+            "selected": false,
+            "auc": null
+          }
+        },
+        {
+          "id": "covered-bridge-07-v0-p0-near-frontal-afternoon",
+          "family": "covered-bridge",
+          "alternate_count": 26,
+          "switched": true,
+          "own_id_gain": 0,
+          "any_exact_id_gain": {
+            "beneficial": 0,
+            "above_switch_threshold": 0,
+            "selected": false,
+            "auc": null
+          },
+          "count_preserving_exact_id_gain": {
+            "beneficial": 0,
+            "above_switch_threshold": 0,
+            "selected": false,
+            "auc": null
+          }
+        },
+        {
+          "id": "covered-bridge-18-v1-p1-left-afternoon",
+          "family": "covered-bridge",
+          "alternate_count": 26,
+          "switched": true,
+          "own_id_gain": 0,
+          "any_exact_id_gain": {
+            "beneficial": 7,
+            "above_switch_threshold": 4,
+            "selected": false,
+            "auc": 0.47368421052631576
+          },
+          "count_preserving_exact_id_gain": {
+            "beneficial": 0,
+            "above_switch_threshold": 0,
+            "selected": false,
+            "auc": null
+          }
+        },
+        {
+          "id": "staggered-pavilions-07-v0-p0-near-frontal-afternoon",
+          "family": "staggered-pavilions",
+          "alternate_count": 26,
+          "switched": true,
+          "own_id_gain": 0,
+          "any_exact_id_gain": {
+            "beneficial": 9,
+            "above_switch_threshold": 6,
+            "selected": false,
+            "auc": 0.45751633986928103
+          },
+          "count_preserving_exact_id_gain": {
+            "beneficial": 1,
+            "above_switch_threshold": 0,
+            "selected": false,
+            "auc": 0.24
+          }
+        },
+        {
+          "id": "staggered-pavilions-18-v1-p1-left-afternoon",
+          "family": "staggered-pavilions",
+          "alternate_count": 26,
+          "switched": true,
+          "own_id_gain": -2,
+          "any_exact_id_gain": {
+            "beneficial": 6,
+            "above_switch_threshold": 3,
+            "selected": false,
+            "auc": 0.6833333333333333
+          },
+          "count_preserving_exact_id_gain": {
+            "beneficial": 0,
+            "above_switch_threshold": 0,
+            "selected": false,
+            "auc": null
+          }
+        },
+        {
+          "id": "staggered-monuments-07-v0-p0-near-frontal-afternoon",
+          "family": "staggered-monuments",
+          "alternate_count": 26,
+          "switched": true,
+          "own_id_gain": 0,
+          "any_exact_id_gain": {
+            "beneficial": 0,
+            "above_switch_threshold": 0,
+            "selected": false,
+            "auc": null
+          },
+          "count_preserving_exact_id_gain": {
+            "beneficial": 0,
+            "above_switch_threshold": 0,
+            "selected": false,
+            "auc": null
+          }
+        },
+        {
+          "id": "staggered-monuments-18-v1-p1-left-afternoon",
+          "family": "staggered-monuments",
+          "alternate_count": 26,
+          "switched": true,
+          "own_id_gain": -1,
+          "any_exact_id_gain": {
+            "beneficial": 0,
+            "above_switch_threshold": 0,
+            "selected": false,
+            "auc": null
+          },
+          "count_preserving_exact_id_gain": {
+            "beneficial": 0,
+            "above_switch_threshold": 0,
+            "selected": false,
+            "auc": null
+          }
+        }
+      ]
+    },
+    "secondary": {
+      "switches": 14,
+      "summary": {
+        "any_exact_id_gain": {
+          "frames_with_comparison": 9,
+          "mean_within_frame_auc": 0.4570598691242064,
+          "beneficial": 63,
+          "above_switch_threshold": 26,
+          "selected_frames": 1
+        },
+        "count_preserving_exact_id_gain": {
+          "frames_with_comparison": 5,
+          "mean_within_frame_auc": 0.602404761904762,
+          "beneficial": 15,
+          "above_switch_threshold": 10,
+          "selected_frames": 0
+        }
+      },
+      "frames": [
+        {
+          "id": "split-doorway-07-v0-p0-near-frontal-afternoon",
+          "family": "split-doorway",
+          "alternate_count": 26,
+          "switched": true,
+          "own_id_gain": -1,
+          "any_exact_id_gain": {
+            "beneficial": 4,
+            "above_switch_threshold": 2,
+            "selected": false,
+            "auc": 0.2727272727272727
+          },
+          "count_preserving_exact_id_gain": {
+            "beneficial": 0,
+            "above_switch_threshold": 0,
+            "selected": false,
+            "auc": null
+          }
+        },
+        {
+          "id": "split-doorway-18-v1-p1-left-afternoon",
+          "family": "split-doorway",
+          "alternate_count": 26,
+          "switched": true,
+          "own_id_gain": -1,
+          "any_exact_id_gain": {
+            "beneficial": 5,
+            "above_switch_threshold": 5,
+            "selected": false,
+            "auc": 0.5714285714285714
+          },
+          "count_preserving_exact_id_gain": {
+            "beneficial": 1,
+            "above_switch_threshold": 1,
+            "selected": false,
+            "auc": 0.92
+          }
+        },
+        {
+          "id": "corner-pavilion-07-v0-p0-near-frontal-afternoon",
+          "family": "corner-pavilion",
+          "alternate_count": 26,
+          "switched": true,
+          "own_id_gain": 2,
+          "any_exact_id_gain": {
+            "beneficial": 13,
+            "above_switch_threshold": 4,
+            "selected": true,
+            "auc": 0.5502958579881657
+          },
+          "count_preserving_exact_id_gain": {
+            "beneficial": 2,
+            "above_switch_threshold": 0,
+            "selected": false,
+            "auc": 0.10416666666666667
+          }
+        },
+        {
+          "id": "corner-pavilion-18-v1-p1-left-afternoon",
+          "family": "corner-pavilion",
+          "alternate_count": 26,
+          "switched": true,
+          "own_id_gain": -2,
+          "any_exact_id_gain": {
+            "beneficial": 0,
+            "above_switch_threshold": 0,
+            "selected": false,
+            "auc": null
+          },
+          "count_preserving_exact_id_gain": {
+            "beneficial": 0,
+            "above_switch_threshold": 0,
+            "selected": false,
+            "auc": null
+          }
+        },
+        {
+          "id": "recessed-loggia-07-v0-p0-near-frontal-afternoon",
+          "family": "recessed-loggia",
+          "alternate_count": 26,
+          "switched": false,
+          "own_id_gain": 0,
+          "any_exact_id_gain": {
+            "beneficial": 7,
+            "above_switch_threshold": 0,
+            "selected": false,
+            "auc": 0.8646616541353382
+          },
+          "count_preserving_exact_id_gain": {
+            "beneficial": 1,
+            "above_switch_threshold": 0,
+            "selected": false,
+            "auc": 0.92
+          }
+        },
+        {
+          "id": "recessed-loggia-18-v1-p1-left-afternoon",
+          "family": "recessed-loggia",
+          "alternate_count": 26,
+          "switched": false,
+          "own_id_gain": 0,
+          "any_exact_id_gain": {
+            "beneficial": 0,
+            "above_switch_threshold": 0,
+            "selected": false,
+            "auc": null
+          },
+          "count_preserving_exact_id_gain": {
+            "beneficial": 0,
+            "above_switch_threshold": 0,
+            "selected": false,
+            "auc": null
+          }
+        },
+        {
+          "id": "log-cabin-stoop-07-v0-p0-near-frontal-afternoon",
+          "family": "log-cabin-stoop",
+          "alternate_count": 26,
+          "switched": true,
+          "own_id_gain": -2,
+          "any_exact_id_gain": {
+            "beneficial": 6,
+            "above_switch_threshold": 2,
+            "selected": false,
+            "auc": 0.31666666666666665
+          },
+          "count_preserving_exact_id_gain": {
+            "beneficial": 0,
+            "above_switch_threshold": 0,
+            "selected": false,
+            "auc": null
+          }
+        },
+        {
+          "id": "log-cabin-stoop-18-v1-p1-left-afternoon",
+          "family": "log-cabin-stoop",
+          "alternate_count": 26,
+          "switched": true,
+          "own_id_gain": 0,
+          "any_exact_id_gain": {
+            "beneficial": 0,
+            "above_switch_threshold": 0,
+            "selected": false,
+            "auc": null
+          },
+          "count_preserving_exact_id_gain": {
+            "beneficial": 0,
+            "above_switch_threshold": 0,
+            "selected": false,
+            "auc": null
+          }
+        },
+        {
+          "id": "cross-gable-07-v0-p0-near-frontal-afternoon",
+          "family": "cross-gable",
+          "alternate_count": 26,
+          "switched": true,
+          "own_id_gain": -3,
+          "any_exact_id_gain": {
+            "beneficial": 10,
+            "above_switch_threshold": 3,
+            "selected": false,
+            "auc": 0.4125
+          },
+          "count_preserving_exact_id_gain": {
+            "beneficial": 5,
+            "above_switch_threshold": 3,
+            "selected": false,
+            "auc": 0.6095238095238096
+          }
+        },
+        {
+          "id": "cross-gable-18-v1-p1-left-afternoon",
+          "family": "cross-gable",
+          "alternate_count": 26,
+          "switched": true,
+          "own_id_gain": -4,
+          "any_exact_id_gain": {
+            "beneficial": 1,
+            "above_switch_threshold": 0,
+            "selected": false,
+            "auc": 0.0
+          },
+          "count_preserving_exact_id_gain": {
+            "beneficial": 0,
+            "above_switch_threshold": 0,
+            "selected": false,
+            "auc": null
+          }
+        },
+        {
+          "id": "offset-span-07-v0-p0-near-frontal-afternoon",
+          "family": "offset-span",
+          "alternate_count": 26,
+          "switched": true,
+          "own_id_gain": 0,
+          "any_exact_id_gain": {
+            "beneficial": 0,
+            "above_switch_threshold": 0,
+            "selected": false,
+            "auc": null
+          },
+          "count_preserving_exact_id_gain": {
+            "beneficial": 0,
+            "above_switch_threshold": 0,
+            "selected": false,
+            "auc": null
+          }
+        },
+        {
+          "id": "offset-span-18-v1-p1-left-afternoon",
+          "family": "offset-span",
+          "alternate_count": 26,
+          "switched": true,
+          "own_id_gain": 0,
+          "any_exact_id_gain": {
+            "beneficial": 0,
+            "above_switch_threshold": 0,
+            "selected": false,
+            "auc": null
+          },
+          "count_preserving_exact_id_gain": {
+            "beneficial": 0,
+            "above_switch_threshold": 0,
+            "selected": false,
+            "auc": null
+          }
+        },
+        {
+          "id": "open-belfry-07-v0-p0-near-frontal-afternoon",
+          "family": "open-belfry",
+          "alternate_count": 26,
+          "switched": true,
+          "own_id_gain": -11,
+          "any_exact_id_gain": {
+            "beneficial": 3,
+            "above_switch_threshold": 0,
+            "selected": false,
+            "auc": 0.7681159420289856
+          },
+          "count_preserving_exact_id_gain": {
+            "beneficial": 0,
+            "above_switch_threshold": 0,
+            "selected": false,
+            "auc": null
+          }
+        },
+        {
+          "id": "open-belfry-18-v1-p1-left-afternoon",
+          "family": "open-belfry",
+          "alternate_count": 26,
+          "switched": true,
+          "own_id_gain": 0,
+          "any_exact_id_gain": {
+            "beneficial": 0,
+            "above_switch_threshold": 0,
+            "selected": false,
+            "auc": null
+          },
+          "count_preserving_exact_id_gain": {
+            "beneficial": 0,
+            "above_switch_threshold": 0,
+            "selected": false,
+            "auc": null
+          }
+        },
+        {
+          "id": "market-court-07-v0-p0-near-frontal-afternoon",
+          "family": "market-court",
+          "alternate_count": 26,
+          "switched": true,
+          "own_id_gain": 0,
+          "any_exact_id_gain": {
+            "beneficial": 14,
+            "above_switch_threshold": 10,
+            "selected": false,
+            "auc": 0.35714285714285715
+          },
+          "count_preserving_exact_id_gain": {
+            "beneficial": 6,
+            "above_switch_threshold": 6,
+            "selected": false,
+            "auc": 0.4583333333333333
+          }
+        },
+        {
+          "id": "market-court-18-v1-p1-left-afternoon",
+          "family": "market-court",
+          "alternate_count": 26,
+          "switched": true,
+          "own_id_gain": 0,
+          "any_exact_id_gain": {
+            "beneficial": 0,
+            "above_switch_threshold": 0,
+            "selected": false,
+            "auc": null
+          },
+          "count_preserving_exact_id_gain": {
+            "beneficial": 0,
+            "above_switch_threshold": 0,
+            "selected": false,
+            "auc": null
+          }
+        }
+      ]
+    }
+  }
+}

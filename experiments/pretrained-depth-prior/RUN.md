@@ -66,6 +66,8 @@ Both 241-parameter pointwise heads use frozen camera outputs, native patch RGB s
 
 The prior helps the fitted head beat its matched RGB control on common-sample depth error and unfiltered placements in both folds. It also beats the control on secondary exact photographed IDs under equal output count. On primary this equality control yields three fewer exact photographed IDs. At equal output count, the prior trails the simpler frozen V1 affine in both folds on photographed positions and IDs. The secondary prior head reduces median metric error relative to the affine but falls behind on near-pair ordering and exact typed reconstruction. This is the main reason to investigate vote fragmentation and test normal maps for a distinct geometry task. [Paired per-family depth and decoded metrics](depth-scores.json)
 
+At equal output count, the prior head improves the exact photographed ID count against its RGB control in three of eight primary families and seven of eight secondary families. Against frozen affine it improves one primary and two secondary families. This is a test of one small pointwise correction with the RGB backbone and placement consumer fixed. It does not measure the ceiling of learned geometry or the benefit of end-to-end fine-tuning.
+
 The common-depth diagnostic enrolls the identical 4,305 and 5,218 photographed owners across the corresponding fold's arms. Near ordering uses a true forward-depth gap of 0.5 to 1 block. Every frozen RGB and frozen affine frame reproduced its previous metrics. All filtered scores retain their arm's original unfiltered translation. The equal-extras rows in the receipt use reference labels to choose a prefix of a source-ranked list. They provide a diagnostic only. The frozen affine also beats the learned prior there on exact photographed IDs in both folds.
 
 ### Where the depth gain goes
@@ -179,4 +181,37 @@ Providing the true bounded median residual as a reference-only diagnostic reduce
 
 ```powershell
 python -m evaluation.pretrained_depth_global_shift @common --train "$snapshots/train.json" --primary "$snapshots/development.json" --secondary "$snapshots/secondary.json" --train-cache "$prior/source-depth-train" --primary-cache "$prior/v1-full" --secondary-cache "$prior/source-depth-secondary" --secondary-control "$prior/secondary-depth.json" --out "$out/depth-global-shift.json"
+```
+
+## 40-minute independent OCR review
+
+The reviewer prioritized a source-only phase selector because the finite bank has count-constrained headroom on both development folds. It approved a second, independent MoGe normal-based orientation search to test a different downstream use. The two methods retain their separate frozen affine controls. Compare each at fixed and ordinary registration. Do not combine diagnoses or add reference improvements across them.
+
+The reviewer called out that a patch ray can intersect the same unit cube that the patch generated. An intersection checks projection plausibility and cannot establish correct ownership or first-hit visibility. Unit cubes overstate some decorative shapes. Measure which true photographed owners survive and whether the source score ranks beneficial candidates when they exist. Dominant surface normals can also leave the camera orientation underdetermined. An improved normal score warrants a separate angle and build check.
+
+### Ray support selects a lattice phase
+
+In each of the 27 phases, test whether each valid native source patch's camera ray intersects the unit cube it votes for. Pick the confidence-weighted fraction with highest support, requiring an improvement of 0.002 over the incumbent. The same 32 baseline outputs replay exactly. The rule switches on 14 of 16 images in each fold.
+
+At fixed alignment, primary gains 12 exact photographed IDs and loses nine, with 67 additional extras and 122 fewer coordinate hits. Secondary gains eight exact photographed IDs and loses 30, with 34 additional extras and 152 fewer coordinate hits. All exact ID changes concern full cubes. These arms had no exact photographed decorative IDs at the tested alignment. With ordinary per-arm translations, exact photographed IDs fall from 35 to 27 and from 52 to 41.
+
+Against the saved outcome for each nonzero alternative, within-image discrimination of any exact ID gain averages AUC 0.480 and 0.457 on the 10 and nine images where the comparison exists. The source selector never chooses a count-preserving exact ID gain. This support function has not earned a learned ranker. It measures a ray against its own generating candidate and does not check claims by other pixels or independently predicted visible surfaces. [Ray-supported outcomes](phase-ray-support.json) · [Grounded candidate ranking diagnostic](phase-ray-discrimination.json)
+
+### MoGe normals refine camera orientation
+
+Keep the frozen affine field, V2 materials and foreground, V4 center rays, and the decoder. Start with the RGB estimate of upright camera orientation. Score 25 fixed nearby yaw and pitch offsets on a deterministic subset of source foreground normals, using nearest-axis agreement. Keep the RGB result for weak evidence. No weights or camera labels enter choice. The separately scored reference pose is diagnostic only.
+
+| Fold and source pose | Mean angle error | Ordinary coordinate hits | Ordinary own pos / own pos + ID | Ordinary extras | Fixed old translation own pos / own pos + ID |
+| --- | ---: | ---: | ---: | ---: | ---: |
+| Primary · RGB | 10.66° | 2,109 | 257 / 35 | 9,207 | 257 / 35 |
+| Primary · RGB refined by MoGe | 5.73° | 2,310 | 422 / 55 | 8,804 | 184 / 16 |
+| Secondary · RGB | 8.31° | 2,161 | 264 / 52 | 8,454 | 264 / 52 |
+| Secondary · RGB refined by MoGe | 3.77° | 2,299 | 390 / 70 | 8,111 | 229 / 13 |
+
+The no-fit source adapter changes 13 primary and 14 secondary poses, improving the measured angle on 11 and 14 views. Exact photographed IDs increase in five primary and three secondary families and regress in two families on each fold under ordinary registration. The result is the clearest improvement this round for a fresh visible build with an arbitrary world translation. The old translation control shows that corrected geometry cannot simply replace part of a registered build. True orientation reaches 60 and 65 exact photographed IDs with ordinary registration. Other geometry errors and the scorer's registered translation affect that count, so compare the angle measurement separately. [MoGe camera and matched builds](normal-pose.json)
+
+```powershell
+python -m evaluation.pretrained_phase_ray_support --root $data --phase-receipt experiments/pretrained-depth-prior/lattice-phase.json --out "$out/phase-ray-support.json"
+python -m evaluation.phase_source_score_diagnostic --source "$out/phase-ray-support.json" --reference "$out/lattice-headroom.json" --out "$out/phase-ray-discrimination.json"
+python -m evaluation.pretrained_normal_pose --root $data --continuity "$out/plane-continuity.json" --secondary-normals "$out/normal-cache-secondary" --out "$out/normal-pose.json"
 ```
