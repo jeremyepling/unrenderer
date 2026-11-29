@@ -1,0 +1,226 @@
+{
+  "snapshot_sha256": "a7bc4619662c12dcf9053ac09bafaaa83edd24cec715b952ea04f8b2f38ad55a",
+  "release_manifest_sha256": "f3e416acdbd6e0fa171260997fcdf62a86bc0c42c001d3a16d13e3f0e3c01187",
+  "model_sha256": {
+    "depth": "fcf51f1b230362b28690bb9d1809bf0431f29cad20534e3f589bd7285547f20d",
+    "normal": "24eacb5dc7a2c54c7bc98f7de085ffbed79ad006ea5b664c2c2cdc02ff3a52f0"
+  },
+  "model_name": {
+    "depth": "depth-v2-small-uint8.onnx",
+    "normal": "moge-2-vits.onnx"
+  },
+  "legacy_revision": "fb1c5e76d3ac0a51cbe00b277de9b51a19db17e9",
+  "threads": 2,
+  "frame_limit": null,
+  "preprocessing": {
+    "archived_inference": {
+      "provider": "CPUExecutionProvider",
+      "normal_max_side": 720,
+      "normal_tokens": 1200,
+      "depth_size": 518,
+      "threads": 2,
+      "normal_resize": "Lanczos",
+      "depth_resize": "DPT aspect-preserving, bicubic"
+    },
+    "native_size": [
+      1440,
+      900
+    ],
+    "native_resize": "PIL bilinear per float32 channel",
+    "sample_stride": 4,
+    "sample_offset": 2,
+    "dtype": "float32",
+    "output_shapes": {
+      "depth": [
+        225,
+        360
+      ],
+      "normal": [
+        225,
+        360,
+        3
+      ]
+    },
+    "renormalize_normals": false
+  },
+  "source_sha256": {
+    "cache": "f3216afda2374d54f4b8046b7207ff8468b4918a23b5a23cca106b9eb676c63c",
+    "archived_infer": "eb11f66dd32e0edfc499adcf39f03d715f553d97778738491ae2f0b53ad6a468",
+    "sampled_field": "28cebb5fbb7d9b556b17340f86622ce3daa02b59244d923953fd99395e0dacf2"
+  },
+  "onnxruntime": "1.23.2",
+  "pillow": "13.0.0",
+  "numpy": "2.3.5",
+  "frames": [
+    {
+      "id": "front-057-arcade-full-noon",
+      "rgb_sha256": "1320c9adb5279ef6ad9c9542e6a1d640caa26df8137506a4d2cc5f643cbb04c4",
+      "field_sha256": "a8f5e8a74e60edb334487dec500ec31ace143e7bf006e32f7835f5573926409d",
+      "depth_seconds": 1.51575680001406,
+      "normal_seconds": 2.661943000013707
+    },
+    {
+      "id": "front-029-arcade-full-noon",
+      "rgb_sha256": "893b75e4c2803f0c47dc1fee45adc27dbe0f4da86cb476662d27692d9b137b17",
+      "field_sha256": "9e4c4656a9d87e1e7539af92aec7bde7ce651346751db35b38d8045610035bf7",
+      "depth_seconds": 1.4989342000044417,
+      "normal_seconds": 2.8040648000023793
+    },
+    {
+      "id": "front-062-bell-tower-full-noon",
+      "rgb_sha256": "0e48a2cfc9e6ffd060f1e6eb70060a1dd19ca0512a371ea9ae0d6263ee7bdaf5",
+      "field_sha256": "cdd82217cdcfcb8c5cd2404074578702a8c3f2bc034b07aac2ad1db49749a878",
+      "depth_seconds": 2.0804633000225294,
+      "normal_seconds": 3.0884345999802463
+    },
+    {
+      "id": "front-076-bell-tower-full-noon",
+      "rgb_sha256": "e18ba5c629ecffb6dc4a2dbf3242fae199e9c41ad13db51a538cfdfccbd003dc",
+      "field_sha256": "1cfc2320f7580c68680d5bdbb92834021a3c6774ea8e38aa2c096e43623ef6a6",
+      "depth_seconds": 1.840081900008954,
+      "normal_seconds": 3.67731339999591
+    },
+    {
+      "id": "front-010-gabled-hall-full-noon",
+      "rgb_sha256": "1c862a510a663f5fd0484537c7658b298d4a6fe05d21beb956402955080da7d5",
+      "field_sha256": "cae1bc2cbd27f1d6148d8fb5f604e0b837fd3d1d7b42054a913be9bc2fae86ac",
+      "depth_seconds": 1.7992690999817569,
+      "normal_seconds": 3.2445559999905527
+    },
+    {
+      "id": "front-038-gabled-hall-full-noon",
+      "rgb_sha256": "a804e6936bc4cee07f9d44bbde30aded9af150c49441276448de9b89350368eb",
+      "field_sha256": "b0c7ba4478abbb287de3f79ce65b18903171b37ca16a562f870656838d7bc5c2",
+      "depth_seconds": 1.9380040999967605,
+      "normal_seconds": 3.1471548000117764
+    },
+    {
+      "id": "front-037-gatehouse-full-noon",
+      "rgb_sha256": "fd5470469c54fad55e1fa5d3d1d3817516cb13cf2a3bae56ffc805af64a1b114",
+      "field_sha256": "3d23ab4095ffaca1d15dde9da748a38ef9564fd71c4c90234a33ad58b4a553ef",
+      "depth_seconds": 1.3758522999996785,
+      "normal_seconds": 2.61842980000074
+    },
+    {
+      "id": "front-023-gatehouse-full-noon",
+      "rgb_sha256": "2d1e5655a3b5995f471aafdf849f770c066fa561f52f751ad0644f42c21a0efe",
+      "field_sha256": "b64877854075982397b10d3ddbca8fe1e1292efee5ef21d977d3949179d1a230",
+      "depth_seconds": 1.4944644999923185,
+      "normal_seconds": 2.72500019997824
+    },
+    {
+      "id": "front-064-observatory-full-noon",
+      "rgb_sha256": "fbe927368424a0e899c3e95b734b4623e7501c22d94c2131fa9655036aa0d6c6",
+      "field_sha256": "668b613f77e9dc943e223391ee9a14ca84b306135a60242cc682f91346cc4acb",
+      "depth_seconds": 1.4888381999917328,
+      "normal_seconds": 2.502458499977365
+    },
+    {
+      "id": "front-050-observatory-full-noon",
+      "rgb_sha256": "3179849ee72405d56007f93a5f042c3121440d2d1386e60a65c6d4ab1d84b6a7",
+      "field_sha256": "ee33572b81a58cdbad5b8d014a478c02578592b5ce749f617f6972cacc44640f",
+      "depth_seconds": 1.614870699995663,
+      "normal_seconds": 2.5672601999831386
+    },
+    {
+      "id": "front-075-portico-full-noon",
+      "rgb_sha256": "c328bc330ef3cc37842b1ce6cf52444d68556d90afe4a3bfae6dfb5fc6ab2ccd",
+      "field_sha256": "d1d82fa1583f83d994ebd67562d462c9e9ca034d91a24ce0edb471466263ef56",
+      "depth_seconds": 1.5639082999841776,
+      "normal_seconds": 2.3369855000055395
+    },
+    {
+      "id": "front-033-portico-full-noon",
+      "rgb_sha256": "5a168705b699e3208bd800036c9f7faf43b70ec1b739b5d669552d4883b770d2",
+      "field_sha256": "3fe56ce528d94e6ac3fa39e0c4a606212183ed49a7d84b3ce9301618e3b124f8",
+      "depth_seconds": 1.5426364000013564,
+      "normal_seconds": 2.921823500015307
+    },
+    {
+      "id": "front-016-sawtooth-full-noon",
+      "rgb_sha256": "28ee084e67b0f40575489a2352278e4a05d67b5f75eee4385b273bf31a54ce1f",
+      "field_sha256": "c16028e3b455567e84a3d65b4fcf0bb52fedc6359ee48f81928be6e5ce182412",
+      "depth_seconds": 1.7003885000012815,
+      "normal_seconds": 2.5881356000027154
+    },
+    {
+      "id": "front-002-sawtooth-full-noon",
+      "rgb_sha256": "766612fac9bd88f46eebb82df0450750afbc895749770f90ed6aed5bcd00423c",
+      "field_sha256": "7fcc165c2171a7fd5bcabb50bcd3f164fe2f7799596e8c2e423d8b947a837ceb",
+      "depth_seconds": 1.7638887999928556,
+      "normal_seconds": 2.8251916999870446
+    },
+    {
+      "id": "front-003-skybridge-full-noon",
+      "rgb_sha256": "d704dd27e61d5f9bb22e955ec396336ea236c8ad2f777e7e2a007a0e45626221",
+      "field_sha256": "a3730f6a2f09281d59bf2103c2ef48293e12d9d79fa274edd48b754967880ccf",
+      "depth_seconds": 1.5274447000119835,
+      "normal_seconds": 2.8010918000072706
+    },
+    {
+      "id": "front-045-skybridge-full-noon",
+      "rgb_sha256": "179489ca95fe1549b3b19ed2a6c794642c7fee8aa9fac3300290bbaa1da17032",
+      "field_sha256": "781d8b23233e78a6b462accf2fd14a4eaa451f2ebb6555aec7c2bde586eaff14",
+      "depth_seconds": 1.7112615999940317,
+      "normal_seconds": 3.172748499986483
+    },
+    {
+      "id": "front-032-terrace-full-noon",
+      "rgb_sha256": "e570eb2b6de6703ce321d5ea5186ecc0f40cdd8114361750711fcdd64c390eb4",
+      "field_sha256": "57de06a861bf12bbccb1bf4117287ab2ca3dd3fef5716ccced68c09c4e40565d",
+      "depth_seconds": 2.3436460999946576,
+      "normal_seconds": 2.6382580999925267
+    },
+    {
+      "id": "front-074-terrace-full-noon",
+      "rgb_sha256": "e4c4f546420e6791d92773aaf23f14693866b351091de92016ac95627c43df47",
+      "field_sha256": "0a8a933ea8d7cdccd36b8471a87c1f63dcfee103d8d0a9e65e947d4d6ed1843e",
+      "depth_seconds": 1.6540601000015158,
+      "normal_seconds": 2.5952729000127874
+    },
+    {
+      "id": "front-091-viaduct-full-noon",
+      "rgb_sha256": "3dec22343722dab347ff899e97c14203f2bc616ea2bc1098a078a24df31f56b1",
+      "field_sha256": "0917bef5851aa0340ccbbb7950927477b94bbd5cbea14f9edd8fee2a5649d72e",
+      "depth_seconds": 1.545821200008504,
+      "normal_seconds": 2.909558100014692
+    },
+    {
+      "id": "front-035-viaduct-full-noon",
+      "rgb_sha256": "91698895d92e45feb7ed5426db2595987956123599210a8b710d2d73d9725644",
+      "field_sha256": "98eb8b304233216db2fbd534bde40d5f56c347f038fd6f810e370fcea41008b7",
+      "depth_seconds": 1.8345216999878176,
+      "normal_seconds": 2.5736142999958247
+    },
+    {
+      "id": "front-067-crane-full-noon",
+      "rgb_sha256": "818426ab974a54f345e44aa3550e9fe577f5469ef1f94c584ed1e93b42537ba1",
+      "field_sha256": "53a17faadbe2467e2dc803f5b80041721f1b19aa06ccbd5d80b8f483e31bbb67",
+      "depth_seconds": 1.526756299979752,
+      "normal_seconds": 2.486820499994792
+    },
+    {
+      "id": "front-095-crane-full-noon",
+      "rgb_sha256": "9706151635cc1ea6ff42ea115bc7c5aed222edfc3a85e77acce3d95e72a956ea",
+      "field_sha256": "b6b3eadab3fb138f7f9911fb0a995bdad274cacb29787a2d20a3bb77cdffa404",
+      "depth_seconds": 1.6516689000127371,
+      "normal_seconds": 2.468503199983388
+    },
+    {
+      "id": "front-026-water-tower-full-noon",
+      "rgb_sha256": "a059bb9bcb24450019dfc338989bc9414a409d5cd7a01430b85ff10afa98bac4",
+      "field_sha256": "3d3f2d5f774194654cf1302f9aa189e5f175868f6e9a25f386a05276e8660c28",
+      "depth_seconds": 1.5135735999792814,
+      "normal_seconds": 2.5565895999898203
+    },
+    {
+      "id": "front-096-water-tower-full-noon",
+      "rgb_sha256": "1f5e3b5fdf130c50e1c6e19a24722624c38f9095fa95049b329f45f4c4345604",
+      "field_sha256": "792ccab59f66c55a73b53ccac27b945d4fa72ea769574e8b49101126dd667a69",
+      "depth_seconds": 1.7457763999991585,
+      "normal_seconds": 3.739831300015794
+    }
+  ],
+  "complete": true,
+  "elapsed_seconds": 111.41273489999003
+}
