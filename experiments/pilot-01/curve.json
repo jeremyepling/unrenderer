@@ -1,0 +1,102 @@
+[
+  {
+    "epoch": 1,
+    "material_background_ce": 2.132379266433418,
+    "visible_xyz_smooth_l1": 4.11939699575305
+  },
+  {
+    "epoch": 2,
+    "material_background_ce": 1.485026378184557,
+    "visible_xyz_smooth_l1": 3.5337486155331135
+  },
+  {
+    "epoch": 3,
+    "material_background_ce": 1.3766049146652222,
+    "visible_xyz_smooth_l1": 3.4138358552008867
+  },
+  {
+    "epoch": 4,
+    "material_background_ce": 1.3026550193317235,
+    "visible_xyz_smooth_l1": 3.2763518635183573
+  },
+  {
+    "epoch": 5,
+    "material_background_ce": 1.2681472823023796,
+    "visible_xyz_smooth_l1": 3.039287280291319
+  },
+  {
+    "epoch": 6,
+    "material_background_ce": 1.2829890912398696,
+    "visible_xyz_smooth_l1": 3.014495560899377
+  },
+  {
+    "epoch": 7,
+    "material_background_ce": 1.2305208276957273,
+    "visible_xyz_smooth_l1": 2.6007417794317007
+  },
+  {
+    "epoch": 8,
+    "material_background_ce": 1.2127468269318342,
+    "visible_xyz_smooth_l1": 2.4371797796338797
+  },
+  {
+    "epoch": 9,
+    "material_background_ce": 1.205701528582722,
+    "visible_xyz_smooth_l1": 2.4746227003633976
+  },
+  {
+    "epoch": 10,
+    "material_background_ce": 1.1784613598138094,
+    "visible_xyz_smooth_l1": 2.388916074298322
+  },
+  {
+    "epoch": 11,
+    "material_background_ce": 1.1560942428186536,
+    "visible_xyz_smooth_l1": 2.3172179767861962
+  },
+  {
+    "epoch": 12,
+    "material_background_ce": 1.161211300175637,
+    "visible_xyz_smooth_l1": 2.3330831145867705
+  },
+  {
+    "epoch": 13,
+    "material_background_ce": 1.1613064259290695,
+    "visible_xyz_smooth_l1": 2.29776459466666
+  },
+  {
+    "epoch": 14,
+    "material_background_ce": 1.1437325212173164,
+    "visible_xyz_smooth_l1": 2.306607324630022
+  },
+  {
+    "epoch": 15,
+    "material_background_ce": 1.125856814906001,
+    "visible_xyz_smooth_l1": 2.3099784050136805
+  },
+  {
+    "epoch": 16,
+    "material_background_ce": 1.1065652128309011,
+    "visible_xyz_smooth_l1": 2.27367340400815
+  },
+  {
+    "epoch": 17,
+    "material_background_ce": 1.1131059331819415,
+    "visible_xyz_smooth_l1": 2.2552098724991083
+  },
+  {
+    "epoch": 18,
+    "material_background_ce": 1.0828227926976979,
+    "visible_xyz_smooth_l1": 2.2092490000650287
+  },
+  {
+    "epoch": 19,
+    "material_background_ce": 1.0875973864458501,
+    "visible_xyz_smooth_l1": 2.2377682868391275
+  },
+  {
+    "epoch": 20,
+    "material_background_ce": 1.0726740760728717,
+    "visible_xyz_smooth_l1": 2.2457351461052895
+  }
+]

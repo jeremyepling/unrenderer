@@ -19,3 +19,7 @@ unrenderer-score --root $root --snapshot $snapshot --split train --id $id --buil
 ```
 
 The build JSON contains integer positions in a common relative frame, predicted block IDs, and a supporting image sample in the declared evidence resolution. The bootstrap scorer selects a single translation by position overlap and reuses it for material scoring. It is intended for small frames. The train-frame run verifies plumbing. Held-out accuracy, state prediction and joint placement selection are subsequent milestones.
+
+## Training reports
+
+See the [pilot report](experiments/pilot-01/validation/README.md) and [reproduction commands](experiments/pilot-01/RUN.md). The dedicated [dataset producer](https://github.com/jeremyepling/unrenderer-dataset-creation) owns capture and labels. First-hit supervision and visual scoring run offline against frozen training and validation manifests.

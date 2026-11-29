@@ -1,0 +1,24 @@
+{
+  "frames": [
+    {
+      "id": "repeated-arcade-03-v0-p0-near-frontal-morning",
+      "family": "repeated-arcade",
+      "frame_sha256": "26766e1133de2ff0f75c2561d72ab8a14ea29352cb4213ee9950c09be81a486d"
+    },
+    {
+      "id": "repeated-arcade-12-v1-p1-left-afternoon",
+      "family": "repeated-arcade",
+      "frame_sha256": "9b09a73ecd8795719082e4062b70cb125c2c945fa22df45d111177d233c89f9d"
+    },
+    {
+      "id": "gable-eaves-03-v0-p0-near-frontal-morning",
+      "family": "gable-eaves",
+      "frame_sha256": "152d1efa2ee0ef3d4313dd399962445863dad251e4c791e1d20b60291e42a7de"
+    },
+    {
+      "id": "gable-eaves-12-v1-p1-left-afternoon",
+      "family": "gable-eaves",
+      "frame_sha256": "27d908509f2ec49f8be4de273b6af97eb24b48bc2dcb5dd2635209a96ae96b5c"
+    }
+  ]
+}

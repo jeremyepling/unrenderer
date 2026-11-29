@@ -1,0 +1,84 @@
+{
+  "frames": [
+    {
+      "id": "split-doorway-03-v0-p0-near-frontal-afternoon",
+      "family": "split-doorway",
+      "frame_sha256": "4d80760f255f69d2a702bebb7e2ee04f48faf8c7824d13cf3fa7e13afd8c8c66"
+    },
+    {
+      "id": "split-doorway-12-v1-p1-left-afternoon",
+      "family": "split-doorway",
+      "frame_sha256": "d88ea960e037d79a5ec68def400c2615b32e562c2bc352510c7d5b1a1b32acc4"
+    },
+    {
+      "id": "corner-pavilion-03-v0-p0-near-frontal-afternoon",
+      "family": "corner-pavilion",
+      "frame_sha256": "4928239135177f5f630ae54ada0824e5866e0317e61d614c62fdf0d7168051ab"
+    },
+    {
+      "id": "corner-pavilion-12-v1-p1-left-afternoon",
+      "family": "corner-pavilion",
+      "frame_sha256": "0b32132f7f246b19b87bfb594dea6169ce20c40db6264b288c0a9b9311e83f18"
+    },
+    {
+      "id": "recessed-loggia-03-v0-p0-near-frontal-afternoon",
+      "family": "recessed-loggia",
+      "frame_sha256": "eb7bd0fa29496e930e8c24bef7ab89f83a78de398655554b4e8f37ffd6f792b0"
+    },
+    {
+      "id": "recessed-loggia-12-v1-p1-left-afternoon",
+      "family": "recessed-loggia",
+      "frame_sha256": "710329377f08468c7f84e74a02e601da2593d20eb5028f8d474996d3364eaf4a"
+    },
+    {
+      "id": "log-cabin-stoop-03-v0-p0-near-frontal-afternoon",
+      "family": "log-cabin-stoop",
+      "frame_sha256": "aa729fbf1eaa926cad6edf4988918617eb956053e757cfa457808a5b1308ab81"
+    },
+    {
+      "id": "log-cabin-stoop-12-v1-p1-left-afternoon",
+      "family": "log-cabin-stoop",
+      "frame_sha256": "1bcbaa37589d8779383fb0200f2f4f7de78e47bd658adfb851137c5647fc1079"
+    },
+    {
+      "id": "cross-gable-03-v0-p0-near-frontal-afternoon",
+      "family": "cross-gable",
+      "frame_sha256": "578e7e1add5b31f0742bec1e2b1fcc2a78c7160f336d7b89f9ec4be99b4373c8"
+    },
+    {
+      "id": "cross-gable-12-v1-p1-left-afternoon",
+      "family": "cross-gable",
+      "frame_sha256": "95867221ce764e7c6f9e5e3d024d744c77b61d32b49b857f9fc5e3723daef7e1"
+    },
+    {
+      "id": "offset-span-03-v0-p0-near-frontal-afternoon",
+      "family": "offset-span",
+      "frame_sha256": "3df2e2b67281562aa4bed7afeb68e94f80bd32a6d99278db0cdf8dd58046f550"
+    },
+    {
+      "id": "offset-span-12-v1-p1-left-afternoon",
+      "family": "offset-span",
+      "frame_sha256": "86b6ae56ea23650845f03e2e57b1442c041ff6011b2f17cd3b3545e926528e35"
+    },
+    {
+      "id": "open-belfry-03-v0-p0-near-frontal-afternoon",
+      "family": "open-belfry",
+      "frame_sha256": "48d48501e84cf745715f6533ba037c753bf9f478654eaa71d54f76f21963174b"
+    },
+    {
+      "id": "open-belfry-12-v1-p1-left-afternoon",
+      "family": "open-belfry",
+      "frame_sha256": "90d7cc1fdd63ddd938066693abafaa065282889301d3425cb3f3290070bbd9f8"
+    },
+    {
+      "id": "market-court-03-v0-p0-near-frontal-afternoon",
+      "family": "market-court",
+      "frame_sha256": "3a96e28fcc7a20c444c287e4bf57a38d77cbd3a833f29901198ba55d3e37a961"
+    },
+    {
+      "id": "market-court-12-v1-p1-left-afternoon",
+      "family": "market-court",
+      "frame_sha256": "af2ca0281e927c8fa7b2355fe3a429062cf8742a28cba26cf8d1964374769597"
+    }
+  ]
+}

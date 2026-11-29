@@ -1,0 +1,324 @@
+{
+  "frames": [
+    {
+      "id": "repeated-arcade-03-v0-p0-near-frontal-morning",
+      "family": "repeated-arcade",
+      "frame_sha256": "26766e1133de2ff0f75c2561d72ab8a14ea29352cb4213ee9950c09be81a486d"
+    },
+    {
+      "id": "repeated-arcade-12-v1-p1-left-afternoon",
+      "family": "repeated-arcade",
+      "frame_sha256": "9b09a73ecd8795719082e4062b70cb125c2c945fa22df45d111177d233c89f9d"
+    },
+    {
+      "id": "staggered-windows-03-v0-p0-near-frontal-afternoon",
+      "family": "staggered-windows",
+      "frame_sha256": "9d8e47567154cb39b48da16ca04aa274d9bc9d4865a5250b46b4c41554dd2153"
+    },
+    {
+      "id": "staggered-windows-12-v1-p1-left-afternoon",
+      "family": "staggered-windows",
+      "frame_sha256": "6daddb5212efbf6d17f3136f0083a54348738761eab7fc80be1f9c1f1f385496"
+    },
+    {
+      "id": "stepped-opening-03-v0-p0-near-frontal-afternoon",
+      "family": "stepped-opening",
+      "frame_sha256": "72a3156ce76522ca0a28cd362739bf35a8fdba119f97ed5163ff7aeebbed3425"
+    },
+    {
+      "id": "stepped-opening-12-v1-p1-left-morning",
+      "family": "stepped-opening",
+      "frame_sha256": "98cc77e020a77323e48ae0cb312c89db4e553ef255669579229b2efd96b0b224"
+    },
+    {
+      "id": "screen-wall-03-v0-p0-near-frontal-morning",
+      "family": "screen-wall",
+      "frame_sha256": "91fe0e653273e7f3199280be500b600d76859724f706775e5b3501d128f6317a"
+    },
+    {
+      "id": "screen-wall-12-v1-p1-left-afternoon",
+      "family": "screen-wall",
+      "frame_sha256": "84f7a19029a74316d386ea13f8be6f15047263426b6a2c35b18f1b6a30a36355"
+    },
+    {
+      "id": "stepped-return-03-v0-p0-near-frontal-morning",
+      "family": "stepped-return",
+      "frame_sha256": "979a208e63835f1cb89c4efb5dcd1bf6715a0c129e7d231102a7dd2654412dd4"
+    },
+    {
+      "id": "stepped-return-12-v1-p1-left-afternoon",
+      "family": "stepped-return",
+      "frame_sha256": "744c27766691b2c034dfba969bf941474d9846e1599f761318341add4d55f4f7"
+    },
+    {
+      "id": "deep-l-corner-03-v0-p0-near-frontal-afternoon",
+      "family": "deep-l-corner",
+      "frame_sha256": "5db08b2d3fdde9fe96efba80986ebc3587a7ddef157d3cd3e17883cf05f2a78c"
+    },
+    {
+      "id": "deep-l-corner-12-v1-p1-left-afternoon",
+      "family": "deep-l-corner",
+      "frame_sha256": "f8daa6d258157f075edb6bb4c0566b391d23ae761a5ca742e7ee660af2b11b08"
+    },
+    {
+      "id": "courtyard-u-03-v0-p0-near-frontal-afternoon",
+      "family": "courtyard-u",
+      "frame_sha256": "c63f6858ad0148a077678542077aeb343c6c1d9516fb6b7a2e813d94889127e9"
+    },
+    {
+      "id": "courtyard-u-12-v1-p1-left-morning",
+      "family": "courtyard-u",
+      "frame_sha256": "79eb3650e09878acd51911c37c508f64f0815509f975783d33504105af680867"
+    },
+    {
+      "id": "zigzag-wall-03-v0-p0-near-frontal-morning",
+      "family": "zigzag-wall",
+      "frame_sha256": "b92e7fdde3df944b53df94bbb2223ece72c61e9707dc4635b3e410f4900fc24d"
+    },
+    {
+      "id": "zigzag-wall-12-v1-p1-left-afternoon",
+      "family": "zigzag-wall",
+      "frame_sha256": "b76ef5fe0cf70b70265f970f4dde6aa2a8b9c8916a0ba1c215adc61e5116d074"
+    },
+    {
+      "id": "recessed-bays-03-v0-p0-near-frontal-morning",
+      "family": "recessed-bays",
+      "frame_sha256": "73a37b16c7586785a75c2991c972775bc6904cae6044bf0bc0e5b9c80be09e55"
+    },
+    {
+      "id": "recessed-bays-12-v1-p1-left-afternoon",
+      "family": "recessed-bays",
+      "frame_sha256": "6d0b5f493a740b679a2bd08ea23fd571c6313709db1481b868c36cdc091a2979"
+    },
+    {
+      "id": "projecting-oriel-03-v0-p0-near-frontal-afternoon",
+      "family": "projecting-oriel",
+      "frame_sha256": "80b1e5f17271fdb47508d5a4f62d707af46c1d2911d08905f4ea70feea1e7812"
+    },
+    {
+      "id": "projecting-oriel-12-v1-p1-left-afternoon",
+      "family": "projecting-oriel",
+      "frame_sha256": "e69acd1468a64e0119582618ca175c1d6f7e6ac3abf49a6f2184b29968e3dce9"
+    },
+    {
+      "id": "tiered-terrace-03-v0-p0-near-frontal-afternoon",
+      "family": "tiered-terrace",
+      "frame_sha256": "20c53ba5d82b33e75cf3f7601e3608f8b3cd732fc11f944dc4272924d9aefb8e"
+    },
+    {
+      "id": "tiered-terrace-12-v1-p1-left-morning",
+      "family": "tiered-terrace",
+      "frame_sha256": "02f924d78211a0c5b3eeb81a56f749beccf12db41b9475d1ae6882b01a4eaa2f"
+    },
+    {
+      "id": "offset-piers-03-v0-p0-near-frontal-morning",
+      "family": "offset-piers",
+      "frame_sha256": "37a228a974b223d57657669aeedfc0e2eb32077afa3082576d44c8bd4bd74137"
+    },
+    {
+      "id": "offset-piers-12-v1-p1-left-afternoon",
+      "family": "offset-piers",
+      "frame_sha256": "21efa13574c2ce715b567b0b133b16b24162edf9401b68b7c3fad8a0a9be6ff2"
+    },
+    {
+      "id": "columned-porch-03-v0-p0-near-frontal-morning",
+      "family": "columned-porch",
+      "frame_sha256": "b33247dc75f363f62b59eda066ce27db1343eaa88498bb232dd216197452caa8"
+    },
+    {
+      "id": "columned-porch-12-v1-p1-left-afternoon",
+      "family": "columned-porch",
+      "frame_sha256": "4a6d2785265b97888c34cd07e63ca503654f6f9bb4d2165126e69765cf9794d2"
+    },
+    {
+      "id": "stacked-balconies-03-v0-p0-near-frontal-afternoon",
+      "family": "stacked-balconies",
+      "frame_sha256": "be81f15661a706f0927e9a1b953a82706ffb19fd8d65f71ac0ae7fb3ad49f4e6"
+    },
+    {
+      "id": "stacked-balconies-12-v1-p1-left-afternoon",
+      "family": "stacked-balconies",
+      "frame_sha256": "408de91d9525733049f8a201587b2710846ac77c49925704ce777ab13ed866c1"
+    },
+    {
+      "id": "side-veranda-03-v0-p0-near-frontal-afternoon",
+      "family": "side-veranda",
+      "frame_sha256": "69c1bd7b7658228e0f772e870035701bffeeff0f65ce3143a0d3e62d719a94ac"
+    },
+    {
+      "id": "side-veranda-12-v1-p1-left-morning",
+      "family": "side-veranda",
+      "frame_sha256": "81c834df4ad55e31ae124b838552792c67a26cdabc171b7101d41c7140850bae"
+    },
+    {
+      "id": "cantilever-balcony-03-v0-p0-near-frontal-morning",
+      "family": "cantilever-balcony",
+      "frame_sha256": "cf0421d5e42e98dd5475f6267920044aa70ab821f4423b459d40d3419e9cee68"
+    },
+    {
+      "id": "cantilever-balcony-12-v1-p1-left-afternoon",
+      "family": "cantilever-balcony",
+      "frame_sha256": "087dce512b09f9f19e373524c261dbf1238288ef42f3b76f08c3e9664b9ad515"
+    },
+    {
+      "id": "gable-eaves-03-v0-p0-near-frontal-morning",
+      "family": "gable-eaves",
+      "frame_sha256": "152d1efa2ee0ef3d4313dd399962445863dad251e4c791e1d20b60291e42a7de"
+    },
+    {
+      "id": "gable-eaves-12-v1-p1-left-afternoon",
+      "family": "gable-eaves",
+      "frame_sha256": "27d908509f2ec49f8be4de273b6af97eb24b48bc2dcb5dd2635209a96ae96b5c"
+    },
+    {
+      "id": "lean-to-03-v0-p0-near-frontal-afternoon",
+      "family": "lean-to",
+      "frame_sha256": "660638debd39df26585d19804489473000f291c0d694d7ed51ca481e155c172c"
+    },
+    {
+      "id": "lean-to-12-v1-p1-left-afternoon",
+      "family": "lean-to",
+      "frame_sha256": "c169171e1fc797f5bad240a5f223a88e852ac540793acb2c558186377dde67b5"
+    },
+    {
+      "id": "sawtooth-roof-03-v0-p0-near-frontal-afternoon",
+      "family": "sawtooth-roof",
+      "frame_sha256": "426569020117b98c74344feae7237f51b612ea321b32e0bfae02b27111b31bab"
+    },
+    {
+      "id": "sawtooth-roof-12-v1-p1-left-morning",
+      "family": "sawtooth-roof",
+      "frame_sha256": "cc8d1a3dd5210cddee88410ee1a158fb59ce4d3eb2cf76fb26ab0287d3734f71"
+    },
+    {
+      "id": "hip-roof-03-v0-p0-near-frontal-morning",
+      "family": "hip-roof",
+      "frame_sha256": "c22f1f78fbcff44ee2443055c55578aeadfaa49140b4bd959e9ba717861f68ec"
+    },
+    {
+      "id": "hip-roof-12-v1-p1-left-afternoon",
+      "family": "hip-roof",
+      "frame_sha256": "1a26421424fb027d1c4ca6c1cb7691056b5ff4f2a7e4d83fcec761a22a3c59cf"
+    },
+    {
+      "id": "deck-bridge-03-v0-p0-near-frontal-morning",
+      "family": "deck-bridge",
+      "frame_sha256": "c35d0d8b2d3ae74ede1b462922eb78407daa0097a06fd06f6abd70fe505002b1"
+    },
+    {
+      "id": "deck-bridge-12-v1-p1-left-afternoon",
+      "family": "deck-bridge",
+      "frame_sha256": "b22ffd4d3e3de7cee23f79d3699146638512d99169c152eec980f3d8004fba6e"
+    },
+    {
+      "id": "pier-viaduct-03-v0-p0-near-frontal-afternoon",
+      "family": "pier-viaduct",
+      "frame_sha256": "ccbe5ef32d07048640207f122517bbd2d722ca2f609d4df6ce834fd72cca032b"
+    },
+    {
+      "id": "pier-viaduct-12-v1-p1-left-afternoon",
+      "family": "pier-viaduct",
+      "frame_sha256": "c2b0f1fda6c1e2838a8929b4d8c6f17a958c1cd1f5e466b276528c3955e1b89a"
+    },
+    {
+      "id": "paired-colonnades-03-v0-p0-near-frontal-afternoon",
+      "family": "paired-colonnades",
+      "frame_sha256": "102aeced6c1dfe5e9b6b1d84c808e2af63a402b99d55402a0f868e1afd059af1"
+    },
+    {
+      "id": "paired-colonnades-12-v1-p1-left-morning",
+      "family": "paired-colonnades",
+      "frame_sha256": "1f5cb917093ada2278c62fe1f81eec86e99baa2bfcbb0235c6ed57f31035f596"
+    },
+    {
+      "id": "covered-bridge-03-v0-p0-near-frontal-morning",
+      "family": "covered-bridge",
+      "frame_sha256": "13f86d9183421d9555a5c8f98d04dec05490b0137774ed58ac79c25740f2429d"
+    },
+    {
+      "id": "covered-bridge-12-v1-p1-left-afternoon",
+      "family": "covered-bridge",
+      "frame_sha256": "55a8af6ef6b9146cb3bbdeb2983c52394b852c5212233337bbbcc7f9779537dc"
+    },
+    {
+      "id": "offset-keep-03-v0-p0-near-frontal-morning",
+      "family": "offset-keep",
+      "frame_sha256": "e4800c225a464d51c596ef8e8a60f6e731b584152c70e3ac0a551a904895cb58"
+    },
+    {
+      "id": "offset-keep-12-v1-p1-left-afternoon",
+      "family": "offset-keep",
+      "frame_sha256": "274c3008226118e1da1dad9a207f51509fb3c0235e1780472d440e18d65357fa"
+    },
+    {
+      "id": "paired-spires-03-v0-p0-near-frontal-afternoon",
+      "family": "paired-spires",
+      "frame_sha256": "a40f98598e48213f3a5abb76ada2c398d92e7dd90cd838a532a918ed8950f40f"
+    },
+    {
+      "id": "paired-spires-12-v1-p1-left-afternoon",
+      "family": "paired-spires",
+      "frame_sha256": "84178582b2c29cbc4cc8370ddfb4b8b906a7d5be78fa9e51b8c33db469d71b8a"
+    },
+    {
+      "id": "tall-core-low-wings-03-v0-p0-near-frontal-afternoon",
+      "family": "tall-core-low-wings",
+      "frame_sha256": "83ab18738d0a9057e00a3df7bb6520bae60e00ce4ed69f774674da4ff12852cc"
+    },
+    {
+      "id": "tall-core-low-wings-12-v1-p1-left-morning",
+      "family": "tall-core-low-wings",
+      "frame_sha256": "5f4aaf1c9f160c3432f97a35f92a9387818020a22ac5146f8b4ab04c56eb1d2f"
+    },
+    {
+      "id": "staggered-pavilions-03-v0-p0-near-frontal-morning",
+      "family": "staggered-pavilions",
+      "frame_sha256": "b040728e4faf9e1c8a37a9f6311fb2eef3ad51c71f32c9dc8186b17feb756467"
+    },
+    {
+      "id": "staggered-pavilions-12-v1-p1-left-afternoon",
+      "family": "staggered-pavilions",
+      "frame_sha256": "c065c989f0b45ee3eab074f7ff958da5505ededdf5dfded2a5c571b0275a2f34"
+    },
+    {
+      "id": "garden-pavilions-03-v0-p0-near-frontal-morning",
+      "family": "garden-pavilions",
+      "frame_sha256": "219306caf8891555b348922956ff3fd4452cee624c23f6f38d683df74ead0c11"
+    },
+    {
+      "id": "garden-pavilions-12-v1-p1-left-afternoon",
+      "family": "garden-pavilions",
+      "frame_sha256": "85b0c2f442ddb32b764fc0b789e65176751c17fcd7ef5c3a39dea94be5a226cb"
+    },
+    {
+      "id": "yard-and-gateway-03-v0-p0-near-frontal-afternoon",
+      "family": "yard-and-gateway",
+      "frame_sha256": "cf85012e0a2c959296d65334dc0e7101c015d77c6cb9de6cdf3283e397805590"
+    },
+    {
+      "id": "yard-and-gateway-12-v1-p1-left-afternoon",
+      "family": "yard-and-gateway",
+      "frame_sha256": "751699ffa0b6df0dc3cfea2beb7ffb169540805b968711c217b6a99cd663e56b"
+    },
+    {
+      "id": "parallel-sheds-03-v0-p0-near-frontal-afternoon",
+      "family": "parallel-sheds",
+      "frame_sha256": "be20757cbe78202102eff9fdfe38469b30dd0c99cdb375e48ea58c4ef3aaa16a"
+    },
+    {
+      "id": "parallel-sheds-12-v1-p1-left-morning",
+      "family": "parallel-sheds",
+      "frame_sha256": "2f405b84dfb25822b23a24c3c63aca0ae9d120a0796915559282d1cca8415cf0"
+    },
+    {
+      "id": "staggered-monuments-03-v0-p0-near-frontal-morning",
+      "family": "staggered-monuments",
+      "frame_sha256": "35af263b5e1d7b74940dde6988d4bc2c7b760d24589609312a8d29024fed0978"
+    },
+    {
+      "id": "staggered-monuments-12-v1-p1-left-afternoon",
+      "family": "staggered-monuments",
+      "frame_sha256": "580235f8a906b7810ba7613ad4558c0c92a2afaed214b7429eaf88787f66f37d"
+    }
+  ]
+}
