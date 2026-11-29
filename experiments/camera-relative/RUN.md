@@ -29,6 +29,21 @@ Run `fb1c5e7` on each same RGB image in isolation and decode the actual datapack
 
 The frozen V1 inverse-depth field orders 515,028 of 558,280 photographed-owner pairs separated by at least two blocks correctly (92.25%). The learned center-depth field orders 362,587 (64.95%) under the same true-owner median evaluation. A per-image affine reference calibration of the V1 signal puts 1,406 of 4,458 sampled owners within half a block of their true center depth. The uncalibrated learned center-depth predictor puts 363 within half a block. The affine reference fit diagnoses signal quality and uses development truth. It is not a deployable metric calibration. [Decoded V1 score](v1-scores.json) · [Chart provenance](v1-ownership.json) · [Depth ordering audit](depth-order.json)
 
+## 20-minute OCR review and phase 2
+
+The Astra Medium reviewer requested a depth-only swap and distinguished correct ordering of widely separated owners from adjacent-voxel accuracy. It also recommended using the final block to test complementary owners against sparse V1, with source evidence deciding a common alignment.
+
+Fit two inverse-depth calibrations using 15,492 visible training owner observations from the 48 fitting captures. The raw depth field comes from the frozen V1 ONNX depth checkpoint. One calibration fits a global affine map of the inverse-depth field. The image-anchored variant uses the learned median inverse center depth and an affine mapping of the field centered on its foreground median. Map reciprocals to forward depths after clipping to the bounds learned from the 1st and 99th training percentiles. All arms retain the same RGB center rays, material, foreground and confidence. Score true and RGB pose separately.
+
+| RGB orientation, learned material | Coordinate hits | Misses | Extras | Own position | Own position + ID | Placement F1 |
+| --- | ---: | ---: | ---: | ---: | ---: | ---: |
+| Learned depth | 1,594 | 2,971 | 7,614 | 137 | 33 | 23.15% |
+| V1 global affine depth | 2,109 | 2,456 | 9,207 | 257 | 35 | 26.56% |
+| V1 image-anchored affine depth | 2,136 | 2,429 | 10,034 | 204 | 39 | 25.53% |
+| Constant learned median depth | 844 | 3,721 | 3,715 | 48 | 0 | 18.50% |
+
+Both calibrated depth arms increased own-position matches on 13 of 16 images. The global arm added 1,593 extras and improved exact photographed ID by only two. At reference orientation, the global and anchored calibrations recovered 383 and 423 own positions, with 60 and 93 exact IDs. This demonstrates useful information from a train-calibrated external depth cue while retaining a substantial geometry, pose and recognition gap. [Calibrated depth scores and fitted coefficients](calibrated-depth.json)
+
 ## Reproduction
 
 Use an active PyTorch environment for native fits and scoring, the pinned local ONNX runtime for archived Appearance Grid and depth inference, and fresh private output directories.
@@ -53,4 +68,5 @@ For the archived control use the cached Python 3.12 environment with the pinned 
 & $scorePython -m evaluation.v1_ownership_audit --root $root --development $dev --legacy ../../minecraft-image-reconstruction --runtime "$shared/runtime" --replay runs/camera-pilot/v1-full --out runs/camera-pilot/v1-ownership.json
 & $scorePython -m evaluation.cache_source_depth --root $root --snapshot $train --legacy ../../minecraft-image-reconstruction --runtime "$shared/runtime" --out runs/camera-pilot/source-depth-train
 python -m evaluation.depth_order_audit --root $root --development $dev --checkpoint runs/camera-pilot/camera.pt --legacy-run runs/camera-pilot/v1-full --out runs/camera-pilot/depth-order.json
+python -m evaluation.calibrated_depth_pilot --root $root --train $train --development $dev --baseline runs/camera-pilot/baseline.pt --challenger runs/camera-pilot/camera.pt --train-cache runs/camera-pilot/source-depth-train --development-cache runs/camera-pilot/v1-full --out runs/camera-pilot/calibrated-depth.json
 ```
