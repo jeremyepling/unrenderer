@@ -48,6 +48,12 @@ The prior helps the fitted head beat its matched RGB control on common-sample de
 
 The common-depth diagnostic enrolls the identical 4,305 and 5,218 photographed owners across the corresponding fold's arms. Near ordering uses a true forward-depth gap of 0.5 to 1 block. Every frozen RGB and frozen affine frame reproduced its previous metrics. All filtered scores retain their arm's original unfiltered translation. The equal-extras rows in the receipt use reference labels to choose a prefix of a source-ranked list. They provide a diagnostic only. The frozen affine also beats the learned prior there on exact photographed IDs in both folds.
 
+### Where the depth gain goes
+
+Trace every valid photographed patch through the original decoder's rounding anchor and fixed output translation. The learned depth-prior head increases the median within-owner depth MAD from 0.160 to 0.218 blocks on primary and from 0.132 to 0.203 on secondary, relative to frozen affine. The typical owner goes from five to six distinct XYZ votes on primary and from four to five on secondary. The residual offers at least one correct coordinate vote for 386 of the 4,305 primary owners, down from 662 under affine. Secondary moves from 664 to 737 of 5,218. A fitted metric correction changes both local consistency and the available candidate positions.
+
+As a labeled diagnostic, preserve every unlabeled foreground vote and collapse each real photographed owner's known votes to a median 3D center. Select its strongest original material patch and run the same voxel conflict policy at fixed alignment. For the prior, extras drop from 12,426 to 3,684 on primary and from 12,046 to 3,908 on secondary. Own positions drop from 166 to 74 and from 279 to 184, respectively. Exact photographed IDs move from 23 to 9 and from 49 to 54. The median often discards a correct mode. This tests one aggregation rule with true groups supplied and cannot bound stronger screenshot-derived grouping methods. [Common-owner vote audit and reference grouping](vote-spread.json)
+
 ### Reproduce the paired fit and score
 
 ```powershell
@@ -60,4 +66,5 @@ $out = 'runs/pretrained-cues'
 $common = @('--root',$data,'--baseline',"$prior/baseline.pt",'--challenger',"$prior/camera.pt",'--calibration',"$prior/calibrated-depth.json")
 python -m training.depth_prior_pilot @common --snapshot "$snapshots/train.json" --train-cache "$prior/source-depth-train" --epochs 20 --seed 17 --shuffle-seed 17 --out "$out/depth-heads.pt"
 python -m evaluation.depth_prior_pilot @common --train "$snapshots/train.json" --primary "$snapshots/development.json" --secondary "$snapshots/secondary.json" --primary-cache "$prior/v1-full" --secondary-cache "$prior/source-depth-secondary" --secondary-control "$prior/secondary-depth.json" --head-checkpoint "$out/depth-heads.pt" --out "$out/depth-scores.json"
+python -m evaluation.depth_prior_vote_spread --root $data --camera-run $prior --scores "$out/depth-scores.json" --heads "$out/depth-heads.pt" --out "$out/vote-spread.json"
 ```
