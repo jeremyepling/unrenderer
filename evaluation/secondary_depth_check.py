@@ -9,7 +9,9 @@ from evaluation.calibrated_depth_pilot import (
     BASELINE_SHA256, CAMERA_SHA256, V1_MODEL_SHA256, check_hash, invert, load_depth,
     predicted_fields, score_build, substitute_depth,
 )
-from evaluation.camera_relative_pilot import cohort
+from evaluation.camera_relative_pilot import ATLAS_RECEIPT, cohort, measure
+from evaluation.material_atlas_probe import Atlas, load_atlas
+from evaluation.material_atlas_swap import predict_materials
 from evaluation.position_support import builds_from_votes
 from evaluation.training_report import summarize
 from training.dataset import digest, frame
@@ -48,6 +50,14 @@ def analyze(args):
     intrinsic = np.asarray(weights_camera["intrinsic"])
     rays = patch_rays(weights_camera["size"], intrinsic)
     rows = {}
+    atlas_rows = []
+    atlas = None
+    if args.atlas:
+        loaded = load_atlas(args.atlas, frozenset(weights["materials"]))
+        if loaded.receipt != ATLAS_RECEIPT:
+            raise ValueError("Unexpected atlas revision")
+        atlas = Atlas(loaded.descriptors, loaded.templates,
+                      {"atlas_closed": loaded.catalogs["atlas_closed"]}, loaded.receipt)
     for entry in entries:
         name = entry["id"]
         rgb = args.root/"frames"/name/"rgb.png"
@@ -65,19 +75,29 @@ def analyze(args):
             centers = (world_centers(votes, intrinsic, rotation) if name == "learned_depth"
                        else invert(ray, value, rotation))
             builds[name] = build_from_centers(centers, ids, confidence, weights["materials"])
+        global_build = builds["v1_global_affine"]
+        if atlas:
+            materials = predict_materials(rgb, atlas, {"global": global_build})
         _, owners, visible = frame(args.root, entry, "validation")
         for name, build in builds.items():
             rows.setdefault(name, []).append(score_build(entry, build, owners, visible))
+        if atlas:
+            _, comparison = measure(entry, global_build, materials, owners, visible,
+                                    atlas.support["atlas_closed"])
+            atlas_rows.append(comparison["atlas_closed"])
     return dict(scope="RGB pose and frozen calibration, shared learned material, new views",
                 secondary_sha256=digest(args.secondary), calibration_sha256=digest(args.calibration),
                 cache_sha256=digest(args.cache/"receipt.json"),
-                arms={name: dict(**summarize(rs), frames=rs) for name, rs in rows.items()})
+                arms={name: dict(**summarize(rs), frames=rs) for name, rs in rows.items()},
+                atlas_global=(dict(**summarize(atlas_rows), frames=atlas_rows,
+                                   atlas=atlas.receipt) if atlas else None))
 
 
 if __name__ == "__main__":
     parser = argparse.ArgumentParser(description=__doc__)
     for name in ("root", "train", "primary", "secondary", "baseline", "challenger", "calibration", "cache", "out"):
         parser.add_argument("--"+name, type=Path, required=True)
+    parser.add_argument("--atlas", type=Path)
     args = parser.parse_args()
     result = analyze(args)
     with args.out.open("x", encoding="utf-8") as file:
