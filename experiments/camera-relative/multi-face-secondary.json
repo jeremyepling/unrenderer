@@ -1,0 +1,572 @@
+{
+  "snapshot_sha256": "e413583f535ea2d907784b5e52d40a354c2876486d2cfc51e8f57fc3439e459d",
+  "checkpoint_sha256": "be56fc5b7698c44c0f3e5329cb382dc513f45aa1ae8be92c106bfdb1a9709810",
+  "script_sha256": "39241f9f7e373e5a1148d3bf86ad6b3cf31f9999594436453bc5507bc5276a9f",
+  "min_face_patches": 4,
+  "scope": "Reference first-hit face pixels and block ownership supply grouping. Only frozen RGB material probabilities supply each prediction. All methods see identical owners and faces. These scores isolate recognition, without estimating geometry or grouping.",
+  "policies": [
+    "best_patch",
+    "best_face",
+    "equal_faces",
+    "pixel_weighted_faces"
+  ],
+  "totals": {
+    "all": {
+      "owners": 5055,
+      "in_catalog": 4175,
+      "best_patch_correct": 680,
+      "best_face_correct": 726,
+      "equal_faces_correct": 731,
+      "pixel_weighted_faces_correct": 732,
+      "best_face_vs_equal_disagree": 165
+    },
+    "full_cube_single_face": {
+      "owners": 3265,
+      "in_catalog": 3013,
+      "best_patch_correct": 483,
+      "best_face_correct": 533,
+      "equal_faces_correct": 533,
+      "pixel_weighted_faces_correct": 533,
+      "best_face_vs_equal_disagree": 0
+    },
+    "full_cube_multiple_faces": {
+      "owners": 887,
+      "in_catalog": 843,
+      "best_patch_correct": 197,
+      "best_face_correct": 193,
+      "equal_faces_correct": 198,
+      "pixel_weighted_faces_correct": 199,
+      "best_face_vs_equal_disagree": 72
+    }
+  },
+  "frames": [
+    {
+      "id": "split-doorway-07-v0-p0-near-frontal-afternoon",
+      "family": "split-doorway",
+      "populations": {
+        "all": {
+          "owners": 211,
+          "in_catalog": 211,
+          "best_patch_correct": 29,
+          "best_face_correct": 36,
+          "equal_faces_correct": 36,
+          "pixel_weighted_faces_correct": 36,
+          "best_face_vs_equal_disagree": 0
+        },
+        "full_cube_single_face": {
+          "owners": 183,
+          "in_catalog": 183,
+          "best_patch_correct": 15,
+          "best_face_correct": 22,
+          "equal_faces_correct": 22,
+          "pixel_weighted_faces_correct": 22,
+          "best_face_vs_equal_disagree": 0
+        },
+        "full_cube_multiple_faces": {
+          "owners": 28,
+          "in_catalog": 28,
+          "best_patch_correct": 14,
+          "best_face_correct": 14,
+          "equal_faces_correct": 14,
+          "pixel_weighted_faces_correct": 14,
+          "best_face_vs_equal_disagree": 0
+        }
+      }
+    },
+    {
+      "id": "split-doorway-18-v1-p1-left-afternoon",
+      "family": "split-doorway",
+      "populations": {
+        "all": {
+          "owners": 273,
+          "in_catalog": 187,
+          "best_patch_correct": 42,
+          "best_face_correct": 42,
+          "equal_faces_correct": 42,
+          "pixel_weighted_faces_correct": 43,
+          "best_face_vs_equal_disagree": 14
+        },
+        "full_cube_single_face": {
+          "owners": 132,
+          "in_catalog": 132,
+          "best_patch_correct": 34,
+          "best_face_correct": 34,
+          "equal_faces_correct": 34,
+          "pixel_weighted_faces_correct": 34,
+          "best_face_vs_equal_disagree": 0
+        },
+        "full_cube_multiple_faces": {
+          "owners": 55,
+          "in_catalog": 55,
+          "best_patch_correct": 8,
+          "best_face_correct": 8,
+          "equal_faces_correct": 8,
+          "pixel_weighted_faces_correct": 9,
+          "best_face_vs_equal_disagree": 5
+        }
+      }
+    },
+    {
+      "id": "corner-pavilion-07-v0-p0-near-frontal-afternoon",
+      "family": "corner-pavilion",
+      "populations": {
+        "all": {
+          "owners": 205,
+          "in_catalog": 205,
+          "best_patch_correct": 49,
+          "best_face_correct": 56,
+          "equal_faces_correct": 56,
+          "pixel_weighted_faces_correct": 58,
+          "best_face_vs_equal_disagree": 3
+        },
+        "full_cube_single_face": {
+          "owners": 162,
+          "in_catalog": 162,
+          "best_patch_correct": 31,
+          "best_face_correct": 43,
+          "equal_faces_correct": 43,
+          "pixel_weighted_faces_correct": 43,
+          "best_face_vs_equal_disagree": 0
+        },
+        "full_cube_multiple_faces": {
+          "owners": 43,
+          "in_catalog": 43,
+          "best_patch_correct": 18,
+          "best_face_correct": 13,
+          "equal_faces_correct": 13,
+          "pixel_weighted_faces_correct": 15,
+          "best_face_vs_equal_disagree": 3
+        }
+      }
+    },
+    {
+      "id": "corner-pavilion-18-v1-p1-left-afternoon",
+      "family": "corner-pavilion",
+      "populations": {
+        "all": {
+          "owners": 295,
+          "in_catalog": 295,
+          "best_patch_correct": 5,
+          "best_face_correct": 13,
+          "equal_faces_correct": 13,
+          "pixel_weighted_faces_correct": 14,
+          "best_face_vs_equal_disagree": 12
+        },
+        "full_cube_single_face": {
+          "owners": 167,
+          "in_catalog": 167,
+          "best_patch_correct": 5,
+          "best_face_correct": 12,
+          "equal_faces_correct": 12,
+          "pixel_weighted_faces_correct": 12,
+          "best_face_vs_equal_disagree": 0
+        },
+        "full_cube_multiple_faces": {
+          "owners": 29,
+          "in_catalog": 29,
+          "best_patch_correct": 0,
+          "best_face_correct": 1,
+          "equal_faces_correct": 1,
+          "pixel_weighted_faces_correct": 2,
+          "best_face_vs_equal_disagree": 2
+        }
+      }
+    },
+    {
+      "id": "recessed-loggia-07-v0-p0-near-frontal-afternoon",
+      "family": "recessed-loggia",
+      "populations": {
+        "all": {
+          "owners": 347,
+          "in_catalog": 347,
+          "best_patch_correct": 105,
+          "best_face_correct": 109,
+          "equal_faces_correct": 109,
+          "pixel_weighted_faces_correct": 109,
+          "best_face_vs_equal_disagree": 1
+        },
+        "full_cube_single_face": {
+          "owners": 298,
+          "in_catalog": 298,
+          "best_patch_correct": 98,
+          "best_face_correct": 100,
+          "equal_faces_correct": 100,
+          "pixel_weighted_faces_correct": 100,
+          "best_face_vs_equal_disagree": 0
+        },
+        "full_cube_multiple_faces": {
+          "owners": 49,
+          "in_catalog": 49,
+          "best_patch_correct": 7,
+          "best_face_correct": 9,
+          "equal_faces_correct": 9,
+          "pixel_weighted_faces_correct": 9,
+          "best_face_vs_equal_disagree": 1
+        }
+      }
+    },
+    {
+      "id": "recessed-loggia-18-v1-p1-left-afternoon",
+      "family": "recessed-loggia",
+      "populations": {
+        "all": {
+          "owners": 564,
+          "in_catalog": 377,
+          "best_patch_correct": 20,
+          "best_face_correct": 31,
+          "equal_faces_correct": 32,
+          "pixel_weighted_faces_correct": 32,
+          "best_face_vs_equal_disagree": 15
+        },
+        "full_cube_multiple_faces": {
+          "owners": 51,
+          "in_catalog": 51,
+          "best_patch_correct": 9,
+          "best_face_correct": 16,
+          "equal_faces_correct": 17,
+          "pixel_weighted_faces_correct": 17,
+          "best_face_vs_equal_disagree": 1
+        },
+        "full_cube_single_face": {
+          "owners": 326,
+          "in_catalog": 326,
+          "best_patch_correct": 11,
+          "best_face_correct": 15,
+          "equal_faces_correct": 15,
+          "pixel_weighted_faces_correct": 15,
+          "best_face_vs_equal_disagree": 0
+        }
+      }
+    },
+    {
+      "id": "log-cabin-stoop-07-v0-p0-near-frontal-afternoon",
+      "family": "log-cabin-stoop",
+      "populations": {
+        "all": {
+          "owners": 437,
+          "in_catalog": 290,
+          "best_patch_correct": 20,
+          "best_face_correct": 24,
+          "equal_faces_correct": 25,
+          "pixel_weighted_faces_correct": 28,
+          "best_face_vs_equal_disagree": 2
+        },
+        "full_cube_single_face": {
+          "owners": 354,
+          "in_catalog": 233,
+          "best_patch_correct": 12,
+          "best_face_correct": 15,
+          "equal_faces_correct": 15,
+          "pixel_weighted_faces_correct": 15,
+          "best_face_vs_equal_disagree": 0
+        },
+        "full_cube_multiple_faces": {
+          "owners": 83,
+          "in_catalog": 57,
+          "best_patch_correct": 8,
+          "best_face_correct": 9,
+          "equal_faces_correct": 10,
+          "pixel_weighted_faces_correct": 13,
+          "best_face_vs_equal_disagree": 2
+        }
+      }
+    },
+    {
+      "id": "log-cabin-stoop-18-v1-p1-left-afternoon",
+      "family": "log-cabin-stoop",
+      "populations": {
+        "all": {
+          "owners": 423,
+          "in_catalog": 263,
+          "best_patch_correct": 0,
+          "best_face_correct": 0,
+          "equal_faces_correct": 0,
+          "pixel_weighted_faces_correct": 0,
+          "best_face_vs_equal_disagree": 22
+        },
+        "full_cube_single_face": {
+          "owners": 259,
+          "in_catalog": 128,
+          "best_patch_correct": 0,
+          "best_face_correct": 0,
+          "equal_faces_correct": 0,
+          "pixel_weighted_faces_correct": 0,
+          "best_face_vs_equal_disagree": 0
+        },
+        "full_cube_multiple_faces": {
+          "owners": 45,
+          "in_catalog": 27,
+          "best_patch_correct": 0,
+          "best_face_correct": 0,
+          "equal_faces_correct": 0,
+          "pixel_weighted_faces_correct": 0,
+          "best_face_vs_equal_disagree": 3
+        }
+      }
+    },
+    {
+      "id": "cross-gable-07-v0-p0-near-frontal-afternoon",
+      "family": "cross-gable",
+      "populations": {
+        "all": {
+          "owners": 358,
+          "in_catalog": 358,
+          "best_patch_correct": 96,
+          "best_face_correct": 103,
+          "equal_faces_correct": 103,
+          "pixel_weighted_faces_correct": 104,
+          "best_face_vs_equal_disagree": 6
+        },
+        "full_cube_single_face": {
+          "owners": 267,
+          "in_catalog": 267,
+          "best_patch_correct": 70,
+          "best_face_correct": 71,
+          "equal_faces_correct": 71,
+          "pixel_weighted_faces_correct": 71,
+          "best_face_vs_equal_disagree": 0
+        },
+        "full_cube_multiple_faces": {
+          "owners": 91,
+          "in_catalog": 91,
+          "best_patch_correct": 26,
+          "best_face_correct": 32,
+          "equal_faces_correct": 32,
+          "pixel_weighted_faces_correct": 33,
+          "best_face_vs_equal_disagree": 6
+        }
+      }
+    },
+    {
+      "id": "cross-gable-18-v1-p1-left-afternoon",
+      "family": "cross-gable",
+      "populations": {
+        "all": {
+          "owners": 483,
+          "in_catalog": 324,
+          "best_patch_correct": 52,
+          "best_face_correct": 48,
+          "equal_faces_correct": 48,
+          "pixel_weighted_faces_correct": 48,
+          "best_face_vs_equal_disagree": 14
+        },
+        "full_cube_single_face": {
+          "owners": 275,
+          "in_catalog": 275,
+          "best_patch_correct": 38,
+          "best_face_correct": 41,
+          "equal_faces_correct": 41,
+          "pixel_weighted_faces_correct": 41,
+          "best_face_vs_equal_disagree": 0
+        },
+        "full_cube_multiple_faces": {
+          "owners": 49,
+          "in_catalog": 49,
+          "best_patch_correct": 14,
+          "best_face_correct": 7,
+          "equal_faces_correct": 7,
+          "pixel_weighted_faces_correct": 7,
+          "best_face_vs_equal_disagree": 4
+        }
+      }
+    },
+    {
+      "id": "offset-span-07-v0-p0-near-frontal-afternoon",
+      "family": "offset-span",
+      "populations": {
+        "all": {
+          "owners": 79,
+          "in_catalog": 79,
+          "best_patch_correct": 35,
+          "best_face_correct": 39,
+          "equal_faces_correct": 41,
+          "pixel_weighted_faces_correct": 38,
+          "best_face_vs_equal_disagree": 2
+        },
+        "full_cube_single_face": {
+          "owners": 45,
+          "in_catalog": 45,
+          "best_patch_correct": 13,
+          "best_face_correct": 19,
+          "equal_faces_correct": 19,
+          "pixel_weighted_faces_correct": 19,
+          "best_face_vs_equal_disagree": 0
+        },
+        "full_cube_multiple_faces": {
+          "owners": 34,
+          "in_catalog": 34,
+          "best_patch_correct": 22,
+          "best_face_correct": 20,
+          "equal_faces_correct": 22,
+          "pixel_weighted_faces_correct": 19,
+          "best_face_vs_equal_disagree": 2
+        }
+      }
+    },
+    {
+      "id": "offset-span-18-v1-p1-left-afternoon",
+      "family": "offset-span",
+      "populations": {
+        "all": {
+          "owners": 122,
+          "in_catalog": 113,
+          "best_patch_correct": 0,
+          "best_face_correct": 0,
+          "equal_faces_correct": 0,
+          "pixel_weighted_faces_correct": 0,
+          "best_face_vs_equal_disagree": 16
+        },
+        "full_cube_single_face": {
+          "owners": 40,
+          "in_catalog": 40,
+          "best_patch_correct": 0,
+          "best_face_correct": 0,
+          "equal_faces_correct": 0,
+          "pixel_weighted_faces_correct": 0,
+          "best_face_vs_equal_disagree": 0
+        },
+        "full_cube_multiple_faces": {
+          "owners": 30,
+          "in_catalog": 30,
+          "best_patch_correct": 0,
+          "best_face_correct": 0,
+          "equal_faces_correct": 0,
+          "pixel_weighted_faces_correct": 0,
+          "best_face_vs_equal_disagree": 5
+        }
+      }
+    },
+    {
+      "id": "open-belfry-07-v0-p0-near-frontal-afternoon",
+      "family": "open-belfry",
+      "populations": {
+        "all": {
+          "owners": 367,
+          "in_catalog": 367,
+          "best_patch_correct": 61,
+          "best_face_correct": 61,
+          "equal_faces_correct": 61,
+          "pixel_weighted_faces_correct": 61,
+          "best_face_vs_equal_disagree": 6
+        },
+        "full_cube_single_face": {
+          "owners": 300,
+          "in_catalog": 300,
+          "best_patch_correct": 44,
+          "best_face_correct": 44,
+          "equal_faces_correct": 44,
+          "pixel_weighted_faces_correct": 44,
+          "best_face_vs_equal_disagree": 0
+        },
+        "full_cube_multiple_faces": {
+          "owners": 67,
+          "in_catalog": 67,
+          "best_patch_correct": 17,
+          "best_face_correct": 17,
+          "equal_faces_correct": 17,
+          "pixel_weighted_faces_correct": 17,
+          "best_face_vs_equal_disagree": 6
+        }
+      }
+    },
+    {
+      "id": "open-belfry-18-v1-p1-left-afternoon",
+      "family": "open-belfry",
+      "populations": {
+        "all": {
+          "owners": 564,
+          "in_catalog": 438,
+          "best_patch_correct": 127,
+          "best_face_correct": 120,
+          "equal_faces_correct": 120,
+          "pixel_weighted_faces_correct": 117,
+          "best_face_vs_equal_disagree": 19
+        },
+        "full_cube_multiple_faces": {
+          "owners": 74,
+          "in_catalog": 74,
+          "best_patch_correct": 26,
+          "best_face_correct": 23,
+          "equal_faces_correct": 23,
+          "pixel_weighted_faces_correct": 20,
+          "best_face_vs_equal_disagree": 7
+        },
+        "full_cube_single_face": {
+          "owners": 364,
+          "in_catalog": 364,
+          "best_patch_correct": 101,
+          "best_face_correct": 97,
+          "equal_faces_correct": 97,
+          "pixel_weighted_faces_correct": 97,
+          "best_face_vs_equal_disagree": 0
+        }
+      }
+    },
+    {
+      "id": "market-court-07-v0-p0-near-frontal-afternoon",
+      "family": "market-court",
+      "populations": {
+        "all": {
+          "owners": 120,
+          "in_catalog": 120,
+          "best_patch_correct": 39,
+          "best_face_correct": 44,
+          "equal_faces_correct": 45,
+          "pixel_weighted_faces_correct": 44,
+          "best_face_vs_equal_disagree": 7
+        },
+        "full_cube_single_face": {
+          "owners": 47,
+          "in_catalog": 47,
+          "best_patch_correct": 11,
+          "best_face_correct": 20,
+          "equal_faces_correct": 20,
+          "pixel_weighted_faces_correct": 20,
+          "best_face_vs_equal_disagree": 0
+        },
+        "full_cube_multiple_faces": {
+          "owners": 73,
+          "in_catalog": 73,
+          "best_patch_correct": 28,
+          "best_face_correct": 24,
+          "equal_faces_correct": 25,
+          "pixel_weighted_faces_correct": 24,
+          "best_face_vs_equal_disagree": 7
+        }
+      }
+    },
+    {
+      "id": "market-court-18-v1-p1-left-afternoon",
+      "family": "market-court",
+      "populations": {
+        "all": {
+          "owners": 207,
+          "in_catalog": 201,
+          "best_patch_correct": 0,
+          "best_face_correct": 0,
+          "equal_faces_correct": 0,
+          "pixel_weighted_faces_correct": 0,
+          "best_face_vs_equal_disagree": 26
+        },
+        "full_cube_single_face": {
+          "owners": 46,
+          "in_catalog": 46,
+          "best_patch_correct": 0,
+          "best_face_correct": 0,
+          "equal_faces_correct": 0,
+          "pixel_weighted_faces_correct": 0,
+          "best_face_vs_equal_disagree": 0
+        },
+        "full_cube_multiple_faces": {
+          "owners": 86,
+          "in_catalog": 86,
+          "best_patch_correct": 0,
+          "best_face_correct": 0,
+          "equal_faces_correct": 0,
+          "pixel_weighted_faces_correct": 0,
+          "best_face_vs_equal_disagree": 18
+        }
+      }
+    }
+  ]
+}

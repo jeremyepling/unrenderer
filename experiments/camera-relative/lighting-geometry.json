@@ -1,0 +1,1049 @@
+{
+  "artifact_sha256": {
+    "development": "9675952400e72361f7d10cf5732316dcf13dc6f60151903f5413aa78844cc69e",
+    "baseline": "be56fc5b7698c44c0f3e5329cb382dc513f45aa1ae8be92c106bfdb1a9709810",
+    "challenger": "64794783a96493ebab27b5a8f170bc9615778e5cdd2b9c92ac099f6da2578c54",
+    "census": "7c46f886a797596b32390c79c852702aaf28830a7ffb094277afaa477000c3bf",
+    "prior": "83df5b031a6940fbada27cf967ee63170b94f710977cdb665e1ca99d71981c33"
+  },
+  "scope": "Sixteen paired afternoon/noon screenshots from the same frozen development families. Camera, first-hit labels and world are identical within each pair. Observed lighting changes are mild. The audit measures lighting-pair sensitivity.",
+  "registration": "Each screenshot has its own position-overlap translation, as in the archived scorer. Changing translations can contribute to differences in matched owners.",
+  "common_owner_depth": "For each photographed owner, take the median per-patch afternoon-minus-noon predicted depth at the same patch locations retained as valid foreground in both inputs.",
+  "both_winner_depth": "For owners correctly placed and supported by their own winner in both inputs, compare the depths of the two winning patches. The patches may differ.",
+  "archived_afternoon_controls": 16,
+  "scores": {
+    "afternoon": {
+      "correct": 1594,
+      "missing": 2971,
+      "extras": 7614,
+      "correct_id": 193,
+      "own": 137,
+      "own_id": 33,
+      "placement_f1": 0.23146736368256735,
+      "typed_f1": 0.028025847672983373
+    },
+    "noon": {
+      "correct": 1595,
+      "missing": 2970,
+      "extras": 7728,
+      "correct_id": 174,
+      "own": 141,
+      "own_id": 20,
+      "placement_f1": 0.2296947004608295,
+      "typed_f1": 0.025057603686635944
+    }
+  },
+  "afternoon_minus_noon": {
+    "correct": -1,
+    "missing": 1,
+    "extras": -114,
+    "correct_id": 19,
+    "own": -4,
+    "own_id": 13,
+    "placement_f1": 0.001772663221737858,
+    "typed_f1": 0.0029682439863474297
+  },
+  "changed_registration_pairs": 9,
+  "rotation_drift_degrees": {
+    "median": 0.5907683407177267,
+    "maximum": 2.4142271955715082
+  },
+  "depth_drift_common_owner_patches": {
+    "owners": 4303,
+    "median_signed_afternoon_minus_noon_blocks": 0.037418365478515625,
+    "median_absolute_blocks": 0.06528472900390625
+  },
+  "depth_drift_own_winners_in_both": {
+    "owners": 70,
+    "median_signed_afternoon_minus_noon_blocks": 0.038997650146484375,
+    "median_absolute_blocks": 0.12221431732177734
+  },
+  "frames": [
+    {
+      "id": "screen-wall-07-v0-p0-near-frontal-afternoon",
+      "family": "screen-wall",
+      "pair": {
+        "id": "screen-wall-07-v0-p0-near-frontal-noon",
+        "available": true,
+        "lighting": "noon",
+        "exact_label_and_world_hashes": true,
+        "exact_camera": true,
+        "different_rgb": true,
+        "frame_sha256": "14f5ec5fa31a4cf91e32c8c656b01d21e1e39865984434eae0138552317f41f9",
+        "measured_rgb_change": 3.507847644229889
+      },
+      "score": {
+        "afternoon": {
+          "id": "screen-wall-07-v0-p0-near-frontal-afternoon",
+          "family": "screen-wall",
+          "registration": [
+            5009,
+            142,
+            16
+          ],
+          "correct": 97,
+          "missing": 209,
+          "extras": 473,
+          "correct_id": 46,
+          "position_id_f1": 0.1050228310502283,
+          "own": 47,
+          "own_id": 24
+        },
+        "noon": {
+          "id": "screen-wall-07-v0-p0-near-frontal-noon",
+          "family": "screen-wall",
+          "registration": [
+            5009,
+            142,
+            16
+          ],
+          "correct": 104,
+          "missing": 202,
+          "extras": 578,
+          "correct_id": 26,
+          "position_id_f1": 0.05263157894736842,
+          "own": 40,
+          "own_id": 11
+        }
+      },
+      "afternoon_rgb_sha256": "8992af8c94c78b59704696f7d1a5e36efe0b4b33e0d7a959c166524c5d27d2cd",
+      "noon_rgb_sha256": "44d72214eb97993183efe37e3bddf1311d694875ba1b2e3387a5900f87a597fc",
+      "rotation_drift_degrees": 1.556907735839373,
+      "depth_drift_common_owner_patches": {
+        "owners": 209,
+        "median_signed_afternoon_minus_noon_blocks": -0.20269107818603516,
+        "median_absolute_blocks": 0.20269107818603516
+      },
+      "depth_drift_own_winners_in_both": {
+        "owners": 30,
+        "median_signed_afternoon_minus_noon_blocks": 0.020344257354736328,
+        "median_absolute_blocks": 0.17418670654296875
+      }
+    },
+    {
+      "id": "screen-wall-18-v1-p1-left-afternoon",
+      "family": "screen-wall",
+      "pair": {
+        "id": "screen-wall-18-v1-p1-left-noon",
+        "available": true,
+        "lighting": "noon",
+        "exact_label_and_world_hashes": true,
+        "exact_camera": true,
+        "different_rgb": true,
+        "frame_sha256": "f85f3f959da379276f4e3a52470415b5ce889d3fd16bc468dd0c5984fb5daa59",
+        "measured_rgb_change": 2.1951533282646305
+      },
+      "score": {
+        "afternoon": {
+          "id": "screen-wall-18-v1-p1-left-afternoon",
+          "family": "screen-wall",
+          "registration": [
+            6144,
+            157,
+            10
+          ],
+          "correct": 119,
+          "missing": 193,
+          "extras": 519,
+          "correct_id": 36,
+          "position_id_f1": 0.07578947368421053,
+          "own": 8,
+          "own_id": 2
+        },
+        "noon": {
+          "id": "screen-wall-18-v1-p1-left-noon",
+          "family": "screen-wall",
+          "registration": [
+            6144,
+            157,
+            10
+          ],
+          "correct": 123,
+          "missing": 189,
+          "extras": 511,
+          "correct_id": 42,
+          "position_id_f1": 0.08879492600422834,
+          "own": 7,
+          "own_id": 1
+        }
+      },
+      "afternoon_rgb_sha256": "0f58b30dd0950160ca78c99e49113b361db56132818a767898cbf8e8dc69568a",
+      "noon_rgb_sha256": "80b41c97062eacef29f197ef01c0dc30cf5a0c2a1d2a1c042666cecc4f3b4c8e",
+      "rotation_drift_degrees": 2.4142271955715082,
+      "depth_drift_common_owner_patches": {
+        "owners": 308,
+        "median_signed_afternoon_minus_noon_blocks": -0.0651865005493164,
+        "median_absolute_blocks": 0.13100767135620117
+      },
+      "depth_drift_own_winners_in_both": {
+        "owners": 4,
+        "median_signed_afternoon_minus_noon_blocks": 0.07862663269042969,
+        "median_absolute_blocks": 0.15346336364746094
+      }
+    },
+    {
+      "id": "zigzag-wall-07-v0-p0-near-frontal-afternoon",
+      "family": "zigzag-wall",
+      "pair": {
+        "id": "zigzag-wall-07-v0-p0-near-frontal-noon",
+        "available": true,
+        "lighting": "noon",
+        "exact_label_and_world_hashes": true,
+        "exact_camera": true,
+        "different_rgb": true,
+        "frame_sha256": "ecd0fe2aa4c132a6f1ddaf2d4e01994cec84c44f05d35c37e5eb7ec016ba88b9",
+        "measured_rgb_change": 1.732180957419592
+      },
+      "score": {
+        "afternoon": {
+          "id": "zigzag-wall-07-v0-p0-near-frontal-afternoon",
+          "family": "zigzag-wall",
+          "registration": [
+            400,
+            155,
+            13
+          ],
+          "correct": 68,
+          "missing": 81,
+          "extras": 589,
+          "correct_id": 9,
+          "position_id_f1": 0.022332506203473945,
+          "own": 0,
+          "own_id": 0
+        },
+        "noon": {
+          "id": "zigzag-wall-07-v0-p0-near-frontal-noon",
+          "family": "zigzag-wall",
+          "registration": [
+            400,
+            155,
+            13
+          ],
+          "correct": 72,
+          "missing": 77,
+          "extras": 570,
+          "correct_id": 11,
+          "position_id_f1": 0.02781289506953224,
+          "own": 0,
+          "own_id": 0
+        }
+      },
+      "afternoon_rgb_sha256": "49558335b6e79eaad10d95e11193483a7d84d82803ffd4461e9cd9ac047ee872",
+      "noon_rgb_sha256": "0018bb636bb761b1f5c2735189b5273ac8640b0d0401fb0955b4f828ed47cb1c",
+      "rotation_drift_degrees": 0.9390210126084086,
+      "depth_drift_common_owner_patches": {
+        "owners": 142,
+        "median_signed_afternoon_minus_noon_blocks": -0.008963584899902344,
+        "median_absolute_blocks": 0.015162467956542969
+      },
+      "depth_drift_own_winners_in_both": {
+        "owners": 0,
+        "median_signed_afternoon_minus_noon_blocks": null,
+        "median_absolute_blocks": null
+      }
+    },
+    {
+      "id": "zigzag-wall-18-v1-p1-left-afternoon",
+      "family": "zigzag-wall",
+      "pair": {
+        "id": "zigzag-wall-18-v1-p1-left-noon",
+        "available": true,
+        "lighting": "noon",
+        "exact_label_and_world_hashes": true,
+        "exact_camera": true,
+        "different_rgb": true,
+        "frame_sha256": "189c52097cc74a7ec4d5ef442f8d1a6816e7a68cea819ee19870b6e4d550eefe",
+        "measured_rgb_change": 2.394756338147661
+      },
+      "score": {
+        "afternoon": {
+          "id": "zigzag-wall-18-v1-p1-left-afternoon",
+          "family": "zigzag-wall",
+          "registration": [
+            1532,
+            156,
+            6
+          ],
+          "correct": 132,
+          "missing": 106,
+          "extras": 671,
+          "correct_id": 8,
+          "position_id_f1": 0.01536983669548511,
+          "own": 1,
+          "own_id": 0
+        },
+        "noon": {
+          "id": "zigzag-wall-18-v1-p1-left-noon",
+          "family": "zigzag-wall",
+          "registration": [
+            1533,
+            156,
+            6
+          ],
+          "correct": 130,
+          "missing": 108,
+          "extras": 675,
+          "correct_id": 10,
+          "position_id_f1": 0.019175455417066157,
+          "own": 3,
+          "own_id": 0
+        }
+      },
+      "afternoon_rgb_sha256": "72435b2921e60cf3285f255095cd378dc0f2c988020c97b315ff3a7ee44aa693",
+      "noon_rgb_sha256": "e707555ff97621a71cda60ded50ffcf065e5ca7753e72ded06baf424ef0e8f3e",
+      "rotation_drift_degrees": 0.2560139323674069,
+      "depth_drift_common_owner_patches": {
+        "owners": 238,
+        "median_signed_afternoon_minus_noon_blocks": 0.11128520965576172,
+        "median_absolute_blocks": 0.11180782318115234
+      },
+      "depth_drift_own_winners_in_both": {
+        "owners": 1,
+        "median_signed_afternoon_minus_noon_blocks": 0.11199951171875,
+        "median_absolute_blocks": 0.11199951171875
+      }
+    },
+    {
+      "id": "offset-piers-07-v0-p0-near-frontal-afternoon",
+      "family": "offset-piers",
+      "pair": {
+        "id": "offset-piers-07-v0-p0-near-frontal-noon",
+        "available": true,
+        "lighting": "noon",
+        "exact_label_and_world_hashes": true,
+        "exact_camera": true,
+        "different_rgb": true,
+        "frame_sha256": "ce1791041bc824111518349a35fa4bd5b089fadbf43037f2c0d99e9a29efdfda",
+        "measured_rgb_change": 2.6181200928675845
+      },
+      "score": {
+        "afternoon": {
+          "id": "offset-piers-07-v0-p0-near-frontal-afternoon",
+          "family": "offset-piers",
+          "registration": [
+            8071,
+            155,
+            9
+          ],
+          "correct": 97,
+          "missing": 66,
+          "extras": 462,
+          "correct_id": 20,
+          "position_id_f1": 0.055401662049861494,
+          "own": 9,
+          "own_id": 6
+        },
+        "noon": {
+          "id": "offset-piers-07-v0-p0-near-frontal-noon",
+          "family": "offset-piers",
+          "registration": [
+            8071,
+            155,
+            9
+          ],
+          "correct": 95,
+          "missing": 68,
+          "extras": 494,
+          "correct_id": 19,
+          "position_id_f1": 0.05053191489361702,
+          "own": 9,
+          "own_id": 6
+        }
+      },
+      "afternoon_rgb_sha256": "99313e0fbfe2789635693e0ca3316251da2657c16a4bdfbc7e7adeeed9ae1595",
+      "noon_rgb_sha256": "7a0a727f44e59e8e5593ebdcc8de00f2a272e5f7621eb57a16f6088780382ac4",
+      "rotation_drift_degrees": 1.9322923641349918,
+      "depth_drift_common_owner_patches": {
+        "owners": 151,
+        "median_signed_afternoon_minus_noon_blocks": 0.014786720275878906,
+        "median_absolute_blocks": 0.030122756958007812
+      },
+      "depth_drift_own_winners_in_both": {
+        "owners": 9,
+        "median_signed_afternoon_minus_noon_blocks": 0.0010356903076171875,
+        "median_absolute_blocks": 0.024105072021484375
+      }
+    },
+    {
+      "id": "offset-piers-18-v1-p1-left-afternoon",
+      "family": "offset-piers",
+      "pair": {
+        "id": "offset-piers-18-v1-p1-left-noon",
+        "available": true,
+        "lighting": "noon",
+        "exact_label_and_world_hashes": true,
+        "exact_camera": true,
+        "different_rgb": true,
+        "frame_sha256": "03233f064f72816e9a4f3c01645dc2826c864ae9095b614e7f17f4967bffa2f8",
+        "measured_rgb_change": 1.858414119152887
+      },
+      "score": {
+        "afternoon": {
+          "id": "offset-piers-18-v1-p1-left-afternoon",
+          "family": "offset-piers",
+          "registration": [
+            9228,
+            160,
+            11
+          ],
+          "correct": 192,
+          "missing": 104,
+          "extras": 561,
+          "correct_id": 5,
+          "position_id_f1": 0.009532888465204958,
+          "own": 1,
+          "own_id": 0
+        },
+        "noon": {
+          "id": "offset-piers-18-v1-p1-left-noon",
+          "family": "offset-piers",
+          "registration": [
+            9217,
+            153,
+            5
+          ],
+          "correct": 184,
+          "missing": 112,
+          "extras": 536,
+          "correct_id": 5,
+          "position_id_f1": 0.00984251968503937,
+          "own": 1,
+          "own_id": 0
+        }
+      },
+      "afternoon_rgb_sha256": "02e74c6cb21d4b36b204fcffaecf51b46ce77fd0d8a07f309447b71164aeefeb",
+      "noon_rgb_sha256": "23307fee2af19e10de8f5b123a9fdc941f0f480edb217bc7394308b02ce2b8ce",
+      "rotation_drift_degrees": 1.0282373739348878,
+      "depth_drift_common_owner_patches": {
+        "owners": 291,
+        "median_signed_afternoon_minus_noon_blocks": 0.03404045104980469,
+        "median_absolute_blocks": 0.060337066650390625
+      },
+      "depth_drift_own_winners_in_both": {
+        "owners": 0,
+        "median_signed_afternoon_minus_noon_blocks": null,
+        "median_absolute_blocks": null
+      }
+    },
+    {
+      "id": "cantilever-balcony-07-v0-p0-near-frontal-afternoon",
+      "family": "cantilever-balcony",
+      "pair": {
+        "id": "cantilever-balcony-07-v0-p0-near-frontal-noon",
+        "available": true,
+        "lighting": "noon",
+        "exact_label_and_world_hashes": true,
+        "exact_camera": true,
+        "different_rgb": true,
+        "frame_sha256": "4d23afb2f6e66b1d4aad90796fe72abdcf68e5de2921b6842918aa8bb01dda3e",
+        "measured_rgb_change": 1.6378037866233872
+      },
+      "score": {
+        "afternoon": {
+          "id": "cantilever-balcony-07-v0-p0-near-frontal-afternoon",
+          "family": "cantilever-balcony",
+          "registration": [
+            3457,
+            144,
+            17
+          ],
+          "correct": 76,
+          "missing": 195,
+          "extras": 635,
+          "correct_id": 1,
+          "position_id_f1": 0.002036659877800407,
+          "own": 1,
+          "own_id": 0
+        },
+        "noon": {
+          "id": "cantilever-balcony-07-v0-p0-near-frontal-noon",
+          "family": "cantilever-balcony",
+          "registration": [
+            3458,
+            144,
+            17
+          ],
+          "correct": 75,
+          "missing": 196,
+          "extras": 638,
+          "correct_id": 1,
+          "position_id_f1": 0.0020325203252032522,
+          "own": 14,
+          "own_id": 1
+        }
+      },
+      "afternoon_rgb_sha256": "e43e1482768adaa5ab60a9e1181df4083df99f19380208a65c61f7b79ad94fe6",
+      "noon_rgb_sha256": "8a3c511d7c75e85fedefd2be1bae9ae46c62364e15bed5ee79944dede2628f3f",
+      "rotation_drift_degrees": 0.3874088536887387,
+      "depth_drift_common_owner_patches": {
+        "owners": 271,
+        "median_signed_afternoon_minus_noon_blocks": 0.0021514892578125,
+        "median_absolute_blocks": 0.012205123901367188
+      },
+      "depth_drift_own_winners_in_both": {
+        "owners": 0,
+        "median_signed_afternoon_minus_noon_blocks": null,
+        "median_absolute_blocks": null
+      }
+    },
+    {
+      "id": "cantilever-balcony-18-v1-p1-left-afternoon",
+      "family": "cantilever-balcony",
+      "pair": {
+        "id": "cantilever-balcony-18-v1-p1-left-noon",
+        "available": true,
+        "lighting": "noon",
+        "exact_label_and_world_hashes": true,
+        "exact_camera": true,
+        "different_rgb": true,
+        "frame_sha256": "7b35f8d7a391a1e9b97907a88340fbd3223cc8a2ac3c467505e871b8ed3e320d",
+        "measured_rgb_change": 2.8666322697067357
+      },
+      "score": {
+        "afternoon": {
+          "id": "cantilever-balcony-18-v1-p1-left-afternoon",
+          "family": "cantilever-balcony",
+          "registration": [
+            4610,
+            151,
+            13
+          ],
+          "correct": 119,
+          "missing": 257,
+          "extras": 434,
+          "correct_id": 3,
+          "position_id_f1": 0.006458557588805167,
+          "own": 25,
+          "own_id": 0
+        },
+        "noon": {
+          "id": "cantilever-balcony-18-v1-p1-left-noon",
+          "family": "cantilever-balcony",
+          "registration": [
+            4610,
+            152,
+            13
+          ],
+          "correct": 120,
+          "missing": 256,
+          "extras": 419,
+          "correct_id": 4,
+          "position_id_f1": 0.008743169398907104,
+          "own": 22,
+          "own_id": 0
+        }
+      },
+      "afternoon_rgb_sha256": "84b449ebd1accaea53a831c74f262a5ee2932ea610e12d14c060f9ce045c7f88",
+      "noon_rgb_sha256": "ff242a9202cfa0fd8454486d926359cf1feea5b9ac80d2b74134a73d5354319e",
+      "rotation_drift_degrees": 0.6842918080389143,
+      "depth_drift_common_owner_patches": {
+        "owners": 372,
+        "median_signed_afternoon_minus_noon_blocks": 0.1078338623046875,
+        "median_absolute_blocks": 0.11055183410644531
+      },
+      "depth_drift_own_winners_in_both": {
+        "owners": 12,
+        "median_signed_afternoon_minus_noon_blocks": 0.03368663787841797,
+        "median_absolute_blocks": 0.056285858154296875
+      }
+    },
+    {
+      "id": "hip-roof-07-v0-p0-near-frontal-afternoon",
+      "family": "hip-roof",
+      "pair": {
+        "id": "hip-roof-07-v0-p0-near-frontal-noon",
+        "available": true,
+        "lighting": "noon",
+        "exact_label_and_world_hashes": true,
+        "exact_camera": true,
+        "different_rgb": true,
+        "frame_sha256": "7728ab2457ec50fd69ba224b924107599fba991e39b4fdf599a84fa307a60315",
+        "measured_rgb_change": 2.5955423960101487
+      },
+      "score": {
+        "afternoon": {
+          "id": "hip-roof-07-v0-p0-near-frontal-afternoon",
+          "family": "hip-roof",
+          "registration": [
+            11141,
+            156,
+            8
+          ],
+          "correct": 93,
+          "missing": 209,
+          "extras": 291,
+          "correct_id": 12,
+          "position_id_f1": 0.03498542274052478,
+          "own": 1,
+          "own_id": 0
+        },
+        "noon": {
+          "id": "hip-roof-07-v0-p0-near-frontal-noon",
+          "family": "hip-roof",
+          "registration": [
+            11141,
+            156,
+            8
+          ],
+          "correct": 97,
+          "missing": 205,
+          "extras": 297,
+          "correct_id": 8,
+          "position_id_f1": 0.022988505747126436,
+          "own": 0,
+          "own_id": 0
+        }
+      },
+      "afternoon_rgb_sha256": "76732da9c16e9772d77620e1eb18f6b7a7da022357c66a06c5429532866f1578",
+      "noon_rgb_sha256": "53343c8ea229c12f6d0ac22fe246584b5455fe9b1ee321ef63819bf590d614f0",
+      "rotation_drift_degrees": 0.09060866544455555,
+      "depth_drift_common_owner_patches": {
+        "owners": 288,
+        "median_signed_afternoon_minus_noon_blocks": 0.029598712921142578,
+        "median_absolute_blocks": 0.036028385162353516
+      },
+      "depth_drift_own_winners_in_both": {
+        "owners": 0,
+        "median_signed_afternoon_minus_noon_blocks": null,
+        "median_absolute_blocks": null
+      }
+    },
+    {
+      "id": "hip-roof-18-v1-p1-left-afternoon",
+      "family": "hip-roof",
+      "pair": {
+        "id": "hip-roof-18-v1-p1-left-noon",
+        "available": true,
+        "lighting": "noon",
+        "exact_label_and_world_hashes": true,
+        "exact_camera": true,
+        "different_rgb": true,
+        "frame_sha256": "2165fa5e438c4c6f887a975e5097c79e24bff88a7f597f7095f436377152f4ac",
+        "measured_rgb_change": 1.8139072240341814
+      },
+      "score": {
+        "afternoon": {
+          "id": "hip-roof-18-v1-p1-left-afternoon",
+          "family": "hip-roof",
+          "registration": [
+            12300,
+            162,
+            17
+          ],
+          "correct": 133,
+          "missing": 292,
+          "extras": 536,
+          "correct_id": 2,
+          "position_id_f1": 0.003656307129798903,
+          "own": 17,
+          "own_id": 1
+        },
+        "noon": {
+          "id": "hip-roof-18-v1-p1-left-noon",
+          "family": "hip-roof",
+          "registration": [
+            12299,
+            162,
+            16
+          ],
+          "correct": 131,
+          "missing": 294,
+          "extras": 542,
+          "correct_id": 1,
+          "position_id_f1": 0.0018214936247723133,
+          "own": 14,
+          "own_id": 0
+        }
+      },
+      "afternoon_rgb_sha256": "48b9af23929d16767474a32632cab94e58f8f86eabce60d57b91a52aac9498d1",
+      "noon_rgb_sha256": "f1057c3466ee38476bbe674def13d1bd8a3a079075d462c6da9d8e765a787750",
+      "rotation_drift_degrees": 0.6799809424654807,
+      "depth_drift_common_owner_patches": {
+        "owners": 422,
+        "median_signed_afternoon_minus_noon_blocks": 0.045836448669433594,
+        "median_absolute_blocks": 0.054555416107177734
+      },
+      "depth_drift_own_winners_in_both": {
+        "owners": 2,
+        "median_signed_afternoon_minus_noon_blocks": 0.233428955078125,
+        "median_absolute_blocks": 0.233428955078125
+      }
+    },
+    {
+      "id": "covered-bridge-07-v0-p0-near-frontal-afternoon",
+      "family": "covered-bridge",
+      "pair": {
+        "id": "covered-bridge-07-v0-p0-near-frontal-noon",
+        "available": true,
+        "lighting": "noon",
+        "exact_label_and_world_hashes": true,
+        "exact_camera": true,
+        "different_rgb": true,
+        "frame_sha256": "5cee26b4d0eb5b9e4e770777455b3ce1e7ff449cf4dc708639faf7d32bfe54b6",
+        "measured_rgb_change": 1.9013111402202827
+      },
+      "score": {
+        "afternoon": {
+          "id": "covered-bridge-07-v0-p0-near-frontal-afternoon",
+          "family": "covered-bridge",
+          "registration": [
+            6529,
+            148,
+            13
+          ],
+          "correct": 84,
+          "missing": 80,
+          "extras": 610,
+          "correct_id": 0,
+          "position_id_f1": 0.0,
+          "own": 5,
+          "own_id": 0
+        },
+        "noon": {
+          "id": "covered-bridge-07-v0-p0-near-frontal-noon",
+          "family": "covered-bridge",
+          "registration": [
+            6529,
+            148,
+            12
+          ],
+          "correct": 86,
+          "missing": 78,
+          "extras": 608,
+          "correct_id": 0,
+          "position_id_f1": 0.0,
+          "own": 17,
+          "own_id": 0
+        }
+      },
+      "afternoon_rgb_sha256": "35b1b20c668aa733cdc3eb04f83b02d860f453fec3f9d216ee69598b54485356",
+      "noon_rgb_sha256": "53995169983959b27fd76f1121b188356c23eb445b32178ce223492dce32d6f9",
+      "rotation_drift_degrees": 1.1643602893325795,
+      "depth_drift_common_owner_patches": {
+        "owners": 162,
+        "median_signed_afternoon_minus_noon_blocks": 0.0037937164306640625,
+        "median_absolute_blocks": 0.039155006408691406
+      },
+      "depth_drift_own_winners_in_both": {
+        "owners": 5,
+        "median_signed_afternoon_minus_noon_blocks": 1.499807357788086,
+        "median_absolute_blocks": 1.499807357788086
+      }
+    },
+    {
+      "id": "covered-bridge-18-v1-p1-left-afternoon",
+      "family": "covered-bridge",
+      "pair": {
+        "id": "covered-bridge-18-v1-p1-left-noon",
+        "available": true,
+        "lighting": "noon",
+        "exact_label_and_world_hashes": true,
+        "exact_camera": true,
+        "different_rgb": true,
+        "frame_sha256": "dcc41f41eaf89c2cd7800a2b167d666a62a9d9071185d7d982782e39dac6a353",
+        "measured_rgb_change": 3.086402326734136
+      },
+      "score": {
+        "afternoon": {
+          "id": "covered-bridge-18-v1-p1-left-afternoon",
+          "family": "covered-bridge",
+          "registration": [
+            7681,
+            151,
+            12
+          ],
+          "correct": 74,
+          "missing": 158,
+          "extras": 499,
+          "correct_id": 3,
+          "position_id_f1": 0.007453416149068323,
+          "own": 6,
+          "own_id": 0
+        },
+        "noon": {
+          "id": "covered-bridge-18-v1-p1-left-noon",
+          "family": "covered-bridge",
+          "registration": [
+            7682,
+            152,
+            11
+          ],
+          "correct": 70,
+          "missing": 162,
+          "extras": 508,
+          "correct_id": 1,
+          "position_id_f1": 0.0024691358024691358,
+          "own": 5,
+          "own_id": 0
+        }
+      },
+      "afternoon_rgb_sha256": "9585ebf78eaab7c555a54ce8e8b80deffe15955b84915e256c7235f1dfe1996c",
+      "noon_rgb_sha256": "18ca0b7922f555d8280c5039ef8d03ef8f92dd467194110ef76f43f8659e01b6",
+      "rotation_drift_degrees": 0.5015557389699726,
+      "depth_drift_common_owner_patches": {
+        "owners": 232,
+        "median_signed_afternoon_minus_noon_blocks": 0.13428306579589844,
+        "median_absolute_blocks": 0.1343402862548828
+      },
+      "depth_drift_own_winners_in_both": {
+        "owners": 0,
+        "median_signed_afternoon_minus_noon_blocks": null,
+        "median_absolute_blocks": null
+      }
+    },
+    {
+      "id": "staggered-pavilions-07-v0-p0-near-frontal-afternoon",
+      "family": "staggered-pavilions",
+      "pair": {
+        "id": "staggered-pavilions-07-v0-p0-near-frontal-noon",
+        "available": true,
+        "lighting": "noon",
+        "exact_label_and_world_hashes": true,
+        "exact_camera": true,
+        "different_rgb": true,
+        "frame_sha256": "170d88268b9f2f9b8a7257944925da03000f9053dd8f7cb274cbde182264f098",
+        "measured_rgb_change": 4.503085511834999
+      },
+      "score": {
+        "afternoon": {
+          "id": "staggered-pavilions-07-v0-p0-near-frontal-afternoon",
+          "family": "staggered-pavilions",
+          "registration": [
+            1931,
+            158,
+            12
+          ],
+          "correct": 75,
+          "missing": 372,
+          "extras": 325,
+          "correct_id": 20,
+          "position_id_f1": 0.047225501770956316,
+          "own": 0,
+          "own_id": 0
+        },
+        "noon": {
+          "id": "staggered-pavilions-07-v0-p0-near-frontal-noon",
+          "family": "staggered-pavilions",
+          "registration": [
+            1933,
+            157,
+            12
+          ],
+          "correct": 75,
+          "missing": 372,
+          "extras": 341,
+          "correct_id": 13,
+          "position_id_f1": 0.030127462340672075,
+          "own": 0,
+          "own_id": 0
+        }
+      },
+      "afternoon_rgb_sha256": "4eed6868cb127b6ca78f922643b0eb68288cbe1b1639cc7ef43fdf729a4a7217",
+      "noon_rgb_sha256": "bdccf273842fb8e80851310f2ccda172f4c79a9db3d72f329c1f75c54f84269a",
+      "rotation_drift_degrees": 0.006546352737157174,
+      "depth_drift_common_owner_patches": {
+        "owners": 355,
+        "median_signed_afternoon_minus_noon_blocks": 0.062056541442871094,
+        "median_absolute_blocks": 0.06237030029296875
+      },
+      "depth_drift_own_winners_in_both": {
+        "owners": 0,
+        "median_signed_afternoon_minus_noon_blocks": null,
+        "median_absolute_blocks": null
+      }
+    },
+    {
+      "id": "staggered-pavilions-18-v1-p1-left-afternoon",
+      "family": "staggered-pavilions",
+      "pair": {
+        "id": "staggered-pavilions-18-v1-p1-left-noon",
+        "available": true,
+        "lighting": "noon",
+        "exact_label_and_world_hashes": true,
+        "exact_camera": true,
+        "different_rgb": true,
+        "frame_sha256": "47da8e739982dc25461e44830da5ca705c08700f89e82fc4d183ed1c022f4db1",
+        "measured_rgb_change": 2.0179276968526896
+      },
+      "score": {
+        "afternoon": {
+          "id": "staggered-pavilions-18-v1-p1-left-afternoon",
+          "family": "staggered-pavilions",
+          "registration": [
+            3074,
+            150,
+            15
+          ],
+          "correct": 184,
+          "missing": 540,
+          "extras": 417,
+          "correct_id": 25,
+          "position_id_f1": 0.03773584905660377,
+          "own": 6,
+          "own_id": 0
+        },
+        "noon": {
+          "id": "staggered-pavilions-18-v1-p1-left-noon",
+          "family": "staggered-pavilions",
+          "registration": [
+            3074,
+            150,
+            15
+          ],
+          "correct": 184,
+          "missing": 540,
+          "extras": 414,
+          "correct_id": 27,
+          "position_id_f1": 0.04084720121028744,
+          "own": 7,
+          "own_id": 1
+        }
+      },
+      "afternoon_rgb_sha256": "2a98cde4f6b5f187430195b5b8e48a4e16c5f3c83141b0b7e6d13235c7e0d14e",
+      "noon_rgb_sha256": "6a6bf911d452d47312db39aec6cb57421c7973200ff11a8449f5f27f1e4742de",
+      "rotation_drift_degrees": 0.48100302952315876,
+      "depth_drift_common_owner_patches": {
+        "owners": 712,
+        "median_signed_afternoon_minus_noon_blocks": 0.04540586471557617,
+        "median_absolute_blocks": 0.06721878051757812
+      },
+      "depth_drift_own_winners_in_both": {
+        "owners": 5,
+        "median_signed_afternoon_minus_noon_blocks": -0.03209877014160156,
+        "median_absolute_blocks": 0.12376785278320312
+      }
+    },
+    {
+      "id": "staggered-monuments-07-v0-p0-near-frontal-afternoon",
+      "family": "staggered-monuments",
+      "pair": {
+        "id": "staggered-monuments-07-v0-p0-near-frontal-noon",
+        "available": true,
+        "lighting": "noon",
+        "exact_label_and_world_hashes": true,
+        "exact_camera": true,
+        "different_rgb": true,
+        "frame_sha256": "4db2bb835fe8e71ece6eee63cb42fd6542d6470a084c0ef5770086b52a7ebfb6",
+        "measured_rgb_change": 1.8215760899983209
+      },
+      "score": {
+        "afternoon": {
+          "id": "staggered-monuments-07-v0-p0-near-frontal-afternoon",
+          "family": "staggered-monuments",
+          "registration": [
+            9598,
+            155,
+            10
+          ],
+          "correct": 24,
+          "missing": 49,
+          "extras": 374,
+          "correct_id": 0,
+          "position_id_f1": 0.0,
+          "own": 7,
+          "own_id": 0
+        },
+        "noon": {
+          "id": "staggered-monuments-07-v0-p0-near-frontal-noon",
+          "family": "staggered-monuments",
+          "registration": [
+            9615,
+            156,
+            3
+          ],
+          "correct": 23,
+          "missing": 50,
+          "extras": 378,
+          "correct_id": 2,
+          "position_id_f1": 0.008438818565400843,
+          "own": 0,
+          "own_id": 0
+        }
+      },
+      "afternoon_rgb_sha256": "78246e1b256746c96e8ae6f830821984ebd229cf3559ffd3fcf00faa89bd489f",
+      "noon_rgb_sha256": "e7f2d3b6eb79a9d7a66cdd76bd7ad356e0aabcfb6ba7a2349533b5151b8beded",
+      "rotation_drift_degrees": 0.3289731299946551,
+      "depth_drift_common_owner_patches": {
+        "owners": 64,
+        "median_signed_afternoon_minus_noon_blocks": -0.0007221698760986328,
+        "median_absolute_blocks": 0.027595996856689453
+      },
+      "depth_drift_own_winners_in_both": {
+        "owners": 0,
+        "median_signed_afternoon_minus_noon_blocks": null,
+        "median_absolute_blocks": null
+      }
+    },
+    {
+      "id": "staggered-monuments-18-v1-p1-left-afternoon",
+      "family": "staggered-monuments",
+      "pair": {
+        "id": "staggered-monuments-18-v1-p1-left-noon",
+        "available": true,
+        "lighting": "noon",
+        "exact_label_and_world_hashes": true,
+        "exact_camera": true,
+        "different_rgb": true,
+        "frame_sha256": "186ab2672d753dd764ab4d7afa974bb44ad3dc96d4d6c7890f5a11f8d1225995",
+        "measured_rgb_change": 3.0705905016464694
+      },
+      "score": {
+        "afternoon": {
+          "id": "staggered-monuments-18-v1-p1-left-afternoon",
+          "family": "staggered-monuments",
+          "registration": [
+            10759,
+            155,
+            12
+          ],
+          "correct": 27,
+          "missing": 60,
+          "extras": 218,
+          "correct_id": 3,
+          "position_id_f1": 0.018072289156626505,
+          "own": 3,
+          "own_id": 0
+        },
+        "noon": {
+          "id": "staggered-monuments-18-v1-p1-left-noon",
+          "family": "staggered-monuments",
+          "registration": [
+            10759,
+            155,
+            12
+          ],
+          "correct": 26,
+          "missing": 61,
+          "extras": 219,
+          "correct_id": 4,
+          "position_id_f1": 0.024096385542168676,
+          "own": 2,
+          "own_id": 0
+        }
+      },
+      "afternoon_rgb_sha256": "3ea8a03dbbaedd47b2cf915c6732a552ebd4d3fdfe07d0a636f11112366cd237",
+      "noon_rgb_sha256": "4849ee798c82afe1e0ef724465372a4c4193d539c7cc472383b3ce03acaaf403",
+      "rotation_drift_degrees": 0.40244449399876825,
+      "depth_drift_common_owner_patches": {
+        "owners": 86,
+        "median_signed_afternoon_minus_noon_blocks": 0.12146759033203125,
+        "median_absolute_blocks": 0.12146759033203125
+      },
+      "depth_drift_own_winners_in_both": {
+        "owners": 2,
+        "median_signed_afternoon_minus_noon_blocks": 0.1064910888671875,
+        "median_absolute_blocks": 0.1064910888671875
+      }
+    }
+  ],
+  "code_sha256": {
+    "audit": "329f9ff47657f0632d58cd8a90ab35b9e9f55f5291fdc9992b3c1607bcf97514",
+    "inference": "64f1f04c59b4ccb0e77f807152272e78c50f2de71f7aa15ea9919e6656cc1c01",
+    "decoder": "d0ba11602d4fd712836199005fc805c2b8ba988c36c83a971cb726e2639b458e",
+    "score": "64f1f04c59b4ccb0e77f807152272e78c50f2de71f7aa15ea9919e6656cc1c01",
+    "pair_verifier": "b7651d70cb1788cf4d4a856df95a6680ffc33e7684f518fb6dc18f24dced93eb",
+    "dataset": "01e9c0afef797c0078e629a30b34d3994cb4501ecd0b6e83ffc3c08ee5213266"
+  },
+  "torch": "2.11.0+cu128",
+  "torch_cpu_threads": 1
+}

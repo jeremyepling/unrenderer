@@ -1,0 +1,441 @@
+{
+  "scope": "One proof-eligible source offer replaces one archived wall chart per replay. All remaining charts, RGB, and planes are frozen. Source assembly and the Java writer run normally.",
+  "scoring": "Every set and photographed owner is scored at the archived V1 translation with no refit. The reference chooser includes the incumbent and prioritizes own+ID, own, correct+ID, correct position, then fewer extras, keeping the incumbent in an exact tie.",
+  "edge_audit": "Exported cross-face joins are solver-accepted edge joins whose charts both reach the export. A segment is old if the same source chart pair has a baseline-exported accepted segment with both endpoints within 2.5 px, with either endpoint ordering. These edges help assemble the build, and their counts are not independent ranking evidence.",
+  "candidates_sha256": "16b84c628c529f3ef194f2d43ee4d1a819b99a19634aa16b7821daa5f069a568",
+  "snapshot_sha256": "9675952400e72361f7d10cf5732316dcf13dc6f60151903f5413aa78844cc69e",
+  "old_v1_receipt_sha256": "2714a48a1fd3965129b0429fb2e1707f720e873a7b79979e4238ab1410a3f706",
+  "evaluator_sha256": "b17a8632ed0d175d5306dbfed4b78825ac2d3e86a6f5ad6a7a8742d7b1f6a6f1",
+  "legacy_revision": "fb1c5e76d3ac0a51cbe00b277de9b51a19db17e9",
+  "atlas_sha256": "f33529ac90984827e82bf8720d8bd122e11f1386fb6c49a70379437a3c4c54a2",
+  "frames": [
+    {
+      "id": "zigzag-wall-07-v0-p0-near-frontal-afternoon",
+      "family": "zigzag-wall",
+      "chart": "mask-0",
+      "registration": [
+        394,
+        153,
+        18
+      ],
+      "no_op_decoded_match": true,
+      "legacy_pair_refits": [],
+      "baseline_pack_sha256": "22fa38fa27984c8512de674626683f64802d07518987750a103b2efc60c1f2ed",
+      "arms": [
+        {
+          "name": "incumbent",
+          "fixed": {
+            "correct": 48,
+            "correct_id": 48,
+            "own": 48,
+            "own_id": 48,
+            "extras": 0,
+            "correct_gained": 0,
+            "correct_lost": 0,
+            "correct_id_gained": 0,
+            "correct_id_lost": 0,
+            "own_gained": 0,
+            "own_lost": 0,
+            "own_id_gained": 0,
+            "own_id_lost": 0,
+            "extras_gained": 0,
+            "extras_lost": 0,
+            "missing": 101,
+            "decoded_blocks": 48,
+            "incumbent_positions_preserved": 48,
+            "incumbent_position_ids_preserved": 48,
+            "placement_f1": 0.4873096446700508,
+            "position_id_f1": 0.4873096446700508
+          },
+          "artifacts": {
+            "pack": "098237a66f691c7131093618bf6dac4cd2eb58c315446e041563f88ab2835673",
+            "assembly": "f38d371b0003069626463a8806266d3b0074e540e962cf4fed82e8678a39a711",
+            "charts": "612949a27a76fae71881a9174c78c8dcbab7f8b69c42cc8bf894dcf45fc05508"
+          },
+          "joins": {
+            "exported_cross_face_joins": 0,
+            "accepted_cross_face_joins_all_components": 0,
+            "changed_chart_joins": [],
+            "changed_chart_edge_segments": 0,
+            "changed_chart_baseline_segments": 0,
+            "changed_chart_new_segments": 0
+          }
+        },
+        {
+          "name": "local-0",
+          "method": "local-texture-anchors",
+          "fixed": {
+            "correct": 31,
+            "correct_id": 0,
+            "own": 0,
+            "own_id": 0,
+            "extras": 1500,
+            "correct_gained": 0,
+            "correct_lost": 17,
+            "correct_id_gained": 0,
+            "correct_id_lost": 48,
+            "own_gained": 0,
+            "own_lost": 48,
+            "own_id_gained": 0,
+            "own_id_lost": 48,
+            "extras_gained": 1500,
+            "extras_lost": 0,
+            "missing": 118,
+            "decoded_blocks": 1531,
+            "incumbent_positions_preserved": 31,
+            "incumbent_position_ids_preserved": 0,
+            "placement_f1": 0.036904761904761905,
+            "position_id_f1": 0.0
+          },
+          "artifacts": {
+            "pack": "75adce10a61c1bf857c67b3fc99461551a531d9d0837a8fb35cbe9279c405d76",
+            "assembly": "6b20e62afd4ae48f5c5ac05e22ad9094ae4f375aa77f25f7bc7cbfef7ca5edf0",
+            "charts": "177fcdc5d30817c752bdac121d87fe080fa4fc5d52864a0f9842ac4098a3f60a"
+          },
+          "chosen_charts": [
+            "mask-0"
+          ],
+          "changed_chart_selected": true,
+          "joins": {
+            "exported_cross_face_joins": 0,
+            "accepted_cross_face_joins_all_components": 0,
+            "changed_chart_joins": [],
+            "changed_chart_edge_segments": 0,
+            "changed_chart_baseline_segments": 0,
+            "changed_chart_new_segments": 0
+          }
+        }
+      ],
+      "best_reference_choice": "incumbent",
+      "chooser_fixed": {
+        "correct": 48,
+        "correct_id": 48,
+        "own": 48,
+        "own_id": 48,
+        "extras": 0,
+        "correct_gained": 0,
+        "correct_lost": 0,
+        "correct_id_gained": 0,
+        "correct_id_lost": 0,
+        "own_gained": 0,
+        "own_lost": 0,
+        "own_id_gained": 0,
+        "own_id_lost": 0,
+        "extras_gained": 0,
+        "extras_lost": 0,
+        "missing": 101,
+        "decoded_blocks": 48,
+        "incumbent_positions_preserved": 48,
+        "incumbent_position_ids_preserved": 48,
+        "placement_f1": 0.4873096446700508,
+        "position_id_f1": 0.4873096446700508
+      }
+    },
+    {
+      "id": "cantilever-balcony-07-v0-p0-near-frontal-afternoon",
+      "family": "cantilever-balcony",
+      "chart": "mask-0",
+      "registration": [
+        3397,
+        156,
+        16
+      ],
+      "no_op_decoded_match": true,
+      "legacy_pair_refits": [],
+      "baseline_pack_sha256": "82ca9fb7fdad58f8f8c06e569e7e95b1654a3b7c956fbc347f2d5748c06829d2",
+      "arms": [
+        {
+          "name": "incumbent",
+          "fixed": {
+            "correct": 25,
+            "correct_id": 0,
+            "own": 0,
+            "own_id": 0,
+            "extras": 158,
+            "correct_gained": 0,
+            "correct_lost": 0,
+            "correct_id_gained": 0,
+            "correct_id_lost": 0,
+            "own_gained": 0,
+            "own_lost": 0,
+            "own_id_gained": 0,
+            "own_id_lost": 0,
+            "extras_gained": 0,
+            "extras_lost": 0,
+            "missing": 246,
+            "decoded_blocks": 183,
+            "incumbent_positions_preserved": 183,
+            "incumbent_position_ids_preserved": 183,
+            "placement_f1": 0.11013215859030837,
+            "position_id_f1": 0.0
+          },
+          "artifacts": {
+            "pack": "779654e52b2a22e694ef3e5835c9dd7b5818373588a8671e1e105c1c50e9d29f",
+            "assembly": "077dca8a73fa65dd8782b73f47e8b896b43fcad3af4ad84fc0124732977e060b",
+            "charts": "72ec4519edbeab141a00ab4f0d2986b7d47db595a137acb68f22f5addcff4b3c"
+          },
+          "joins": {
+            "exported_cross_face_joins": 0,
+            "accepted_cross_face_joins_all_components": 0,
+            "changed_chart_joins": [],
+            "changed_chart_edge_segments": 0,
+            "changed_chart_baseline_segments": 0,
+            "changed_chart_new_segments": 0
+          }
+        },
+        {
+          "name": "fold-2-1-refit",
+          "method": "independent-texture-fold",
+          "fixed": {
+            "correct": 24,
+            "correct_id": 0,
+            "own": 0,
+            "own_id": 0,
+            "extras": 165,
+            "correct_gained": 1,
+            "correct_lost": 2,
+            "correct_id_gained": 0,
+            "correct_id_lost": 0,
+            "own_gained": 0,
+            "own_lost": 0,
+            "own_id_gained": 0,
+            "own_id_lost": 0,
+            "extras_gained": 44,
+            "extras_lost": 37,
+            "missing": 247,
+            "decoded_blocks": 189,
+            "incumbent_positions_preserved": 144,
+            "incumbent_position_ids_preserved": 58,
+            "placement_f1": 0.10434782608695652,
+            "position_id_f1": 0.0
+          },
+          "artifacts": {
+            "pack": "114c5b2bc44d6b6445c53679fca80646c2019581f53d8636675a0e5ae62c4564",
+            "assembly": "6fcdb73c5029cc9f64082d60be1bb687ee8e63e2e699a5cebe1c8fecff174f0d",
+            "charts": "a5093f341a1b373d20cb425928303d698868972e97bd044f72ca7ed77f941e62"
+          },
+          "chosen_charts": [
+            "mask-0"
+          ],
+          "changed_chart_selected": true,
+          "joins": {
+            "exported_cross_face_joins": 0,
+            "accepted_cross_face_joins_all_components": 0,
+            "changed_chart_joins": [],
+            "changed_chart_edge_segments": 0,
+            "changed_chart_baseline_segments": 0,
+            "changed_chart_new_segments": 0
+          }
+        }
+      ],
+      "best_reference_choice": "incumbent",
+      "chooser_fixed": {
+        "correct": 25,
+        "correct_id": 0,
+        "own": 0,
+        "own_id": 0,
+        "extras": 158,
+        "correct_gained": 0,
+        "correct_lost": 0,
+        "correct_id_gained": 0,
+        "correct_id_lost": 0,
+        "own_gained": 0,
+        "own_lost": 0,
+        "own_id_gained": 0,
+        "own_id_lost": 0,
+        "extras_gained": 0,
+        "extras_lost": 0,
+        "missing": 246,
+        "decoded_blocks": 183,
+        "incumbent_positions_preserved": 183,
+        "incumbent_position_ids_preserved": 183,
+        "placement_f1": 0.11013215859030837,
+        "position_id_f1": 0.0
+      }
+    },
+    {
+      "id": "cantilever-balcony-18-v1-p1-left-afternoon",
+      "family": "cantilever-balcony",
+      "chart": "mask-1",
+      "registration": [
+        4599,
+        161,
+        16
+      ],
+      "no_op_decoded_match": true,
+      "legacy_pair_refits": [],
+      "baseline_pack_sha256": "71c32eb165f72b2dde9187b4b1062ffa2b360aa49c34488b391fb3cb915a2cdd",
+      "arms": [
+        {
+          "name": "incumbent",
+          "fixed": {
+            "correct": 33,
+            "correct_id": 0,
+            "own": 2,
+            "own_id": 0,
+            "extras": 44,
+            "correct_gained": 0,
+            "correct_lost": 0,
+            "correct_id_gained": 0,
+            "correct_id_lost": 0,
+            "own_gained": 0,
+            "own_lost": 0,
+            "own_id_gained": 0,
+            "own_id_lost": 0,
+            "extras_gained": 0,
+            "extras_lost": 0,
+            "missing": 343,
+            "decoded_blocks": 77,
+            "incumbent_positions_preserved": 77,
+            "incumbent_position_ids_preserved": 77,
+            "placement_f1": 0.1456953642384106,
+            "position_id_f1": 0.0
+          },
+          "artifacts": {
+            "pack": "129f4169489e66232eaa2b6d38a21838ba88f4ac7476338251b711d75829b331",
+            "assembly": "30168d199c3579a3707bf1403ef893b99345195d398b073dce9e349d954cd464",
+            "charts": "e2bea4a0f938bb23c9467b46f05fa47b7b2b123c8644e2c86fc321008a2de111"
+          },
+          "joins": {
+            "exported_cross_face_joins": 0,
+            "accepted_cross_face_joins_all_components": 0,
+            "changed_chart_joins": [],
+            "changed_chart_edge_segments": 0,
+            "changed_chart_baseline_segments": 0,
+            "changed_chart_new_segments": 0
+          }
+        },
+        {
+          "name": "fold-1-2-refit",
+          "method": "independent-texture-fold",
+          "fixed": {
+            "correct": 29,
+            "correct_id": 0,
+            "own": 1,
+            "own_id": 0,
+            "extras": 204,
+            "correct_gained": 2,
+            "correct_lost": 6,
+            "correct_id_gained": 0,
+            "correct_id_lost": 0,
+            "own_gained": 1,
+            "own_lost": 2,
+            "own_id_gained": 0,
+            "own_id_lost": 0,
+            "extras_gained": 177,
+            "extras_lost": 17,
+            "missing": 347,
+            "decoded_blocks": 233,
+            "incumbent_positions_preserved": 54,
+            "incumbent_position_ids_preserved": 53,
+            "placement_f1": 0.09523809523809523,
+            "position_id_f1": 0.0
+          },
+          "artifacts": {
+            "pack": "783ea97e36cf6f15710716f7a2df0a8fcb6de69caf57a18737c364f4e91b7438",
+            "assembly": "a734cab0190731aa8060b6559b5eed45f6d4d278d9290cd6c1297b678cfa2c08",
+            "charts": "97736055897163804df240099872b00ba4fd199ec8e10d566edd920be7f4bb27"
+          },
+          "chosen_charts": [
+            "mask-1"
+          ],
+          "changed_chart_selected": true,
+          "joins": {
+            "exported_cross_face_joins": 0,
+            "accepted_cross_face_joins_all_components": 0,
+            "changed_chart_joins": [],
+            "changed_chart_edge_segments": 0,
+            "changed_chart_baseline_segments": 0,
+            "changed_chart_new_segments": 0
+          }
+        },
+        {
+          "name": "local-0-refit",
+          "method": "local-texture-anchors",
+          "fixed": {
+            "correct": 0,
+            "correct_id": 0,
+            "own": 0,
+            "own_id": 0,
+            "extras": 111,
+            "correct_gained": 0,
+            "correct_lost": 33,
+            "correct_id_gained": 0,
+            "correct_id_lost": 0,
+            "own_gained": 0,
+            "own_lost": 2,
+            "own_id_gained": 0,
+            "own_id_lost": 0,
+            "extras_gained": 106,
+            "extras_lost": 39,
+            "missing": 376,
+            "decoded_blocks": 111,
+            "incumbent_positions_preserved": 5,
+            "incumbent_position_ids_preserved": 5,
+            "placement_f1": 0.0,
+            "position_id_f1": 0.0
+          },
+          "artifacts": {
+            "pack": "d85b722b94f721a8bc49bb3f1a44b4b350f0a4fb741f99822331cdfe5bbd4782",
+            "assembly": "2a153ed12942923f3ddd3188f4523c0a076b3d357f71ae34fd51ee82ef428616",
+            "charts": "f802f8fe506fb32b87d9bb6963d1357b348f56734185fb668374df7be384cbdc"
+          },
+          "chosen_charts": [
+            "mask-1"
+          ],
+          "changed_chart_selected": true,
+          "joins": {
+            "exported_cross_face_joins": 0,
+            "accepted_cross_face_joins_all_components": 0,
+            "changed_chart_joins": [],
+            "changed_chart_edge_segments": 0,
+            "changed_chart_baseline_segments": 0,
+            "changed_chart_new_segments": 0
+          }
+        }
+      ],
+      "best_reference_choice": "incumbent",
+      "chooser_fixed": {
+        "correct": 33,
+        "correct_id": 0,
+        "own": 2,
+        "own_id": 0,
+        "extras": 44,
+        "correct_gained": 0,
+        "correct_lost": 0,
+        "correct_id_gained": 0,
+        "correct_id_lost": 0,
+        "own_gained": 0,
+        "own_lost": 0,
+        "own_id_gained": 0,
+        "own_id_lost": 0,
+        "extras_gained": 0,
+        "extras_lost": 0,
+        "missing": 343,
+        "decoded_blocks": 77,
+        "incumbent_positions_preserved": 77,
+        "incumbent_position_ids_preserved": 77,
+        "placement_f1": 0.1456953642384106,
+        "position_id_f1": 0.0
+      }
+    }
+  ],
+  "candidate_replays": 4,
+  "incumbent_totals": {
+    "correct": 106,
+    "correct_id": 48,
+    "own": 50,
+    "own_id": 48,
+    "missing": 690,
+    "extras": 202
+  },
+  "reference_chooser_totals": {
+    "correct": 106,
+    "correct_id": 48,
+    "own": 50,
+    "own_id": 48,
+    "missing": 690,
+    "extras": 202
+  },
+  "elapsed_seconds": 11.506649499991909
+}

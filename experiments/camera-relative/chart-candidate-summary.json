@@ -1,0 +1,325 @@
+{
+  "scope": "Source-only coverage preflight. Each offer is an actual archived folded/local texture-bank output. No labels, registrations, or downstream placements were used to create the offers.",
+  "limitation": "The pre-appearance incumbent packet was temporary in the original build. The final archived selected chart is the incumbent here. The pre-fit improvement and cross-bank gates were not replayed. Proof-eligible options and any rejected but source-supported alternatives are marked. No joins, orientations or exports were rerun for candidates.",
+  "wall_rule": "Replay the largest selected unsplit chart among the original top-three wall candidates per frame, using only its native source mask with the production sky cut. Process archive order.",
+  "distinct_rule": {
+    "displaced_pixels": 2,
+    "support_fraction": 0.1,
+    "method": "Compare nearest projected lattice centers at sampled source-mask pixels"
+  },
+  "candidates_sha256": "16b84c628c529f3ef194f2d43ee4d1a819b99a19634aa16b7821daa5f069a568",
+  "snapshot_sha256": "9675952400e72361f7d10cf5732316dcf13dc6f60151903f5413aa78844cc69e",
+  "evaluator_sha256": "2e3db7c697351c3954e4c00ee751946139d8502d50e06b0f6887337694cc042b",
+  "replay_sha256": "2714a48a1fd3965129b0429fb2e1707f720e873a7b79979e4238ab1410a3f706",
+  "legacy_revision": "fb1c5e76d3ac0a51cbe00b277de9b51a19db17e9",
+  "atlas_sha256": "f33529ac90984827e82bf8720d8bd122e11f1386fb6c49a70379437a3c4c54a2",
+  "requested_views": 6,
+  "elapsed_seconds": 39.73509169998579,
+  "frames": [
+    {
+      "id": "zigzag-wall-07-v0-p0-near-frontal-afternoon",
+      "family": "zigzag-wall",
+      "chart": "mask-0",
+      "image_sha256": "49558335b6e79eaad10d95e11193483a7d84d82803ffd4461e9cd9ac047ee872",
+      "mask_sha256": "ed32f3f275ddb93b831ce4712218a9d18ad76e51d14a58fd6bb0e680ded79c0a",
+      "incumbent_exportable_cells": 48,
+      "banks": [
+        {
+          "method": "independent-texture-fold",
+          "offers": 10,
+          "proof_eligible": 2,
+          "selected": "fold-all-0",
+          "resampled_distinct_offers": 1,
+          "seconds": 4.307913700002246
+        },
+        {
+          "method": "local-texture-anchors",
+          "offers": 9,
+          "proof_eligible": 1,
+          "selected": "local-0",
+          "resampled_distinct_offers": 1,
+          "seconds": 9.735577200015541
+        }
+      ],
+      "alternatives": [
+        {
+          "method": "independent-texture-fold",
+          "name": "fold-all-1",
+          "bank_rank": 3,
+          "passed_selector_proof": false,
+          "score": 0.0769845162627056,
+          "proof": {
+            "viable_cells": 80,
+            "verified": 9,
+            "tested": 40,
+            "mean_corr": 0.13818609863519668,
+            "verified_span_fraction": 0.7528308826672853
+          },
+          "exportable_cells": 32,
+          "comparison_changed_fractions": [
+            1.0
+          ]
+        },
+        {
+          "method": "local-texture-anchors",
+          "name": "local-0",
+          "bank_rank": 2,
+          "passed_selector_proof": true,
+          "score": 0.1475245910451554,
+          "proof": {
+            "viable_cells": 2417,
+            "verified": 13,
+            "tested": 40,
+            "mean_corr": 0.2245618462562561,
+            "verified_span_fraction": 0.7987278726282767
+          },
+          "exportable_cells": 1531,
+          "comparison_changed_fractions": [
+            0.9975633528265108,
+            0.9917153996101364
+          ]
+        }
+      ]
+    },
+    {
+      "id": "zigzag-wall-18-v1-p1-left-afternoon",
+      "family": "zigzag-wall",
+      "chart": "mask-1",
+      "image_sha256": "72435b2921e60cf3285f255095cd378dc0f2c988020c97b315ff3a7ee44aa693",
+      "mask_sha256": "f4118702c9d333c7fa7b4190e42cf2a8b634e2513daf2fbd6eb21c6870dbcf0b",
+      "incumbent_exportable_cells": 52,
+      "banks": [
+        {
+          "method": "independent-texture-fold",
+          "offers": 0,
+          "proof_eligible": 0,
+          "selected": null,
+          "resampled_distinct_offers": 0,
+          "seconds": 0.060445899987826124
+        },
+        {
+          "method": "local-texture-anchors",
+          "offers": 0,
+          "proof_eligible": 0,
+          "selected": null,
+          "resampled_distinct_offers": 0,
+          "seconds": 0.07763069999055006
+        }
+      ],
+      "alternatives": []
+    },
+    {
+      "id": "offset-piers-07-v0-p0-near-frontal-afternoon",
+      "family": "offset-piers",
+      "chart": "mask-2-wall-1",
+      "image_sha256": "99313e0fbfe2789635693e0ca3316251da2657c16a4bdfbc7e7adeeed9ae1595",
+      "mask_sha256": "d77cc303a6a4fb6442e03066d67780b7628caa6e128585aa8c3989f7fd964c02",
+      "incumbent_exportable_cells": 12,
+      "banks": [
+        {
+          "method": "independent-texture-fold",
+          "offers": 0,
+          "proof_eligible": 0,
+          "selected": null,
+          "resampled_distinct_offers": 0,
+          "seconds": 0.0568282000022009
+        },
+        {
+          "method": "local-texture-anchors",
+          "offers": 0,
+          "proof_eligible": 0,
+          "selected": null,
+          "resampled_distinct_offers": 0,
+          "seconds": 0.057642400002805516
+        }
+      ],
+      "alternatives": []
+    },
+    {
+      "id": "offset-piers-18-v1-p1-left-afternoon",
+      "family": "offset-piers",
+      "chart": "mask-1-wall-0",
+      "image_sha256": "02e74c6cb21d4b36b204fcffaecf51b46ce77fd0d8a07f309447b71164aeefeb",
+      "mask_sha256": "a51958d331e89505b81e3b9e61963c942aec397efe87d967d79463fe1d8f8d1c",
+      "incumbent_exportable_cells": 49,
+      "banks": [
+        {
+          "method": "independent-texture-fold",
+          "offers": 6,
+          "proof_eligible": 0,
+          "selected": null,
+          "resampled_distinct_offers": 4,
+          "seconds": 1.0135338999971282
+        },
+        {
+          "method": "local-texture-anchors",
+          "offers": 9,
+          "proof_eligible": 0,
+          "selected": null,
+          "resampled_distinct_offers": 1,
+          "seconds": 4.040212499996414
+        }
+      ],
+      "alternatives": [
+        {
+          "method": "local-texture-anchors",
+          "name": "local-4",
+          "bank_rank": 1,
+          "passed_selector_proof": false,
+          "score": 0.016796522393783642,
+          "proof": {
+            "viable_cells": 1444,
+            "verified": 3,
+            "tested": 40,
+            "mean_corr": 0.04799865037202835,
+            "verified_span_fraction": 0.2726640609187812
+          },
+          "exportable_cells": 211,
+          "comparison_changed_fractions": [
+            0.9938006676204101
+          ]
+        }
+      ]
+    },
+    {
+      "id": "cantilever-balcony-07-v0-p0-near-frontal-afternoon",
+      "family": "cantilever-balcony",
+      "chart": "mask-0",
+      "image_sha256": "e43e1482768adaa5ab60a9e1181df4083df99f19380208a65c61f7b79ad94fe6",
+      "mask_sha256": "5ef49593acd3b82c029f5e44d68c0c66c249ab1d1e9c1136090db491a9c443e4",
+      "incumbent_exportable_cells": 183,
+      "banks": [
+        {
+          "method": "independent-texture-fold",
+          "offers": 11,
+          "proof_eligible": 2,
+          "selected": "fold-all-2-refit",
+          "resampled_distinct_offers": 1,
+          "seconds": 4.185343399993144
+        },
+        {
+          "method": "local-texture-anchors",
+          "offers": 10,
+          "proof_eligible": 0,
+          "selected": null,
+          "resampled_distinct_offers": 1,
+          "seconds": 6.878560699988157
+        }
+      ],
+      "alternatives": [
+        {
+          "method": "independent-texture-fold",
+          "name": "fold-2-1-refit",
+          "bank_rank": 2,
+          "passed_selector_proof": true,
+          "score": 0.12244611759102846,
+          "proof": {
+            "viable_cells": 271,
+            "verified": 14,
+            "tested": 40,
+            "mean_corr": 0.22964939773082732,
+            "verified_span_fraction": 0.9464566256602083
+          },
+          "exportable_cells": 189,
+          "comparison_changed_fractions": [
+            0.7475868725868726
+          ]
+        },
+        {
+          "method": "local-texture-anchors",
+          "name": "local-7-refit",
+          "bank_rank": 1,
+          "passed_selector_proof": false,
+          "score": 0.10681185407744265,
+          "proof": {
+            "viable_cells": 1036,
+            "verified": 10,
+            "tested": 40,
+            "mean_corr": 0.17004874497652053,
+            "verified_span_fraction": 0.8993324591035643
+          },
+          "exportable_cells": 665,
+          "comparison_changed_fractions": [
+            0.9956563706563707,
+            1.0
+          ]
+        }
+      ]
+    },
+    {
+      "id": "cantilever-balcony-18-v1-p1-left-afternoon",
+      "family": "cantilever-balcony",
+      "chart": "mask-1",
+      "image_sha256": "84b449ebd1accaea53a831c74f262a5ee2932ea610e12d14c060f9ce045c7f88",
+      "mask_sha256": "978c7ebd7f44a60a4ecaf8aa314ec603a47d4c6da661e38649ce03c02d38e1c5",
+      "incumbent_exportable_cells": 77,
+      "banks": [
+        {
+          "method": "independent-texture-fold",
+          "offers": 13,
+          "proof_eligible": 3,
+          "selected": "fold-1-0",
+          "resampled_distinct_offers": 1,
+          "seconds": 3.981360100005986
+        },
+        {
+          "method": "local-texture-anchors",
+          "offers": 9,
+          "proof_eligible": 3,
+          "selected": "local-0-refit",
+          "resampled_distinct_offers": 1,
+          "seconds": 4.5013151000021026
+        }
+      ],
+      "alternatives": [
+        {
+          "method": "independent-texture-fold",
+          "name": "fold-1-2-refit",
+          "bank_rank": 2,
+          "passed_selector_proof": true,
+          "score": 0.14066024946601363,
+          "proof": {
+            "viable_cells": 339,
+            "verified": 16,
+            "tested": 40,
+            "mean_corr": 0.2559633806347847,
+            "verified_span_fraction": 0.7995451829379967
+          },
+          "exportable_cells": 233,
+          "comparison_changed_fractions": [
+            0.8148148148148148
+          ]
+        },
+        {
+          "method": "local-texture-anchors",
+          "name": "local-0-refit",
+          "bank_rank": 1,
+          "passed_selector_proof": true,
+          "score": 0.1471206046503955,
+          "proof": {
+            "viable_cells": 160,
+            "verified": 17,
+            "tested": 40,
+            "mean_corr": 0.26620723903179166,
+            "verified_span_fraction": 0.9319478314446769
+          },
+          "exportable_cells": 111,
+          "comparison_changed_fractions": [
+            0.8094541910331384,
+            0.7563352826510721
+          ]
+        }
+      ]
+    }
+  ],
+  "skipped": [
+    {
+      "id": "screen-wall-07-v0-p0-near-frontal-afternoon",
+      "reason": "No selected unsplit chart on a top-three source wall"
+    },
+    {
+      "id": "screen-wall-18-v1-p1-left-afternoon",
+      "reason": "No selected unsplit chart on a top-three source wall"
+    }
+  ]
+}
