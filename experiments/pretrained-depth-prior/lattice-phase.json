@@ -1,0 +1,3941 @@
+{
+  "scope": "No-fit, source-only integer lattice phase on frozen globally calibrated V1 depth, fixed v4 rays and pose, and v2 foreground, materials, and confidence. Reference enters only after source decoding.",
+  "phase": "Confidence-weighted circular mean per world axis of valid center positions relative to the incumbent strongest patch. Choose nearest equivalent phase and use zero shift on low-resultant axes.",
+  "registration": "Freeze each image's incumbent position-only translation for both arms. Zero phase reproduces the unfiltered archived controls exactly.",
+  "minimum_resultant": 0.1,
+  "source_alignment_tolerance_blocks": 0.25,
+  "artifact_sha256": {
+    "train": "e9a61164ddc1024ca535bfb65849b75fe7f6fe95353e6db813e5dfd693986c75",
+    "primary": "9675952400e72361f7d10cf5732316dcf13dc6f60151903f5413aa78844cc69e",
+    "secondary": "e413583f535ea2d907784b5e52d40a354c2876486d2cfc51e8f57fc3439e459d",
+    "baseline": "be56fc5b7698c44c0f3e5329cb382dc513f45aa1ae8be92c106bfdb1a9709810",
+    "challenger": "64794783a96493ebab27b5a8f170bc9615778e5cdd2b9c92ac099f6da2578c54",
+    "calibration": "83df5b031a6940fbada27cf967ee63170b94f710977cdb665e1ca99d71981c33",
+    "secondary_control": "d60ff779932622c8d1e1c0ec364e1ff22e8131795541d842bde28d728e34da8a",
+    "secondary_cache": "e7ee957913780ca70e582d6668d1f6d1e186ee0a9fc635368b73ea954d5461a9",
+    "v1_depth_model": "fcf51f1b230362b28690bb9d1809bf0431f29cad20534e3f589bd7285547f20d"
+  },
+  "code_sha256": {
+    "evaluator": "4aecce293b5a56cc9d8f887f0dae559715d49b5dd315d49fdf997be39c5592cf",
+    "decoder": "d0ba11602d4fd712836199005fc805c2b8ba988c36c83a971cb726e2639b458e",
+    "frozen_maps": "64f1f04c59b4ccb0e77f807152272e78c50f2de71f7aa15ea9919e6656cc1c01",
+    "calibration": "64f1f04c59b4ccb0e77f807152272e78c50f2de71f7aa15ea9919e6656cc1c01",
+    "dataset": "01e9c0afef797c0078e629a30b34d3994cb4501ecd0b6e83ffc3c08ee5213266",
+    "fixed_scorer": "867e088c8c64baa771638fe15e5fa20da7371cf117d714d4faf585917e876ad4"
+  },
+  "folds": {
+    "primary": {
+      "producer_split": "train",
+      "frames": [
+        {
+          "id": "screen-wall-07-v0-p0-near-frontal-afternoon",
+          "family": "screen-wall",
+          "frame_sha256": "c559d9e2f7b92e31effb9c5db6c68736c9bb55ce69bd9ae90669a1a5479614f1",
+          "depth_sha256": "12292c80aa134432f9f31233df17b8bb39be1e00788aa87fb0f42514ae8dae10",
+          "source": {
+            "phase_blocks": [
+              0.0,
+              0.0,
+              0.0
+            ],
+            "resultant_strength": [
+              0.033060353569998036,
+              0.0963442865901082,
+              0.004843783412220639
+            ],
+            "abstained_axes": [
+              true,
+              true,
+              true
+            ],
+            "valid_patches": 22022,
+            "valid_patch_mask_sha256": "d3d8efa9b5150bd10de49a4e150dad6f1a0171d3cd51e843c90063e1fdc6c098",
+            "moved_vote_fraction": 0.0,
+            "original_alignment": {
+              "per_axis_fraction": [
+                0.4842782760868099,
+                0.46901812856282593,
+                0.5053063781254268
+              ],
+              "joint_fraction": 0.12058886002976703
+            },
+            "phase_alignment": {
+              "per_axis_fraction": [
+                0.4842782760868099,
+                0.46901812856282593,
+                0.5053063781254268
+              ],
+              "joint_fraction": 0.12058886002976703
+            },
+            "original_build_sha256": "7f7f4d22712cd355dbb19606c3b3004d0364a8a199b4e1cedce2eeec465030ef",
+            "phase_build_sha256": "7f7f4d22712cd355dbb19606c3b3004d0364a8a199b4e1cedce2eeec465030ef"
+          },
+          "preservation": {
+            "correct": {
+              "kept": 118,
+              "lost": 0,
+              "gained": 0
+            },
+            "own": {
+              "kept": 22,
+              "lost": 0,
+              "gained": 0
+            },
+            "correct_id": {
+              "kept": 39,
+              "lost": 0,
+              "gained": 0
+            },
+            "own_id": {
+              "kept": 9,
+              "lost": 0,
+              "gained": 0
+            },
+            "extras": {
+              "kept": 798,
+              "lost": 0,
+              "gained": 0
+            },
+            "source_winners": {
+              "kept": 916,
+              "lost": 0,
+              "gained": 0
+            }
+          }
+        },
+        {
+          "id": "screen-wall-18-v1-p1-left-afternoon",
+          "family": "screen-wall",
+          "frame_sha256": "ceea1a2c834ac449184346aeba28f257905e08a38188efc683a8a7db3f62e284",
+          "depth_sha256": "5da79ee7f54ff9fde930dc849aeea2e384b7319e13e22f0c1d6ce230d9a2b05f",
+          "source": {
+            "phase_blocks": [
+              0.0,
+              0.0,
+              0.0
+            ],
+            "resultant_strength": [
+              0.020183096378120952,
+              0.01814612977597093,
+              0.05061259284577366
+            ],
+            "abstained_axes": [
+              true,
+              true,
+              true
+            ],
+            "valid_patches": 22758,
+            "valid_patch_mask_sha256": "939f6f0f35143d73a3e89994994a76353a5c366e6f653189044f5a14a3417a23",
+            "moved_vote_fraction": 0.0,
+            "original_alignment": {
+              "per_axis_fraction": [
+                0.5133874185937535,
+                0.5110478952563812,
+                0.5340079593982021
+              ],
+              "joint_fraction": 0.1391738106455011
+            },
+            "phase_alignment": {
+              "per_axis_fraction": [
+                0.5133874185937535,
+                0.5110478952563812,
+                0.5340079593982021
+              ],
+              "joint_fraction": 0.1391738106455011
+            },
+            "original_build_sha256": "496cbe6004d0a244d0ae98a9d324833d13267f8633fad7a4b4a4e669a97029ea",
+            "phase_build_sha256": "496cbe6004d0a244d0ae98a9d324833d13267f8633fad7a4b4a4e669a97029ea"
+          },
+          "preservation": {
+            "correct": {
+              "kept": 124,
+              "lost": 0,
+              "gained": 0
+            },
+            "own": {
+              "kept": 22,
+              "lost": 0,
+              "gained": 0
+            },
+            "correct_id": {
+              "kept": 31,
+              "lost": 0,
+              "gained": 0
+            },
+            "own_id": {
+              "kept": 7,
+              "lost": 0,
+              "gained": 0
+            },
+            "extras": {
+              "kept": 700,
+              "lost": 0,
+              "gained": 0
+            },
+            "source_winners": {
+              "kept": 824,
+              "lost": 0,
+              "gained": 0
+            }
+          }
+        },
+        {
+          "id": "zigzag-wall-07-v0-p0-near-frontal-afternoon",
+          "family": "zigzag-wall",
+          "frame_sha256": "350ae646f0a57cd35356e2658dfb13b5af7ab4611c98cd7caba686084929d75e",
+          "depth_sha256": "1e04722935de6ee29d0cf9786eeb981f19a2272231261d1c83d0b4db1daef960",
+          "source": {
+            "phase_blocks": [
+              0.0,
+              0.0,
+              0.0
+            ],
+            "resultant_strength": [
+              0.014598871626116727,
+              0.013653518182277283,
+              0.08529552009883189
+            ],
+            "abstained_axes": [
+              true,
+              true,
+              true
+            ],
+            "valid_patches": 33485,
+            "valid_patch_mask_sha256": "ecd80d4193a021e55a8518930e3f1389bef151fe4527344c0943a3471465c803",
+            "moved_vote_fraction": 0.0,
+            "original_alignment": {
+              "per_axis_fraction": [
+                0.5090815571958778,
+                0.5065192625076687,
+                0.4718129036604337
+              ],
+              "joint_fraction": 0.12211500428274025
+            },
+            "phase_alignment": {
+              "per_axis_fraction": [
+                0.5090815571958778,
+                0.5065192625076687,
+                0.4718129036604337
+              ],
+              "joint_fraction": 0.12211500428274025
+            },
+            "original_build_sha256": "c18e394e8821b3fe04ff7066cc414a0f6d19d7bff6c47c7d75954eb976844175",
+            "phase_build_sha256": "c18e394e8821b3fe04ff7066cc414a0f6d19d7bff6c47c7d75954eb976844175"
+          },
+          "preservation": {
+            "correct": {
+              "kept": 84,
+              "lost": 0,
+              "gained": 0
+            },
+            "own": {
+              "kept": 13,
+              "lost": 0,
+              "gained": 0
+            },
+            "correct_id": {
+              "kept": 12,
+              "lost": 0,
+              "gained": 0
+            },
+            "own_id": {
+              "kept": 3,
+              "lost": 0,
+              "gained": 0
+            },
+            "extras": {
+              "kept": 423,
+              "lost": 0,
+              "gained": 0
+            },
+            "source_winners": {
+              "kept": 507,
+              "lost": 0,
+              "gained": 0
+            }
+          }
+        },
+        {
+          "id": "zigzag-wall-18-v1-p1-left-afternoon",
+          "family": "zigzag-wall",
+          "frame_sha256": "55fac8782f533a9cd55283a97906a65e525f0bb89c8db0ef5cdcfdb8d0465bcf",
+          "depth_sha256": "856fc4dc514b7da05f7de0c799819ea594a9b04bc6ec79ae9776d2244206b8a4",
+          "source": {
+            "phase_blocks": [
+              0.0,
+              0.0,
+              0.0
+            ],
+            "resultant_strength": [
+              0.07881091020214677,
+              0.014088264835206287,
+              0.0953701513229118
+            ],
+            "abstained_axes": [
+              true,
+              true,
+              true
+            ],
+            "valid_patches": 35051,
+            "valid_patch_mask_sha256": "382a4d70d8dee267ddc6b07a6e542d265895a4ba66705277901f03b881a5a146",
+            "moved_vote_fraction": 0.0,
+            "original_alignment": {
+              "per_axis_fraction": [
+                0.5492344208203342,
+                0.49841259011206945,
+                0.5273921833339588
+              ],
+              "joint_fraction": 0.1454900440650104
+            },
+            "phase_alignment": {
+              "per_axis_fraction": [
+                0.5492344208203342,
+                0.49841259011206945,
+                0.5273921833339588
+              ],
+              "joint_fraction": 0.1454900440650104
+            },
+            "original_build_sha256": "5650d50393fbe52ecf35e4b3f21b85be9ec4ef2df4173cf8cd47192ad93aa848",
+            "phase_build_sha256": "5650d50393fbe52ecf35e4b3f21b85be9ec4ef2df4173cf8cd47192ad93aa848"
+          },
+          "preservation": {
+            "correct": {
+              "kept": 163,
+              "lost": 0,
+              "gained": 0
+            },
+            "own": {
+              "kept": 6,
+              "lost": 0,
+              "gained": 0
+            },
+            "correct_id": {
+              "kept": 14,
+              "lost": 0,
+              "gained": 0
+            },
+            "own_id": {
+              "kept": 0,
+              "lost": 0,
+              "gained": 0
+            },
+            "extras": {
+              "kept": 678,
+              "lost": 0,
+              "gained": 0
+            },
+            "source_winners": {
+              "kept": 841,
+              "lost": 0,
+              "gained": 0
+            }
+          }
+        },
+        {
+          "id": "offset-piers-07-v0-p0-near-frontal-afternoon",
+          "family": "offset-piers",
+          "frame_sha256": "56577bbee36a9cc0dac995d99c45cf6e342f8de7ae98d66621b0335b99f1f5d8",
+          "depth_sha256": "2e6f7b2d654e0a5f33ab9f5cd6374482ef0b2d7fddc0ec3019ab3d09a5527965",
+          "source": {
+            "phase_blocks": [
+              0.0,
+              0.0,
+              0.0
+            ],
+            "resultant_strength": [
+              0.008658859675095299,
+              0.020405479819625545,
+              0.04353827276137754
+            ],
+            "abstained_axes": [
+              true,
+              true,
+              true
+            ],
+            "valid_patches": 35385,
+            "valid_patch_mask_sha256": "66d593fbdb0f9c142213fc7a47019284419369b6f1174d88bbc22df373cb3226",
+            "moved_vote_fraction": 0.0,
+            "original_alignment": {
+              "per_axis_fraction": [
+                0.4971982309702714,
+                0.4884566257671953,
+                0.5102529510970859
+              ],
+              "joint_fraction": 0.1239214423284785
+            },
+            "phase_alignment": {
+              "per_axis_fraction": [
+                0.4971982309702714,
+                0.4884566257671953,
+                0.5102529510970859
+              ],
+              "joint_fraction": 0.1239214423284785
+            },
+            "original_build_sha256": "977f2cac2c8fed8ffcbebffeeb41b6ab8052ebdda3daac06097a0e0fea5eb2c5",
+            "phase_build_sha256": "977f2cac2c8fed8ffcbebffeeb41b6ab8052ebdda3daac06097a0e0fea5eb2c5"
+          },
+          "preservation": {
+            "correct": {
+              "kept": 101,
+              "lost": 0,
+              "gained": 0
+            },
+            "own": {
+              "kept": 11,
+              "lost": 0,
+              "gained": 0
+            },
+            "correct_id": {
+              "kept": 53,
+              "lost": 0,
+              "gained": 0
+            },
+            "own_id": {
+              "kept": 6,
+              "lost": 0,
+              "gained": 0
+            },
+            "extras": {
+              "kept": 720,
+              "lost": 0,
+              "gained": 0
+            },
+            "source_winners": {
+              "kept": 821,
+              "lost": 0,
+              "gained": 0
+            }
+          }
+        },
+        {
+          "id": "offset-piers-18-v1-p1-left-afternoon",
+          "family": "offset-piers",
+          "frame_sha256": "0baf0be8db46eb0a9abab7bcd2e538b594b1121afb56a9ee848d5f58e1fb3037",
+          "depth_sha256": "aca557a479fd9b31ff72d72689362f5a942b5ba47d7f4eb94743eff10da2d50a",
+          "source": {
+            "phase_blocks": [
+              0.0,
+              0.0,
+              0.0
+            ],
+            "resultant_strength": [
+              0.052648880188143184,
+              0.007970783191076459,
+              0.02391613876839699
+            ],
+            "abstained_axes": [
+              true,
+              true,
+              true
+            ],
+            "valid_patches": 27745,
+            "valid_patch_mask_sha256": "d5b511941c64b2911f62e55164730880cca18d3c8bbc433ba7841f848c5a6e51",
+            "moved_vote_fraction": 0.0,
+            "original_alignment": {
+              "per_axis_fraction": [
+                0.4761286463314543,
+                0.5020237293768799,
+                0.4920660801427474
+              ],
+              "joint_fraction": 0.12417859808972753
+            },
+            "phase_alignment": {
+              "per_axis_fraction": [
+                0.4761286463314543,
+                0.5020237293768799,
+                0.4920660801427474
+              ],
+              "joint_fraction": 0.12417859808972753
+            },
+            "original_build_sha256": "c15534228fed02e18bf5fba635ad325857ab515737e6ef1463f80e549b219e02",
+            "phase_build_sha256": "c15534228fed02e18bf5fba635ad325857ab515737e6ef1463f80e549b219e02"
+          },
+          "preservation": {
+            "correct": {
+              "kept": 198,
+              "lost": 0,
+              "gained": 0
+            },
+            "own": {
+              "kept": 3,
+              "lost": 0,
+              "gained": 0
+            },
+            "correct_id": {
+              "kept": 1,
+              "lost": 0,
+              "gained": 0
+            },
+            "own_id": {
+              "kept": 0,
+              "lost": 0,
+              "gained": 0
+            },
+            "extras": {
+              "kept": 669,
+              "lost": 0,
+              "gained": 0
+            },
+            "source_winners": {
+              "kept": 867,
+              "lost": 0,
+              "gained": 0
+            }
+          }
+        },
+        {
+          "id": "cantilever-balcony-07-v0-p0-near-frontal-afternoon",
+          "family": "cantilever-balcony",
+          "frame_sha256": "dbd93ff250e37b6e3c15dbbaaa224f5ab76f09a93fc332bfeab36f038c7d3703",
+          "depth_sha256": "34cbc384666ad6d4990fa7aa97ca37e10600adfeba5c6757d701909593cd13d1",
+          "source": {
+            "phase_blocks": [
+              0.0,
+              0.0,
+              0.0
+            ],
+            "resultant_strength": [
+              0.008672967397510162,
+              0.06662266645107877,
+              0.021628299279641817
+            ],
+            "abstained_axes": [
+              true,
+              true,
+              true
+            ],
+            "valid_patches": 38384,
+            "valid_patch_mask_sha256": "bcb6a26028ce91b2a6d8ebf1dd3cfeeb3ee5f27b13c644ad2e41a7405cb868de",
+            "moved_vote_fraction": 0.0,
+            "original_alignment": {
+              "per_axis_fraction": [
+                0.504579498584178,
+                0.46169998364608406,
+                0.515915152817887
+              ],
+              "joint_fraction": 0.11716130019515604
+            },
+            "phase_alignment": {
+              "per_axis_fraction": [
+                0.504579498584178,
+                0.46169998364608406,
+                0.515915152817887
+              ],
+              "joint_fraction": 0.11716130019515604
+            },
+            "original_build_sha256": "b3c5b84f9cd52288b44fb9c118b9eac06029c86e2f2c35b12532a1d4c71b773c",
+            "phase_build_sha256": "b3c5b84f9cd52288b44fb9c118b9eac06029c86e2f2c35b12532a1d4c71b773c"
+          },
+          "preservation": {
+            "correct": {
+              "kept": 159,
+              "lost": 0,
+              "gained": 0
+            },
+            "own": {
+              "kept": 18,
+              "lost": 0,
+              "gained": 0
+            },
+            "correct_id": {
+              "kept": 1,
+              "lost": 0,
+              "gained": 0
+            },
+            "own_id": {
+              "kept": 0,
+              "lost": 0,
+              "gained": 0
+            },
+            "extras": {
+              "kept": 838,
+              "lost": 0,
+              "gained": 0
+            },
+            "source_winners": {
+              "kept": 997,
+              "lost": 0,
+              "gained": 0
+            }
+          }
+        },
+        {
+          "id": "cantilever-balcony-18-v1-p1-left-afternoon",
+          "family": "cantilever-balcony",
+          "frame_sha256": "7a04840cf298cae51e6f313d7f57b94f075b9f0704d83d980be704805c41ca49",
+          "depth_sha256": "2641114100c07d0e197b8a90fc859d0e7b8edb5d14c160712a3ad1d8cfbb6f8c",
+          "source": {
+            "phase_blocks": [
+              0.0,
+              0.0,
+              -0.061573320504985596
+            ],
+            "resultant_strength": [
+              0.0346546159921595,
+              0.01840040466414254,
+              0.10429181106665215
+            ],
+            "abstained_axes": [
+              true,
+              true,
+              false
+            ],
+            "valid_patches": 24126,
+            "valid_patch_mask_sha256": "5953359d46a0823943286b278e5551f36b24cb7e614cafe8a719b794e1566b66",
+            "moved_vote_fraction": 0.05197712011937329,
+            "original_alignment": {
+              "per_axis_fraction": [
+                0.4813673602155003,
+                0.5083329496654415,
+                0.5621912995718864
+              ],
+              "joint_fraction": 0.13392926520730156
+            },
+            "phase_alignment": {
+              "per_axis_fraction": [
+                0.4813673602155003,
+                0.5083329496654415,
+                0.570155571686612
+              ],
+              "joint_fraction": 0.13396028420592415
+            },
+            "original_build_sha256": "7618c1e918b74b33e655cb88d4c7f9e572c62e6c2e74020bd17caab754157c7f",
+            "phase_build_sha256": "21cb62541fdd19e93dee980fabb75a4849624ba0e4f56724da84dc723768db9f"
+          },
+          "preservation": {
+            "correct": {
+              "kept": 198,
+              "lost": 6,
+              "gained": 4
+            },
+            "own": {
+              "kept": 15,
+              "lost": 0,
+              "gained": 0
+            },
+            "correct_id": {
+              "kept": 16,
+              "lost": 3,
+              "gained": 0
+            },
+            "own_id": {
+              "kept": 1,
+              "lost": 0,
+              "gained": 0
+            },
+            "extras": {
+              "kept": 525,
+              "lost": 11,
+              "gained": 9
+            },
+            "source_winners": {
+              "kept": 569,
+              "lost": 171,
+              "gained": 167
+            }
+          }
+        },
+        {
+          "id": "hip-roof-07-v0-p0-near-frontal-afternoon",
+          "family": "hip-roof",
+          "frame_sha256": "59526faa9464f2f83ca987e9eec80baa0281eae1dfcb0770ddf4bb5ae0c21731",
+          "depth_sha256": "1d2a705cb9cbec95b12bc3cf2581013f4765de8b4f5785094e6cbe1f3f6e5373",
+          "source": {
+            "phase_blocks": [
+              0.0,
+              0.0,
+              0.0
+            ],
+            "resultant_strength": [
+              0.0034832914463035947,
+              0.06695587322111565,
+              0.05077066848153766
+            ],
+            "abstained_axes": [
+              true,
+              true,
+              true
+            ],
+            "valid_patches": 30020,
+            "valid_patch_mask_sha256": "5d2ce10c6fa56ac78ed77258f083a1576c8164d436832c44a79343e58e6be9b9",
+            "moved_vote_fraction": 0.0,
+            "original_alignment": {
+              "per_axis_fraction": [
+                0.5013954173107518,
+                0.4985160080510033,
+                0.49467737248734023
+              ],
+              "joint_fraction": 0.12973664995170345
+            },
+            "phase_alignment": {
+              "per_axis_fraction": [
+                0.5013954173107518,
+                0.4985160080510033,
+                0.49467737248734023
+              ],
+              "joint_fraction": 0.12973664995170345
+            },
+            "original_build_sha256": "abf4295ab007b4efd102a4ceb53f5d2463af5c022741172c0206e3391303e0f6",
+            "phase_build_sha256": "abf4295ab007b4efd102a4ceb53f5d2463af5c022741172c0206e3391303e0f6"
+          },
+          "preservation": {
+            "correct": {
+              "kept": 142,
+              "lost": 0,
+              "gained": 0
+            },
+            "own": {
+              "kept": 34,
+              "lost": 0,
+              "gained": 0
+            },
+            "correct_id": {
+              "kept": 31,
+              "lost": 0,
+              "gained": 0
+            },
+            "own_id": {
+              "kept": 3,
+              "lost": 0,
+              "gained": 0
+            },
+            "extras": {
+              "kept": 420,
+              "lost": 0,
+              "gained": 0
+            },
+            "source_winners": {
+              "kept": 562,
+              "lost": 0,
+              "gained": 0
+            }
+          }
+        },
+        {
+          "id": "hip-roof-18-v1-p1-left-afternoon",
+          "family": "hip-roof",
+          "frame_sha256": "ad74f16ed5e77857890f7156996d9d06b2613aa966f69c208aada5e714801bf9",
+          "depth_sha256": "c374c824e74e4d6b6853ac7a73f50049dd496ce2363ae744572a45ca78d2e973",
+          "source": {
+            "phase_blocks": [
+              0.0,
+              0.0,
+              0.0
+            ],
+            "resultant_strength": [
+              0.008927195009034857,
+              0.03257229660945069,
+              0.03241848763823232
+            ],
+            "abstained_axes": [
+              true,
+              true,
+              true
+            ],
+            "valid_patches": 26537,
+            "valid_patch_mask_sha256": "d3c7900a9e0973d11717d5afa9ce957dd64a356120f897fb4f0a54b5419cfa21",
+            "moved_vote_fraction": 0.0,
+            "original_alignment": {
+              "per_axis_fraction": [
+                0.49918916614163505,
+                0.5137224995689249,
+                0.5063337163327412
+              ],
+              "joint_fraction": 0.1354653191537074
+            },
+            "phase_alignment": {
+              "per_axis_fraction": [
+                0.49918916614163505,
+                0.5137224995689249,
+                0.5063337163327412
+              ],
+              "joint_fraction": 0.1354653191537074
+            },
+            "original_build_sha256": "325c00f4382d3878ef60073d91fbdc6d03488ec8a5246de4d3da7b060e0630c4",
+            "phase_build_sha256": "325c00f4382d3878ef60073d91fbdc6d03488ec8a5246de4d3da7b060e0630c4"
+          },
+          "preservation": {
+            "correct": {
+              "kept": 187,
+              "lost": 0,
+              "gained": 0
+            },
+            "own": {
+              "kept": 31,
+              "lost": 0,
+              "gained": 0
+            },
+            "correct_id": {
+              "kept": 32,
+              "lost": 0,
+              "gained": 0
+            },
+            "own_id": {
+              "kept": 0,
+              "lost": 0,
+              "gained": 0
+            },
+            "extras": {
+              "kept": 538,
+              "lost": 0,
+              "gained": 0
+            },
+            "source_winners": {
+              "kept": 725,
+              "lost": 0,
+              "gained": 0
+            }
+          }
+        },
+        {
+          "id": "covered-bridge-07-v0-p0-near-frontal-afternoon",
+          "family": "covered-bridge",
+          "frame_sha256": "1cb04d7dc457cb3881e84c28f46e078754177ac193427d8627a5ffdd5625daf8",
+          "depth_sha256": "fefa2df13a54ec92a996cb6ce11a1db24453acbb956711ee91857278e23a84a0",
+          "source": {
+            "phase_blocks": [
+              0.0,
+              0.0,
+              0.0
+            ],
+            "resultant_strength": [
+              0.025373407976303594,
+              0.04392923748284328,
+              0.055108539433289354
+            ],
+            "abstained_axes": [
+              true,
+              true,
+              true
+            ],
+            "valid_patches": 23566,
+            "valid_patch_mask_sha256": "36dbb58256c4838698da23d86d6681604c636679d542b45d030d7e6041012546",
+            "moved_vote_fraction": 0.0,
+            "original_alignment": {
+              "per_axis_fraction": [
+                0.5075500830449344,
+                0.5195268232503946,
+                0.5072094736093029
+              ],
+              "joint_fraction": 0.13598191098713464
+            },
+            "phase_alignment": {
+              "per_axis_fraction": [
+                0.5075500830449344,
+                0.5195268232503946,
+                0.5072094736093029
+              ],
+              "joint_fraction": 0.13598191098713464
+            },
+            "original_build_sha256": "6a4cceef3c5b3a211e63b1424db82822b3b2e6d95d24b0f2bffb04972387e558",
+            "phase_build_sha256": "6a4cceef3c5b3a211e63b1424db82822b3b2e6d95d24b0f2bffb04972387e558"
+          },
+          "preservation": {
+            "correct": {
+              "kept": 79,
+              "lost": 0,
+              "gained": 0
+            },
+            "own": {
+              "kept": 11,
+              "lost": 0,
+              "gained": 0
+            },
+            "correct_id": {
+              "kept": 0,
+              "lost": 0,
+              "gained": 0
+            },
+            "own_id": {
+              "kept": 0,
+              "lost": 0,
+              "gained": 0
+            },
+            "extras": {
+              "kept": 623,
+              "lost": 0,
+              "gained": 0
+            },
+            "source_winners": {
+              "kept": 702,
+              "lost": 0,
+              "gained": 0
+            }
+          }
+        },
+        {
+          "id": "covered-bridge-18-v1-p1-left-afternoon",
+          "family": "covered-bridge",
+          "frame_sha256": "62e19737e50d1ab3504da008cbaabebe598a8798c42458d9e4f7b78139c4078c",
+          "depth_sha256": "03df03686a125e59381fc5430348e1b5534a4453e8daf140dbdb316e6d868bb2",
+          "source": {
+            "phase_blocks": [
+              0.0,
+              0.0,
+              0.0
+            ],
+            "resultant_strength": [
+              0.04998747739714824,
+              0.01593771902120549,
+              0.03526165195825472
+            ],
+            "abstained_axes": [
+              true,
+              true,
+              true
+            ],
+            "valid_patches": 19338,
+            "valid_patch_mask_sha256": "c793dcfca55460feb109976d0f459e9e87597d6e82d77bbacc52193fc9b33956",
+            "moved_vote_fraction": 0.0,
+            "original_alignment": {
+              "per_axis_fraction": [
+                0.528677181235221,
+                0.48713658388381004,
+                0.5053012674392525
+              ],
+              "joint_fraction": 0.131913114009457
+            },
+            "phase_alignment": {
+              "per_axis_fraction": [
+                0.528677181235221,
+                0.48713658388381004,
+                0.5053012674392525
+              ],
+              "joint_fraction": 0.131913114009457
+            },
+            "original_build_sha256": "8e7e671d7308ec82ca2164b09bb23b2748ae7dc2bf8b0623b0fab47e6847139a",
+            "phase_build_sha256": "8e7e671d7308ec82ca2164b09bb23b2748ae7dc2bf8b0623b0fab47e6847139a"
+          },
+          "preservation": {
+            "correct": {
+              "kept": 105,
+              "lost": 0,
+              "gained": 0
+            },
+            "own": {
+              "kept": 6,
+              "lost": 0,
+              "gained": 0
+            },
+            "correct_id": {
+              "kept": 0,
+              "lost": 0,
+              "gained": 0
+            },
+            "own_id": {
+              "kept": 0,
+              "lost": 0,
+              "gained": 0
+            },
+            "extras": {
+              "kept": 694,
+              "lost": 0,
+              "gained": 0
+            },
+            "source_winners": {
+              "kept": 799,
+              "lost": 0,
+              "gained": 0
+            }
+          }
+        },
+        {
+          "id": "staggered-pavilions-07-v0-p0-near-frontal-afternoon",
+          "family": "staggered-pavilions",
+          "frame_sha256": "59c14f3ab297b5f618dbe3a2099b64f9bb1056f1456414696b9980d8c1a3ef55",
+          "depth_sha256": "b658c91cc582f979b11d9d9356e18f308a9f80e98c2e2a53f5eca4bd58293aa9",
+          "source": {
+            "phase_blocks": [
+              0.0,
+              0.0,
+              0.0
+            ],
+            "resultant_strength": [
+              0.006470881916800526,
+              0.06353731053648992,
+              0.04113985223239386
+            ],
+            "abstained_axes": [
+              true,
+              true,
+              true
+            ],
+            "valid_patches": 26990,
+            "valid_patch_mask_sha256": "52d4b0ba56a00dbd40238c0bb84cc5915142dfd2933fd93f11ee9f9d2c775a38",
+            "moved_vote_fraction": 0.0,
+            "original_alignment": {
+              "per_axis_fraction": [
+                0.5015830157950655,
+                0.4637705447571218,
+                0.4741209374083232
+              ],
+              "joint_fraction": 0.11215508459227365
+            },
+            "phase_alignment": {
+              "per_axis_fraction": [
+                0.5015830157950655,
+                0.4637705447571218,
+                0.4741209374083232
+              ],
+              "joint_fraction": 0.11215508459227365
+            },
+            "original_build_sha256": "0eb845a4a0ae6115e989b452065088d0a5ec5252385d80e8ee72e884a1caf3de",
+            "phase_build_sha256": "0eb845a4a0ae6115e989b452065088d0a5ec5252385d80e8ee72e884a1caf3de"
+          },
+          "preservation": {
+            "correct": {
+              "kept": 136,
+              "lost": 0,
+              "gained": 0
+            },
+            "own": {
+              "kept": 14,
+              "lost": 0,
+              "gained": 0
+            },
+            "correct_id": {
+              "kept": 35,
+              "lost": 0,
+              "gained": 0
+            },
+            "own_id": {
+              "kept": 0,
+              "lost": 0,
+              "gained": 0
+            },
+            "extras": {
+              "kept": 521,
+              "lost": 0,
+              "gained": 0
+            },
+            "source_winners": {
+              "kept": 657,
+              "lost": 0,
+              "gained": 0
+            }
+          }
+        },
+        {
+          "id": "staggered-pavilions-18-v1-p1-left-afternoon",
+          "family": "staggered-pavilions",
+          "frame_sha256": "7a5b7e6a81ee28bbdb121b33fbb6f1fc5bd20c861370a857174efd354b02b552",
+          "depth_sha256": "3c3631f14c6dd055531e9b54aeb52b6108c4519fbd474648494244cd1c03e72e",
+          "source": {
+            "phase_blocks": [
+              0.0,
+              0.0,
+              0.0
+            ],
+            "resultant_strength": [
+              0.015047744972279837,
+              0.007675156255909778,
+              0.06827329933605206
+            ],
+            "abstained_axes": [
+              true,
+              true,
+              true
+            ],
+            "valid_patches": 24804,
+            "valid_patch_mask_sha256": "114bdc048e46d3067918cea842876218ec83aec228b2878ce8b3337ed4dd44be",
+            "moved_vote_fraction": 0.0,
+            "original_alignment": {
+              "per_axis_fraction": [
+                0.5081443184137032,
+                0.49301578050940803,
+                0.5444641507958267
+              ],
+              "joint_fraction": 0.13597909984424197
+            },
+            "phase_alignment": {
+              "per_axis_fraction": [
+                0.5081443184137032,
+                0.49301578050940803,
+                0.5444641507958267
+              ],
+              "joint_fraction": 0.13597909984424197
+            },
+            "original_build_sha256": "65f654fd4722130f3b1f3e1e8fd90faad806e3912bffed20e5eda2fa082709c6",
+            "phase_build_sha256": "65f654fd4722130f3b1f3e1e8fd90faad806e3912bffed20e5eda2fa082709c6"
+          },
+          "preservation": {
+            "correct": {
+              "kept": 242,
+              "lost": 0,
+              "gained": 0
+            },
+            "own": {
+              "kept": 31,
+              "lost": 0,
+              "gained": 0
+            },
+            "correct_id": {
+              "kept": 37,
+              "lost": 0,
+              "gained": 0
+            },
+            "own_id": {
+              "kept": 4,
+              "lost": 0,
+              "gained": 0
+            },
+            "extras": {
+              "kept": 502,
+              "lost": 0,
+              "gained": 0
+            },
+            "source_winners": {
+              "kept": 744,
+              "lost": 0,
+              "gained": 0
+            }
+          }
+        },
+        {
+          "id": "staggered-monuments-07-v0-p0-near-frontal-afternoon",
+          "family": "staggered-monuments",
+          "frame_sha256": "f312417da9c32410fa7b32ce2a71018bfb63f66a200d525271cc5724ffc8b4ff",
+          "depth_sha256": "17cc19d013f3573fce0e6029d43df26990b94951f11e9a6b773694b0bb5431f3",
+          "source": {
+            "phase_blocks": [
+              0.0,
+              0.0,
+              0.042803764693002844
+            ],
+            "resultant_strength": [
+              0.022559578119756927,
+              0.07789663852233088,
+              0.14927512447506236
+            ],
+            "abstained_axes": [
+              true,
+              true,
+              false
+            ],
+            "valid_patches": 11052,
+            "valid_patch_mask_sha256": "7121ce8c4eb6b803c55fd2fd7fa8cf6e924cdd01e7431a887e5c0771e5c8c63a",
+            "moved_vote_fraction": 0.026963445530220776,
+            "original_alignment": {
+              "per_axis_fraction": [
+                0.48790907747926254,
+                0.4883671879566337,
+                0.5987609407754784
+              ],
+              "joint_fraction": 0.13873270712323876
+            },
+            "phase_alignment": {
+              "per_axis_fraction": [
+                0.48790907747926254,
+                0.4883671879566337,
+                0.6029372657256814
+              ],
+              "joint_fraction": 0.1416449397349717
+            },
+            "original_build_sha256": "23e7547df37159a3ea02d9dc561e35ac8b8c2d57eb59e89bf2f781ac3c186680",
+            "phase_build_sha256": "fb6269ff1e7953c0317989ca6bf689d4c7460960481ef0aa9a7bd949eda36551"
+          },
+          "preservation": {
+            "correct": {
+              "kept": 29,
+              "lost": 1,
+              "gained": 1
+            },
+            "own": {
+              "kept": 8,
+              "lost": 1,
+              "gained": 1
+            },
+            "correct_id": {
+              "kept": 0,
+              "lost": 0,
+              "gained": 0
+            },
+            "own_id": {
+              "kept": 0,
+              "lost": 0,
+              "gained": 0
+            },
+            "extras": {
+              "kept": 296,
+              "lost": 3,
+              "gained": 8
+            },
+            "source_winners": {
+              "kept": 294,
+              "lost": 35,
+              "gained": 40
+            }
+          }
+        },
+        {
+          "id": "staggered-monuments-18-v1-p1-left-afternoon",
+          "family": "staggered-monuments",
+          "frame_sha256": "911b90399f658d05986e5aa51c0d8d698dd9a47778a832d87b087b98572630e9",
+          "depth_sha256": "ff50f0575135e75cca07d31922b51a139d3a374aeda0e3f64a72bf77840f5a2f",
+          "source": {
+            "phase_blocks": [
+              0.3566467970982413,
+              0.027795304000473364,
+              0.3407917739468167
+            ],
+            "resultant_strength": [
+              0.1304256619143123,
+              0.11814584175458762,
+              0.12623945579048806
+            ],
+            "abstained_axes": [
+              false,
+              false,
+              false
+            ],
+            "valid_patches": 6965,
+            "valid_patch_mask_sha256": "a76d156c77b5803a825e4f0e371e8ca0c3675328ad14d6990a60aa08a802715f",
+            "moved_vote_fraction": 0.5606604450825556,
+            "original_alignment": {
+              "per_axis_fraction": [
+                0.4383600167664627,
+                0.575842510836098,
+                0.4497106075434418
+              ],
+              "joint_fraction": 0.11525332570187914
+            },
+            "phase_alignment": {
+              "per_axis_fraction": [
+                0.5789479853513503,
+                0.5734216584009981,
+                0.5754115812506173
+              ],
+              "joint_fraction": 0.18482305148625336
+            },
+            "original_build_sha256": "d2b0d1865b15829b2fed3b841b7bfa21f445bc8ddea86baa150ba9e988cfd500",
+            "phase_build_sha256": "e260a88f10cffab636ebcab84217d1198fc629c1326d875c177cba1578e416bb"
+          },
+          "preservation": {
+            "correct": {
+              "kept": 30,
+              "lost": 7,
+              "gained": 6
+            },
+            "own": {
+              "kept": 5,
+              "lost": 6,
+              "gained": 0
+            },
+            "correct_id": {
+              "kept": 2,
+              "lost": 0,
+              "gained": 0
+            },
+            "own_id": {
+              "kept": 1,
+              "lost": 1,
+              "gained": 0
+            },
+            "extras": {
+              "kept": 161,
+              "lost": 87,
+              "gained": 81
+            },
+            "source_winners": {
+              "kept": 69,
+              "lost": 216,
+              "gained": 209
+            }
+          }
+        }
+      ],
+      "preservation": {
+        "correct": {
+          "kept": 2095,
+          "lost": 14,
+          "gained": 11
+        },
+        "own": {
+          "kept": 250,
+          "lost": 7,
+          "gained": 1
+        },
+        "correct_id": {
+          "kept": 304,
+          "lost": 3,
+          "gained": 0
+        },
+        "own_id": {
+          "kept": 34,
+          "lost": 1,
+          "gained": 0
+        },
+        "extras": {
+          "kept": 9106,
+          "lost": 101,
+          "gained": 98
+        },
+        "source_winners": {
+          "kept": 10894,
+          "lost": 422,
+          "gained": 416
+        }
+      },
+      "arms": {
+        "strongest_patch": {
+          "correct": 2109,
+          "missing": 2456,
+          "extras": 9207,
+          "correct_id": 307,
+          "own": 257,
+          "own_id": 35,
+          "placement_f1": 0.2656004029972924,
+          "typed_f1": 0.038662552735973806,
+          "frames": [
+            {
+              "id": "screen-wall-07-v0-p0-near-frontal-afternoon",
+              "family": "screen-wall",
+              "registration": [
+                5009,
+                143,
+                18
+              ],
+              "correct": 118,
+              "missing": 188,
+              "extras": 798,
+              "correct_id": 39,
+              "position_id_f1": 0.06382978723404255,
+              "own": 22,
+              "own_id": 9
+            },
+            {
+              "id": "screen-wall-18-v1-p1-left-afternoon",
+              "family": "screen-wall",
+              "registration": [
+                6143,
+                158,
+                15
+              ],
+              "correct": 124,
+              "missing": 188,
+              "extras": 700,
+              "correct_id": 31,
+              "position_id_f1": 0.05457746478873239,
+              "own": 22,
+              "own_id": 7
+            },
+            {
+              "id": "zigzag-wall-07-v0-p0-near-frontal-afternoon",
+              "family": "zigzag-wall",
+              "registration": [
+                394,
+                155,
+                14
+              ],
+              "correct": 84,
+              "missing": 65,
+              "extras": 423,
+              "correct_id": 12,
+              "position_id_f1": 0.036585365853658534,
+              "own": 13,
+              "own_id": 3
+            },
+            {
+              "id": "zigzag-wall-18-v1-p1-left-afternoon",
+              "family": "zigzag-wall",
+              "registration": [
+                1534,
+                156,
+                10
+              ],
+              "correct": 163,
+              "missing": 75,
+              "extras": 678,
+              "correct_id": 14,
+              "position_id_f1": 0.025949953660797033,
+              "own": 6,
+              "own_id": 0
+            },
+            {
+              "id": "offset-piers-07-v0-p0-near-frontal-afternoon",
+              "family": "offset-piers",
+              "registration": [
+                8072,
+                153,
+                14
+              ],
+              "correct": 101,
+              "missing": 62,
+              "extras": 720,
+              "correct_id": 53,
+              "position_id_f1": 0.10772357723577236,
+              "own": 11,
+              "own_id": 6
+            },
+            {
+              "id": "offset-piers-18-v1-p1-left-afternoon",
+              "family": "offset-piers",
+              "registration": [
+                9225,
+                158,
+                13
+              ],
+              "correct": 198,
+              "missing": 98,
+              "extras": 669,
+              "correct_id": 1,
+              "position_id_f1": 0.0017196904557179708,
+              "own": 3,
+              "own_id": 0
+            },
+            {
+              "id": "cantilever-balcony-07-v0-p0-near-frontal-afternoon",
+              "family": "cantilever-balcony",
+              "registration": [
+                3455,
+                143,
+                15
+              ],
+              "correct": 159,
+              "missing": 112,
+              "extras": 838,
+              "correct_id": 1,
+              "position_id_f1": 0.0015772870662460567,
+              "own": 18,
+              "own_id": 0
+            },
+            {
+              "id": "cantilever-balcony-18-v1-p1-left-afternoon",
+              "family": "cantilever-balcony",
+              "registration": [
+                4609,
+                152,
+                14
+              ],
+              "correct": 204,
+              "missing": 172,
+              "extras": 536,
+              "correct_id": 19,
+              "position_id_f1": 0.034050179211469536,
+              "own": 15,
+              "own_id": 1
+            },
+            {
+              "id": "hip-roof-07-v0-p0-near-frontal-afternoon",
+              "family": "hip-roof",
+              "registration": [
+                11142,
+                157,
+                9
+              ],
+              "correct": 142,
+              "missing": 160,
+              "extras": 420,
+              "correct_id": 31,
+              "position_id_f1": 0.07175925925925926,
+              "own": 34,
+              "own_id": 3
+            },
+            {
+              "id": "hip-roof-18-v1-p1-left-afternoon",
+              "family": "hip-roof",
+              "registration": [
+                12299,
+                161,
+                16
+              ],
+              "correct": 187,
+              "missing": 238,
+              "extras": 538,
+              "correct_id": 32,
+              "position_id_f1": 0.05565217391304348,
+              "own": 31,
+              "own_id": 0
+            },
+            {
+              "id": "covered-bridge-07-v0-p0-near-frontal-afternoon",
+              "family": "covered-bridge",
+              "registration": [
+                6528,
+                149,
+                12
+              ],
+              "correct": 79,
+              "missing": 85,
+              "extras": 623,
+              "correct_id": 0,
+              "position_id_f1": 0.0,
+              "own": 11,
+              "own_id": 0
+            },
+            {
+              "id": "covered-bridge-18-v1-p1-left-afternoon",
+              "family": "covered-bridge",
+              "registration": [
+                7680,
+                151,
+                13
+              ],
+              "correct": 105,
+              "missing": 127,
+              "extras": 694,
+              "correct_id": 0,
+              "position_id_f1": 0.0,
+              "own": 6,
+              "own_id": 0
+            },
+            {
+              "id": "staggered-pavilions-07-v0-p0-near-frontal-afternoon",
+              "family": "staggered-pavilions",
+              "registration": [
+                1926,
+                158,
+                16
+              ],
+              "correct": 136,
+              "missing": 311,
+              "extras": 521,
+              "correct_id": 35,
+              "position_id_f1": 0.06340579710144928,
+              "own": 14,
+              "own_id": 0
+            },
+            {
+              "id": "staggered-pavilions-18-v1-p1-left-afternoon",
+              "family": "staggered-pavilions",
+              "registration": [
+                3076,
+                147,
+                12
+              ],
+              "correct": 242,
+              "missing": 482,
+              "extras": 502,
+              "correct_id": 37,
+              "position_id_f1": 0.05040871934604905,
+              "own": 31,
+              "own_id": 4
+            },
+            {
+              "id": "staggered-monuments-07-v0-p0-near-frontal-afternoon",
+              "family": "staggered-monuments",
+              "registration": [
+                9598,
+                155,
+                18
+              ],
+              "correct": 30,
+              "missing": 43,
+              "extras": 299,
+              "correct_id": 0,
+              "position_id_f1": 0.0,
+              "own": 9,
+              "own_id": 0
+            },
+            {
+              "id": "staggered-monuments-18-v1-p1-left-afternoon",
+              "family": "staggered-monuments",
+              "registration": [
+                10754,
+                155,
+                19
+              ],
+              "correct": 37,
+              "missing": 50,
+              "extras": 248,
+              "correct_id": 2,
+              "position_id_f1": 0.010752688172043012,
+              "own": 11,
+              "own_id": 2
+            }
+          ],
+          "families": {
+            "cantilever-balcony": {
+              "correct": 363,
+              "missing": 284,
+              "extras": 1374,
+              "correct_id": 20,
+              "own": 33,
+              "own_id": 1,
+              "placement_f1": 0.30453020134228187,
+              "typed_f1": 0.016778523489932886
+            },
+            "covered-bridge": {
+              "correct": 184,
+              "missing": 212,
+              "extras": 1317,
+              "correct_id": 0,
+              "own": 17,
+              "own_id": 0,
+              "placement_f1": 0.19399051133368478,
+              "typed_f1": 0.0
+            },
+            "hip-roof": {
+              "correct": 329,
+              "missing": 398,
+              "extras": 958,
+              "correct_id": 63,
+              "own": 65,
+              "own_id": 3,
+              "placement_f1": 0.32671300893743793,
+              "typed_f1": 0.06256206554121152
+            },
+            "offset-piers": {
+              "correct": 299,
+              "missing": 160,
+              "extras": 1389,
+              "correct_id": 54,
+              "own": 14,
+              "own_id": 6,
+              "placement_f1": 0.27852817885421516,
+              "typed_f1": 0.05030274802049371
+            },
+            "screen-wall": {
+              "correct": 242,
+              "missing": 376,
+              "extras": 1498,
+              "correct_id": 70,
+              "own": 44,
+              "own_id": 16,
+              "placement_f1": 0.20525869380831213,
+              "typed_f1": 0.05937234944868533
+            },
+            "staggered-monuments": {
+              "correct": 67,
+              "missing": 93,
+              "extras": 547,
+              "correct_id": 2,
+              "own": 20,
+              "own_id": 2,
+              "placement_f1": 0.1731266149870801,
+              "typed_f1": 0.00516795865633075
+            },
+            "staggered-pavilions": {
+              "correct": 378,
+              "missing": 793,
+              "extras": 1023,
+              "correct_id": 72,
+              "own": 45,
+              "own_id": 4,
+              "placement_f1": 0.2939346811819596,
+              "typed_f1": 0.05598755832037325
+            },
+            "zigzag-wall": {
+              "correct": 247,
+              "missing": 140,
+              "extras": 1101,
+              "correct_id": 26,
+              "own": 19,
+              "own_id": 3,
+              "placement_f1": 0.28472622478386167,
+              "typed_f1": 0.029971181556195964
+            }
+          }
+        },
+        "circular_phase": {
+          "correct": 2106,
+          "missing": 2459,
+          "extras": 9204,
+          "correct_id": 304,
+          "own": 251,
+          "own_id": 34,
+          "placement_f1": 0.2653228346456693,
+          "typed_f1": 0.0382992125984252,
+          "frames": [
+            {
+              "id": "screen-wall-07-v0-p0-near-frontal-afternoon",
+              "family": "screen-wall",
+              "registration": [
+                5009,
+                143,
+                18
+              ],
+              "correct": 118,
+              "correct_id": 39,
+              "own": 22,
+              "own_id": 9,
+              "extras": 798,
+              "missing": 188,
+              "position_id_f1": 0.06382978723404255
+            },
+            {
+              "id": "screen-wall-18-v1-p1-left-afternoon",
+              "family": "screen-wall",
+              "registration": [
+                6143,
+                158,
+                15
+              ],
+              "correct": 124,
+              "correct_id": 31,
+              "own": 22,
+              "own_id": 7,
+              "extras": 700,
+              "missing": 188,
+              "position_id_f1": 0.05457746478873239
+            },
+            {
+              "id": "zigzag-wall-07-v0-p0-near-frontal-afternoon",
+              "family": "zigzag-wall",
+              "registration": [
+                394,
+                155,
+                14
+              ],
+              "correct": 84,
+              "correct_id": 12,
+              "own": 13,
+              "own_id": 3,
+              "extras": 423,
+              "missing": 65,
+              "position_id_f1": 0.036585365853658534
+            },
+            {
+              "id": "zigzag-wall-18-v1-p1-left-afternoon",
+              "family": "zigzag-wall",
+              "registration": [
+                1534,
+                156,
+                10
+              ],
+              "correct": 163,
+              "correct_id": 14,
+              "own": 6,
+              "own_id": 0,
+              "extras": 678,
+              "missing": 75,
+              "position_id_f1": 0.025949953660797033
+            },
+            {
+              "id": "offset-piers-07-v0-p0-near-frontal-afternoon",
+              "family": "offset-piers",
+              "registration": [
+                8072,
+                153,
+                14
+              ],
+              "correct": 101,
+              "correct_id": 53,
+              "own": 11,
+              "own_id": 6,
+              "extras": 720,
+              "missing": 62,
+              "position_id_f1": 0.10772357723577236
+            },
+            {
+              "id": "offset-piers-18-v1-p1-left-afternoon",
+              "family": "offset-piers",
+              "registration": [
+                9225,
+                158,
+                13
+              ],
+              "correct": 198,
+              "correct_id": 1,
+              "own": 3,
+              "own_id": 0,
+              "extras": 669,
+              "missing": 98,
+              "position_id_f1": 0.0017196904557179708
+            },
+            {
+              "id": "cantilever-balcony-07-v0-p0-near-frontal-afternoon",
+              "family": "cantilever-balcony",
+              "registration": [
+                3455,
+                143,
+                15
+              ],
+              "correct": 159,
+              "correct_id": 1,
+              "own": 18,
+              "own_id": 0,
+              "extras": 838,
+              "missing": 112,
+              "position_id_f1": 0.0015772870662460567
+            },
+            {
+              "id": "cantilever-balcony-18-v1-p1-left-afternoon",
+              "family": "cantilever-balcony",
+              "registration": [
+                4609,
+                152,
+                14
+              ],
+              "correct": 202,
+              "correct_id": 16,
+              "own": 15,
+              "own_id": 1,
+              "extras": 534,
+              "missing": 174,
+              "position_id_f1": 0.02877697841726619
+            },
+            {
+              "id": "hip-roof-07-v0-p0-near-frontal-afternoon",
+              "family": "hip-roof",
+              "registration": [
+                11142,
+                157,
+                9
+              ],
+              "correct": 142,
+              "correct_id": 31,
+              "own": 34,
+              "own_id": 3,
+              "extras": 420,
+              "missing": 160,
+              "position_id_f1": 0.07175925925925926
+            },
+            {
+              "id": "hip-roof-18-v1-p1-left-afternoon",
+              "family": "hip-roof",
+              "registration": [
+                12299,
+                161,
+                16
+              ],
+              "correct": 187,
+              "correct_id": 32,
+              "own": 31,
+              "own_id": 0,
+              "extras": 538,
+              "missing": 238,
+              "position_id_f1": 0.05565217391304348
+            },
+            {
+              "id": "covered-bridge-07-v0-p0-near-frontal-afternoon",
+              "family": "covered-bridge",
+              "registration": [
+                6528,
+                149,
+                12
+              ],
+              "correct": 79,
+              "correct_id": 0,
+              "own": 11,
+              "own_id": 0,
+              "extras": 623,
+              "missing": 85,
+              "position_id_f1": 0.0
+            },
+            {
+              "id": "covered-bridge-18-v1-p1-left-afternoon",
+              "family": "covered-bridge",
+              "registration": [
+                7680,
+                151,
+                13
+              ],
+              "correct": 105,
+              "correct_id": 0,
+              "own": 6,
+              "own_id": 0,
+              "extras": 694,
+              "missing": 127,
+              "position_id_f1": 0.0
+            },
+            {
+              "id": "staggered-pavilions-07-v0-p0-near-frontal-afternoon",
+              "family": "staggered-pavilions",
+              "registration": [
+                1926,
+                158,
+                16
+              ],
+              "correct": 136,
+              "correct_id": 35,
+              "own": 14,
+              "own_id": 0,
+              "extras": 521,
+              "missing": 311,
+              "position_id_f1": 0.06340579710144928
+            },
+            {
+              "id": "staggered-pavilions-18-v1-p1-left-afternoon",
+              "family": "staggered-pavilions",
+              "registration": [
+                3076,
+                147,
+                12
+              ],
+              "correct": 242,
+              "correct_id": 37,
+              "own": 31,
+              "own_id": 4,
+              "extras": 502,
+              "missing": 482,
+              "position_id_f1": 0.05040871934604905
+            },
+            {
+              "id": "staggered-monuments-07-v0-p0-near-frontal-afternoon",
+              "family": "staggered-monuments",
+              "registration": [
+                9598,
+                155,
+                18
+              ],
+              "correct": 30,
+              "correct_id": 0,
+              "own": 9,
+              "own_id": 0,
+              "extras": 304,
+              "missing": 43,
+              "position_id_f1": 0.0
+            },
+            {
+              "id": "staggered-monuments-18-v1-p1-left-afternoon",
+              "family": "staggered-monuments",
+              "registration": [
+                10754,
+                155,
+                19
+              ],
+              "correct": 36,
+              "correct_id": 2,
+              "own": 5,
+              "own_id": 1,
+              "extras": 242,
+              "missing": 51,
+              "position_id_f1": 0.010958904109589041
+            }
+          ],
+          "families": {
+            "cantilever-balcony": {
+              "correct": 361,
+              "missing": 286,
+              "extras": 1372,
+              "correct_id": 17,
+              "own": 33,
+              "own_id": 1,
+              "placement_f1": 0.3033613445378151,
+              "typed_f1": 0.014285714285714285
+            },
+            "covered-bridge": {
+              "correct": 184,
+              "missing": 212,
+              "extras": 1317,
+              "correct_id": 0,
+              "own": 17,
+              "own_id": 0,
+              "placement_f1": 0.19399051133368478,
+              "typed_f1": 0.0
+            },
+            "hip-roof": {
+              "correct": 329,
+              "missing": 398,
+              "extras": 958,
+              "correct_id": 63,
+              "own": 65,
+              "own_id": 3,
+              "placement_f1": 0.32671300893743793,
+              "typed_f1": 0.06256206554121152
+            },
+            "offset-piers": {
+              "correct": 299,
+              "missing": 160,
+              "extras": 1389,
+              "correct_id": 54,
+              "own": 14,
+              "own_id": 6,
+              "placement_f1": 0.27852817885421516,
+              "typed_f1": 0.05030274802049371
+            },
+            "screen-wall": {
+              "correct": 242,
+              "missing": 376,
+              "extras": 1498,
+              "correct_id": 70,
+              "own": 44,
+              "own_id": 16,
+              "placement_f1": 0.20525869380831213,
+              "typed_f1": 0.05937234944868533
+            },
+            "staggered-monuments": {
+              "correct": 66,
+              "missing": 94,
+              "extras": 546,
+              "correct_id": 2,
+              "own": 14,
+              "own_id": 1,
+              "placement_f1": 0.17098445595854922,
+              "typed_f1": 0.0051813471502590676
+            },
+            "staggered-pavilions": {
+              "correct": 378,
+              "missing": 793,
+              "extras": 1023,
+              "correct_id": 72,
+              "own": 45,
+              "own_id": 4,
+              "placement_f1": 0.2939346811819596,
+              "typed_f1": 0.05598755832037325
+            },
+            "zigzag-wall": {
+              "correct": 247,
+              "missing": 140,
+              "extras": 1101,
+              "correct_id": 26,
+              "own": 19,
+              "own_id": 3,
+              "placement_f1": 0.28472622478386167,
+              "typed_f1": 0.029971181556195964
+            }
+          }
+        }
+      }
+    },
+    "secondary": {
+      "producer_split": "validation",
+      "frames": [
+        {
+          "id": "split-doorway-07-v0-p0-near-frontal-afternoon",
+          "family": "split-doorway",
+          "frame_sha256": "1140557577b8694c7432f0345261d1c7c61c363618a58582fb41c5ddb49fad3c",
+          "depth_sha256": "b32b4dfbd618efff7118abf3c3743b9e199c851e995aa92ffc34c9f722fade9e",
+          "source": {
+            "phase_blocks": [
+              0.0,
+              -0.40741258403300457,
+              0.0
+            ],
+            "resultant_strength": [
+              0.03319005667749699,
+              0.10721744047455067,
+              0.09075705553211628
+            ],
+            "abstained_axes": [
+              true,
+              false,
+              true
+            ],
+            "valid_patches": 48802,
+            "valid_patch_mask_sha256": "7e96d39cac0f50fdca5dbee2afe5c020a9d7c0b6612d3bd8fd722f09779c2b5a",
+            "moved_vote_fraction": 0.3866030080734396,
+            "original_alignment": {
+              "per_axis_fraction": [
+                0.5046094104712766,
+                0.4389819807145157,
+                0.43569933939700656
+              ],
+              "joint_fraction": 0.0951252973344165
+            },
+            "phase_alignment": {
+              "per_axis_fraction": [
+                0.5046094104712766,
+                0.5658952432300658,
+                0.43569933939700656
+              ],
+              "joint_fraction": 0.12734183443408262
+            },
+            "original_build_sha256": "e80af97fcce2e331931278c81b274672d312020e283aca3c80c60e4defe61a91",
+            "phase_build_sha256": "908d4553bc15059192c0225019df0e9bb1bdc2838f9b6a9e3f4a4317d130ad60"
+          },
+          "preservation": {
+            "correct": {
+              "kept": 101,
+              "lost": 3,
+              "gained": 6
+            },
+            "own": {
+              "kept": 17,
+              "lost": 5,
+              "gained": 1
+            },
+            "correct_id": {
+              "kept": 9,
+              "lost": 1,
+              "gained": 2
+            },
+            "own_id": {
+              "kept": 2,
+              "lost": 0,
+              "gained": 0
+            },
+            "extras": {
+              "kept": 732,
+              "lost": 165,
+              "gained": 140
+            },
+            "source_winners": {
+              "kept": 415,
+              "lost": 586,
+              "gained": 564
+            }
+          }
+        },
+        {
+          "id": "split-doorway-18-v1-p1-left-afternoon",
+          "family": "split-doorway",
+          "frame_sha256": "a4d6ef4a473586bdbb4fb0f91f4403ff23c427a1ac01506ff85a696b7e290157",
+          "depth_sha256": "94e2737de9aa7ce67563a1eb07895696fc88ecc30d69bf81a648d3e91920ba97",
+          "source": {
+            "phase_blocks": [
+              0.0,
+              0.0,
+              0.0
+            ],
+            "resultant_strength": [
+              0.045329035091113024,
+              0.04721279736376156,
+              0.014134529926293285
+            ],
+            "abstained_axes": [
+              true,
+              true,
+              true
+            ],
+            "valid_patches": 22080,
+            "valid_patch_mask_sha256": "50851bf371b67b1c9e49140eaaf399664ade0fb694de3d87ab106f2625a79667",
+            "moved_vote_fraction": 0.0,
+            "original_alignment": {
+              "per_axis_fraction": [
+                0.5067070365496433,
+                0.47623776841627846,
+                0.4918922929604223
+              ],
+              "joint_fraction": 0.12098356439277508
+            },
+            "phase_alignment": {
+              "per_axis_fraction": [
+                0.5067070365496433,
+                0.47623776841627846,
+                0.4918922929604223
+              ],
+              "joint_fraction": 0.12098356439277508
+            },
+            "original_build_sha256": "4b0ffc13d2ad9c021a0e07c71b8c240b25cf44815aca59f45f2606a6db7910c3",
+            "phase_build_sha256": "4b0ffc13d2ad9c021a0e07c71b8c240b25cf44815aca59f45f2606a6db7910c3"
+          },
+          "preservation": {
+            "correct": {
+              "kept": 149,
+              "lost": 0,
+              "gained": 0
+            },
+            "own": {
+              "kept": 6,
+              "lost": 0,
+              "gained": 0
+            },
+            "correct_id": {
+              "kept": 37,
+              "lost": 0,
+              "gained": 0
+            },
+            "own_id": {
+              "kept": 1,
+              "lost": 0,
+              "gained": 0
+            },
+            "extras": {
+              "kept": 532,
+              "lost": 0,
+              "gained": 0
+            },
+            "source_winners": {
+              "kept": 681,
+              "lost": 0,
+              "gained": 0
+            }
+          }
+        },
+        {
+          "id": "corner-pavilion-07-v0-p0-near-frontal-afternoon",
+          "family": "corner-pavilion",
+          "frame_sha256": "7b8c03106720f54ef67ad23722ed0bb34c897d70411fdc4c8f503a2a0db7d50a",
+          "depth_sha256": "40dbf9aebea9402caaadd3e4e29f807eca32490ed837c8ee9d9cccdb19bb55c7",
+          "source": {
+            "phase_blocks": [
+              0.0,
+              0.0,
+              0.0
+            ],
+            "resultant_strength": [
+              0.05647835295757267,
+              0.035335929457079356,
+              0.061921788754006786
+            ],
+            "abstained_axes": [
+              true,
+              true,
+              true
+            ],
+            "valid_patches": 29903,
+            "valid_patch_mask_sha256": "66ea7eee8549a6c5b4c678ccf93292d0958f364fce08036665cd95625d093378",
+            "moved_vote_fraction": 0.0,
+            "original_alignment": {
+              "per_axis_fraction": [
+                0.5298586357401075,
+                0.48531723778731994,
+                0.5380287898437522
+              ],
+              "joint_fraction": 0.1420217124624948
+            },
+            "phase_alignment": {
+              "per_axis_fraction": [
+                0.5298586357401075,
+                0.48531723778731994,
+                0.5380287898437522
+              ],
+              "joint_fraction": 0.1420217124624948
+            },
+            "original_build_sha256": "b44bb3e31d00f8d551cdcd2c1bdad9bacf6b646fa613c61892875d876fe6546f",
+            "phase_build_sha256": "b44bb3e31d00f8d551cdcd2c1bdad9bacf6b646fa613c61892875d876fe6546f"
+          },
+          "preservation": {
+            "correct": {
+              "kept": 100,
+              "lost": 0,
+              "gained": 0
+            },
+            "own": {
+              "kept": 24,
+              "lost": 0,
+              "gained": 0
+            },
+            "correct_id": {
+              "kept": 40,
+              "lost": 0,
+              "gained": 0
+            },
+            "own_id": {
+              "kept": 5,
+              "lost": 0,
+              "gained": 0
+            },
+            "extras": {
+              "kept": 544,
+              "lost": 0,
+              "gained": 0
+            },
+            "source_winners": {
+              "kept": 644,
+              "lost": 0,
+              "gained": 0
+            }
+          }
+        },
+        {
+          "id": "corner-pavilion-18-v1-p1-left-afternoon",
+          "family": "corner-pavilion",
+          "frame_sha256": "feca95e78beb38b6603054a81b9fe2499487bddc125ee17e30e42a59d8c2999a",
+          "depth_sha256": "92337c96326ad54171a7e49d475d90c05d950546cb61ab07dbc1a33a432dfdba",
+          "source": {
+            "phase_blocks": [
+              0.0,
+              0.0,
+              0.0
+            ],
+            "resultant_strength": [
+              0.030253488004318835,
+              0.03169667917049188,
+              0.04157457040966575
+            ],
+            "abstained_axes": [
+              true,
+              true,
+              true
+            ],
+            "valid_patches": 17912,
+            "valid_patch_mask_sha256": "0b8705945cdc1303a4d33366a2e44c80915af23d23bd9489788eee93bb6da64d",
+            "moved_vote_fraction": 0.0,
+            "original_alignment": {
+              "per_axis_fraction": [
+                0.5152468177499263,
+                0.518612456964578,
+                0.5141367463517796
+              ],
+              "joint_fraction": 0.1424129979276604
+            },
+            "phase_alignment": {
+              "per_axis_fraction": [
+                0.5152468177499263,
+                0.518612456964578,
+                0.5141367463517796
+              ],
+              "joint_fraction": 0.1424129979276604
+            },
+            "original_build_sha256": "55e5c51d0a4125a806270508d0dfde48cc87f6e34df46a41977bcbf47e873405",
+            "phase_build_sha256": "55e5c51d0a4125a806270508d0dfde48cc87f6e34df46a41977bcbf47e873405"
+          },
+          "preservation": {
+            "correct": {
+              "kept": 134,
+              "lost": 0,
+              "gained": 0
+            },
+            "own": {
+              "kept": 32,
+              "lost": 0,
+              "gained": 0
+            },
+            "correct_id": {
+              "kept": 5,
+              "lost": 0,
+              "gained": 0
+            },
+            "own_id": {
+              "kept": 2,
+              "lost": 0,
+              "gained": 0
+            },
+            "extras": {
+              "kept": 355,
+              "lost": 0,
+              "gained": 0
+            },
+            "source_winners": {
+              "kept": 489,
+              "lost": 0,
+              "gained": 0
+            }
+          }
+        },
+        {
+          "id": "recessed-loggia-07-v0-p0-near-frontal-afternoon",
+          "family": "recessed-loggia",
+          "frame_sha256": "b3c42d15a62c8a416ed883a2ba45c125627287f7ad282258795bfaec5eef4007",
+          "depth_sha256": "6b0cba66711c786c56fd986cabd2a0e79d460034044959acfd3279dbf069227e",
+          "source": {
+            "phase_blocks": [
+              0.0,
+              0.0,
+              0.0
+            ],
+            "resultant_strength": [
+              0.001700939991892091,
+              0.06418633754067996,
+              0.06076792413659099
+            ],
+            "abstained_axes": [
+              true,
+              true,
+              true
+            ],
+            "valid_patches": 36231,
+            "valid_patch_mask_sha256": "c3ac28efc1e669a3494cbb22e0b88a6c5aa0d73f7e41aaabc9a1557766b41e5c",
+            "moved_vote_fraction": 0.0,
+            "original_alignment": {
+              "per_axis_fraction": [
+                0.5016324393160375,
+                0.5357524945530685,
+                0.5399578897924021
+              ],
+              "joint_fraction": 0.14415426412404037
+            },
+            "phase_alignment": {
+              "per_axis_fraction": [
+                0.5016324393160375,
+                0.5357524945530685,
+                0.5399578897924021
+              ],
+              "joint_fraction": 0.14415426412404037
+            },
+            "original_build_sha256": "8d26252d07600c36e260f74c6d4d99f08eb9c4ee991d7f06d5cea2e507f85ea1",
+            "phase_build_sha256": "8d26252d07600c36e260f74c6d4d99f08eb9c4ee991d7f06d5cea2e507f85ea1"
+          },
+          "preservation": {
+            "correct": {
+              "kept": 215,
+              "lost": 0,
+              "gained": 0
+            },
+            "own": {
+              "kept": 29,
+              "lost": 0,
+              "gained": 0
+            },
+            "correct_id": {
+              "kept": 74,
+              "lost": 0,
+              "gained": 0
+            },
+            "own_id": {
+              "kept": 14,
+              "lost": 0,
+              "gained": 0
+            },
+            "extras": {
+              "kept": 731,
+              "lost": 0,
+              "gained": 0
+            },
+            "source_winners": {
+              "kept": 946,
+              "lost": 0,
+              "gained": 0
+            }
+          }
+        },
+        {
+          "id": "recessed-loggia-18-v1-p1-left-afternoon",
+          "family": "recessed-loggia",
+          "frame_sha256": "49502b26a80acae835592db3ffe188cf2719f69cd4d2d31ac63ad15e9ffbd631",
+          "depth_sha256": "90e86c655fe17590ed9a1b6f5d456c22fc58964f7ba71c4638bfce1d0bf68aec",
+          "source": {
+            "phase_blocks": [
+              0.0,
+              0.0,
+              0.0
+            ],
+            "resultant_strength": [
+              0.09214758498676728,
+              0.026509288491848883,
+              0.05359523390956624
+            ],
+            "abstained_axes": [
+              true,
+              true,
+              true
+            ],
+            "valid_patches": 24210,
+            "valid_patch_mask_sha256": "47d1635165da3f0beb7266b2ca53dc7152aa4d12d22d1af22f8ee596d591a427",
+            "moved_vote_fraction": 0.0,
+            "original_alignment": {
+              "per_axis_fraction": [
+                0.5520771150154853,
+                0.4899910597475456,
+                0.5206042978597734
+              ],
+              "joint_fraction": 0.13506469784796507
+            },
+            "phase_alignment": {
+              "per_axis_fraction": [
+                0.5520771150154853,
+                0.4899910597475456,
+                0.5206042978597734
+              ],
+              "joint_fraction": 0.13506469784796507
+            },
+            "original_build_sha256": "95a79dc929fd76a7286ab4f0e1a20d0a1a261720a1e45dbf3946cca63c546c3b",
+            "phase_build_sha256": "95a79dc929fd76a7286ab4f0e1a20d0a1a261720a1e45dbf3946cca63c546c3b"
+          },
+          "preservation": {
+            "correct": {
+              "kept": 178,
+              "lost": 0,
+              "gained": 0
+            },
+            "own": {
+              "kept": 0,
+              "lost": 0,
+              "gained": 0
+            },
+            "correct_id": {
+              "kept": 4,
+              "lost": 0,
+              "gained": 0
+            },
+            "own_id": {
+              "kept": 0,
+              "lost": 0,
+              "gained": 0
+            },
+            "extras": {
+              "kept": 559,
+              "lost": 0,
+              "gained": 0
+            },
+            "source_winners": {
+              "kept": 737,
+              "lost": 0,
+              "gained": 0
+            }
+          }
+        },
+        {
+          "id": "log-cabin-stoop-07-v0-p0-near-frontal-afternoon",
+          "family": "log-cabin-stoop",
+          "frame_sha256": "f20a89b581f9b1248ac25235416cf5f65740e6dea5083af27700260c848a4683",
+          "depth_sha256": "5350125662de547fb10b1b610bda8e808759d1ee1f024839a7b2de853796fbe9",
+          "source": {
+            "phase_blocks": [
+              0.0,
+              0.0,
+              0.0
+            ],
+            "resultant_strength": [
+              0.06828027549517553,
+              0.09243163545198761,
+              0.0350371550007125
+            ],
+            "abstained_axes": [
+              true,
+              true,
+              true
+            ],
+            "valid_patches": 26566,
+            "valid_patch_mask_sha256": "ae334139efdd908f70db79d0cc2699465e649c027851eaf897474fd93f3f3d43",
+            "moved_vote_fraction": 0.0,
+            "original_alignment": {
+              "per_axis_fraction": [
+                0.4766581963857547,
+                0.5324284770072106,
+                0.5079872823004581
+              ],
+              "joint_fraction": 0.12954608084377786
+            },
+            "phase_alignment": {
+              "per_axis_fraction": [
+                0.4766581963857547,
+                0.5324284770072106,
+                0.5079872823004581
+              ],
+              "joint_fraction": 0.12954608084377786
+            },
+            "original_build_sha256": "079a4c54e583c1057940390d2b4884fa7a43b0578a68291be60682f57906f60e",
+            "phase_build_sha256": "079a4c54e583c1057940390d2b4884fa7a43b0578a68291be60682f57906f60e"
+          },
+          "preservation": {
+            "correct": {
+              "kept": 261,
+              "lost": 0,
+              "gained": 0
+            },
+            "own": {
+              "kept": 33,
+              "lost": 0,
+              "gained": 0
+            },
+            "correct_id": {
+              "kept": 17,
+              "lost": 0,
+              "gained": 0
+            },
+            "own_id": {
+              "kept": 3,
+              "lost": 0,
+              "gained": 0
+            },
+            "extras": {
+              "kept": 561,
+              "lost": 0,
+              "gained": 0
+            },
+            "source_winners": {
+              "kept": 822,
+              "lost": 0,
+              "gained": 0
+            }
+          }
+        },
+        {
+          "id": "log-cabin-stoop-18-v1-p1-left-afternoon",
+          "family": "log-cabin-stoop",
+          "frame_sha256": "bb4857cb655dd2959216db613994ad73e547003a20f51b015ce812597b207101",
+          "depth_sha256": "0ecd7264c7e3c56e6d1705679aed62c92dda0968c89caa7919c6b19537bde479",
+          "source": {
+            "phase_blocks": [
+              0.0,
+              0.0,
+              0.0
+            ],
+            "resultant_strength": [
+              0.07270781768515625,
+              0.04748225261106869,
+              0.03789129883343324
+            ],
+            "abstained_axes": [
+              true,
+              true,
+              true
+            ],
+            "valid_patches": 18862,
+            "valid_patch_mask_sha256": "2d43c6253baae04762109fa9b96e4214fce3a86bbed961ee51e0747f4be6104a",
+            "moved_vote_fraction": 0.0,
+            "original_alignment": {
+              "per_axis_fraction": [
+                0.512567822221036,
+                0.46714944613728404,
+                0.5245335316265186
+              ],
+              "joint_fraction": 0.13061386706084857
+            },
+            "phase_alignment": {
+              "per_axis_fraction": [
+                0.512567822221036,
+                0.46714944613728404,
+                0.5245335316265186
+              ],
+              "joint_fraction": 0.13061386706084857
+            },
+            "original_build_sha256": "2336eae8390a9879c6859be491581f5dd711c0d47cb41cc249cc9c87ceede1d8",
+            "phase_build_sha256": "2336eae8390a9879c6859be491581f5dd711c0d47cb41cc249cc9c87ceede1d8"
+          },
+          "preservation": {
+            "correct": {
+              "kept": 125,
+              "lost": 0,
+              "gained": 0
+            },
+            "own": {
+              "kept": 19,
+              "lost": 0,
+              "gained": 0
+            },
+            "correct_id": {
+              "kept": 3,
+              "lost": 0,
+              "gained": 0
+            },
+            "own_id": {
+              "kept": 0,
+              "lost": 0,
+              "gained": 0
+            },
+            "extras": {
+              "kept": 453,
+              "lost": 0,
+              "gained": 0
+            },
+            "source_winners": {
+              "kept": 578,
+              "lost": 0,
+              "gained": 0
+            }
+          }
+        },
+        {
+          "id": "cross-gable-07-v0-p0-near-frontal-afternoon",
+          "family": "cross-gable",
+          "frame_sha256": "c3af46261c8022dfcaf7f4de829f7c3e37592c3500e085284730ac3991cd8c1c",
+          "depth_sha256": "d3e8243f9c10cb53a9745d80d15d30901f53fc8e63d4ebd90c33aee13a215484",
+          "source": {
+            "phase_blocks": [
+              0.0,
+              0.0,
+              0.0
+            ],
+            "resultant_strength": [
+              0.020354890632393992,
+              0.09469096057766875,
+              0.04299231151048708
+            ],
+            "abstained_axes": [
+              true,
+              true,
+              true
+            ],
+            "valid_patches": 27778,
+            "valid_patch_mask_sha256": "73571d7fd19a3ea554d71f14886b229ee60ec6e0be62291fa9e5c62e9cec5683",
+            "moved_vote_fraction": 0.0,
+            "original_alignment": {
+              "per_axis_fraction": [
+                0.4948225751206992,
+                0.4991662687303949,
+                0.5282889985831861
+              ],
+              "joint_fraction": 0.13615643312682296
+            },
+            "phase_alignment": {
+              "per_axis_fraction": [
+                0.4948225751206992,
+                0.4991662687303949,
+                0.5282889985831861
+              ],
+              "joint_fraction": 0.13615643312682296
+            },
+            "original_build_sha256": "b63f1bff14b233bc84f7187795874b79341ac2885fa0f7b0161d5aa5a66b783b",
+            "phase_build_sha256": "b63f1bff14b233bc84f7187795874b79341ac2885fa0f7b0161d5aa5a66b783b"
+          },
+          "preservation": {
+            "correct": {
+              "kept": 195,
+              "lost": 0,
+              "gained": 0
+            },
+            "own": {
+              "kept": 11,
+              "lost": 0,
+              "gained": 0
+            },
+            "correct_id": {
+              "kept": 56,
+              "lost": 0,
+              "gained": 0
+            },
+            "own_id": {
+              "kept": 3,
+              "lost": 0,
+              "gained": 0
+            },
+            "extras": {
+              "kept": 612,
+              "lost": 0,
+              "gained": 0
+            },
+            "source_winners": {
+              "kept": 807,
+              "lost": 0,
+              "gained": 0
+            }
+          }
+        },
+        {
+          "id": "cross-gable-18-v1-p1-left-afternoon",
+          "family": "cross-gable",
+          "frame_sha256": "add8c81a34af4956dd6c2f69280f33a479bb169a4f7f6f4b01223d42058582b3",
+          "depth_sha256": "10a42d627e94d490588ea24847173ce364512d4206d61b1c5510388193ac34f8",
+          "source": {
+            "phase_blocks": [
+              0.0,
+              0.0,
+              0.0
+            ],
+            "resultant_strength": [
+              0.07913731344667754,
+              0.02481376195877324,
+              0.06919086644638352
+            ],
+            "abstained_axes": [
+              true,
+              true,
+              true
+            ],
+            "valid_patches": 17662,
+            "valid_patch_mask_sha256": "a5098f5734e42fee9e625faf4e1849c9c698d40949dc8df8d9fe1f6e6ac83a8a",
+            "moved_vote_fraction": 0.0,
+            "original_alignment": {
+              "per_axis_fraction": [
+                0.47207253198504323,
+                0.49518710937823684,
+                0.4546743422050545
+              ],
+              "joint_fraction": 0.11567597635118619
+            },
+            "phase_alignment": {
+              "per_axis_fraction": [
+                0.47207253198504323,
+                0.49518710937823684,
+                0.4546743422050545
+              ],
+              "joint_fraction": 0.11567597635118619
+            },
+            "original_build_sha256": "9c6aa1bdee4b189172c84b038b5bb08e62aa00c2a269397749dfd176c5496968",
+            "phase_build_sha256": "9c6aa1bdee4b189172c84b038b5bb08e62aa00c2a269397749dfd176c5496968"
+          },
+          "preservation": {
+            "correct": {
+              "kept": 141,
+              "lost": 0,
+              "gained": 0
+            },
+            "own": {
+              "kept": 7,
+              "lost": 0,
+              "gained": 0
+            },
+            "correct_id": {
+              "kept": 30,
+              "lost": 0,
+              "gained": 0
+            },
+            "own_id": {
+              "kept": 5,
+              "lost": 0,
+              "gained": 0
+            },
+            "extras": {
+              "kept": 406,
+              "lost": 0,
+              "gained": 0
+            },
+            "source_winners": {
+              "kept": 547,
+              "lost": 0,
+              "gained": 0
+            }
+          }
+        },
+        {
+          "id": "offset-span-07-v0-p0-near-frontal-afternoon",
+          "family": "offset-span",
+          "frame_sha256": "e67ded6edc3648292863325cdbedf2b333378c5666a7b9a603220b4457d90e5a",
+          "depth_sha256": "3031dfd0c4bed19f3a5199df19e7f212c03d38a0120c0f5fbb6d241650dfca8c",
+          "source": {
+            "phase_blocks": [
+              0.0,
+              0.0,
+              0.38134273631396676
+            ],
+            "resultant_strength": [
+              0.010836827130483511,
+              0.07906474438240076,
+              0.23947822886578662
+            ],
+            "abstained_axes": [
+              true,
+              true,
+              false
+            ],
+            "valid_patches": 19653,
+            "valid_patch_mask_sha256": "056f77d4934665cbf89e7e54cca42f022081afd05fc3e233cff24c7e0501940d",
+            "moved_vote_fraction": 0.3585712105022134,
+            "original_alignment": {
+              "per_axis_fraction": [
+                0.500802336908857,
+                0.4757362948849382,
+                0.39278517707806854
+              ],
+              "joint_fraction": 0.09518671945964309
+            },
+            "phase_alignment": {
+              "per_axis_fraction": [
+                0.500802336908857,
+                0.4757362948849382,
+                0.6555197436908403
+              ],
+              "joint_fraction": 0.15705071926416492
+            },
+            "original_build_sha256": "3c9f41202120489fb0926e3d8c675ed99948ca0cf4df88b4723fd1045572542e",
+            "phase_build_sha256": "aef6d16dead38539835a03d5b0360ac72220820e87b02df3fdc7ad83191164e7"
+          },
+          "preservation": {
+            "correct": {
+              "kept": 42,
+              "lost": 4,
+              "gained": 3
+            },
+            "own": {
+              "kept": 2,
+              "lost": 1,
+              "gained": 1
+            },
+            "correct_id": {
+              "kept": 14,
+              "lost": 2,
+              "gained": 3
+            },
+            "own_id": {
+              "kept": 0,
+              "lost": 0,
+              "gained": 0
+            },
+            "extras": {
+              "kept": 396,
+              "lost": 104,
+              "gained": 102
+            },
+            "source_winners": {
+              "kept": 257,
+              "lost": 289,
+              "gained": 286
+            }
+          }
+        },
+        {
+          "id": "offset-span-18-v1-p1-left-afternoon",
+          "family": "offset-span",
+          "frame_sha256": "2d6f3d4cf2eff35d276cc4099f2cab7765aa145cb783a9b086e88b2e01143792",
+          "depth_sha256": "72636bff17ca0e5df65b05a4c26b3416c90e94cb9a35c72792c314997e758a6f",
+          "source": {
+            "phase_blocks": [
+              0.0,
+              0.0,
+              -0.48945851734735235
+            ],
+            "resultant_strength": [
+              0.0745860802309394,
+              0.03509144642230132,
+              0.12930841796585524
+            ],
+            "abstained_axes": [
+              true,
+              true,
+              false
+            ],
+            "valid_patches": 11074,
+            "valid_patch_mask_sha256": "9b8c534fd2c7475df34f9e95878a28773b413c78d660281ce4aef87050be94b0",
+            "moved_vote_fraction": 0.4851002347841792,
+            "original_alignment": {
+              "per_axis_fraction": [
+                0.5461760425046615,
+                0.5199327391942951,
+                0.4132717536981446
+              ],
+              "joint_fraction": 0.11412967315188051
+            },
+            "phase_alignment": {
+              "per_axis_fraction": [
+                0.5461760425046615,
+                0.5199327391942951,
+                0.5882448987102915
+              ],
+              "joint_fraction": 0.16516266001553773
+            },
+            "original_build_sha256": "af35ae0af5343ac6ac3473fbece63b10e70b9eb89ae945fa71662bf466a66b15",
+            "phase_build_sha256": "f6721958181f4465b06bca2e1cb136840aef4ab6ff287523e654ee24fd474149"
+          },
+          "preservation": {
+            "correct": {
+              "kept": 57,
+              "lost": 9,
+              "gained": 6
+            },
+            "own": {
+              "kept": 4,
+              "lost": 8,
+              "gained": 1
+            },
+            "correct_id": {
+              "kept": 0,
+              "lost": 0,
+              "gained": 0
+            },
+            "own_id": {
+              "kept": 0,
+              "lost": 0,
+              "gained": 0
+            },
+            "extras": {
+              "kept": 314,
+              "lost": 91,
+              "gained": 76
+            },
+            "source_winners": {
+              "kept": 161,
+              "lost": 310,
+              "gained": 292
+            }
+          }
+        },
+        {
+          "id": "open-belfry-07-v0-p0-near-frontal-afternoon",
+          "family": "open-belfry",
+          "frame_sha256": "9e4c07af293a1e9e6376199f03ca353de7f2ce04bccbbf5df3a468df9939858f",
+          "depth_sha256": "1154d41c23cda084068cf5959d4b8a086d8d7e600a7be9dbbba6af94becc7ff6",
+          "source": {
+            "phase_blocks": [
+              0.0,
+              -0.05799821759082696,
+              0.0
+            ],
+            "resultant_strength": [
+              0.02560757734346002,
+              0.15336706380859533,
+              0.07628810672792907
+            ],
+            "abstained_axes": [
+              true,
+              false,
+              true
+            ],
+            "valid_patches": 16571,
+            "valid_patch_mask_sha256": "1fdf33a8b34f6971a4423bb3b0ed11fe62742bc00ce29485795cccdf087ce71d",
+            "moved_vote_fraction": 0.046346026190332505,
+            "original_alignment": {
+              "per_axis_fraction": [
+                0.5047100966666419,
+                0.577133565736001,
+                0.5454301415465398
+              ],
+              "joint_fraction": 0.15935275885129266
+            },
+            "phase_alignment": {
+              "per_axis_fraction": [
+                0.5047100966666419,
+                0.5845224979174155,
+                0.5454301415465398
+              ],
+              "joint_fraction": 0.1598774458345177
+            },
+            "original_build_sha256": "4c2b53c855bd0c7557ccdd0fe99886ff1d572029b4b959a1d276e46805d51cb8",
+            "phase_build_sha256": "1eb7a034c5e333ab40943d8f7e4ceb82650ce3b1156eb8e2bb0a75bce7d20ab0"
+          },
+          "preservation": {
+            "correct": {
+              "kept": 149,
+              "lost": 1,
+              "gained": 1
+            },
+            "own": {
+              "kept": 39,
+              "lost": 2,
+              "gained": 0
+            },
+            "correct_id": {
+              "kept": 29,
+              "lost": 0,
+              "gained": 0
+            },
+            "own_id": {
+              "kept": 15,
+              "lost": 2,
+              "gained": 0
+            },
+            "extras": {
+              "kept": 317,
+              "lost": 6,
+              "gained": 9
+            },
+            "source_winners": {
+              "kept": 406,
+              "lost": 67,
+              "gained": 70
+            }
+          }
+        },
+        {
+          "id": "open-belfry-18-v1-p1-left-afternoon",
+          "family": "open-belfry",
+          "frame_sha256": "b8c67ca2ac45325b88c4e75b48dd6341e97e350ad54c37bb73cc5dc7bfa2c62d",
+          "depth_sha256": "cb69b33cd5c15f065b415f4b13a75f38cc9f9d80ca3d45c6ff976462950f2ffa",
+          "source": {
+            "phase_blocks": [
+              0.0,
+              0.0,
+              -0.04614422537888602
+            ],
+            "resultant_strength": [
+              0.039631586362955586,
+              0.04613942324913302,
+              0.12244167742753312
+            ],
+            "abstained_axes": [
+              true,
+              true,
+              false
+            ],
+            "valid_patches": 14412,
+            "valid_patch_mask_sha256": "07a42e6864a8930e7599479e75a26a62b1f6c54db0872fac09872dfd97219f04",
+            "moved_vote_fraction": 0.041978906466833193,
+            "original_alignment": {
+              "per_axis_fraction": [
+                0.4787895692195123,
+                0.4737359398910416,
+                0.5724986363827838
+              ],
+              "joint_fraction": 0.13337305809675715
+            },
+            "phase_alignment": {
+              "per_axis_fraction": [
+                0.4787895692195123,
+                0.4737359398910416,
+                0.5779073560725126
+              ],
+              "joint_fraction": 0.13489996409789712
+            },
+            "original_build_sha256": "9067a56e50fa819db76760f2d933d2a30c68337036ce634fb505c8d8ffc2ce8e",
+            "phase_build_sha256": "94d94226117fca65742a7682d04d469e73e190ef37c3b0ff4de1778614b28f6e"
+          },
+          "preservation": {
+            "correct": {
+              "kept": 153,
+              "lost": 6,
+              "gained": 3
+            },
+            "own": {
+              "kept": 2,
+              "lost": 0,
+              "gained": 0
+            },
+            "correct_id": {
+              "kept": 16,
+              "lost": 0,
+              "gained": 4
+            },
+            "own_id": {
+              "kept": 0,
+              "lost": 0,
+              "gained": 0
+            },
+            "extras": {
+              "kept": 337,
+              "lost": 11,
+              "gained": 8
+            },
+            "source_winners": {
+              "kept": 416,
+              "lost": 91,
+              "gained": 85
+            }
+          }
+        },
+        {
+          "id": "market-court-07-v0-p0-near-frontal-afternoon",
+          "family": "market-court",
+          "frame_sha256": "bf9e5774f9aecfe0963e3aa45459b242759916378414487fca200d1c3b67d415",
+          "depth_sha256": "9ac0fb6e18e1721086de10a4c61670efdf6ea84ba3ff16d76663d4a2efdc7c69",
+          "source": {
+            "phase_blocks": [
+              0.4713487152823541,
+              0.0,
+              0.0
+            ],
+            "resultant_strength": [
+              0.133012132104361,
+              0.030564346808087464,
+              0.03482474024632477
+            ],
+            "abstained_axes": [
+              false,
+              true,
+              true
+            ],
+            "valid_patches": 24767,
+            "valid_patch_mask_sha256": "7d3453a77904f6dfae7f8cff8f4aa7b42b432dc892348d1720d7fb0971a900dd",
+            "moved_vote_fraction": 0.462914361852465,
+            "original_alignment": {
+              "per_axis_fraction": [
+                0.41500589231303764,
+                0.4880007211081866,
+                0.5114053152936351
+              ],
+              "joint_fraction": 0.10366980140962931
+            },
+            "phase_alignment": {
+              "per_axis_fraction": [
+                0.5859519490301958,
+                0.4880007211081866,
+                0.5114053152936351
+              ],
+              "joint_fraction": 0.1435181373221575
+            },
+            "original_build_sha256": "59b0e5682d570d560e1f1dd63f07be2188cbc04218bffaaff8a215596ae70a63",
+            "phase_build_sha256": "dae393ec68b25bdc8150fe7a70200dac324ecd033cd3172a33c358e9267f2aca"
+          },
+          "preservation": {
+            "correct": {
+              "kept": 31,
+              "lost": 17,
+              "gained": 8
+            },
+            "own": {
+              "kept": 3,
+              "lost": 4,
+              "gained": 0
+            },
+            "correct_id": {
+              "kept": 4,
+              "lost": 7,
+              "gained": 3
+            },
+            "own_id": {
+              "kept": 0,
+              "lost": 0,
+              "gained": 0
+            },
+            "extras": {
+              "kept": 549,
+              "lost": 208,
+              "gained": 202
+            },
+            "source_winners": {
+              "kept": 295,
+              "lost": 510,
+              "gained": 495
+            }
+          }
+        },
+        {
+          "id": "market-court-18-v1-p1-left-afternoon",
+          "family": "market-court",
+          "frame_sha256": "d6292154f7e89c87765bf39ddb268407be78d2693d550510b472b1d1c9245362",
+          "depth_sha256": "8d4e8ee92bf756b6115b9d09e3f0a26f72484e85f4f83d0f95532d7686473c18",
+          "source": {
+            "phase_blocks": [
+              0.0,
+              0.0,
+              0.0
+            ],
+            "resultant_strength": [
+              0.038552272514437755,
+              0.04966899667232482,
+              0.039881177210435596
+            ],
+            "abstained_axes": [
+              true,
+              true,
+              true
+            ],
+            "valid_patches": 16460,
+            "valid_patch_mask_sha256": "9ca4188b75c3051c210699317b8982fd816b6dcb4250503f6540e205091caee2",
+            "moved_vote_fraction": 0.0,
+            "original_alignment": {
+              "per_axis_fraction": [
+                0.4950408607440746,
+                0.5100066776564199,
+                0.4856616910203774
+              ],
+              "joint_fraction": 0.12319416359517404
+            },
+            "phase_alignment": {
+              "per_axis_fraction": [
+                0.4950408607440746,
+                0.5100066776564199,
+                0.4856616910203774
+              ],
+              "joint_fraction": 0.12319416359517404
+            },
+            "original_build_sha256": "30508c07d67a67af08a6399179040b4df92ce6343baa82ac52ed9d954bad3989",
+            "phase_build_sha256": "30508c07d67a67af08a6399179040b4df92ce6343baa82ac52ed9d954bad3989"
+          },
+          "preservation": {
+            "correct": {
+              "kept": 90,
+              "lost": 0,
+              "gained": 0
+            },
+            "own": {
+              "kept": 16,
+              "lost": 0,
+              "gained": 0
+            },
+            "correct_id": {
+              "kept": 0,
+              "lost": 0,
+              "gained": 0
+            },
+            "own_id": {
+              "kept": 0,
+              "lost": 0,
+              "gained": 0
+            },
+            "extras": {
+              "kept": 471,
+              "lost": 0,
+              "gained": 0
+            },
+            "source_winners": {
+              "kept": 561,
+              "lost": 0,
+              "gained": 0
+            }
+          }
+        }
+      ],
+      "preservation": {
+        "correct": {
+          "kept": 2121,
+          "lost": 40,
+          "gained": 27
+        },
+        "own": {
+          "kept": 244,
+          "lost": 20,
+          "gained": 3
+        },
+        "correct_id": {
+          "kept": 338,
+          "lost": 10,
+          "gained": 12
+        },
+        "own_id": {
+          "kept": 50,
+          "lost": 2,
+          "gained": 0
+        },
+        "extras": {
+          "kept": 7869,
+          "lost": 585,
+          "gained": 537
+        },
+        "source_winners": {
+          "kept": 8762,
+          "lost": 1853,
+          "gained": 1792
+        }
+      },
+      "arms": {
+        "strongest_patch": {
+          "correct": 2161,
+          "missing": 3337,
+          "extras": 8454,
+          "correct_id": 348,
+          "own": 264,
+          "own_id": 52,
+          "placement_f1": 0.26823062123751007,
+          "typed_f1": 0.043194935766151556,
+          "frames": [
+            {
+              "id": "split-doorway-07-v0-p0-near-frontal-afternoon",
+              "family": "split-doorway",
+              "registration": [
+                6534,
+                158,
+                19
+              ],
+              "correct": 104,
+              "missing": 107,
+              "extras": 897,
+              "correct_id": 10,
+              "position_id_f1": 0.0165016501650165,
+              "own": 22,
+              "own_id": 2
+            },
+            {
+              "id": "split-doorway-18-v1-p1-left-afternoon",
+              "family": "split-doorway",
+              "registration": [
+                7686,
+                157,
+                16
+              ],
+              "correct": 149,
+              "missing": 151,
+              "extras": 532,
+              "correct_id": 37,
+              "position_id_f1": 0.07543323139653414,
+              "own": 6,
+              "own_id": 1
+            },
+            {
+              "id": "corner-pavilion-07-v0-p0-near-frontal-afternoon",
+              "family": "corner-pavilion",
+              "registration": [
+                1917,
+                151,
+                12
+              ],
+              "correct": 100,
+              "missing": 114,
+              "extras": 544,
+              "correct_id": 40,
+              "position_id_f1": 0.09324009324009325,
+              "own": 24,
+              "own_id": 5
+            },
+            {
+              "id": "corner-pavilion-18-v1-p1-left-afternoon",
+              "family": "corner-pavilion",
+              "registration": [
+                3072,
+                157,
+                12
+              ],
+              "correct": 134,
+              "missing": 176,
+              "extras": 355,
+              "correct_id": 5,
+              "position_id_f1": 0.012515644555694618,
+              "own": 32,
+              "own_id": 2
+            },
+            {
+              "id": "recessed-loggia-07-v0-p0-near-frontal-afternoon",
+              "family": "recessed-loggia",
+              "registration": [
+                9616,
+                157,
+                20
+              ],
+              "correct": 215,
+              "missing": 146,
+              "extras": 731,
+              "correct_id": 74,
+              "position_id_f1": 0.11323641928079571,
+              "own": 29,
+              "own_id": 14
+            },
+            {
+              "id": "recessed-loggia-18-v1-p1-left-afternoon",
+              "family": "recessed-loggia",
+              "registration": [
+                10754,
+                152,
+                13
+              ],
+              "correct": 178,
+              "missing": 429,
+              "extras": 559,
+              "correct_id": 4,
+              "position_id_f1": 0.005952380952380952,
+              "own": 0,
+              "own_id": 0
+            },
+            {
+              "id": "log-cabin-stoop-07-v0-p0-near-frontal-afternoon",
+              "family": "log-cabin-stoop",
+              "registration": [
+                5003,
+                157,
+                12
+              ],
+              "correct": 261,
+              "missing": 248,
+              "extras": 561,
+              "correct_id": 17,
+              "position_id_f1": 0.025544703230653644,
+              "own": 33,
+              "own_id": 3
+            },
+            {
+              "id": "log-cabin-stoop-18-v1-p1-left-afternoon",
+              "family": "log-cabin-stoop",
+              "registration": [
+                6144,
+                157,
+                12
+              ],
+              "correct": 125,
+              "missing": 305,
+              "extras": 453,
+              "correct_id": 3,
+              "position_id_f1": 0.005952380952380952,
+              "own": 19,
+              "own_id": 0
+            },
+            {
+              "id": "cross-gable-07-v0-p0-near-frontal-afternoon",
+              "family": "cross-gable",
+              "registration": [
+                395,
+                159,
+                12
+              ],
+              "correct": 195,
+              "missing": 226,
+              "extras": 612,
+              "correct_id": 56,
+              "position_id_f1": 0.09120521172638436,
+              "own": 11,
+              "own_id": 3
+            },
+            {
+              "id": "cross-gable-18-v1-p1-left-afternoon",
+              "family": "cross-gable",
+              "registration": [
+                1540,
+                162,
+                15
+              ],
+              "correct": 141,
+              "missing": 367,
+              "extras": 406,
+              "correct_id": 30,
+              "position_id_f1": 0.05687203791469194,
+              "own": 7,
+              "own_id": 5
+            },
+            {
+              "id": "offset-span-07-v0-p0-near-frontal-afternoon",
+              "family": "offset-span",
+              "registration": [
+                8064,
+                146,
+                12
+              ],
+              "correct": 46,
+              "missing": 44,
+              "extras": 500,
+              "correct_id": 16,
+              "position_id_f1": 0.050314465408805034,
+              "own": 3,
+              "own_id": 0
+            },
+            {
+              "id": "offset-span-18-v1-p1-left-afternoon",
+              "family": "offset-span",
+              "registration": [
+                9228,
+                161,
+                10
+              ],
+              "correct": 66,
+              "missing": 69,
+              "extras": 405,
+              "correct_id": 0,
+              "position_id_f1": 0.0,
+              "own": 12,
+              "own_id": 0
+            },
+            {
+              "id": "open-belfry-07-v0-p0-near-frontal-afternoon",
+              "family": "open-belfry",
+              "registration": [
+                3466,
+                161,
+                13
+              ],
+              "correct": 150,
+              "missing": 263,
+              "extras": 323,
+              "correct_id": 29,
+              "position_id_f1": 0.0654627539503386,
+              "own": 41,
+              "own_id": 17
+            },
+            {
+              "id": "open-belfry-18-v1-p1-left-afternoon",
+              "family": "open-belfry",
+              "registration": [
+                4615,
+                159,
+                15
+              ],
+              "correct": 159,
+              "missing": 476,
+              "extras": 348,
+              "correct_id": 16,
+              "position_id_f1": 0.028021015761821366,
+              "own": 2,
+              "own_id": 0
+            },
+            {
+              "id": "market-court-07-v0-p0-near-frontal-afternoon",
+              "family": "market-court",
+              "registration": [
+                11140,
+                149,
+                20
+              ],
+              "correct": 48,
+              "missing": 73,
+              "extras": 757,
+              "correct_id": 11,
+              "position_id_f1": 0.023758099352051837,
+              "own": 7,
+              "own_id": 0
+            },
+            {
+              "id": "market-court-18-v1-p1-left-afternoon",
+              "family": "market-court",
+              "registration": [
+                12293,
+                151,
+                18
+              ],
+              "correct": 90,
+              "missing": 143,
+              "extras": 471,
+              "correct_id": 0,
+              "position_id_f1": 0.0,
+              "own": 16,
+              "own_id": 0
+            }
+          ],
+          "families": {
+            "corner-pavilion": {
+              "correct": 234,
+              "missing": 290,
+              "extras": 899,
+              "correct_id": 45,
+              "own": 56,
+              "own_id": 7,
+              "placement_f1": 0.2824381412190706,
+              "typed_f1": 0.05431502715751358
+            },
+            "cross-gable": {
+              "correct": 336,
+              "missing": 593,
+              "extras": 1018,
+              "correct_id": 86,
+              "own": 18,
+              "own_id": 8,
+              "placement_f1": 0.2943495400788436,
+              "typed_f1": 0.07533946561541831
+            },
+            "log-cabin-stoop": {
+              "correct": 386,
+              "missing": 553,
+              "extras": 1014,
+              "correct_id": 20,
+              "own": 52,
+              "own_id": 3,
+              "placement_f1": 0.3300555793073963,
+              "typed_f1": 0.017101325352714837
+            },
+            "market-court": {
+              "correct": 138,
+              "missing": 216,
+              "extras": 1228,
+              "correct_id": 11,
+              "own": 23,
+              "own_id": 0,
+              "placement_f1": 0.16046511627906976,
+              "typed_f1": 0.012790697674418604
+            },
+            "offset-span": {
+              "correct": 112,
+              "missing": 113,
+              "extras": 905,
+              "correct_id": 16,
+              "own": 15,
+              "own_id": 0,
+              "placement_f1": 0.18035426731078905,
+              "typed_f1": 0.02576489533011272
+            },
+            "open-belfry": {
+              "correct": 309,
+              "missing": 739,
+              "extras": 671,
+              "correct_id": 45,
+              "own": 43,
+              "own_id": 17,
+              "placement_f1": 0.3047337278106509,
+              "typed_f1": 0.04437869822485207
+            },
+            "recessed-loggia": {
+              "correct": 393,
+              "missing": 575,
+              "extras": 1290,
+              "correct_id": 78,
+              "own": 29,
+              "own_id": 14,
+              "placement_f1": 0.2964918898528857,
+              "typed_f1": 0.05884571859675594
+            },
+            "split-doorway": {
+              "correct": 253,
+              "missing": 258,
+              "extras": 1429,
+              "correct_id": 47,
+              "own": 28,
+              "own_id": 3,
+              "placement_f1": 0.23073415412676698,
+              "typed_f1": 0.04286365709074327
+            }
+          }
+        },
+        "circular_phase": {
+          "correct": 2148,
+          "missing": 3350,
+          "extras": 8406,
+          "correct_id": 350,
+          "own": 247,
+          "own_id": 50,
+          "placement_f1": 0.267630201844007,
+          "typed_f1": 0.04360827311238475,
+          "frames": [
+            {
+              "id": "split-doorway-07-v0-p0-near-frontal-afternoon",
+              "family": "split-doorway",
+              "registration": [
+                6534,
+                158,
+                19
+              ],
+              "correct": 107,
+              "correct_id": 11,
+              "own": 18,
+              "own_id": 2,
+              "extras": 872,
+              "missing": 104,
+              "position_id_f1": 0.018487394957983194
+            },
+            {
+              "id": "split-doorway-18-v1-p1-left-afternoon",
+              "family": "split-doorway",
+              "registration": [
+                7686,
+                157,
+                16
+              ],
+              "correct": 149,
+              "correct_id": 37,
+              "own": 6,
+              "own_id": 1,
+              "extras": 532,
+              "missing": 151,
+              "position_id_f1": 0.07543323139653414
+            },
+            {
+              "id": "corner-pavilion-07-v0-p0-near-frontal-afternoon",
+              "family": "corner-pavilion",
+              "registration": [
+                1917,
+                151,
+                12
+              ],
+              "correct": 100,
+              "correct_id": 40,
+              "own": 24,
+              "own_id": 5,
+              "extras": 544,
+              "missing": 114,
+              "position_id_f1": 0.09324009324009325
+            },
+            {
+              "id": "corner-pavilion-18-v1-p1-left-afternoon",
+              "family": "corner-pavilion",
+              "registration": [
+                3072,
+                157,
+                12
+              ],
+              "correct": 134,
+              "correct_id": 5,
+              "own": 32,
+              "own_id": 2,
+              "extras": 355,
+              "missing": 176,
+              "position_id_f1": 0.012515644555694618
+            },
+            {
+              "id": "recessed-loggia-07-v0-p0-near-frontal-afternoon",
+              "family": "recessed-loggia",
+              "registration": [
+                9616,
+                157,
+                20
+              ],
+              "correct": 215,
+              "correct_id": 74,
+              "own": 29,
+              "own_id": 14,
+              "extras": 731,
+              "missing": 146,
+              "position_id_f1": 0.11323641928079571
+            },
+            {
+              "id": "recessed-loggia-18-v1-p1-left-afternoon",
+              "family": "recessed-loggia",
+              "registration": [
+                10754,
+                152,
+                13
+              ],
+              "correct": 178,
+              "correct_id": 4,
+              "own": 0,
+              "own_id": 0,
+              "extras": 559,
+              "missing": 429,
+              "position_id_f1": 0.005952380952380952
+            },
+            {
+              "id": "log-cabin-stoop-07-v0-p0-near-frontal-afternoon",
+              "family": "log-cabin-stoop",
+              "registration": [
+                5003,
+                157,
+                12
+              ],
+              "correct": 261,
+              "correct_id": 17,
+              "own": 33,
+              "own_id": 3,
+              "extras": 561,
+              "missing": 248,
+              "position_id_f1": 0.025544703230653644
+            },
+            {
+              "id": "log-cabin-stoop-18-v1-p1-left-afternoon",
+              "family": "log-cabin-stoop",
+              "registration": [
+                6144,
+                157,
+                12
+              ],
+              "correct": 125,
+              "correct_id": 3,
+              "own": 19,
+              "own_id": 0,
+              "extras": 453,
+              "missing": 305,
+              "position_id_f1": 0.005952380952380952
+            },
+            {
+              "id": "cross-gable-07-v0-p0-near-frontal-afternoon",
+              "family": "cross-gable",
+              "registration": [
+                395,
+                159,
+                12
+              ],
+              "correct": 195,
+              "correct_id": 56,
+              "own": 11,
+              "own_id": 3,
+              "extras": 612,
+              "missing": 226,
+              "position_id_f1": 0.09120521172638436
+            },
+            {
+              "id": "cross-gable-18-v1-p1-left-afternoon",
+              "family": "cross-gable",
+              "registration": [
+                1540,
+                162,
+                15
+              ],
+              "correct": 141,
+              "correct_id": 30,
+              "own": 7,
+              "own_id": 5,
+              "extras": 406,
+              "missing": 367,
+              "position_id_f1": 0.05687203791469194
+            },
+            {
+              "id": "offset-span-07-v0-p0-near-frontal-afternoon",
+              "family": "offset-span",
+              "registration": [
+                8064,
+                146,
+                12
+              ],
+              "correct": 45,
+              "correct_id": 17,
+              "own": 3,
+              "own_id": 0,
+              "extras": 498,
+              "missing": 45,
+              "position_id_f1": 0.053712480252764615
+            },
+            {
+              "id": "offset-span-18-v1-p1-left-afternoon",
+              "family": "offset-span",
+              "registration": [
+                9228,
+                161,
+                10
+              ],
+              "correct": 63,
+              "correct_id": 0,
+              "own": 5,
+              "own_id": 0,
+              "extras": 390,
+              "missing": 72,
+              "position_id_f1": 0.0
+            },
+            {
+              "id": "open-belfry-07-v0-p0-near-frontal-afternoon",
+              "family": "open-belfry",
+              "registration": [
+                3466,
+                161,
+                13
+              ],
+              "correct": 150,
+              "correct_id": 29,
+              "own": 39,
+              "own_id": 15,
+              "extras": 326,
+              "missing": 263,
+              "position_id_f1": 0.06524184476940383
+            },
+            {
+              "id": "open-belfry-18-v1-p1-left-afternoon",
+              "family": "open-belfry",
+              "registration": [
+                4615,
+                159,
+                15
+              ],
+              "correct": 156,
+              "correct_id": 20,
+              "own": 2,
+              "own_id": 0,
+              "extras": 345,
+              "missing": 479,
+              "position_id_f1": 0.035211267605633804
+            },
+            {
+              "id": "market-court-07-v0-p0-near-frontal-afternoon",
+              "family": "market-court",
+              "registration": [
+                11140,
+                149,
+                20
+              ],
+              "correct": 39,
+              "correct_id": 7,
+              "own": 3,
+              "own_id": 0,
+              "extras": 751,
+              "missing": 82,
+              "position_id_f1": 0.015367727771679473
+            },
+            {
+              "id": "market-court-18-v1-p1-left-afternoon",
+              "family": "market-court",
+              "registration": [
+                12293,
+                151,
+                18
+              ],
+              "correct": 90,
+              "correct_id": 0,
+              "own": 16,
+              "own_id": 0,
+              "extras": 471,
+              "missing": 143,
+              "position_id_f1": 0.0
+            }
+          ],
+          "families": {
+            "corner-pavilion": {
+              "correct": 234,
+              "missing": 290,
+              "extras": 899,
+              "correct_id": 45,
+              "own": 56,
+              "own_id": 7,
+              "placement_f1": 0.2824381412190706,
+              "typed_f1": 0.05431502715751358
+            },
+            "cross-gable": {
+              "correct": 336,
+              "missing": 593,
+              "extras": 1018,
+              "correct_id": 86,
+              "own": 18,
+              "own_id": 8,
+              "placement_f1": 0.2943495400788436,
+              "typed_f1": 0.07533946561541831
+            },
+            "log-cabin-stoop": {
+              "correct": 386,
+              "missing": 553,
+              "extras": 1014,
+              "correct_id": 20,
+              "own": 52,
+              "own_id": 3,
+              "placement_f1": 0.3300555793073963,
+              "typed_f1": 0.017101325352714837
+            },
+            "market-court": {
+              "correct": 129,
+              "missing": 225,
+              "extras": 1222,
+              "correct_id": 7,
+              "own": 19,
+              "own_id": 0,
+              "placement_f1": 0.15131964809384163,
+              "typed_f1": 0.008211143695014663
+            },
+            "offset-span": {
+              "correct": 108,
+              "missing": 117,
+              "extras": 888,
+              "correct_id": 17,
+              "own": 8,
+              "own_id": 0,
+              "placement_f1": 0.1769041769041769,
+              "typed_f1": 0.027846027846027847
+            },
+            "open-belfry": {
+              "correct": 306,
+              "missing": 742,
+              "extras": 671,
+              "correct_id": 49,
+              "own": 41,
+              "own_id": 15,
+              "placement_f1": 0.3022222222222222,
+              "typed_f1": 0.04839506172839506
+            },
+            "recessed-loggia": {
+              "correct": 393,
+              "missing": 575,
+              "extras": 1290,
+              "correct_id": 78,
+              "own": 29,
+              "own_id": 14,
+              "placement_f1": 0.2964918898528857,
+              "typed_f1": 0.05884571859675594
+            },
+            "split-doorway": {
+              "correct": 256,
+              "missing": 255,
+              "extras": 1404,
+              "correct_id": 48,
+              "own": 24,
+              "own_id": 3,
+              "placement_f1": 0.235836020267158,
+              "typed_f1": 0.044219253800092125
+            }
+          }
+        }
+      }
+    }
+  },
+  "elapsed_seconds": 23.552158800011966,
+  "torch": "2.11.0+cu128",
+  "numpy": "2.2.6"
+}

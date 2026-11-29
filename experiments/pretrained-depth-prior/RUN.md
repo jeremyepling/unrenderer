@@ -145,3 +145,13 @@ The combined source gate changes 9,373 primary and 8,278 secondary rounded patch
 ```powershell
 python -m evaluation.pretrained_plane_smoothing --root $data --continuity "$out/plane-continuity.json" --secondary-normals "$out/normal-cache-secondary" --out "$out/plane-smoothing.json"
 ```
+
+### Fractional lattice phase from source votes
+
+Keep the same frozen affine metric depth, predicted center rays, RGB rotation and strongest-patch world anchor. Estimate the typical fractional coordinate for each axis by a confidence-weighted circular mean of source centers. Use the nearest equivalent phase within half a block of the existing phase. A resultant below 0.10 keeps the incumbent axis. Keep the same rounding winner and conflict rules, and evaluate all options at the archived affine translation.
+
+The source estimator changes five of 48 axes across three primary frames and six of 48 axes across six secondary frames. On primary, photographed owners go from 257 to 251, exact photographed IDs from 35 to 34 and extras from 9,207 to 9,204. On secondary the counts are 264 to 247, 52 to 50 and 8,454 to 8,406. No frame gains an exact photographed ID. Weak phase agreement leaves most axes unchanged. This rejects the tested consensus estimator. A finite reference chooser is needed to separate limited candidate headroom from weak source selection. [Phase coverage and preserved positions](lattice-phase.json)
+
+```powershell
+python -m evaluation.pretrained_lattice_phase @common --train "$snapshots/train.json" --primary "$snapshots/development.json" --secondary "$snapshots/secondary.json" --primary-cache "$prior/v1-full" --secondary-cache "$prior/source-depth-secondary" --secondary-control "$prior/secondary-depth.json" --out "$out/lattice-phase.json"
+```
