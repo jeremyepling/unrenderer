@@ -5,6 +5,11 @@ import numpy as np
 
 
 def group_votes(ids, confidence, xyz, affinity, materials, *, limit_position_step):
+    components = vote_components(ids, xyz, affinity, limit_position_step=limit_position_step)
+    return place_winners(component_winners(components, ids, confidence, xyz, materials))
+
+
+def vote_components(ids, xyz, affinity, *, limit_position_step):
     height, width = ids.shape
     parent = list(range(height * width))
 
@@ -25,23 +30,33 @@ def group_votes(ids, confidence, xyz, affinity, materials, *, limit_position_ste
             i = y * width + x
             parent[root(i + offset)] = root(i)
 
-    groups = defaultdict(dict)
-    positions = np.rint(xyz).astype(int)
+    groups = defaultdict(list)
     for y, x in np.argwhere(foreground).tolist():
-        votes = groups[root(y * width + x)]
-        key = (tuple(positions[y, x]), int(ids[y, x]))
-        score = float(confidence[y, x])
-        total, strongest, evidence = votes.get(key, (0, -1, None))
-        if score > strongest:
-            strongest, evidence = score, [x, y]
-        votes[key] = (total + score, strongest, evidence)
+        groups[root(y * width + x)].append((y, x))
+    return list(groups.values())
 
-    placed = {}
-    for votes in groups.values():
+
+def component_winners(components, ids, confidence, xyz, materials):
+    positions = np.rint(xyz).astype(int)
+    for pixels in components:
+        votes = {}
+        for y, x in pixels:
+            key = (tuple(positions[y, x]), int(ids[y, x]))
+            score = float(confidence[y, x])
+            total, strongest, evidence = votes.get(key, (0, -1, None))
+            if score > strongest:
+                strongest, evidence = score, [x, y]
+            votes[key] = (total + score, strongest, evidence)
         point, material = max(votes, key=lambda key: votes[key][:2])
         support, score, evidence = votes[point, material]
+        yield support, dict(xyz=[int(n) for n in point], block_id=materials[material - 1],
+                            evidence_xy=evidence, material_score=score)
+
+
+def place_winners(winners):
+    placed = {}
+    for support, block in winners:
+        point = tuple(block["xyz"])
         if point not in placed or support > placed[point][0]:
-            placed[point] = (support, dict(xyz=[int(n) for n in point],
-                                           block_id=materials[material - 1],
-                                           evidence_xy=evidence, material_score=score))
+            placed[point] = (support, block)
     return [block for _, block in placed.values()]
