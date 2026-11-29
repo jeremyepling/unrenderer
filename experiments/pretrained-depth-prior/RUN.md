@@ -210,8 +210,20 @@ Keep the frozen affine field, V2 materials and foreground, V4 center rays, and t
 
 The no-fit source adapter changes 13 primary and 14 secondary poses, improving the measured angle on 11 and 14 views. Exact photographed IDs increase in five primary and three secondary families and regress in two families on each fold under ordinary registration. The result is the clearest improvement this round for a fresh visible build with an arbitrary world translation. The old translation control shows that corrected geometry cannot simply replace part of a registered build. True orientation reaches 60 and 65 exact photographed IDs with ordinary registration. Other geometry errors and the scorer's registered translation affect that count, so compare the angle measurement separately. [MoGe camera and matched builds](normal-pose.json)
 
+This remains development evidence. Removing the largest contributing family leaves +10 exact IDs on primary and zero net ID gain on secondary. Secondary corner-pavilion gains 18 and open-belfry loses 13. Ordinary registration changes on 10 primary and 12 secondary images, by at most three blocks on any axis. A scene may earn more correct coordinates under a new whole-build translation and still lose previously correct photographed owners. Report both effects before considering a registered replacement.
+
 ```powershell
 python -m evaluation.pretrained_phase_ray_support --root $data --phase-receipt experiments/pretrained-depth-prior/lattice-phase.json --out "$out/phase-ray-support.json"
 python -m evaluation.phase_source_score_diagnostic --source "$out/phase-ray-support.json" --reference "$out/lattice-headroom.json" --out "$out/phase-ray-discrimination.json"
 python -m evaluation.pretrained_normal_pose --root $data --continuity "$out/plane-continuity.json" --secondary-normals "$out/normal-cache-secondary" --out "$out/normal-pose.json"
+```
+
+### Can the refined build keep an existing registration?
+
+The alignment probe replays the exact two pose outputs. Same RGB patch evidence votes for one integer translation from the refined build back to the baseline. The shift must account for at least 8% of the source confidence mass and have a lead of at least 2 percentage points. Otherwise retain the old origin. The benchmark reports this source alignment alongside the fixed incumbent and ordinary independent registrations.
+
+The rule applies a nonzero shift on four primary and six secondary views. It matches the ordinary reference-fitted translation on six and five of 16 views. It improves exact photographed IDs over the fixed refined result from 16 to 20 on primary and from 13 to 25 on secondary. The original unrefined outputs still score 35 and 52. At ordinary registration, the new build gains 41 and 54 exact photographed IDs and loses 21 and 36 previously correct ones, respectively. The positive standalone result does not authorize an in-place replacement or attachment. [Pose reconciliation and exact owner preservation](pose-source-alignment.json)
+
+```powershell
+python -m evaluation.pretrained_pose_source_alignment --root $data --pose-receipt "$out/normal-pose.json" --secondary-normals "$out/normal-cache-secondary" --out "$out/pose-source-alignment.json"
 ```
