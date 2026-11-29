@@ -1,0 +1,86 @@
+{
+  "snapshot": "b6c0890d7b046bba166c80f9e0e27b2583d6c867ffd619695adae217fda8aec7",
+  "split": "train",
+  "decoder": "affinity",
+  "torch": "2.11.0+cu128",
+  "checkpoints": [
+    {
+      "checkpoint": "reader.pt",
+      "sha256": "03b17abe82dbe2dbc6b4050cf26f5222b9913acc59e4aca64872cdbc098073f0",
+      "correct": 45,
+      "missing": 1474,
+      "extras": 56,
+      "correct_id": 20,
+      "own": 2,
+      "own_id": 1,
+      "placement_f1": 0.05555555555555555,
+      "typed_f1": 0.024691358024691357,
+      "frames": [
+        {
+          "id": "repeated-arcade-03-v0-p0-near-frontal-morning",
+          "family": "repeated-arcade",
+          "registration": [
+            379,
+            137,
+            4
+          ],
+          "correct": 1,
+          "missing": 263,
+          "extras": 1,
+          "correct_id": 1,
+          "position_id_f1": 0.007518796992481203,
+          "own": 0,
+          "own_id": 0
+        },
+        {
+          "id": "repeated-arcade-12-v1-p1-left-afternoon",
+          "family": "repeated-arcade",
+          "registration": [
+            1521,
+            140,
+            7
+          ],
+          "correct": 3,
+          "missing": 293,
+          "extras": 2,
+          "correct_id": 0,
+          "position_id_f1": 0.0,
+          "own": 0,
+          "own_id": 0
+        },
+        {
+          "id": "gable-eaves-03-v0-p0-near-frontal-morning",
+          "family": "gable-eaves",
+          "registration": [
+            6507,
+            139,
+            7
+          ],
+          "correct": 12,
+          "missing": 461,
+          "extras": 14,
+          "correct_id": 6,
+          "position_id_f1": 0.02404809619238477,
+          "own": 0,
+          "own_id": 0
+        },
+        {
+          "id": "gable-eaves-12-v1-p1-left-afternoon",
+          "family": "gable-eaves",
+          "registration": [
+            1532,
+            147,
+            7
+          ],
+          "correct": 29,
+          "missing": 457,
+          "extras": 39,
+          "correct_id": 13,
+          "position_id_f1": 0.04693140794223827,
+          "own": 2,
+          "own_id": 1
+        }
+      ]
+    }
+  ]
+}

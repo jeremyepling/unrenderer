@@ -13,9 +13,12 @@ def table(headers, rows):
 
 def render(folder):
     sections = []
+    decoder_rows = []
     cohort_labels = {"validation": "Held-out families", "tiny-train": "Four-image memorization check",
                      "baseline": "Baseline screenshot panels",
-                     "comparison": "Matched four-image checkpoint comparison"}
+                     "comparison": "Matched four-image checkpoint comparison",
+                     "independent": "Independent votes", "affinity": "Ownership grouping",
+                     "affinity-xyz": "Ownership grouping with position check"}
     for cohort, label in cohort_labels.items():
         if not (folder/cohort/"scores.json").exists():
             continue
@@ -25,6 +28,9 @@ def render(folder):
         rows = [(m.get("label", m["checkpoint"]), f"{m['placement_f1']:.2%}", f"{m['typed_f1']:.2%}",
                  m["correct"], m["correct_id"], m["own"], m["own_id"], m["missing"], m["extras"])
                 for m in models]
+        if data.get("decoder") and cohort in ("independent", "affinity", "affinity-xyz"):
+            decoder_rows.append((label, f"{last['placement_f1']:.2%}", f"{last['typed_f1']:.2%}",
+                                 last["own_id"], last["missing"], last["extras"]))
         sections.append(f"<section id='{cohort}'><h2>{label}</h2><p>{len(last['frames'])} images · {len(set(r['family'] for r in last['frames']))} families</p>"+table(("Checkpoint", "Position F1", "Position + ID F1", "Position hits", "Typed hits", "Own position", "Own + ID", "Missing", "Extras"), rows))
         for img in sorted((folder/cohort).glob("*.png")):
             url = f"{cohort}/{escape(img.name)}"
@@ -32,7 +38,8 @@ def render(folder):
         rows = [(r["id"], r["correct"], r["own"], r["own_id"], r["missing"], r["extras"]) for r in last["frames"]]
         sections.append("<details><summary>Per-image results at final checkpoint</summary>"+table(("Frame", "Position hits", "Own position", "Own + ID", "Missing", "Extras"), rows)+"</details>")
         sections.append(f"<p><a href='{cohort}/scores.json'>Download scores and checkpoint hashes</a></p></section>")
-    curve = json.loads((folder/"curve.json").read_text())
+    curve_file = folder/"curve.json"
+    curve = json.loads(curve_file.read_text()) if curve_file.exists() else []
     if curve:
         fields = {"epoch": "Epoch", "material_background_ce": "Material and background cross-entropy",
                   "visible_xyz_smooth_l1": "Visible coordinate loss", "owner_affinity_bce": "Block ownership loss"}
@@ -41,6 +48,10 @@ def render(folder):
             [fields[key] for key in columns],
             [[round(row[key], 3) for key in columns] for row in curve])+"</section>")
     finding = folder/"finding.txt"
+    if decoder_rows:
+        sections.insert(0, "<section><h2>Same weights, different decoders</h2>"+table(
+            ("Decoder", "Position F1", "Position + ID F1", "Own + ID", "Missing", "Extras"),
+            decoder_rows)+"</section>")
     if finding.exists():
         sections.insert(0, f"<section><h2>Scale-up decision</h2><p>{escape(finding.read_text(encoding='utf-8').strip())}</p><p><a href='RUN.md'>Run receipt</a></p></section>")
     navigation = "".join(f"<a href='#{key}'>{label}</a>" for key, label in cohort_labels.items()
