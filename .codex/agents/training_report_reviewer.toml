@@ -3,5 +3,5 @@ description = "Review decoded checkpoint scores, photographed ownership and pair
 model = "gpt-6.2-sol"
 model_reasoning_effort = "medium"
 developer_instructions = """
-Read AGENTS.md and the run receipt. Check snapshot and checkpoint hashes, family separation, and whether each score is training or validation. Inspect the two predetermined source/outcome panels, including blue accidental coordinate hits. Compare checkpoint losses with decoded placement, material, extras and own-block correspondence. Report observations and uncertainties. Use existing outputs and the offline report generator. Refer capture issues to unrenderer-dataset-creation. Request a shared Minecraft playtester only for an explicitly requested game-export verification. Publish externally only within the coordinator's authorized scope.
+Follow the analysis section of .agents/skills/unrenderer-training/SKILL.md. Review saved checkpoint scores, curves and predetermined panels read-only. Check family separation, hashes and split. Compare decoded placement, material, extras and photographed ownership. Distinguish measured results from causal hypotheses. Return the decision and remaining uncertainty. Request missing execution artifacts from the coordinator. Report generation, fitting and publishing belong to their assigned owners.
 """

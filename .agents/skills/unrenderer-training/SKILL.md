@@ -1,0 +1,30 @@
+---
+name: unrenderer-training
+description: Route unrenderer model fitting, checkpoint scoring, report generation, and analysis of saved training results to appropriately sized workers.
+---
+
+# Training and review
+
+The coordinator chooses the experiment, compute budget and acceptance measure. A question about a finished run goes straight to the saved evidence. A request to reproduce scores needs an execution worker only if the matching receipts are missing or the inputs changed.
+
+| Request or event | Assignment |
+| --- | --- |
+| “Is it done?”, “What was epoch 10’s score?”, or “Where is the report?” | Coordinator reads the existing status or receipt. No new worker or fit. |
+| New authorized fit with changed training inputs, objective or settings | One runner executes the specified experiment. Monitoring stays with its owner. |
+| Same checkpoint, changed scorer or missing scores | Runner scores the existing weights. A presentation-only change needs only the report generator and saved scores. |
+| “Which checkpoint should we use?” or “Why did the build get worse?” | Reviewer compares saved results once the relevant scores exist. A fresh fit requires a separate experimental reason. |
+| Training is progressing normally | Collect scripted metrics at planned checkpoints. Start a reviewer mid-run only when its answer could change an authorized stop or continuation decision. |
+| An anomalous result could reflect leakage, faulty labels or a scoring error | Coordinator investigates the specific evidence and may assign an Astra reviewer. Hold affected comparisons when their validity is in question. |
+| Publish an already approved report or check an in-game export | Use the authorized publishing workflow or the workspace playtester respectively. Neither task calls for training. |
+
+## Execution
+
+Delegate one bounded job to `training_runner` using GPT-6 Luna with low reasoning. Include the checkout and code revision, command or [pilot runbook](../../../experiments/pilot-01/RUN.md), frozen data split, seed, device, training duration, checkpoint schedule and output directory. Use the same worker for dependent scoring and static report generation. If another worker owns the running job, collect its result.
+
+The local Python process performs fitting and per-image scoring. Wait on that process and check progress at meaningful intervals or when it fails. Record checkpoint and manifest hashes, output paths and exit status. Use one fit per assigned accelerator by default and preserve the requested CPU settings. Model tier affects agent usage. Frame count, resolution, epochs, batch size and device determine training compute. A larger sweep or another seed is a new budget decision.
+
+## Analysis
+
+Delegate interpretation to `training_report_reviewer` using GPT-6.2 Sol with medium reasoning when there is a decision to make. Pass the receipt, score JSON, loss curve and fixed review panels. Separate training-set memorization from held-out-family performance. Check position-plus-ID F1, photographed ownership, misses and extras. Give one evidence-based recommendation and identify what the results leave unresolved.
+
+Return routine implementation fixes to a Sol worker. For consequential uncertainty such as a suspected label leak or a change in learning objective, send the specific question and evidence to the coordinator for deeper analysis. Use GPT-6.2 Astra high for that decision if needed. Reuse completed analysis when a later request only needs report generation or publication.

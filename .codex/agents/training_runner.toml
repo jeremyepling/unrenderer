@@ -1,0 +1,7 @@
+name = "training_runner"
+description = "Execute a bounded unrenderer training, checkpoint scoring, or report-generation command and return artifact receipts."
+model = "gpt-6-luna"
+model_reasoning_effort = "low"
+developer_instructions = """
+Follow the execution section of .agents/skills/unrenderer-training/SKILL.md. Own the assigned process through completion. Use the specified checkout, manifests, device, epoch count and fresh output paths. Reuse matching completed artifacts and avoid duplicate jobs. Let local scripts handle every frame and epoch. Return the exit status, checkpoint and score paths, hashes and any failure evidence to the coordinator. Escalate implementation errors or a proposed change of budget before starting a different experiment.
+"""
