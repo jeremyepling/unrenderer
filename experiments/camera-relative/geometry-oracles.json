@@ -1,0 +1,1194 @@
+{
+  "development_sha256": "9675952400e72361f7d10cf5732316dcf13dc6f60151903f5413aa78844cc69e",
+  "baseline_sha256": "be56fc5b7698c44c0f3e5329cb382dc513f45aa1ae8be92c106bfdb1a9709810",
+  "challenger_sha256": "64794783a96493ebab27b5a8f170bc9615778e5cdd2b9c92ac099f6da2578c54",
+  "scope": "Reference pose for all arms. Ray and depth oracles substitute only on matching reference foreground.",
+  "arms": {
+    "learned_true_pose": {
+      "correct": 1526,
+      "missing": 3039,
+      "extras": 7662,
+      "correct_id": 187,
+      "own": 170,
+      "own_id": 36,
+      "placement_f1": 0.2219152184977823,
+      "typed_f1": 0.027194066749072928,
+      "frames": [
+        {
+          "id": "screen-wall-07-v0-p0-near-frontal-afternoon",
+          "family": "screen-wall",
+          "registration": [
+            5009,
+            142,
+            16
+          ],
+          "correct": 98,
+          "missing": 208,
+          "extras": 482,
+          "correct_id": 51,
+          "position_id_f1": 0.11512415349887133,
+          "own": 39,
+          "own_id": 24
+        },
+        {
+          "id": "screen-wall-18-v1-p1-left-afternoon",
+          "family": "screen-wall",
+          "registration": [
+            6147,
+            156,
+            7
+          ],
+          "correct": 99,
+          "missing": 213,
+          "extras": 533,
+          "correct_id": 37,
+          "position_id_f1": 0.07838983050847458,
+          "own": 11,
+          "own_id": 5
+        },
+        {
+          "id": "zigzag-wall-07-v0-p0-near-frontal-afternoon",
+          "family": "zigzag-wall",
+          "registration": [
+            400,
+            155,
+            12
+          ],
+          "correct": 62,
+          "missing": 87,
+          "extras": 603,
+          "correct_id": 7,
+          "position_id_f1": 0.0171990171990172,
+          "own": 0,
+          "own_id": 0
+        },
+        {
+          "id": "zigzag-wall-18-v1-p1-left-afternoon",
+          "family": "zigzag-wall",
+          "registration": [
+            1532,
+            155,
+            5
+          ],
+          "correct": 116,
+          "missing": 122,
+          "extras": 681,
+          "correct_id": 2,
+          "position_id_f1": 0.003864734299516908,
+          "own": 0,
+          "own_id": 0
+        },
+        {
+          "id": "offset-piers-07-v0-p0-near-frontal-afternoon",
+          "family": "offset-piers",
+          "registration": [
+            8073,
+            154,
+            9
+          ],
+          "correct": 90,
+          "missing": 73,
+          "extras": 458,
+          "correct_id": 28,
+          "position_id_f1": 0.07876230661040788,
+          "own": 10,
+          "own_id": 6
+        },
+        {
+          "id": "offset-piers-18-v1-p1-left-afternoon",
+          "family": "offset-piers",
+          "registration": [
+            9228,
+            159,
+            10
+          ],
+          "correct": 168,
+          "missing": 128,
+          "extras": 588,
+          "correct_id": 0,
+          "position_id_f1": 0.0,
+          "own": 7,
+          "own_id": 0
+        },
+        {
+          "id": "cantilever-balcony-07-v0-p0-near-frontal-afternoon",
+          "family": "cantilever-balcony",
+          "registration": [
+            3459,
+            143,
+            18
+          ],
+          "correct": 85,
+          "missing": 186,
+          "extras": 626,
+          "correct_id": 3,
+          "position_id_f1": 0.006109979633401222,
+          "own": 6,
+          "own_id": 0
+        },
+        {
+          "id": "cantilever-balcony-18-v1-p1-left-afternoon",
+          "family": "cantilever-balcony",
+          "registration": [
+            4610,
+            151,
+            13
+          ],
+          "correct": 113,
+          "missing": 263,
+          "extras": 435,
+          "correct_id": 4,
+          "position_id_f1": 0.008658008658008658,
+          "own": 33,
+          "own_id": 0
+        },
+        {
+          "id": "hip-roof-07-v0-p0-near-frontal-afternoon",
+          "family": "hip-roof",
+          "registration": [
+            11141,
+            155,
+            8
+          ],
+          "correct": 100,
+          "missing": 202,
+          "extras": 287,
+          "correct_id": 17,
+          "position_id_f1": 0.04934687953555878,
+          "own": 1,
+          "own_id": 0
+        },
+        {
+          "id": "hip-roof-18-v1-p1-left-afternoon",
+          "family": "hip-roof",
+          "registration": [
+            12301,
+            161,
+            14
+          ],
+          "correct": 123,
+          "missing": 302,
+          "extras": 561,
+          "correct_id": 0,
+          "position_id_f1": 0.0,
+          "own": 19,
+          "own_id": 0
+        },
+        {
+          "id": "covered-bridge-07-v0-p0-near-frontal-afternoon",
+          "family": "covered-bridge",
+          "registration": [
+            6528,
+            148,
+            13
+          ],
+          "correct": 87,
+          "missing": 77,
+          "extras": 589,
+          "correct_id": 0,
+          "position_id_f1": 0.0,
+          "own": 14,
+          "own_id": 0
+        },
+        {
+          "id": "covered-bridge-18-v1-p1-left-afternoon",
+          "family": "covered-bridge",
+          "registration": [
+            7681,
+            151,
+            14
+          ],
+          "correct": 78,
+          "missing": 154,
+          "extras": 480,
+          "correct_id": 2,
+          "position_id_f1": 0.005063291139240506,
+          "own": 16,
+          "own_id": 1
+        },
+        {
+          "id": "staggered-pavilions-07-v0-p0-near-frontal-afternoon",
+          "family": "staggered-pavilions",
+          "registration": [
+            1929,
+            160,
+            12
+          ],
+          "correct": 82,
+          "missing": 365,
+          "extras": 309,
+          "correct_id": 14,
+          "position_id_f1": 0.03341288782816229,
+          "own": 0,
+          "own_id": 0
+        },
+        {
+          "id": "staggered-pavilions-18-v1-p1-left-afternoon",
+          "family": "staggered-pavilions",
+          "registration": [
+            3073,
+            151,
+            14
+          ],
+          "correct": 179,
+          "missing": 545,
+          "extras": 444,
+          "correct_id": 22,
+          "position_id_f1": 0.032665181885671864,
+          "own": 3,
+          "own_id": 0
+        },
+        {
+          "id": "staggered-monuments-07-v0-p0-near-frontal-afternoon",
+          "family": "staggered-monuments",
+          "registration": [
+            9598,
+            155,
+            11
+          ],
+          "correct": 24,
+          "missing": 49,
+          "extras": 364,
+          "correct_id": 0,
+          "position_id_f1": 0.0,
+          "own": 9,
+          "own_id": 0
+        },
+        {
+          "id": "staggered-monuments-18-v1-p1-left-afternoon",
+          "family": "staggered-monuments",
+          "registration": [
+            10758,
+            156,
+            13
+          ],
+          "correct": 22,
+          "missing": 65,
+          "extras": 222,
+          "correct_id": 0,
+          "position_id_f1": 0.0,
+          "own": 2,
+          "own_id": 0
+        }
+      ]
+    },
+    "reference_center_ray": {
+      "correct": 1472,
+      "missing": 3093,
+      "extras": 6240,
+      "correct_id": 148,
+      "own": 259,
+      "own_id": 37,
+      "placement_f1": 0.23979799625315631,
+      "typed_f1": 0.024110124623279303,
+      "frames": [
+        {
+          "id": "screen-wall-07-v0-p0-near-frontal-afternoon",
+          "family": "screen-wall",
+          "registration": [
+            5008,
+            144,
+            16
+          ],
+          "correct": 88,
+          "missing": 218,
+          "extras": 366,
+          "correct_id": 34,
+          "position_id_f1": 0.08947368421052632,
+          "own": 16,
+          "own_id": 10
+        },
+        {
+          "id": "screen-wall-18-v1-p1-left-afternoon",
+          "family": "screen-wall",
+          "registration": [
+            6145,
+            158,
+            8
+          ],
+          "correct": 106,
+          "missing": 206,
+          "extras": 517,
+          "correct_id": 43,
+          "position_id_f1": 0.09197860962566845,
+          "own": 57,
+          "own_id": 26
+        },
+        {
+          "id": "zigzag-wall-07-v0-p0-near-frontal-afternoon",
+          "family": "zigzag-wall",
+          "registration": [
+            399,
+            156,
+            12
+          ],
+          "correct": 56,
+          "missing": 93,
+          "extras": 371,
+          "correct_id": 3,
+          "position_id_f1": 0.010416666666666666,
+          "own": 0,
+          "own_id": 0
+        },
+        {
+          "id": "zigzag-wall-18-v1-p1-left-afternoon",
+          "family": "zigzag-wall",
+          "registration": [
+            1534,
+            158,
+            4
+          ],
+          "correct": 107,
+          "missing": 131,
+          "extras": 574,
+          "correct_id": 1,
+          "position_id_f1": 0.002176278563656148,
+          "own": 3,
+          "own_id": 0
+        },
+        {
+          "id": "offset-piers-07-v0-p0-near-frontal-afternoon",
+          "family": "offset-piers",
+          "registration": [
+            8070,
+            154,
+            10
+          ],
+          "correct": 72,
+          "missing": 91,
+          "extras": 290,
+          "correct_id": 7,
+          "position_id_f1": 0.02666666666666667,
+          "own": 0,
+          "own_id": 0
+        },
+        {
+          "id": "offset-piers-18-v1-p1-left-afternoon",
+          "family": "offset-piers",
+          "registration": [
+            9227,
+            159,
+            10
+          ],
+          "correct": 160,
+          "missing": 136,
+          "extras": 512,
+          "correct_id": 0,
+          "position_id_f1": 0.0,
+          "own": 27,
+          "own_id": 0
+        },
+        {
+          "id": "cantilever-balcony-07-v0-p0-near-frontal-afternoon",
+          "family": "cantilever-balcony",
+          "registration": [
+            3458,
+            143,
+            18
+          ],
+          "correct": 74,
+          "missing": 197,
+          "extras": 421,
+          "correct_id": 2,
+          "position_id_f1": 0.005221932114882507,
+          "own": 9,
+          "own_id": 0
+        },
+        {
+          "id": "cantilever-balcony-18-v1-p1-left-afternoon",
+          "family": "cantilever-balcony",
+          "registration": [
+            4610,
+            152,
+            12
+          ],
+          "correct": 107,
+          "missing": 269,
+          "extras": 432,
+          "correct_id": 2,
+          "position_id_f1": 0.004371584699453552,
+          "own": 38,
+          "own_id": 0
+        },
+        {
+          "id": "hip-roof-07-v0-p0-near-frontal-afternoon",
+          "family": "hip-roof",
+          "registration": [
+            11141,
+            156,
+            8
+          ],
+          "correct": 97,
+          "missing": 205,
+          "extras": 269,
+          "correct_id": 15,
+          "position_id_f1": 0.04491017964071856,
+          "own": 0,
+          "own_id": 0
+        },
+        {
+          "id": "hip-roof-18-v1-p1-left-afternoon",
+          "family": "hip-roof",
+          "registration": [
+            12301,
+            161,
+            15
+          ],
+          "correct": 127,
+          "missing": 298,
+          "extras": 479,
+          "correct_id": 0,
+          "position_id_f1": 0.0,
+          "own": 30,
+          "own_id": 0
+        },
+        {
+          "id": "covered-bridge-07-v0-p0-near-frontal-afternoon",
+          "family": "covered-bridge",
+          "registration": [
+            6529,
+            148,
+            12
+          ],
+          "correct": 84,
+          "missing": 80,
+          "extras": 432,
+          "correct_id": 0,
+          "position_id_f1": 0.0,
+          "own": 38,
+          "own_id": 0
+        },
+        {
+          "id": "covered-bridge-18-v1-p1-left-afternoon",
+          "family": "covered-bridge",
+          "registration": [
+            7681,
+            152,
+            14
+          ],
+          "correct": 74,
+          "missing": 158,
+          "extras": 443,
+          "correct_id": 2,
+          "position_id_f1": 0.0053404539385847796,
+          "own": 27,
+          "own_id": 1
+        },
+        {
+          "id": "staggered-pavilions-07-v0-p0-near-frontal-afternoon",
+          "family": "staggered-pavilions",
+          "registration": [
+            1929,
+            160,
+            12
+          ],
+          "correct": 83,
+          "missing": 364,
+          "extras": 286,
+          "correct_id": 9,
+          "position_id_f1": 0.022058823529411766,
+          "own": 0,
+          "own_id": 0
+        },
+        {
+          "id": "staggered-pavilions-18-v1-p1-left-afternoon",
+          "family": "staggered-pavilions",
+          "registration": [
+            3073,
+            151,
+            14
+          ],
+          "correct": 196,
+          "missing": 528,
+          "extras": 412,
+          "correct_id": 30,
+          "position_id_f1": 0.04504504504504504,
+          "own": 2,
+          "own_id": 0
+        },
+        {
+          "id": "staggered-monuments-07-v0-p0-near-frontal-afternoon",
+          "family": "staggered-monuments",
+          "registration": [
+            9598,
+            155,
+            11
+          ],
+          "correct": 22,
+          "missing": 51,
+          "extras": 240,
+          "correct_id": 0,
+          "position_id_f1": 0.0,
+          "own": 11,
+          "own_id": 0
+        },
+        {
+          "id": "staggered-monuments-18-v1-p1-left-afternoon",
+          "family": "staggered-monuments",
+          "registration": [
+            10759,
+            156,
+            12
+          ],
+          "correct": 19,
+          "missing": 68,
+          "extras": 196,
+          "correct_id": 0,
+          "position_id_f1": 0.0,
+          "own": 1,
+          "own_id": 0
+        }
+      ]
+    },
+    "reference_center_depth": {
+      "correct": 4096,
+      "missing": 469,
+      "extras": 3899,
+      "correct_id": 713,
+      "own": 2714,
+      "own_id": 496,
+      "placement_f1": 0.6522292993630573,
+      "typed_f1": 0.11353503184713376,
+      "frames": [
+        {
+          "id": "screen-wall-07-v0-p0-near-frontal-afternoon",
+          "family": "screen-wall",
+          "registration": [
+            5007,
+            144,
+            17
+          ],
+          "correct": 188,
+          "missing": 118,
+          "extras": 176,
+          "correct_id": 75,
+          "position_id_f1": 0.22388059701492538,
+          "own": 117,
+          "own_id": 48
+        },
+        {
+          "id": "screen-wall-18-v1-p1-left-afternoon",
+          "family": "screen-wall",
+          "registration": [
+            6144,
+            159,
+            12
+          ],
+          "correct": 288,
+          "missing": 24,
+          "extras": 406,
+          "correct_id": 82,
+          "position_id_f1": 0.16302186878727634,
+          "own": 259,
+          "own_id": 78
+        },
+        {
+          "id": "zigzag-wall-07-v0-p0-near-frontal-afternoon",
+          "family": "zigzag-wall",
+          "registration": [
+            394,
+            154,
+            16
+          ],
+          "correct": 143,
+          "missing": 6,
+          "extras": 65,
+          "correct_id": 10,
+          "position_id_f1": 0.056022408963585436,
+          "own": 83,
+          "own_id": 4
+        },
+        {
+          "id": "zigzag-wall-18-v1-p1-left-afternoon",
+          "family": "zigzag-wall",
+          "registration": [
+            1536,
+            157,
+            9
+          ],
+          "correct": 238,
+          "missing": 0,
+          "extras": 317,
+          "correct_id": 11,
+          "position_id_f1": 0.027742749054224466,
+          "own": 154,
+          "own_id": 4
+        },
+        {
+          "id": "offset-piers-07-v0-p0-near-frontal-afternoon",
+          "family": "offset-piers",
+          "registration": [
+            8071,
+            153,
+            14
+          ],
+          "correct": 143,
+          "missing": 20,
+          "extras": 124,
+          "correct_id": 62,
+          "position_id_f1": 0.28837209302325584,
+          "own": 50,
+          "own_id": 19
+        },
+        {
+          "id": "offset-piers-18-v1-p1-left-afternoon",
+          "family": "offset-piers",
+          "registration": [
+            9225,
+            159,
+            11
+          ],
+          "correct": 291,
+          "missing": 5,
+          "extras": 310,
+          "correct_id": 18,
+          "position_id_f1": 0.04013377926421405,
+          "own": 199,
+          "own_id": 12
+        },
+        {
+          "id": "cantilever-balcony-07-v0-p0-near-frontal-afternoon",
+          "family": "cantilever-balcony",
+          "registration": [
+            3457,
+            142,
+            15
+          ],
+          "correct": 237,
+          "missing": 34,
+          "extras": 212,
+          "correct_id": 17,
+          "position_id_f1": 0.04722222222222222,
+          "own": 88,
+          "own_id": 6
+        },
+        {
+          "id": "cantilever-balcony-18-v1-p1-left-afternoon",
+          "family": "cantilever-balcony",
+          "registration": [
+            4610,
+            152,
+            16
+          ],
+          "correct": 327,
+          "missing": 49,
+          "extras": 444,
+          "correct_id": 31,
+          "position_id_f1": 0.05405405405405406,
+          "own": 104,
+          "own_id": 11
+        },
+        {
+          "id": "hip-roof-07-v0-p0-near-frontal-afternoon",
+          "family": "hip-roof",
+          "registration": [
+            11142,
+            158,
+            15
+          ],
+          "correct": 284,
+          "missing": 18,
+          "extras": 153,
+          "correct_id": 107,
+          "position_id_f1": 0.2895805142083897,
+          "own": 157,
+          "own_id": 63
+        },
+        {
+          "id": "hip-roof-18-v1-p1-left-afternoon",
+          "family": "hip-roof",
+          "registration": [
+            12299,
+            161,
+            16
+          ],
+          "correct": 417,
+          "missing": 8,
+          "extras": 329,
+          "correct_id": 62,
+          "position_id_f1": 0.10589239965841162,
+          "own": 299,
+          "own_id": 58
+        },
+        {
+          "id": "covered-bridge-07-v0-p0-near-frontal-afternoon",
+          "family": "covered-bridge",
+          "registration": [
+            6529,
+            148,
+            13
+          ],
+          "correct": 158,
+          "missing": 6,
+          "extras": 136,
+          "correct_id": 0,
+          "position_id_f1": 0.0,
+          "own": 126,
+          "own_id": 0
+        },
+        {
+          "id": "covered-bridge-18-v1-p1-left-afternoon",
+          "family": "covered-bridge",
+          "registration": [
+            7681,
+            151,
+            13
+          ],
+          "correct": 232,
+          "missing": 0,
+          "extras": 303,
+          "correct_id": 6,
+          "position_id_f1": 0.01564537157757497,
+          "own": 179,
+          "own_id": 5
+        },
+        {
+          "id": "staggered-pavilions-07-v0-p0-near-frontal-afternoon",
+          "family": "staggered-pavilions",
+          "registration": [
+            1928,
+            159,
+            15
+          ],
+          "correct": 297,
+          "missing": 150,
+          "extras": 221,
+          "correct_id": 107,
+          "position_id_f1": 0.22176165803108808,
+          "own": 208,
+          "own_id": 73
+        },
+        {
+          "id": "staggered-pavilions-18-v1-p1-left-afternoon",
+          "family": "staggered-pavilions",
+          "registration": [
+            3074,
+            145,
+            14
+          ],
+          "correct": 705,
+          "missing": 19,
+          "extras": 435,
+          "correct_id": 114,
+          "position_id_f1": 0.1223175965665236,
+          "own": 597,
+          "own_id": 108
+        },
+        {
+          "id": "staggered-monuments-07-v0-p0-near-frontal-afternoon",
+          "family": "staggered-monuments",
+          "registration": [
+            9601,
+            154,
+            19
+          ],
+          "correct": 65,
+          "missing": 8,
+          "extras": 103,
+          "correct_id": 1,
+          "position_id_f1": 0.008298755186721992,
+          "own": 43,
+          "own_id": 0
+        },
+        {
+          "id": "staggered-monuments-18-v1-p1-left-afternoon",
+          "family": "staggered-monuments",
+          "registration": [
+            10753,
+            157,
+            19
+          ],
+          "correct": 83,
+          "missing": 4,
+          "extras": 165,
+          "correct_id": 10,
+          "position_id_f1": 0.05970149253731343,
+          "own": 51,
+          "own_id": 7
+        }
+      ]
+    },
+    "both_reference": {
+      "correct": 4306,
+      "missing": 259,
+      "extras": 725,
+      "correct_id": 727,
+      "own": 4294,
+      "own_id": 727,
+      "placement_f1": 0.89745727386411,
+      "typed_f1": 0.1515214672780325,
+      "frames": [
+        {
+          "id": "screen-wall-07-v0-p0-near-frontal-afternoon",
+          "family": "screen-wall",
+          "registration": [
+            5007,
+            145,
+            17
+          ],
+          "correct": 210,
+          "missing": 96,
+          "extras": 1,
+          "correct_id": 77,
+          "position_id_f1": 0.2978723404255319,
+          "own": 210,
+          "own_id": 77
+        },
+        {
+          "id": "screen-wall-18-v1-p1-left-afternoon",
+          "family": "screen-wall",
+          "registration": [
+            6144,
+            159,
+            12
+          ],
+          "correct": 308,
+          "missing": 4,
+          "extras": 78,
+          "correct_id": 80,
+          "position_id_f1": 0.22922636103151864,
+          "own": 308,
+          "own_id": 80
+        },
+        {
+          "id": "zigzag-wall-07-v0-p0-near-frontal-afternoon",
+          "family": "zigzag-wall",
+          "registration": [
+            394,
+            154,
+            16
+          ],
+          "correct": 142,
+          "missing": 7,
+          "extras": 19,
+          "correct_id": 11,
+          "position_id_f1": 0.07096774193548387,
+          "own": 142,
+          "own_id": 11
+        },
+        {
+          "id": "zigzag-wall-18-v1-p1-left-afternoon",
+          "family": "zigzag-wall",
+          "registration": [
+            1536,
+            157,
+            9
+          ],
+          "correct": 238,
+          "missing": 0,
+          "extras": 112,
+          "correct_id": 12,
+          "position_id_f1": 0.04081632653061224,
+          "own": 235,
+          "own_id": 12
+        },
+        {
+          "id": "offset-piers-07-v0-p0-near-frontal-afternoon",
+          "family": "offset-piers",
+          "registration": [
+            8072,
+            153,
+            14
+          ],
+          "correct": 151,
+          "missing": 12,
+          "extras": 0,
+          "correct_id": 70,
+          "position_id_f1": 0.445859872611465,
+          "own": 151,
+          "own_id": 70
+        },
+        {
+          "id": "offset-piers-18-v1-p1-left-afternoon",
+          "family": "offset-piers",
+          "registration": [
+            9225,
+            159,
+            11
+          ],
+          "correct": 291,
+          "missing": 5,
+          "extras": 60,
+          "correct_id": 18,
+          "position_id_f1": 0.05564142194744977,
+          "own": 291,
+          "own_id": 18
+        },
+        {
+          "id": "cantilever-balcony-07-v0-p0-near-frontal-afternoon",
+          "family": "cantilever-balcony",
+          "registration": [
+            3457,
+            143,
+            14
+          ],
+          "correct": 271,
+          "missing": 0,
+          "extras": 24,
+          "correct_id": 15,
+          "position_id_f1": 0.053003533568904596,
+          "own": 271,
+          "own_id": 15
+        },
+        {
+          "id": "cantilever-balcony-18-v1-p1-left-afternoon",
+          "family": "cantilever-balcony",
+          "registration": [
+            4609,
+            153,
+            15
+          ],
+          "correct": 373,
+          "missing": 3,
+          "extras": 70,
+          "correct_id": 31,
+          "position_id_f1": 0.0757020757020757,
+          "own": 371,
+          "own_id": 31
+        },
+        {
+          "id": "hip-roof-07-v0-p0-near-frontal-afternoon",
+          "family": "hip-roof",
+          "registration": [
+            11142,
+            158,
+            15
+          ],
+          "correct": 288,
+          "missing": 14,
+          "extras": 0,
+          "correct_id": 102,
+          "position_id_f1": 0.34576271186440677,
+          "own": 288,
+          "own_id": 102
+        },
+        {
+          "id": "hip-roof-18-v1-p1-left-afternoon",
+          "family": "hip-roof",
+          "registration": [
+            12299,
+            161,
+            16
+          ],
+          "correct": 422,
+          "missing": 3,
+          "extras": 40,
+          "correct_id": 69,
+          "position_id_f1": 0.1555806087936866,
+          "own": 419,
+          "own_id": 69
+        },
+        {
+          "id": "covered-bridge-07-v0-p0-near-frontal-afternoon",
+          "family": "covered-bridge",
+          "registration": [
+            6529,
+            148,
+            13
+          ],
+          "correct": 162,
+          "missing": 2,
+          "extras": 30,
+          "correct_id": 0,
+          "position_id_f1": 0.0,
+          "own": 162,
+          "own_id": 0
+        },
+        {
+          "id": "covered-bridge-18-v1-p1-left-afternoon",
+          "family": "covered-bridge",
+          "registration": [
+            7681,
+            151,
+            13
+          ],
+          "correct": 232,
+          "missing": 0,
+          "extras": 163,
+          "correct_id": 8,
+          "position_id_f1": 0.025518341307814992,
+          "own": 228,
+          "own_id": 8
+        },
+        {
+          "id": "staggered-pavilions-07-v0-p0-near-frontal-afternoon",
+          "family": "staggered-pavilions",
+          "registration": [
+            1928,
+            159,
+            15
+          ],
+          "correct": 356,
+          "missing": 91,
+          "extras": 0,
+          "correct_id": 110,
+          "position_id_f1": 0.273972602739726,
+          "own": 356,
+          "own_id": 110
+        },
+        {
+          "id": "staggered-pavilions-18-v1-p1-left-afternoon",
+          "family": "staggered-pavilions",
+          "registration": [
+            3074,
+            145,
+            14
+          ],
+          "correct": 712,
+          "missing": 12,
+          "extras": 37,
+          "correct_id": 116,
+          "position_id_f1": 0.15750169721656485,
+          "own": 712,
+          "own_id": 116
+        },
+        {
+          "id": "staggered-monuments-07-v0-p0-near-frontal-afternoon",
+          "family": "staggered-monuments",
+          "registration": [
+            9601,
+            155,
+            19
+          ],
+          "correct": 64,
+          "missing": 9,
+          "extras": 22,
+          "correct_id": 0,
+          "position_id_f1": 0.0,
+          "own": 64,
+          "own_id": 0
+        },
+        {
+          "id": "staggered-monuments-18-v1-p1-left-afternoon",
+          "family": "staggered-monuments",
+          "registration": [
+            10754,
+            158,
+            19
+          ],
+          "correct": 86,
+          "missing": 1,
+          "extras": 69,
+          "correct_id": 8,
+          "position_id_f1": 0.06611570247933884,
+          "own": 86,
+          "own_id": 8
+        }
+      ]
+    }
+  },
+  "patch_errors": [
+    {
+      "id": "screen-wall-07-v0-p0-near-frontal-afternoon",
+      "samples": 22021,
+      "center_pixel_error_median": 29.704214303301345,
+      "depth_error_median_blocks": 2.9242630004882812,
+      "depth_bias_median_blocks": 2.0846805572509766
+    },
+    {
+      "id": "screen-wall-18-v1-p1-left-afternoon",
+      "samples": 22608,
+      "center_pixel_error_median": 19.520489947072377,
+      "depth_error_median_blocks": 2.4771804809570312,
+      "depth_bias_median_blocks": -1.2661657333374023
+    },
+    {
+      "id": "zigzag-wall-07-v0-p0-near-frontal-afternoon",
+      "samples": 33445,
+      "center_pixel_error_median": 29.4523064849474,
+      "depth_error_median_blocks": 6.108711242675781,
+      "depth_bias_median_blocks": 6.108711242675781
+    },
+    {
+      "id": "zigzag-wall-18-v1-p1-left-afternoon",
+      "samples": 34814,
+      "center_pixel_error_median": 22.699496764844202,
+      "depth_error_median_blocks": 3.937652587890625,
+      "depth_bias_median_blocks": 3.937652587890625
+    },
+    {
+      "id": "offset-piers-07-v0-p0-near-frontal-afternoon",
+      "samples": 35385,
+      "center_pixel_error_median": 36.014842053377436,
+      "depth_error_median_blocks": 3.3081493377685547,
+      "depth_bias_median_blocks": 3.3081493377685547
+    },
+    {
+      "id": "offset-piers-18-v1-p1-left-afternoon",
+      "samples": 27654,
+      "center_pixel_error_median": 23.30871900202584,
+      "depth_error_median_blocks": 2.9656248092651367,
+      "depth_bias_median_blocks": 2.896270751953125
+    },
+    {
+      "id": "cantilever-balcony-07-v0-p0-near-frontal-afternoon",
+      "samples": 38309,
+      "center_pixel_error_median": 32.136710738776095,
+      "depth_error_median_blocks": 4.248636245727539,
+      "depth_bias_median_blocks": 4.166949272155762
+    },
+    {
+      "id": "cantilever-balcony-18-v1-p1-left-afternoon",
+      "samples": 23976,
+      "center_pixel_error_median": 21.457075527397333,
+      "depth_error_median_blocks": 2.842578887939453,
+      "depth_bias_median_blocks": 0.21038341522216797
+    },
+    {
+      "id": "hip-roof-07-v0-p0-near-frontal-afternoon",
+      "samples": 30020,
+      "center_pixel_error_median": 24.166408397674875,
+      "depth_error_median_blocks": 2.3526601791381836,
+      "depth_bias_median_blocks": -1.405074119567871
+    },
+    {
+      "id": "hip-roof-18-v1-p1-left-afternoon",
+      "samples": 26469,
+      "center_pixel_error_median": 20.370390591525727,
+      "depth_error_median_blocks": 3.8340272903442383,
+      "depth_bias_median_blocks": 1.3488903045654297
+    },
+    {
+      "id": "covered-bridge-07-v0-p0-near-frontal-afternoon",
+      "samples": 23496,
+      "center_pixel_error_median": 24.788340793470006,
+      "depth_error_median_blocks": 3.646724224090576,
+      "depth_bias_median_blocks": 3.646724224090576
+    },
+    {
+      "id": "covered-bridge-18-v1-p1-left-afternoon",
+      "samples": 18979,
+      "center_pixel_error_median": 19.87929657534764,
+      "depth_error_median_blocks": 2.744826316833496,
+      "depth_bias_median_blocks": 1.1495819091796875
+    },
+    {
+      "id": "staggered-pavilions-07-v0-p0-near-frontal-afternoon",
+      "samples": 26990,
+      "center_pixel_error_median": 22.774473502524977,
+      "depth_error_median_blocks": 3.3518600463867188,
+      "depth_bias_median_blocks": -2.2465829849243164
+    },
+    {
+      "id": "staggered-pavilions-18-v1-p1-left-afternoon",
+      "samples": 24714,
+      "center_pixel_error_median": 17.280978620441324,
+      "depth_error_median_blocks": 3.358036994934082,
+      "depth_bias_median_blocks": -3.1616668701171875
+    },
+    {
+      "id": "staggered-monuments-07-v0-p0-near-frontal-afternoon",
+      "samples": 11021,
+      "center_pixel_error_median": 23.24702855523265,
+      "depth_error_median_blocks": 4.970705986022949,
+      "depth_bias_median_blocks": 4.700430870056152
+    },
+    {
+      "id": "staggered-monuments-18-v1-p1-left-afternoon",
+      "samples": 6832,
+      "center_pixel_error_median": 16.1551376033621,
+      "depth_error_median_blocks": 3.846343517303467,
+      "depth_bias_median_blocks": -1.210942268371582
+    }
+  ]
+}

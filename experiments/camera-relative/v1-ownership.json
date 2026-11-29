@@ -1,0 +1,221 @@
+{
+  "development_sha256": "9675952400e72361f7d10cf5732316dcf13dc6f60151903f5413aa78844cc69e",
+  "v1_scores_sha256": "2714a48a1fd3965129b0429fb2e1707f720e873a7b79979e4238ab1410a3f706",
+  "scope": "V1 charts use projective center and native ownership. Native readers use their own winning patch.",
+  "frames": [
+    {
+      "id": "screen-wall-07-v0-p0-near-frontal-afternoon",
+      "family": "screen-wall",
+      "correct": 5,
+      "correct_id": 4,
+      "own_center": 0,
+      "own_center_id": 0,
+      "majority_audit": {
+        "no_native_pixels_from_the_scored_block": 5
+      },
+      "majority_typed_audit": {
+        "no_native_pixels_from_the_scored_block": 4
+      }
+    },
+    {
+      "id": "screen-wall-18-v1-p1-left-afternoon",
+      "family": "screen-wall",
+      "correct": 0,
+      "correct_id": 0,
+      "own_center": 0,
+      "own_center_id": 0,
+      "majority_audit": {},
+      "majority_typed_audit": {}
+    },
+    {
+      "id": "zigzag-wall-07-v0-p0-near-frontal-afternoon",
+      "family": "zigzag-wall",
+      "correct": 48,
+      "correct_id": 48,
+      "own_center": 48,
+      "own_center_id": 48,
+      "majority_audit": {
+        "same_block_majority_and_full_face_overlap": 48
+      },
+      "majority_typed_audit": {
+        "same_block_majority_and_full_face_overlap": 48
+      }
+    },
+    {
+      "id": "zigzag-wall-18-v1-p1-left-afternoon",
+      "family": "zigzag-wall",
+      "correct": 79,
+      "correct_id": 51,
+      "own_center": 0,
+      "own_center_id": 0,
+      "majority_audit": {
+        "no_native_pixels_from_the_scored_block": 79
+      },
+      "majority_typed_audit": {
+        "no_native_pixels_from_the_scored_block": 51
+      }
+    },
+    {
+      "id": "offset-piers-07-v0-p0-near-frontal-afternoon",
+      "family": "offset-piers",
+      "correct": 12,
+      "correct_id": 8,
+      "own_center": 12,
+      "own_center_id": 8,
+      "majority_audit": {
+        "same_block_majority_and_full_face_overlap": 8,
+        "same_block_but_poor_full_face_overlap": 4
+      },
+      "majority_typed_audit": {
+        "same_block_majority_and_full_face_overlap": 7,
+        "same_block_but_poor_full_face_overlap": 1
+      }
+    },
+    {
+      "id": "offset-piers-18-v1-p1-left-afternoon",
+      "family": "offset-piers",
+      "correct": 42,
+      "correct_id": 5,
+      "own_center": 0,
+      "own_center_id": 0,
+      "majority_audit": {
+        "no_native_pixels_from_the_scored_block": 42
+      },
+      "majority_typed_audit": {
+        "no_native_pixels_from_the_scored_block": 5
+      }
+    },
+    {
+      "id": "cantilever-balcony-07-v0-p0-near-frontal-afternoon",
+      "family": "cantilever-balcony",
+      "correct": 25,
+      "correct_id": 0,
+      "own_center": 0,
+      "own_center_id": 0,
+      "majority_audit": {
+        "no_native_pixels_from_the_scored_block": 25
+      },
+      "majority_typed_audit": {}
+    },
+    {
+      "id": "cantilever-balcony-18-v1-p1-left-afternoon",
+      "family": "cantilever-balcony",
+      "correct": 33,
+      "correct_id": 0,
+      "own_center": 2,
+      "own_center_id": 0,
+      "majority_audit": {
+        "no_native_pixels_from_the_scored_block": 27,
+        "minority_native_pixels_from_the_scored_block": 4,
+        "same_block_but_poor_full_face_overlap": 2
+      },
+      "majority_typed_audit": {}
+    },
+    {
+      "id": "hip-roof-07-v0-p0-near-frontal-afternoon",
+      "family": "hip-roof",
+      "correct": 56,
+      "correct_id": 51,
+      "own_center": 56,
+      "own_center_id": 51,
+      "majority_audit": {
+        "same_block_majority_and_full_face_overlap": 56
+      },
+      "majority_typed_audit": {
+        "same_block_majority_and_full_face_overlap": 51
+      }
+    },
+    {
+      "id": "hip-roof-18-v1-p1-left-afternoon",
+      "family": "hip-roof",
+      "correct": 0,
+      "correct_id": 0,
+      "own_center": 0,
+      "own_center_id": 0,
+      "majority_audit": {},
+      "majority_typed_audit": {}
+    },
+    {
+      "id": "covered-bridge-07-v0-p0-near-frontal-afternoon",
+      "family": "covered-bridge",
+      "correct": 43,
+      "correct_id": 43,
+      "own_center": 43,
+      "own_center_id": 43,
+      "majority_audit": {
+        "same_block_majority_and_full_face_overlap": 43
+      },
+      "majority_typed_audit": {
+        "same_block_majority_and_full_face_overlap": 43
+      }
+    },
+    {
+      "id": "covered-bridge-18-v1-p1-left-afternoon",
+      "family": "covered-bridge",
+      "correct": 15,
+      "correct_id": 15,
+      "own_center": 0,
+      "own_center_id": 0,
+      "majority_audit": {
+        "no_native_pixels_from_the_scored_block": 15
+      },
+      "majority_typed_audit": {
+        "no_native_pixels_from_the_scored_block": 15
+      }
+    },
+    {
+      "id": "staggered-pavilions-07-v0-p0-near-frontal-afternoon",
+      "family": "staggered-pavilions",
+      "correct": 44,
+      "correct_id": 33,
+      "own_center": 44,
+      "own_center_id": 33,
+      "majority_audit": {
+        "same_block_majority_and_full_face_overlap": 44
+      },
+      "majority_typed_audit": {
+        "same_block_majority_and_full_face_overlap": 33
+      }
+    },
+    {
+      "id": "staggered-pavilions-18-v1-p1-left-afternoon",
+      "family": "staggered-pavilions",
+      "correct": 59,
+      "correct_id": 6,
+      "own_center": 0,
+      "own_center_id": 0,
+      "majority_audit": {
+        "no_native_pixels_from_the_scored_block": 59
+      },
+      "majority_typed_audit": {
+        "no_native_pixels_from_the_scored_block": 6
+      }
+    },
+    {
+      "id": "staggered-monuments-07-v0-p0-near-frontal-afternoon",
+      "family": "staggered-monuments",
+      "correct": 14,
+      "correct_id": 0,
+      "own_center": 0,
+      "own_center_id": 0,
+      "majority_audit": {
+        "no_native_pixels_from_the_scored_block": 14
+      },
+      "majority_typed_audit": {}
+    },
+    {
+      "id": "staggered-monuments-18-v1-p1-left-afternoon",
+      "family": "staggered-monuments",
+      "correct": 5,
+      "correct_id": 4,
+      "own_center": 0,
+      "own_center_id": 0,
+      "majority_audit": {
+        "no_native_pixels_from_the_scored_block": 5
+      },
+      "majority_typed_audit": {
+        "no_native_pixels_from_the_scored_block": 4
+      }
+    }
+  ]
+}

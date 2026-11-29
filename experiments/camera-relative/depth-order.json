@@ -1,0 +1,839 @@
+{
+  "development_sha256": "9675952400e72361f7d10cf5732316dcf13dc6f60151903f5413aa78844cc69e",
+  "checkpoint_sha256": "64794783a96493ebab27b5a8f170bc9615778e5cdd2b9c92ac099f6da2578c54",
+  "scope": "True owner medians score each field. Legacy metric fit uses reference depths per image and is diagnostic. Relative rankings use raw predictions.",
+  "frames": [
+    {
+      "id": "screen-wall-07-v0-p0-near-frontal-afternoon",
+      "family": "screen-wall",
+      "depth_field_sha256": "12292c80aa134432f9f31233df17b8bb39be1e00788aa87fb0f42514ae8dae10",
+      "learned_rank": {
+        "0.5": {
+          "pairs": 40967,
+          "correct": 22148,
+          "tied": 0
+        },
+        "1.0": {
+          "pairs": 37192,
+          "correct": 20065,
+          "tied": 0
+        },
+        "2.0": {
+          "pairs": 31372,
+          "correct": 17013,
+          "tied": 0
+        }
+      },
+      "legacy_rank": {
+        "0.5": {
+          "pairs": 40967,
+          "correct": 40320,
+          "tied": 0
+        },
+        "1.0": {
+          "pairs": 37192,
+          "correct": 36841,
+          "tied": 0
+        },
+        "2.0": {
+          "pairs": 31372,
+          "correct": 31222,
+          "tied": 0
+        }
+      },
+      "learned_metric": {
+        "owners": 301,
+        "valid": 301,
+        "within_half_block": 20,
+        "median_error_blocks": 3.0901280476861164
+      },
+      "legacy_oracle_affine_metric": {
+        "owners": 301,
+        "valid": 301,
+        "within_half_block": 143,
+        "median_error_blocks": 0.5428713367864013
+      },
+      "legacy_oracle_slope": 0.00920377883096023
+    },
+    {
+      "id": "screen-wall-18-v1-p1-left-afternoon",
+      "family": "screen-wall",
+      "depth_field_sha256": "5da79ee7f54ff9fde930dc849aeea2e384b7319e13e22f0c1d6ce230d9a2b05f",
+      "learned_rank": {
+        "0.5": {
+          "pairs": 43693,
+          "correct": 19466,
+          "tied": 0
+        },
+        "1.0": {
+          "pairs": 39879,
+          "correct": 17533,
+          "tied": 0
+        },
+        "2.0": {
+          "pairs": 32560,
+          "correct": 13989,
+          "tied": 0
+        }
+      },
+      "legacy_rank": {
+        "0.5": {
+          "pairs": 43693,
+          "correct": 35183,
+          "tied": 0
+        },
+        "1.0": {
+          "pairs": 39879,
+          "correct": 32899,
+          "tied": 0
+        },
+        "2.0": {
+          "pairs": 32560,
+          "correct": 28001,
+          "tied": 0
+        }
+      },
+      "learned_metric": {
+        "owners": 308,
+        "valid": 308,
+        "within_half_block": 23,
+        "median_error_blocks": 3.501594930913554
+      },
+      "legacy_oracle_affine_metric": {
+        "owners": 308,
+        "valid": 308,
+        "within_half_block": 60,
+        "median_error_blocks": 1.2776594190133874
+      },
+      "legacy_oracle_slope": 0.009512563781345268
+    },
+    {
+      "id": "zigzag-wall-07-v0-p0-near-frontal-afternoon",
+      "family": "zigzag-wall",
+      "depth_field_sha256": "1e04722935de6ee29d0cf9786eeb981f19a2272231261d1c83d0b4db1daef960",
+      "learned_rank": {
+        "0.5": {
+          "pairs": 8967,
+          "correct": 4075,
+          "tied": 0
+        },
+        "1.0": {
+          "pairs": 7980,
+          "correct": 3208,
+          "tied": 0
+        },
+        "2.0": {
+          "pairs": 6665,
+          "correct": 2202,
+          "tied": 0
+        }
+      },
+      "legacy_rank": {
+        "0.5": {
+          "pairs": 8967,
+          "correct": 7472,
+          "tied": 0
+        },
+        "1.0": {
+          "pairs": 7980,
+          "correct": 6511,
+          "tied": 0
+        },
+        "2.0": {
+          "pairs": 6665,
+          "correct": 5455,
+          "tied": 0
+        }
+      },
+      "learned_metric": {
+        "owners": 142,
+        "valid": 142,
+        "within_half_block": 10,
+        "median_error_blocks": 2.78147916263255
+      },
+      "legacy_oracle_affine_metric": {
+        "owners": 142,
+        "valid": 142,
+        "within_half_block": 24,
+        "median_error_blocks": 1.543373666028626
+      },
+      "legacy_oracle_slope": 0.015716923899971428
+    },
+    {
+      "id": "zigzag-wall-18-v1-p1-left-afternoon",
+      "family": "zigzag-wall",
+      "depth_field_sha256": "856fc4dc514b7da05f7de0c799819ea594a9b04bc6ec79ae9776d2244206b8a4",
+      "learned_rank": {
+        "0.5": {
+          "pairs": 24580,
+          "correct": 15822,
+          "tied": 0
+        },
+        "1.0": {
+          "pairs": 20869,
+          "correct": 13707,
+          "tied": 0
+        },
+        "2.0": {
+          "pairs": 14252,
+          "correct": 9706,
+          "tied": 0
+        }
+      },
+      "legacy_rank": {
+        "0.5": {
+          "pairs": 24580,
+          "correct": 24211,
+          "tied": 0
+        },
+        "1.0": {
+          "pairs": 20869,
+          "correct": 20832,
+          "tied": 0
+        },
+        "2.0": {
+          "pairs": 14252,
+          "correct": 14252,
+          "tied": 0
+        }
+      },
+      "learned_metric": {
+        "owners": 238,
+        "valid": 238,
+        "within_half_block": 16,
+        "median_error_blocks": 3.117107736577502
+      },
+      "legacy_oracle_affine_metric": {
+        "owners": 238,
+        "valid": 238,
+        "within_half_block": 192,
+        "median_error_blocks": 0.28218696626616424
+      },
+      "legacy_oracle_slope": 0.009232156310796423
+    },
+    {
+      "id": "offset-piers-07-v0-p0-near-frontal-afternoon",
+      "family": "offset-piers",
+      "depth_field_sha256": "2e6f7b2d654e0a5f33ab9f5cd6374482ef0b2d7fddc0ec3019ab3d09a5527965",
+      "learned_rank": {
+        "0.5": {
+          "pairs": 9379,
+          "correct": 4725,
+          "tied": 0
+        },
+        "1.0": {
+          "pairs": 7667,
+          "correct": 3769,
+          "tied": 0
+        },
+        "2.0": {
+          "pairs": 4850,
+          "correct": 2228,
+          "tied": 0
+        }
+      },
+      "legacy_rank": {
+        "0.5": {
+          "pairs": 9379,
+          "correct": 8649,
+          "tied": 0
+        },
+        "1.0": {
+          "pairs": 7667,
+          "correct": 7226,
+          "tied": 0
+        },
+        "2.0": {
+          "pairs": 4850,
+          "correct": 4726,
+          "tied": 0
+        }
+      },
+      "learned_metric": {
+        "owners": 151,
+        "valid": 151,
+        "within_half_block": 19,
+        "median_error_blocks": 2.8273120753048016
+      },
+      "legacy_oracle_affine_metric": {
+        "owners": 151,
+        "valid": 151,
+        "within_half_block": 61,
+        "median_error_blocks": 0.6353424897848274
+      },
+      "legacy_oracle_slope": 0.00881298861638113
+    },
+    {
+      "id": "offset-piers-18-v1-p1-left-afternoon",
+      "family": "offset-piers",
+      "depth_field_sha256": "aca557a479fd9b31ff72d72689362f5a942b5ba47d7f4eb94743eff10da2d50a",
+      "learned_rank": {
+        "0.5": {
+          "pairs": 37286,
+          "correct": 21682,
+          "tied": 0
+        },
+        "1.0": {
+          "pairs": 32249,
+          "correct": 19025,
+          "tied": 0
+        },
+        "2.0": {
+          "pairs": 22948,
+          "correct": 13942,
+          "tied": 0
+        }
+      },
+      "legacy_rank": {
+        "0.5": {
+          "pairs": 37286,
+          "correct": 35076,
+          "tied": 0
+        },
+        "1.0": {
+          "pairs": 32249,
+          "correct": 31236,
+          "tied": 0
+        },
+        "2.0": {
+          "pairs": 22948,
+          "correct": 22754,
+          "tied": 0
+        }
+      },
+      "learned_metric": {
+        "owners": 291,
+        "valid": 291,
+        "within_half_block": 34,
+        "median_error_blocks": 2.1495525554784933
+      },
+      "legacy_oracle_affine_metric": {
+        "owners": 291,
+        "valid": 291,
+        "within_half_block": 137,
+        "median_error_blocks": 0.5465902639263263
+      },
+      "legacy_oracle_slope": 0.011469080411725717
+    },
+    {
+      "id": "cantilever-balcony-07-v0-p0-near-frontal-afternoon",
+      "family": "cantilever-balcony",
+      "depth_field_sha256": "34cbc384666ad6d4990fa7aa97ca37e10600adfeba5c6757d701909593cd13d1",
+      "learned_rank": {
+        "0.5": {
+          "pairs": 33964,
+          "correct": 20663,
+          "tied": 0
+        },
+        "1.0": {
+          "pairs": 31411,
+          "correct": 19392,
+          "tied": 0
+        },
+        "2.0": {
+          "pairs": 26936,
+          "correct": 16950,
+          "tied": 0
+        }
+      },
+      "legacy_rank": {
+        "0.5": {
+          "pairs": 33964,
+          "correct": 28436,
+          "tied": 1
+        },
+        "1.0": {
+          "pairs": 31411,
+          "correct": 26511,
+          "tied": 1
+        },
+        "2.0": {
+          "pairs": 26936,
+          "correct": 23236,
+          "tied": 1
+        }
+      },
+      "learned_metric": {
+        "owners": 271,
+        "valid": 271,
+        "within_half_block": 14,
+        "median_error_blocks": 3.721193129775342
+      },
+      "legacy_oracle_affine_metric": {
+        "owners": 271,
+        "valid": 271,
+        "within_half_block": 14,
+        "median_error_blocks": 2.0270623325249524
+      },
+      "legacy_oracle_slope": 0.02196590679243872
+    },
+    {
+      "id": "cantilever-balcony-18-v1-p1-left-afternoon",
+      "family": "cantilever-balcony",
+      "depth_field_sha256": "2641114100c07d0e197b8a90fc859d0e7b8edb5d14c160712a3ad1d8cfbb6f8c",
+      "learned_rank": {
+        "0.5": {
+          "pairs": 63915,
+          "correct": 37486,
+          "tied": 0
+        },
+        "1.0": {
+          "pairs": 58576,
+          "correct": 34705,
+          "tied": 0
+        },
+        "2.0": {
+          "pairs": 48465,
+          "correct": 29318,
+          "tied": 0
+        }
+      },
+      "legacy_rank": {
+        "0.5": {
+          "pairs": 63915,
+          "correct": 58526,
+          "tied": 0
+        },
+        "1.0": {
+          "pairs": 58576,
+          "correct": 54601,
+          "tied": 0
+        },
+        "2.0": {
+          "pairs": 48465,
+          "correct": 46115,
+          "tied": 0
+        }
+      },
+      "learned_metric": {
+        "owners": 372,
+        "valid": 372,
+        "within_half_block": 44,
+        "median_error_blocks": 2.8346142460746053
+      },
+      "legacy_oracle_affine_metric": {
+        "owners": 372,
+        "valid": 372,
+        "within_half_block": 147,
+        "median_error_blocks": 0.6249035783480092
+      },
+      "legacy_oracle_slope": 0.011222100167998399
+    },
+    {
+      "id": "hip-roof-07-v0-p0-near-frontal-afternoon",
+      "family": "hip-roof",
+      "depth_field_sha256": "1d2a705cb9cbec95b12bc3cf2581013f4765de8b4f5785094e6cbe1f3f6e5373",
+      "learned_rank": {
+        "0.5": {
+          "pairs": 38234,
+          "correct": 27264,
+          "tied": 0
+        },
+        "1.0": {
+          "pairs": 34564,
+          "correct": 25603,
+          "tied": 0
+        },
+        "2.0": {
+          "pairs": 29092,
+          "correct": 23267,
+          "tied": 0
+        }
+      },
+      "legacy_rank": {
+        "0.5": {
+          "pairs": 38234,
+          "correct": 34266,
+          "tied": 0
+        },
+        "1.0": {
+          "pairs": 34564,
+          "correct": 31115,
+          "tied": 0
+        },
+        "2.0": {
+          "pairs": 29092,
+          "correct": 26837,
+          "tied": 0
+        }
+      },
+      "learned_metric": {
+        "owners": 292,
+        "valid": 292,
+        "within_half_block": 20,
+        "median_error_blocks": 3.5136958587386946
+      },
+      "legacy_oracle_affine_metric": {
+        "owners": 292,
+        "valid": 292,
+        "within_half_block": 107,
+        "median_error_blocks": 1.0202015805576359
+      },
+      "legacy_oracle_slope": 0.009398791172668595
+    },
+    {
+      "id": "hip-roof-18-v1-p1-left-afternoon",
+      "family": "hip-roof",
+      "depth_field_sha256": "c374c824e74e4d6b6853ac7a73f50049dd496ce2363ae744572a45ca78d2e973",
+      "learned_rank": {
+        "0.5": {
+          "pairs": 83274,
+          "correct": 48707,
+          "tied": 0
+        },
+        "1.0": {
+          "pairs": 77447,
+          "correct": 45928,
+          "tied": 0
+        },
+        "2.0": {
+          "pairs": 66537,
+          "correct": 40860,
+          "tied": 0
+        }
+      },
+      "legacy_rank": {
+        "0.5": {
+          "pairs": 83274,
+          "correct": 76621,
+          "tied": 0
+        },
+        "1.0": {
+          "pairs": 77447,
+          "correct": 72426,
+          "tied": 0
+        },
+        "2.0": {
+          "pairs": 66537,
+          "correct": 63542,
+          "tied": 0
+        }
+      },
+      "learned_metric": {
+        "owners": 422,
+        "valid": 422,
+        "within_half_block": 33,
+        "median_error_blocks": 3.418945621913478
+      },
+      "legacy_oracle_affine_metric": {
+        "owners": 422,
+        "valid": 422,
+        "within_half_block": 136,
+        "median_error_blocks": 0.8580473312688142
+      },
+      "legacy_oracle_slope": 0.01284708279070714
+    },
+    {
+      "id": "covered-bridge-07-v0-p0-near-frontal-afternoon",
+      "family": "covered-bridge",
+      "depth_field_sha256": "fefa2df13a54ec92a996cb6ce11a1db24453acbb956711ee91857278e23a84a0",
+      "learned_rank": {
+        "0.5": {
+          "pairs": 11078,
+          "correct": 7591,
+          "tied": 0
+        },
+        "1.0": {
+          "pairs": 9445,
+          "correct": 6597,
+          "tied": 0
+        },
+        "2.0": {
+          "pairs": 6341,
+          "correct": 4679,
+          "tied": 0
+        }
+      },
+      "legacy_rank": {
+        "0.5": {
+          "pairs": 11078,
+          "correct": 10057,
+          "tied": 0
+        },
+        "1.0": {
+          "pairs": 9445,
+          "correct": 8707,
+          "tied": 0
+        },
+        "2.0": {
+          "pairs": 6341,
+          "correct": 6076,
+          "tied": 0
+        }
+      },
+      "learned_metric": {
+        "owners": 162,
+        "valid": 162,
+        "within_half_block": 25,
+        "median_error_blocks": 1.9047130013879254
+      },
+      "legacy_oracle_affine_metric": {
+        "owners": 162,
+        "valid": 162,
+        "within_half_block": 73,
+        "median_error_blocks": 0.5401501707975624
+      },
+      "legacy_oracle_slope": 0.009986110447089906
+    },
+    {
+      "id": "covered-bridge-18-v1-p1-left-afternoon",
+      "family": "covered-bridge",
+      "depth_field_sha256": "03df03686a125e59381fc5430348e1b5534a4453e8daf140dbdb316e6d868bb2",
+      "learned_rank": {
+        "0.5": {
+          "pairs": 24920,
+          "correct": 19584,
+          "tied": 0
+        },
+        "1.0": {
+          "pairs": 22899,
+          "correct": 18421,
+          "tied": 0
+        },
+        "2.0": {
+          "pairs": 19030,
+          "correct": 15996,
+          "tied": 0
+        }
+      },
+      "legacy_rank": {
+        "0.5": {
+          "pairs": 24920,
+          "correct": 22254,
+          "tied": 0
+        },
+        "1.0": {
+          "pairs": 22899,
+          "correct": 20919,
+          "tied": 0
+        },
+        "2.0": {
+          "pairs": 19030,
+          "correct": 18030,
+          "tied": 0
+        }
+      },
+      "learned_metric": {
+        "owners": 232,
+        "valid": 232,
+        "within_half_block": 28,
+        "median_error_blocks": 2.2188738995583677
+      },
+      "legacy_oracle_affine_metric": {
+        "owners": 232,
+        "valid": 232,
+        "within_half_block": 85,
+        "median_error_blocks": 0.818713934406178
+      },
+      "legacy_oracle_slope": 0.009475894373405763
+    },
+    {
+      "id": "staggered-pavilions-07-v0-p0-near-frontal-afternoon",
+      "family": "staggered-pavilions",
+      "depth_field_sha256": "b658c91cc582f979b11d9d9356e18f308a9f80e98c2e2a53f5eca4bd58293aa9",
+      "learned_rank": {
+        "0.5": {
+          "pairs": 79840,
+          "correct": 53229,
+          "tied": 0
+        },
+        "1.0": {
+          "pairs": 74231,
+          "correct": 50157,
+          "tied": 0
+        },
+        "2.0": {
+          "pairs": 64100,
+          "correct": 44966,
+          "tied": 0
+        }
+      },
+      "legacy_rank": {
+        "0.5": {
+          "pairs": 79840,
+          "correct": 70028,
+          "tied": 0
+        },
+        "1.0": {
+          "pairs": 74231,
+          "correct": 65845,
+          "tied": 0
+        },
+        "2.0": {
+          "pairs": 64100,
+          "correct": 58277,
+          "tied": 0
+        }
+      },
+      "learned_metric": {
+        "owners": 414,
+        "valid": 414,
+        "within_half_block": 37,
+        "median_error_blocks": 4.602848543050669
+      },
+      "legacy_oracle_affine_metric": {
+        "owners": 414,
+        "valid": 414,
+        "within_half_block": 53,
+        "median_error_blocks": 1.6172142042823747
+      },
+      "legacy_oracle_slope": 0.007574184428877064
+    },
+    {
+      "id": "staggered-pavilions-18-v1-p1-left-afternoon",
+      "family": "staggered-pavilions",
+      "depth_field_sha256": "3c3631f14c6dd055531e9b54aeb52b6108c4519fbd474648494244cd1c03e72e",
+      "learned_rank": {
+        "0.5": {
+          "pairs": 235062,
+          "correct": 153940,
+          "tied": 0
+        },
+        "1.0": {
+          "pairs": 216515,
+          "correct": 144193,
+          "tied": 0
+        },
+        "2.0": {
+          "pairs": 180759,
+          "correct": 124472,
+          "tied": 0
+        }
+      },
+      "legacy_rank": {
+        "0.5": {
+          "pairs": 235062,
+          "correct": 200796,
+          "tied": 0
+        },
+        "1.0": {
+          "pairs": 216515,
+          "correct": 188838,
+          "tied": 0
+        },
+        "2.0": {
+          "pairs": 180759,
+          "correct": 162744,
+          "tied": 0
+        }
+      },
+      "learned_metric": {
+        "owners": 712,
+        "valid": 712,
+        "within_half_block": 30,
+        "median_error_blocks": 5.588327695039622
+      },
+      "legacy_oracle_affine_metric": {
+        "owners": 712,
+        "valid": 712,
+        "within_half_block": 147,
+        "median_error_blocks": 1.2888511593351808
+      },
+      "legacy_oracle_slope": 0.008166581416241273
+    },
+    {
+      "id": "staggered-monuments-07-v0-p0-near-frontal-afternoon",
+      "family": "staggered-monuments",
+      "depth_field_sha256": "17cc19d013f3573fce0e6029d43df26990b94951f11e9a6b773694b0bb5431f3",
+      "learned_rank": {
+        "0.5": {
+          "pairs": 1906,
+          "correct": 1188,
+          "tied": 0
+        },
+        "1.0": {
+          "pairs": 1756,
+          "correct": 1111,
+          "tied": 0
+        },
+        "2.0": {
+          "pairs": 1528,
+          "correct": 985,
+          "tied": 0
+        }
+      },
+      "legacy_rank": {
+        "0.5": {
+          "pairs": 1906,
+          "correct": 1835,
+          "tied": 0
+        },
+        "1.0": {
+          "pairs": 1756,
+          "correct": 1698,
+          "tied": 0
+        },
+        "2.0": {
+          "pairs": 1528,
+          "correct": 1503,
+          "tied": 0
+        }
+      },
+      "learned_metric": {
+        "owners": 64,
+        "valid": 64,
+        "within_half_block": 7,
+        "median_error_blocks": 4.286379787666285
+      },
+      "legacy_oracle_affine_metric": {
+        "owners": 64,
+        "valid": 64,
+        "within_half_block": 22,
+        "median_error_blocks": 0.8830900309824701
+      },
+      "legacy_oracle_slope": 0.0131863987281766
+    },
+    {
+      "id": "staggered-monuments-18-v1-p1-left-afternoon",
+      "family": "staggered-monuments",
+      "depth_field_sha256": "ff50f0575135e75cca07d31922b51a139d3a374aeda0e3f64a72bf77840f5a2f",
+      "learned_rank": {
+        "0.5": {
+          "pairs": 3460,
+          "correct": 2338,
+          "tied": 0
+        },
+        "1.0": {
+          "pairs": 3247,
+          "correct": 2226,
+          "tied": 0
+        },
+        "2.0": {
+          "pairs": 2845,
+          "correct": 2014,
+          "tied": 0
+        }
+      },
+      "legacy_rank": {
+        "0.5": {
+          "pairs": 3460,
+          "correct": 2678,
+          "tied": 0
+        },
+        "1.0": {
+          "pairs": 3247,
+          "correct": 2539,
+          "tied": 0
+        },
+        "2.0": {
+          "pairs": 2845,
+          "correct": 2258,
+          "tied": 0
+        }
+      },
+      "learned_metric": {
+        "owners": 86,
+        "valid": 86,
+        "within_half_block": 3,
+        "median_error_blocks": 5.0730050536389415
+      },
+      "legacy_oracle_affine_metric": {
+        "owners": 86,
+        "valid": 86,
+        "within_half_block": 5,
+        "median_error_blocks": 2.494869089488187
+      },
+      "legacy_oracle_slope": 0.007249416685773803
+    }
+  ]
+}
