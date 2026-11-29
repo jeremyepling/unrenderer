@@ -1,0 +1,351 @@
+{
+  "snapshot_sha256": "59fb065e305a751667e9e8ef1bcd89051ab6a1bc57f57e0407482269fdc83c34",
+  "producer_split": "validation",
+  "script_sha256": "b7651d70cb1788cf4d4a856df95a6680ffc33e7684f518fb6dc18f24dced93eb",
+  "scope": "Reference-only census of visible full-cube unit faces. Material IDs are proxies for available texture. Connectivity follows observed face neighbors on one signed plane. No inference accuracy or shadow robustness is measured.",
+  "min_visible_pixels": 64,
+  "smooth_suffixes": [
+    "_terracotta",
+    "_concrete"
+  ],
+  "textured_suffixes": [
+    "_planks",
+    "_bricks",
+    "_tiles"
+  ],
+  "totals": {
+    "full_cube_owners_with_1_faces": 3634,
+    "full_cube_owners_with_2_faces": 1020,
+    "eligible_full_cube_faces": 5857,
+    "textured_faces": 3454,
+    "smooth_faces": 867,
+    "smooth_with_textured_on_plane": 278,
+    "smooth_with_textured_connected": 53,
+    "smooth_with_textured_one_step": 10,
+    "smooth_with_textured_three_steps": 24,
+    "other_faces": 1536,
+    "frames_with_smooth": 14,
+    "frames_with_connected": 4,
+    "exact_lighting_pairs": 0,
+    "full_cube_owners_with_3_faces": 61
+  },
+  "frames": [
+    {
+      "id": "split-doorway-03-v0-p0-near-frontal-noon",
+      "family": "split-doorway",
+      "counts": {
+        "full_cube_owners_with_1_faces": 185,
+        "full_cube_owners_with_2_faces": 51,
+        "eligible_full_cube_faces": 287,
+        "textured_faces": 126,
+        "smooth_faces": 75,
+        "smooth_with_textured_on_plane": 0,
+        "smooth_with_textured_connected": 0,
+        "smooth_with_textured_one_step": 0,
+        "smooth_with_textured_three_steps": 0,
+        "other_faces": 86,
+        "frames_with_smooth": 1,
+        "frames_with_connected": 0,
+        "exact_lighting_pairs": 0
+      },
+      "lighting_pair": null
+    },
+    {
+      "id": "split-doorway-03-v0-p0-left-noon",
+      "family": "split-doorway",
+      "counts": {
+        "full_cube_owners_with_2_faces": 53,
+        "full_cube_owners_with_1_faces": 127,
+        "full_cube_owners_with_3_faces": 1,
+        "eligible_full_cube_faces": 236,
+        "textured_faces": 131,
+        "other_faces": 78,
+        "smooth_faces": 27,
+        "smooth_with_textured_on_plane": 0,
+        "smooth_with_textured_connected": 0,
+        "smooth_with_textured_one_step": 0,
+        "smooth_with_textured_three_steps": 0,
+        "frames_with_smooth": 1,
+        "frames_with_connected": 0,
+        "exact_lighting_pairs": 0
+      },
+      "lighting_pair": null
+    },
+    {
+      "id": "corner-pavilion-03-v0-p1-near-frontal-noon",
+      "family": "corner-pavilion",
+      "counts": {
+        "full_cube_owners_with_1_faces": 171,
+        "full_cube_owners_with_2_faces": 36,
+        "eligible_full_cube_faces": 243,
+        "other_faces": 165,
+        "smooth_faces": 32,
+        "smooth_with_textured_on_plane": 16,
+        "smooth_with_textured_connected": 16,
+        "smooth_with_textured_one_step": 2,
+        "smooth_with_textured_three_steps": 6,
+        "textured_faces": 46,
+        "frames_with_smooth": 1,
+        "frames_with_connected": 1,
+        "exact_lighting_pairs": 0
+      },
+      "lighting_pair": null
+    },
+    {
+      "id": "corner-pavilion-03-v0-p1-left-noon",
+      "family": "corner-pavilion",
+      "counts": {
+        "full_cube_owners_with_1_faces": 238,
+        "full_cube_owners_with_2_faces": 54,
+        "full_cube_owners_with_3_faces": 1,
+        "eligible_full_cube_faces": 349,
+        "other_faces": 154,
+        "smooth_faces": 32,
+        "smooth_with_textured_on_plane": 24,
+        "smooth_with_textured_connected": 24,
+        "smooth_with_textured_one_step": 3,
+        "smooth_with_textured_three_steps": 9,
+        "textured_faces": 163,
+        "frames_with_smooth": 1,
+        "frames_with_connected": 1,
+        "exact_lighting_pairs": 0
+      },
+      "lighting_pair": null
+    },
+    {
+      "id": "recessed-loggia-03-v0-p0-near-frontal-noon",
+      "family": "recessed-loggia",
+      "counts": {
+        "full_cube_owners_with_1_faces": 503,
+        "full_cube_owners_with_2_faces": 66,
+        "eligible_full_cube_faces": 635,
+        "textured_faces": 422,
+        "other_faces": 115,
+        "smooth_faces": 98,
+        "smooth_with_textured_on_plane": 0,
+        "smooth_with_textured_connected": 0,
+        "smooth_with_textured_one_step": 0,
+        "smooth_with_textured_three_steps": 0,
+        "frames_with_smooth": 1,
+        "frames_with_connected": 0,
+        "exact_lighting_pairs": 0
+      },
+      "lighting_pair": null
+    },
+    {
+      "id": "recessed-loggia-03-v0-p0-left-noon",
+      "family": "recessed-loggia",
+      "counts": {
+        "full_cube_owners_with_1_faces": 432,
+        "full_cube_owners_with_2_faces": 52,
+        "eligible_full_cube_faces": 536,
+        "textured_faces": 384,
+        "other_faces": 101,
+        "smooth_faces": 51,
+        "smooth_with_textured_on_plane": 0,
+        "smooth_with_textured_connected": 0,
+        "smooth_with_textured_one_step": 0,
+        "smooth_with_textured_three_steps": 0,
+        "frames_with_smooth": 1,
+        "frames_with_connected": 0,
+        "exact_lighting_pairs": 0
+      },
+      "lighting_pair": null
+    },
+    {
+      "id": "log-cabin-stoop-03-v0-p1-near-frontal-noon",
+      "family": "log-cabin-stoop",
+      "counts": {
+        "full_cube_owners_with_1_faces": 307,
+        "full_cube_owners_with_3_faces": 6,
+        "full_cube_owners_with_2_faces": 77,
+        "eligible_full_cube_faces": 479,
+        "textured_faces": 245,
+        "other_faces": 234,
+        "frames_with_smooth": 0,
+        "frames_with_connected": 0,
+        "exact_lighting_pairs": 0
+      },
+      "lighting_pair": null
+    },
+    {
+      "id": "log-cabin-stoop-03-v0-p1-left-noon",
+      "family": "log-cabin-stoop",
+      "counts": {
+        "full_cube_owners_with_1_faces": 379,
+        "full_cube_owners_with_2_faces": 84,
+        "full_cube_owners_with_3_faces": 7,
+        "eligible_full_cube_faces": 568,
+        "textured_faces": 391,
+        "other_faces": 177,
+        "frames_with_smooth": 0,
+        "frames_with_connected": 0,
+        "exact_lighting_pairs": 0
+      },
+      "lighting_pair": null
+    },
+    {
+      "id": "cross-gable-03-v0-p0-near-frontal-noon",
+      "family": "cross-gable",
+      "counts": {
+        "full_cube_owners_with_1_faces": 224,
+        "full_cube_owners_with_3_faces": 8,
+        "full_cube_owners_with_2_faces": 84,
+        "eligible_full_cube_faces": 416,
+        "textured_faces": 172,
+        "smooth_faces": 77,
+        "smooth_with_textured_on_plane": 49,
+        "smooth_with_textured_connected": 0,
+        "smooth_with_textured_one_step": 0,
+        "smooth_with_textured_three_steps": 0,
+        "other_faces": 167,
+        "frames_with_smooth": 1,
+        "frames_with_connected": 0,
+        "exact_lighting_pairs": 0
+      },
+      "lighting_pair": null
+    },
+    {
+      "id": "cross-gable-03-v0-p0-left-noon",
+      "family": "cross-gable",
+      "counts": {
+        "full_cube_owners_with_1_faces": 274,
+        "full_cube_owners_with_3_faces": 13,
+        "full_cube_owners_with_2_faces": 91,
+        "eligible_full_cube_faces": 495,
+        "textured_faces": 306,
+        "smooth_faces": 81,
+        "smooth_with_textured_on_plane": 44,
+        "smooth_with_textured_connected": 0,
+        "smooth_with_textured_one_step": 0,
+        "smooth_with_textured_three_steps": 0,
+        "other_faces": 108,
+        "frames_with_smooth": 1,
+        "frames_with_connected": 0,
+        "exact_lighting_pairs": 0
+      },
+      "lighting_pair": null
+    },
+    {
+      "id": "offset-span-03-v0-p1-near-frontal-noon",
+      "family": "offset-span",
+      "counts": {
+        "full_cube_owners_with_1_faces": 80,
+        "full_cube_owners_with_2_faces": 43,
+        "eligible_full_cube_faces": 166,
+        "textured_faces": 115,
+        "smooth_faces": 51,
+        "smooth_with_textured_on_plane": 7,
+        "smooth_with_textured_connected": 5,
+        "smooth_with_textured_one_step": 1,
+        "smooth_with_textured_three_steps": 3,
+        "frames_with_smooth": 1,
+        "frames_with_connected": 1,
+        "exact_lighting_pairs": 0
+      },
+      "lighting_pair": null
+    },
+    {
+      "id": "offset-span-03-v0-p1-left-noon",
+      "family": "offset-span",
+      "counts": {
+        "full_cube_owners_with_1_faces": 105,
+        "full_cube_owners_with_2_faces": 37,
+        "full_cube_owners_with_3_faces": 1,
+        "eligible_full_cube_faces": 182,
+        "textured_faces": 144,
+        "smooth_faces": 38,
+        "smooth_with_textured_on_plane": 8,
+        "smooth_with_textured_connected": 8,
+        "smooth_with_textured_one_step": 4,
+        "smooth_with_textured_three_steps": 6,
+        "frames_with_smooth": 1,
+        "frames_with_connected": 1,
+        "exact_lighting_pairs": 0
+      },
+      "lighting_pair": null
+    },
+    {
+      "id": "open-belfry-03-v0-p0-near-frontal-noon",
+      "family": "open-belfry",
+      "counts": {
+        "full_cube_owners_with_1_faces": 265,
+        "full_cube_owners_with_2_faces": 47,
+        "full_cube_owners_with_3_faces": 8,
+        "eligible_full_cube_faces": 383,
+        "smooth_faces": 51,
+        "smooth_with_textured_on_plane": 16,
+        "smooth_with_textured_connected": 0,
+        "smooth_with_textured_one_step": 0,
+        "smooth_with_textured_three_steps": 0,
+        "textured_faces": 276,
+        "other_faces": 56,
+        "frames_with_smooth": 1,
+        "frames_with_connected": 0,
+        "exact_lighting_pairs": 0
+      },
+      "lighting_pair": null
+    },
+    {
+      "id": "open-belfry-03-v0-p0-left-noon",
+      "family": "open-belfry",
+      "counts": {
+        "full_cube_owners_with_1_faces": 253,
+        "full_cube_owners_with_2_faces": 106,
+        "full_cube_owners_with_3_faces": 10,
+        "eligible_full_cube_faces": 495,
+        "smooth_faces": 54,
+        "smooth_with_textured_on_plane": 13,
+        "smooth_with_textured_connected": 0,
+        "smooth_with_textured_one_step": 0,
+        "smooth_with_textured_three_steps": 0,
+        "textured_faces": 346,
+        "other_faces": 95,
+        "frames_with_smooth": 1,
+        "frames_with_connected": 0,
+        "exact_lighting_pairs": 0
+      },
+      "lighting_pair": null
+    },
+    {
+      "id": "market-court-03-v0-p1-near-frontal-noon",
+      "family": "market-court",
+      "counts": {
+        "full_cube_owners_with_1_faces": 37,
+        "full_cube_owners_with_2_faces": 73,
+        "full_cube_owners_with_3_faces": 2,
+        "eligible_full_cube_faces": 189,
+        "textured_faces": 67,
+        "smooth_faces": 122,
+        "smooth_with_textured_on_plane": 59,
+        "smooth_with_textured_connected": 0,
+        "smooth_with_textured_one_step": 0,
+        "smooth_with_textured_three_steps": 0,
+        "frames_with_smooth": 1,
+        "frames_with_connected": 0,
+        "exact_lighting_pairs": 0
+      },
+      "lighting_pair": null
+    },
+    {
+      "id": "market-court-03-v0-p1-left-noon",
+      "family": "market-court",
+      "counts": {
+        "full_cube_owners_with_1_faces": 54,
+        "full_cube_owners_with_2_faces": 66,
+        "full_cube_owners_with_3_faces": 4,
+        "eligible_full_cube_faces": 198,
+        "textured_faces": 120,
+        "smooth_faces": 78,
+        "smooth_with_textured_on_plane": 42,
+        "smooth_with_textured_connected": 0,
+        "smooth_with_textured_one_step": 0,
+        "smooth_with_textured_three_steps": 0,
+        "frames_with_smooth": 1,
+        "frames_with_connected": 0,
+        "exact_lighting_pairs": 0
+      },
+      "lighting_pair": null
+    }
+  ]
+}

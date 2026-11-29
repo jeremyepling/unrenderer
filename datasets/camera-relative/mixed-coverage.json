@@ -1,0 +1,89 @@
+{
+  "role": "mixed-texture-coverage-preflight",
+  "producer_split": "validation",
+  "producer_revision": "c8e528a60b2fcba19c9b216dbffd07125360439a",
+  "recipe_sha256": "251a6e1edf256afd75513ac531f2b440f8a342f8fe650e291ffb251f54f0619b",
+  "scope": "First available mixed-palette member-0 noon near-frontal and left pair per validation family in producer order. Selected from recipes and existence of capture receipts. This probe supplies coverage information and is not a new blinded inference holdout.",
+  "frames": [
+    {
+      "id": "split-doorway-03-v0-p0-near-frontal-noon",
+      "family": "split-doorway",
+      "frame_sha256": "18534ceb37d746f4937d9fcc7fc9d8b5b7439c02a48d30eb500a12e6f95395d3"
+    },
+    {
+      "id": "split-doorway-03-v0-p0-left-noon",
+      "family": "split-doorway",
+      "frame_sha256": "83be45960de5b616fe54b40905f3aa64cb70041e08755c4f041a23861ae5f192"
+    },
+    {
+      "id": "corner-pavilion-03-v0-p1-near-frontal-noon",
+      "family": "corner-pavilion",
+      "frame_sha256": "be99b62564e7070812f63b478ce52e3b335acb881ed40913dd0332bc84299aa9"
+    },
+    {
+      "id": "corner-pavilion-03-v0-p1-left-noon",
+      "family": "corner-pavilion",
+      "frame_sha256": "7a87e3172c4f518f67041a9929e7952dce89ddf35ce244533168bd5235d05204"
+    },
+    {
+      "id": "recessed-loggia-03-v0-p0-near-frontal-noon",
+      "family": "recessed-loggia",
+      "frame_sha256": "15586aa4b5d1614e1657238950c1d6d7a224cfa3b19c71e329a8958da852f404"
+    },
+    {
+      "id": "recessed-loggia-03-v0-p0-left-noon",
+      "family": "recessed-loggia",
+      "frame_sha256": "2efe1602ee7e712dd9935cdb01b80990285d88368dd9b359a1ac809ae9bf067f"
+    },
+    {
+      "id": "log-cabin-stoop-03-v0-p1-near-frontal-noon",
+      "family": "log-cabin-stoop",
+      "frame_sha256": "5a956c38d343d13451c61a3e86f9f1758a9afcc76f6801f6f5a5ae8ad0130934"
+    },
+    {
+      "id": "log-cabin-stoop-03-v0-p1-left-noon",
+      "family": "log-cabin-stoop",
+      "frame_sha256": "87a4bebb51a2770c49f71bbe71db5018d934d6a902274b6eb40f60680504c515"
+    },
+    {
+      "id": "cross-gable-03-v0-p0-near-frontal-noon",
+      "family": "cross-gable",
+      "frame_sha256": "796542af6d8e17d64f1793d44d5f456aeaad70dc8c3ffbea83b5cf00784674dd"
+    },
+    {
+      "id": "cross-gable-03-v0-p0-left-noon",
+      "family": "cross-gable",
+      "frame_sha256": "b9e7f74d3e70f20358fa3f68fa05b18f369f6659d15ef219422e6e2915d7a2b8"
+    },
+    {
+      "id": "offset-span-03-v0-p1-near-frontal-noon",
+      "family": "offset-span",
+      "frame_sha256": "91a0f568fc0a028c462788b744cd864d3e1348e626e85908fb5afc576d387653"
+    },
+    {
+      "id": "offset-span-03-v0-p1-left-noon",
+      "family": "offset-span",
+      "frame_sha256": "3d213b080ba2860ded64e7cf80be29ea404a0b39207cd4251c87574b8fe32912"
+    },
+    {
+      "id": "open-belfry-03-v0-p0-near-frontal-noon",
+      "family": "open-belfry",
+      "frame_sha256": "adab092b73ff9335365125c30f5fa0820ba3fca05eb5e52c28327f56beef878d"
+    },
+    {
+      "id": "open-belfry-03-v0-p0-left-noon",
+      "family": "open-belfry",
+      "frame_sha256": "d1b4aa0d829077e7b5d2622ad3dbf53979ea28f6658f3639be7856d3785ac1c6"
+    },
+    {
+      "id": "market-court-03-v0-p1-near-frontal-noon",
+      "family": "market-court",
+      "frame_sha256": "2bd2ab057064a8ca04cddb24889004fac0422d6c1fdc3ce1ad8e8dfe12c7ea82"
+    },
+    {
+      "id": "market-court-03-v0-p1-left-noon",
+      "family": "market-court",
+      "frame_sha256": "e0a8b528d937e739bf462ebb32241abdb2d685d7c1217fbe7edfe7b5ef2b11d6"
+    }
+  ]
+}
