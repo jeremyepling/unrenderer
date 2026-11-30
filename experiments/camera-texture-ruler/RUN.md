@@ -12,3 +12,20 @@ The preceding [Front 100 transfer](../front100-pretrained-transfer/RUN.md) impro
 Snapshot SHA-256 `83b91b130c77d0d22c34562108e367ef18fcf807d81ad8442a9836235251149a`.
 
 The hour uses archived RGB, saved model checkpoints and local CPU inference. It does not access sealed examples or open Minecraft.
+
+Older ruler trials show why the gate matters. A whole-sprite atlas could strongly match a grid at twice the correct pitch with zero exact face IDs, and a forced ruler recovered scored coordinates without recovering the corresponding photographed owners. The present test measures absolute metric error, acceptance, and decoded photographic ownership separately. [Archived boundary and harmonic measurements](https://github.com/jeremyepling/minecraft-image-reconstruction/blob/experiment/floating-boundary-atlas-rulers/benchmark/reviews/floating-boundary-atlas-rulers/README.md)
+
+## Checkpoint 1: widen the pose search
+
+Measured on the 24 new layouts with the original affine depth. The wider bank supplied the selected pose in 23 images, and 23 images had lower rotation error. Median geodesic error fell from **14.70° to 3.48°** and mean error from 15.41° to 3.84°. Mean absolute yaw error fell from 9.32° to 2.86° and pitch error from 10.13° to 2.01°. These are comparisons with archived reference poses after screenshot-only selection.
+
+| Scoring | Pose | Visible coordinate hits | Missing coordinates | Extras | Photographed owners placed | Photographed owners placed with the right ID |
+| --- | --- | ---: | ---: | ---: | ---: | ---: |
+| Ordinary | Legacy | 3,383 | 39,634 | 11,233 | 145 | 10 |
+| Ordinary | Wide | 4,179 | 38,838 | 9,772 | 206 | 15 |
+| Equal outputs per image | Legacy | 3,300 | 39,717 | 10,596 | 144 | 10 |
+| Equal outputs per image | Wide | 4,175 | 38,842 | 9,721 | 206 | 15 |
+
+There are 43,017 visible reference coordinates. Ordinary position F1 rose from 11.74% to 14.67%. Ordinary coordinate intersections kept 1,860 previous hits, lost 1,523 and gained 2,319. Photographic ownership requires the source pixels that actually depict an owner to place that same block. By that criterion, the wide arm kept 42 previously placed owners, lost 103 and gained 164. It kept two of ten photographed correctly typed owners, lost eight and gained thirteen. Every family emitted fewer ordinary extras, but only six families gained photographed owner placements, five lost them, and one was even. Removing skybridge changes the pooled correctly typed gain from +5 to −1. The two validation families jointly moved from seven to six correctly placed owners and from three to two correctly typed owners.
+
+The legacy depth field covered 40,498 photographed owners. Mean absolute center-depth error was **41.72 blocks**, signed error was −41.49 blocks and 124 owners were within half a block. Improving orientation made the geometry control more useful for testing depth and did not establish an improvement in exact typed reconstruction across families. [Per-frame scores](pose-only.json) · [unchanged source-cache provenance](cache.receipt.json)
