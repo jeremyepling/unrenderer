@@ -34,6 +34,8 @@ POSE_RECEIPT_SHA256 = "b93e669698a2cd2f6a9dbb07733c76c3ec7f9d44d526dc80e2eb12b35
 CONTROL = "wide_affine"
 ORACLES = ("reference_intercept", "reference_multiplier")
 ARMS = (CONTROL, *ORACLES)
+DEPTH_BANDS = (("up_to_33", 0, 33), ("33_to_64", 33, 64),
+               ("64_to_96", 64, 96), ("over_96", 96, np.inf))
 
 
 def predict_intercept(affine, raw, valid, slope, estimate):
@@ -77,11 +79,36 @@ def scalar_maps(affine, raw, valid, slope, target, groups):
                               predict_multiplier(affine, valid, multiplier)), strict=True))
 
 
+def depth_errors(error):
+    return dict(owners=len(error), absolute_error_sum=float(np.abs(error).sum()),
+                signed_error_sum=float(error.sum()), within_half_block=int((np.abs(error) <= .5).sum()))
+
+
+def summarize_depth(values):
+    count = values["owners"]
+    return dict(values, mean_absolute_error_blocks=transfer.ratio(values["absolute_error_sum"], count),
+                mean_signed_error_blocks=transfer.ratio(values["signed_error_sum"], count))
+
+
+def nearby_depth_pairs(expected):
+    order = np.argsort(expected)
+    depth = expected[order]
+    start = np.searchsorted(depth, depth + .5, side="left")
+    end = np.searchsorted(depth, depth + 1, side="right")
+    length = end - start
+    left = np.repeat(order, length)
+    offsets = np.cumsum(length) - length
+    right = order[np.arange(len(left)) + np.repeat(start - offsets, length)]
+    return left, right
+
+
 def report_group(rows):
     scores = {mode: {arm: transfer.report_scores([row["scores"][mode][arm] for row in rows])
                      for arm in ARMS} for mode in MODES}
     shifts = {mode: {arm: defaultdict(Counter) for arm in ORACLES} for mode in MODES}
     depth = {arm: Counter() for arm in ARMS}
+    depth_bands = {arm: defaultdict(Counter) for arm in ARMS}
+    local_order = {arm: Counter() for arm in ARMS}
     for row in rows:
         for mode, arms in row["paired"].items():
             for arm, fields in arms.items():
@@ -89,15 +116,20 @@ def report_group(rows):
                     shifts[mode][arm][metric].update(values)
         for arm in ARMS:
             depth[arm].update(row["owner_depth"][arm])
-    for values in depth.values():
-        values["mean_absolute_error_blocks"] = transfer.ratio(values["absolute_error_sum"], values["owners"])
-        values["mean_signed_error_blocks"] = transfer.ratio(values["signed_error_sum"], values["owners"])
+            for band, stats in row["owner_depth_by_range"][arm].items():
+                depth_bands[arm][band].update(stats)
+            local_order[arm].update(row["nearby_owner_depth_order"][arm])
     visible = sum(row["visible_blocks"] for row in rows)
     scalar_summary = {arm: dict(positivity_bound_frames=sum(row["scalars"][arm]["positivity_bound_applied"] for row in rows),
                                clipped_near_patches=sum(row["scalars"][arm]["clipped_near_patches"] for row in rows),
                                clipped_far_patches=sum(row["scalars"][arm]["clipped_far_patches"] for row in rows))
                       for arm in ORACLES}
-    return dict(frames=len(rows), scores=scores, paired=shifts, depth=depth,
+    return dict(frames=len(rows), scores=scores, paired=shifts,
+                depth={arm: summarize_depth(stats) for arm, stats in depth.items()},
+                owner_depth_by_range={arm: {band: summarize_depth(stats) for band, stats in bands.items()}
+                                      for arm, bands in depth_bands.items()},
+                nearby_owner_depth_order={arm: dict(stats, accuracy=transfer.ratio(stats["correct"], stats["pairs"]))
+                                          for arm, stats in local_order.items()},
                 owner_coverage=transfer.ratio(depth[CONTROL]["owners"], visible), scalar_constraints=scalar_summary)
 
 
@@ -155,6 +187,7 @@ def run(args):
         owners, visible, truth, _, _ = transfer.load_reference(folder, entry, release[name], intrinsic)
         camera = transfer.read(folder / "labels.json")["camera"]
         expected, groups = reference_groups(owners, visible, camera, valid)
+        near_left, near_right = nearby_depth_pairs(expected)
         estimates = scalar_maps(affine, raw, valid, slope, expected, groups)
         depths = {CONTROL: affine, **{arm: value for arm, (value, _) in estimates.items()}}
         builds, support = {CONTROL: control}, {CONTROL: counts}
@@ -163,7 +196,7 @@ def run(args):
         budget, filtered, _ = budget_filters(builds, support)
         scores, points = {mode: {} for mode in MODES}, {mode: {} for mode in MODES}
         original = archived[name]["scores"]["ordinary"][CONTROL]
-        owner_depth = {}
+        owner_depth, depth_bands, order = {}, {}, {}
         for arm, build in builds.items():
             ordinary = (fixed_score(entry, build, owners, visible, truth, original["registration"]) if arm == CONTROL
                         else score_build(entry, build, owners, visible))
@@ -173,9 +206,13 @@ def run(args):
             for mode, variant, row in (("ordinary", build, ordinary), ("equal_output_count", limited, capped)):
                 points[mode][arm] = located_sets(variant, owners, visible, truth, shift)
                 scores[mode][arm] = transfer.covered_counts(row, points[mode][arm], truth, vocabulary)
-            error = medians(depths[arm], groups) - expected
-            owner_depth[arm] = dict(owners=len(error), absolute_error_sum=float(np.abs(error).sum()),
-                                    signed_error_sum=float(error.sum()), within_half_block=int((np.abs(error) <= .5).sum()))
+            predicted = medians(depths[arm], groups)
+            error = predicted - expected
+            owner_depth[arm] = depth_errors(error)
+            depth_bands[arm] = {band: depth_errors(error[(expected > lower) & (expected <= upper)])
+                                for band, lower, upper in DEPTH_BANDS}
+            gaps = predicted[near_right] - predicted[near_left]
+            order[arm] = dict(pairs=len(gaps), correct=int((gaps > 0).sum()), tied=int((gaps == 0).sum()))
         if scores["ordinary"][CONTROL] != original:
             raise ValueError(f"Archived wide-affine ordinary score did not replay: {name}")
         comparisons = {mode: {arm: preservation(points[mode][CONTROL], points[mode][arm]) for arm in ORACLES}
@@ -185,10 +222,13 @@ def run(args):
                          field_sha256=fields[name]["field_sha256"], source_control_matched=True,
                          wide_affine_build_sha256=fingerprint(control), equal_output_count=budget,
                          scalars={arm: metadata for arm, (_, metadata) in estimates.items()}, scores=scores,
-                         owner_depth=owner_depth, paired=comparisons))
+                         owner_depth=owner_depth, owner_depth_by_range=depth_bands,
+                         nearby_owner_depth_order=order, paired=comparisons))
         print(f"{name}: source control verified and two reference scalars scored", flush=True)
     return dict(
         scope="Reference-assisted headroom for one global depth correction per frame on the frozen nonsealed panel.",
+        nearby_order_rule="A pair consists of two distinct photographed owners in the same image with a reference "
+                          "forward depth gap from 0.5 to 1.0 block inclusive. This does not require image adjacency.",
         scalar_rule="Fit the inverse intercept as median over photographed owners of 1/true_z minus frozen slope "
                     "times median raw inverse depth. Fit the positive multiplier as median true_z divided by median "
                     "original affine z. Use exactly the same true owner groups, with common valid source foreground.",
