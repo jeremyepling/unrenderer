@@ -7,7 +7,7 @@ This round tests whether the native integer reader benefits from more updates on
 | Comparison | Original | Revised | Verification |
 | --- | ---: | ---: | --- |
 | Frozen 24-image camera/depth factorial | 138.1 s | 90.4 s serial, 33.2 s with four CPU workers | All 96 build hashes and scores match the archived result |
-| Four-image CUDA pilot, 800 updates | 18.9 s in the repeated baseline | 14.7 s | Deferred reporting reproduced CPU weights and losses exactly. CUDA weights varied between unchanged baseline runs. |
+| Four-image CUDA pilot, 800 updates | About 19 s in the repeated baseline | 14.7 s | Deferred reporting reproduced CPU weights and losses exactly. CUDA weights varied between unchanged baseline runs. |
 
 The factorial reuses the fingerprinted source caches through the [scorer runbook](../camera-texture-ruler/RUN.md#score-from-existing-caches). The pose-only comparison also reproduced 48 build hashes and scores. The resident training options retain sample order, losses, precision and optimizer settings. PyTorch's strict deterministic mode rejected the existing CUDA cross-entropy kernel, so the timings don't establish checkpoint parity on CUDA. See [performance timings and hashes](performance.json).
 
@@ -32,6 +32,22 @@ At equal per-image output counts, ranked by material confidence, the 8,000-step 
 
 The reference-origin diagnostic counts at least one correct material vote per owner before selection. That count rose from 859 to 1,732 for seed 17 and from 908 to 2,181 for seed 31. Exact XYZ and ID appeared together for only 12 and 15 of 5,008 owners after 8,000 updates. These label-assisted counts measure candidate support and are separate from ordinary reconstruction. [Reference-origin diagnostic](reference-headroom.json)
 
+## Boundary readout on held-out families
+
+The ownership probe refits only the two affinity output filters of the seed-17 epoch-40 checkpoint, with identical 2,560-update budgets. Geometry and material logits are shared. One refit uses ordinary binary cross-entropy. The other weights within-owner links, same-material boundaries, other block boundaries and foreground/background boundaries equally when present. Both use the same joint vote reducer as the four-image comparison.
+
+| Owner selection | Correct coordinates | Extras | Photographed owner and ID |
+| --- | ---: | ---: | ---: |
+| Independent votes | 912 | 3,448 | 5 |
+| Original affinity | 102 | 109 | 0 |
+| Refit with ordinary loss at zero logit | 124 | 140 | 0 |
+| Refit with balanced loss at zero logit | 912 | 3,427 | 4 |
+| Reference owner groups and same reducer | 361 | 737 | 0 |
+
+At zero logit the balanced readout links only 1.31% of predicted-foreground adjacent pairs. The three cutoffs calibrated from the fitting images also fail to give consistent recovery. True owner groups remove many extras and recover zero typed owners. This contrasts with the improvement from 711 to 1,038 on four fitting images. On the held-out pilot, improving the pool of position candidates takes priority over another grouping refinement. [Probe report and reproduction](OWNERSHIP_PROBE.md)
+
+The independent Astra Medium review recommended testing a matched small center-depth head on frozen native RGB features and frozen pretrained spatial features. Earlier work supplied a pretrained scalar depth map, and the feature comparison tests a distinct source of information. Compare against the same frozen calibrated depth baseline. Advance on repeatable photographed-position recall gains at comparable extras and retain photographed IDs under fixed material predictions.
+
 ## Reproduce
 
 ```powershell
@@ -43,7 +59,7 @@ $valid = 'datasets/pilot-01/validation.json'
 $torch = '../../minecraft-image-reconstruction/runs/front100-pretrained-pilot/depth/venv/Scripts/python.exe'
 foreach ($seed in 17, 31) {
     $out = "runs/hour-performance-replay/seed-$seed"
-    & $torch -m training.train --root $root --snapshot $train --out "$out/reader.pt" --epochs 125 --save-epoch 40 --track --seed $seed --shuffle-seed 17 --native-ownership --native-coordinate-classification --device cuda --device-resident --loss-report-interval 8
+    & $torch -m training.train --root $root --snapshot $train --out "$out/reader.pt" --epochs 125 --save-epoch 40 --track --seed $seed --shuffle-seed 17 --native-ownership --native-coordinate-classification --device cuda --device-resident --loss-report-interval 16
     & $torch -m evaluation.training_report --root $root --snapshot $valid --checkpoints "$out/reader.epoch-40.pt" "$out/reader.epoch-62.pt" "$out/reader.pt" --out "$out/validation"
     & $torch -m evaluation.checkpoint_budget --root $root --snapshot $valid --checkpoints "$out/reader.epoch-40.pt" "$out/reader.pt" --out "$out/equal-output.json"
 }
