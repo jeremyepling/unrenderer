@@ -2,6 +2,8 @@
 
 import argparse
 from collections import Counter, defaultdict
+from concurrent.futures import ProcessPoolExecutor
+from functools import partial
 import json
 from pathlib import Path
 import sys
@@ -99,6 +101,14 @@ def score_builds(entry, builds, capped, owners, visible, truth, vocabulary):
     scores = {mode: {} for mode in MODES}
     locations = {mode: {} for mode in MODES}
     for name, build in builds.items():
+        # An abstained ruler can replay the exact affine build and support ranking.
+        duplicate = next((arm for arm in scores["ordinary"]
+                          if build == builds[arm] and capped[name] == capped[arm]), None)
+        if duplicate is not None:
+            for mode in MODES:
+                scores[mode][name] = scores[mode][duplicate]
+                locations[mode][name] = locations[mode][duplicate]
+            continue
         ordinary = score_build(entry, build, owners, visible)
         translation = ordinary["registration"]
         common = fixed_score(entry, capped[name], owners, visible, truth, translation)
@@ -153,9 +163,86 @@ def report_panel(rows):
                 wide_bank_chosen_frames=sum(row["wide_pose"]["selected_bank"] == "wide" for row in rows))
 
 
-@torch.inference_mode()
-def run(args):
+def load_frame_scorer(args, fixture, charts):
     torch.set_num_threads(1)
+    estimate = None
+    if charts is not None:
+        from evaluation.texture_metric_scale import estimate_metric_scale
+        estimate = estimate_metric_scale
+    run_dir = args.camera_run
+    check_hash(run_dir / "baseline.pt", BASELINE_SHA256)
+    check_hash(run_dir / "camera.pt", CAMERA_SHA256)
+    fit, _, _ = read_frozen_calibration(run_dir / "calibrated-depth.json")
+    weights = torch.load(run_dir / "baseline.pt", map_location="cpu", weights_only=True)
+    baseline = NativeReader(len(weights["materials"])).eval()
+    baseline.load_state_dict(weights["weights"])
+    reader, saved = load_reader(run_dir / "camera.pt")
+    common_checkpoint_settings(weights, saved, TRAIN_SHA256)
+    intrinsic = np.asarray(saved["intrinsic"])
+    rays = patch_rays(saved["size"], intrinsic)
+    vocabulary = set(saved["materials"])
+    return partial(score_frame, fixture=fixture, cache=args.cache, chart_dir=args.charts, charts=charts,
+                   estimate=estimate, baseline=baseline, reader=reader, saved=saved, fit=fit,
+                   intrinsic=intrinsic, rays=rays, vocabulary=vocabulary)
+
+
+@torch.inference_mode()
+def score_frame(work, *, fixture, cache, chart_dir, charts, estimate, baseline, reader, saved, fit, intrinsic,
+                rays, vocabulary):
+    started_frame = perf_counter()
+    entry, field, release = work
+    name = entry["id"]
+    image, normals, raw = transfer.load_source(fixture, cache, entry, field)
+    ids, confidence, _, depth, valid, ray, rgb = predicted_fields(image, baseline, reader, saved, rays)
+    affine = substitute_depth(raw, depth, valid, fit)[0]["v1_global_affine"]
+    legacy, original_pose = choose_rotation(rgb, normals, valid)
+    wide, expanded_pose = choose_wide_rotation(rgb, normals, valid)
+    depths = dict(affine=affine)
+    audit = dict(reason="pose-only")
+    if charts is not None:
+        packet = read_chart(chart_dir, entry, charts)
+        slope, intercept = fit["global_affine"]
+        audit = estimate(packet, raw.astype(np.float32), intrinsic, slope, intercept, valid=valid)
+        depths["ruler"] = ruler_depth(affine, raw, valid, slope, audit)
+        if not audit["applied"] and not np.array_equal(depths["ruler"], affine, equal_nan=True):
+            raise ValueError(f"Ruler abstention changed original depth on {name}")
+    builds, capped, budget = make_builds(depths, legacy, wide, ray, valid, ids, confidence, saved["materials"])
+    built = perf_counter()
+
+    # All poses, depths, and relative builds are fixed before any labels are read.
+    folder = fixture / name
+    owners, visible, truth, target, _ = transfer.load_reference(folder, entry, release, intrinsic)
+    camera_label = transfer.read(folder / "labels.json")["camera"]
+    scores, pairs = score_builds(entry, builds, capped, owners, visible, truth, vocabulary)
+    owner_depth = measure_owner_depth(depths, owners, visible, camera_label, valid)
+    return dict(id=name, family=entry["family"], split=entry["split"], visible_blocks=len(truth),
+                rgb_sha256=field["rgb_sha256"], field_sha256=field["field_sha256"],
+                charts_sha256=charts[name]["charts_sha256"] if charts else None,
+                legacy_pose=original_pose, wide_pose=expanded_pose, ruler=audit,
+                camera=dict(legacy=transfer.camera_metrics(legacy, target), wide=transfer.camera_metrics(wide, target)),
+                owner_depth=owner_depth, scores=scores, paired=pairs, common_output_count=budget,
+                build_sha256={arm: fingerprint(build) for arm, build in builds.items()},
+                source_seconds=built - started_frame, scoring_seconds=perf_counter() - built)
+
+
+def initialize_worker(args, fixture, charts):
+    global _worker_scorer
+    _worker_scorer = load_frame_scorer(args, fixture, charts)
+
+
+def score_worker(work):
+    return _worker_scorer(work)
+
+
+def collect_rows(results):
+    rows = []
+    for row in results:
+        rows.append(row)
+        print(f"{row['id']}: scored {len(row['build_sha256'])} frozen camera/depth arms", flush=True)
+    return rows
+
+
+def run(args):
     started = perf_counter()
     check_hash(args.snapshot, SNAPSHOT_SHA256)
     fixture = args.fixture_root / "frames" / transfer.DATASET
@@ -166,56 +253,19 @@ def run(args):
     if fields.keys() != {entry["id"] for entry in entries}:
         raise ValueError("Field cache does not match the frozen nonsealed panel")
     charts = chart_receipt(args.charts, entries) if args.charts else None
+    ruler_code = None
     if charts is not None:
         from evaluation.texture_metric_scale import estimate_metric_scale
-    run_dir = args.camera_run
-    check_hash(run_dir / "baseline.pt", BASELINE_SHA256)
-    check_hash(run_dir / "camera.pt", CAMERA_SHA256)
-    fit, _, _ = read_frozen_calibration(run_dir / "calibrated-depth.json")
-    slope, intercept = fit["global_affine"]
-    weights = torch.load(run_dir / "baseline.pt", map_location="cpu", weights_only=True)
-    baseline = NativeReader(len(weights["materials"])).eval()
-    baseline.load_state_dict(weights["weights"])
-    reader, saved = load_reader(run_dir / "camera.pt")
-    common_checkpoint_settings(weights, saved, TRAIN_SHA256)
-    intrinsic = np.asarray(saved["intrinsic"])
-    rays = patch_rays(saved["size"], intrinsic)
-    vocabulary = set(saved["materials"])
-    rows = []
-    for entry in entries:
-        started_frame = perf_counter()
-        name = entry["id"]
-        image, normals, raw = transfer.load_source(fixture, args.cache, entry, fields[name])
-        ids, confidence, _, depth, valid, ray, rgb = predicted_fields(image, baseline, reader, saved, rays)
-        affine = substitute_depth(raw, depth, valid, fit)[0]["v1_global_affine"]
-        legacy, original_pose = choose_rotation(rgb, normals, valid)
-        wide, expanded_pose = choose_wide_rotation(rgb, normals, valid)
-        depths = dict(affine=affine)
-        audit = dict(reason="pose-only")
-        if charts is not None:
-            packet = read_chart(args.charts, entry, charts)
-            audit = estimate_metric_scale(packet, raw.astype(np.float32), intrinsic, slope, intercept, valid=valid)
-            depths["ruler"] = ruler_depth(affine, raw, valid, slope, audit)
-            if not audit["applied"] and not np.array_equal(depths["ruler"], affine, equal_nan=True):
-                raise ValueError(f"Ruler abstention changed original depth on {name}")
-        builds, capped, budget = make_builds(depths, legacy, wide, ray, valid, ids, confidence, saved["materials"])
-        built = perf_counter()
-
-        # All poses, depths, and relative builds are fixed before any labels are read.
-        folder = fixture / name
-        owners, visible, truth, target, _ = transfer.load_reference(folder, entry, release[name], intrinsic)
-        camera_label = transfer.read(folder / "labels.json")["camera"]
-        scores, pairs = score_builds(entry, builds, capped, owners, visible, truth, vocabulary)
-        owner_depth = measure_owner_depth(depths, owners, visible, camera_label, valid)
-        rows.append(dict(id=name, family=entry["family"], split=entry["split"], visible_blocks=len(truth),
-                         rgb_sha256=fields[name]["rgb_sha256"], field_sha256=fields[name]["field_sha256"],
-                         charts_sha256=charts[name]["charts_sha256"] if charts else None,
-                         legacy_pose=original_pose, wide_pose=expanded_pose, ruler=audit,
-                         camera=dict(legacy=transfer.camera_metrics(legacy, target), wide=transfer.camera_metrics(wide, target)),
-                         owner_depth=owner_depth, scores=scores, paired=pairs, common_output_count=budget,
-                         build_sha256={arm: fingerprint(build) for arm, build in builds.items()},
-                         source_seconds=built - started_frame, scoring_seconds=perf_counter() - built))
-        print(f"{name}: scored {len(builds)} frozen camera/depth arms", flush=True)
+        ruler_code = digest(Path(estimate_metric_scale.__code__.co_filename))
+    work = [(entry, fields[entry["id"]], release[entry["id"]]) for entry in entries]
+    workers = min(args.workers, len(work))
+    if workers == 1:
+        scorer = load_frame_scorer(args, fixture, charts)
+        rows = collect_rows(map(scorer, work))
+    else:
+        with ProcessPoolExecutor(max_workers=workers, initializer=initialize_worker,
+                                 initargs=(args, fixture, charts)) as executor:
+            rows = collect_rows(executor.map(score_worker, work))
     return dict(
         scope="Two-pose control" if args.pose_only else "Frozen 2×2 pose and metric-depth factorial",
         scoring="One ordinary position-overlap translation per unfiltered arm. Equal-output controls preserve "
@@ -229,12 +279,12 @@ def run(args):
                         ruler_depth_bounds_blocks=RULER_CLIP_BLOCKS),
         provenance=dict(snapshot=SNAPSHOT_SHA256, cache_receipt=digest(args.cache / "receipt.json"),
                         baseline=BASELINE_SHA256, camera=CAMERA_SHA256, calibration=CALIBRATION_SHA256,
-                        evaluator=digest(Path(__file__)), ruler_code=digest(Path(estimate_metric_scale.__code__.co_filename))
-                        if charts else None, chart_receipt=digest(args.charts / "receipt.json") if charts else None),
+                        evaluator=digest(Path(__file__)), ruler_code=ruler_code,
+                        chart_receipt=digest(args.charts / "receipt.json") if charts else None),
         frames=rows, results=dict(all_nonsealed=transfer.breakouts(rows, report_panel), **{
             split: transfer.breakouts([row for row in rows if row["split"] == split], report_panel)
             for split in transfer.FAMILIES_BY_SPLIT}), elapsed_seconds=perf_counter() - started,
-        device="cpu", torch=str(torch.__version__), numpy=np.__version__,
+        device="cpu", workers=workers, torch=str(torch.__version__), numpy=np.__version__,
     )
 
 
@@ -266,7 +316,11 @@ def main():
     mode.add_argument("--pose-only", action="store_true")
     mode.add_argument("--charts", type=Path)
     parser.add_argument("--camera-run", default=Path("runs/camera-pilot"), type=Path)
+    parser.add_argument("--workers", type=int, default=1,
+                        help="number of independent CPU frame scorers, default %(default)s")
     args = parser.parse_args()
+    if args.workers < 1:
+        parser.error("--workers must be positive")
     if args.out.exists():
         parser.error("Use a fresh private factorial score path")
     result = run(args)

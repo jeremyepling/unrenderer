@@ -113,6 +113,17 @@ $onnx = 'C:/Users/jerem/.cache/codex-runtimes/codex-primary-runtime/dependencies
 
 The reference scalar command pins the delivered pose-only receipt, including its elapsed time. Use the archived copy of that receipt as its input when replaying. The source caches and labels consumed by the comparison are fingerprinted in the receipts. The Front 100 comparisons use frozen checkpoints. The separate CUDA budget experiments on the original tiny dataset are documented in [the fitting audit](PILOT_FIT.md).
 
+### Score from existing caches
+
+Use the saved `cache` and `charts` directories directly when only the scorer or worker count changes. Run from the scorer checkout with the same `$torch`, `$fixtures`, `$snapshot` and environment settings above. The example uses the previous experiment's private artifacts and writes a fresh result in the current checkout.
+
+```powershell
+$previous = '../camera-relative/runs'
+& $torch -m evaluation.front100_camera_ruler --fixture-root $fixtures --snapshot $snapshot --cache "$previous/front100-ruler/cache" --charts "$previous/front100-ruler/charts" --camera-run "$previous/camera-pilot" --workers 4 --out 'runs/ruler-throughput/factorial.json'
+```
+
+The scorer checks that both receipts cover the frozen snapshot and validates the RGB, fields and chart hashes per frame. Each CPU worker uses one PyTorch thread. Results follow frozen snapshot order, with the worker count and timings recorded in the new receipt. Use `--workers 1` for a sequential replay.
+
 
 Several diagnostic replays pin the byte hashes of the original cache and score receipts, including recorded timings. Use the original worktree-private products in `runs/front100-ruler` for exact replay. A new end-to-end timing capture gets new receipt hashes. The saved snapshot and exact score receipts use Windows CRLF bytes. The pinned source ruler code hash is for LF source. Checkout conversion can alter the raw digest without changing JSON values or code behavior.
 

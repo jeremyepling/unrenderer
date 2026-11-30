@@ -64,6 +64,23 @@ def relative_position_loss(positions, xyz, owners):
     return (errors / counts.clamp_min(1)).sum() / (counts > 0).sum().clamp_min(1)
 
 
+def append_loss_row(curve, epoch, metrics, totals, sample_count):
+    curve.append(dict(epoch=epoch, **{metric: total / sample_count for metric, total in zip(metrics, totals)}))
+
+
+def flush_losses(curve, pending, metrics, sample_count):
+    values = torch.stack([loss for epoch in pending for step in epoch for loss in step])
+    epochs = values.reshape(len(pending), sample_count, len(metrics)).cpu().tolist()
+    for steps in epochs:
+        # Match the original step order and Python float accumulation for each metric.
+        totals = [0.0] * len(metrics)
+        for losses in steps:
+            for index, value in enumerate(losses):
+                totals[index] += value
+        append_loss_row(curve, len(curve) + 1, metrics, totals, sample_count)
+    pending.clear()
+
+
 def main():
     parser = argparse.ArgumentParser()
     for arg in ("root", "snapshot", "out"):
@@ -80,13 +97,25 @@ def main():
     parser.add_argument("--device", choices=("cpu", "cuda"), default="cpu")
     parser.add_argument("--track", action="store_true",
                         help="Record epoch losses and retain epoch 1 and midpoint weights.")
+    parser.add_argument("--save-epoch", type=int, action="append", default=[], metavar="EPOCH",
+                        help="Keep an additional checkpoint at this epoch. May be repeated.")
+    parser.add_argument("--device-resident", action="store_true",
+                        help="Keep all prepared training samples on CUDA for the duration of the fit.")
+    parser.add_argument("--loss-report-interval", type=int, default=1, metavar="EPOCHS",
+                        help="Batch loss reads and curve writes across this many epochs. Requires --track.")
     args = parser.parse_args()
     if args.epochs < 1 or args.out.exists():
         parser.error("Use positive epochs and a fresh checkpoint path")
+    if any(epoch < 1 or epoch > args.epochs for epoch in args.save_epoch):
+        parser.error("--save-epoch must be within the fit")
     if args.native_coordinate_classification and not args.native_ownership:
         parser.error("--native-coordinate-classification requires --native-ownership")
     if args.native_relative_loss and (not args.native_ownership or args.native_coordinate_classification):
         parser.error("--native-relative-loss requires --native-ownership with coordinate regression")
+    if args.device_resident and args.device != "cuda":
+        parser.error("--device-resident requires --device cuda")
+    if args.loss_report_interval < 1 or args.loss_report_interval > 1 and not args.track:
+        parser.error("Use a positive --loss-report-interval and --track for deferred reporting")
     torch.manual_seed(args.seed)
     torch.set_num_threads(1)
     entries = json.loads(args.snapshot.read_text())["frames"]
@@ -100,7 +129,7 @@ def main():
     vocab = {name: index + 1 for index, name in enumerate(materials)}
     size = (360, 225) if args.native_ownership else (96, 60)
     version = 2 if args.native_ownership else 1
-    # Cache the small, resized tensors for this bounded pilot.
+    # Prepare the frozen samples once for the fit.
     samples = []
     for entry in entries:
         rgb, owners, visible = frame(args.root, entry, "train")
@@ -116,18 +145,34 @@ def main():
         maxima = torch.stack([xyz.flatten(1).amax(1) for _, _, xyz, _ in samples]).amax(0)
         coordinate_sizes = (maxima.long() + 1).tolist()
         version = 3
+    if args.device_resident:
+        samples = [tuple(t.to(args.device) for t in sample) for sample in samples]
     model = (NativeReader(len(materials), coordinate_sizes) if args.native_ownership
              else Reader(len(materials))).to(args.device)
     optimizer = torch.optim.Adam(model.parameters(), lr=0.003)
     geometry_metric = "visible_xyz_smooth_l1" if coordinate_sizes is None else "visible_xyz_ce"
+    metrics = ["material_background_ce", geometry_metric]
+    if args.native_ownership:
+        metrics.append("owner_affinity_bce")
+    if args.native_relative_loss:
+        metrics.append("visible_relative_xyz_smooth_l1")
     shuffle = (None if args.shuffle_seed is None
                else torch.Generator().manual_seed(args.shuffle_seed))
     args.out.parent.mkdir(parents=True, exist_ok=True)
     curve = []
+    deferred = args.loss_report_interval > 1
+    pending = []
+    checkpoint_epochs = {*args.save_epoch, args.epochs}
+    if args.track:
+        checkpoint_epochs.update((1, args.epochs // 2))
     for epoch in range(1, args.epochs + 1):
-        totals = [0.0, 0.0, 0.0, 0.0]
+        totals = [0.0] * len(metrics)
+        epoch_losses = []
         for index in torch.randperm(len(samples), generator=shuffle).tolist():
-            image, labels, xyz, owner = (t.to(args.device) for t in samples[index])
+            sample = samples[index]
+            if not args.device_resident:
+                sample = tuple(t.to(args.device) for t in sample)
+            image, labels, xyz, owner = sample
             outputs = model(image)
             logits, positions = outputs[:2]
             mask = labels > 0
@@ -139,26 +184,39 @@ def main():
             else:
                 geometry = coordinate_classification_loss(positions, xyz, mask, coordinate_sizes)
             loss = appearance + geometry
+            if deferred:
+                losses = [appearance.detach(), geometry.detach()]
             if args.native_ownership:
                 affinity = ownership_loss(outputs[2], owner)
                 loss = loss + affinity
-                totals[2] += float(affinity.detach())
+                if deferred:
+                    losses.append(affinity.detach())
+                else:
+                    totals[2] += float(affinity.detach())
             if args.native_relative_loss:
                 relative = relative_position_loss(positions, xyz, owner)
                 loss = loss + relative
-                totals[3] += float(relative.detach())
+                if deferred:
+                    losses.append(relative.detach())
+                else:
+                    totals[3] += float(relative.detach())
             optimizer.zero_grad()
             loss.backward()
             optimizer.step()
-            totals[0] += float(appearance.detach())
-            totals[1] += float(geometry.detach())
-        curve.append(dict(epoch=epoch, material_background_ce=totals[0]/len(samples)))
-        curve[-1][geometry_metric] = totals[1]/len(samples)
-        if args.native_ownership:
-            curve[-1]["owner_affinity_bce"] = totals[2]/len(samples)
-        if args.native_relative_loss:
-            curve[-1]["visible_relative_xyz_smooth_l1"] = totals[3]/len(samples)
-        if epoch == args.epochs or args.track and epoch in (1, args.epochs // 2):
+            if deferred:
+                epoch_losses.append(losses)
+            else:
+                totals[0] += float(appearance.detach())
+                totals[1] += float(geometry.detach())
+        save_checkpoint = epoch in checkpoint_epochs
+        report_losses = not deferred or save_checkpoint or epoch % args.loss_report_interval == 0
+        if deferred:
+            pending.append(epoch_losses)
+            if report_losses:
+                flush_losses(curve, pending, metrics, len(samples))
+        else:
+            append_loss_row(curve, epoch, metrics, totals, len(samples))
+        if save_checkpoint:
             path = args.out if epoch == args.epochs else args.out.with_suffix(f".epoch-{epoch}.pt")
             checkpoint = dict(version=version, weights=model.state_dict(), size=list(size),
                               materials=materials, snapshot=digest(args.snapshot),
@@ -170,7 +228,7 @@ def main():
             if args.native_relative_loss:
                 checkpoint["native_relative_loss"] = True
             torch.save(checkpoint, path)
-        if args.track:
+        if args.track and report_losses:
             args.out.with_suffix(".curve.json").write_text(json.dumps(curve, indent=2))
 
 
