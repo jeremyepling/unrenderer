@@ -1,5 +1,7 @@
 # Wider camera search and a source texture ruler
 
+**Round outcome.** The hour ended at the scheduled cutoff. The geometry comparisons establish useful screenshot-only camera and scale evidence. The strongest typed scale gain is concentrated in one family, and the wide-distance gate misses most owners. The CUDA checks show that the initial 800-update fitting budget was too short. They also identify owner-consistent vote selection as the clearest next test. The experiment branch leaves the product predictor and training entry point unchanged. [Four-image fitting and GPU audit](PILOT_FIT.md) · [Five-hour strategy and promotion gates](STRATEGY.md)
+
 The preceding [Front 100 transfer](../front100-pretrained-transfer/RUN.md) improved camera orientation with MoGe, but 23 of 24 refinements hit a pitch limit. More than 81% of true visible block centers were beyond the learned depth calibration's far end. Supplying both true rotation and true center depth raised correctly placed photographed owners from 105 to 10,089. This hour tests two screenshot-only changes to those measured bottlenecks.
 
 ## Frozen comparison
@@ -113,3 +115,11 @@ The reference scalar command pins the delivered pose-only receipt, including its
 
 
 Several diagnostic replays pin the byte hashes of the original cache and score receipts, including recorded timings. Use the original worktree-private products in `runs/front100-ruler` for exact replay. A new end-to-end timing capture gets new receipt hashes. The saved snapshot and exact score receipts use Windows CRLF bytes. The pinned source ruler code hash is for LF source. Checkout conversion can alter the raw digest without changing JSON values or code behavior.
+
+## Final independent review and disposition
+
+The Astra Medium OCR reviewer prioritized testing the grouped vote rule with both source groups and the same reference groups. The two groupings must use the same reducer. It added a simpler control that keeps independent voxel candidates and pools categorical ID support within each voxel. This measures how much improvement actually requires segmenting owners. Track false merges between same-material owners, splits, abstentions, and preservation of previously correct photographed blocks. Earlier learned affinity scores use another reducer and do not estimate how the new reducer will perform.
+
+The reviewer supported a prespecified, family-held-out training-budget check using unchanged data and model settings, several saved checkpoints and a second seed where affordable. The tiny integer curve shows a useful change in budget through 8,000 steps and no selected-owner gain at 16,000. Four fitting images cannot establish a population learning curve. Keep source scale formulas and gate fixed until a new-family test. The reviewer agreed that the measured source-only quality and owner preservation should determine promotion. Device utilization helps set a compute plan.
+
+The final recommendation incorporates the simpler voxel-voting control before adding a new owner model. Require a prospective source-only lift at comparable extras on independent families. The archive chart generator supplied a frozen comparator and is not a production dependency. Existing source camera, normal, depth and material baselines remain comparison arms. No production changes or sealed evaluation were made.
