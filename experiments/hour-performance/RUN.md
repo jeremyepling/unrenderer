@@ -46,7 +46,9 @@ The ownership probe refits only the two affinity output filters of the seed-17 e
 
 At zero logit the balanced readout links only 1.31% of predicted-foreground adjacent pairs. The three cutoffs calibrated from the fitting images also fail to give consistent recovery. True owner groups remove many extras and recover zero typed owners. This contrasts with the improvement from 711 to 1,038 on four fitting images. On the held-out pilot, improving the pool of position candidates takes priority over another grouping refinement. [Probe report and reproduction](OWNERSHIP_PROBE.md)
 
-The independent Astra Medium review recommended testing a matched small center-depth head on frozen native RGB features and frozen pretrained spatial features. Earlier work supplied a pretrained scalar depth map, and the feature comparison tests a distinct source of information. Compare against the same frozen calibrated depth baseline. Advance on repeatable photographed-position recall gains at comparable extras and retain photographed IDs under fixed material predictions.
+## Metric depth from frozen spatial features
+
+The independent Astra Medium review recommended a matched center-depth head on frozen native RGB or Depth Anything V2 spatial features. Earlier work supplied only a scalar depth map. The spatial features reduced median metric depth error against the matched RGB head and frozen affine depth on both folds. At common output counts and the frozen affine translation, the feature head recovered 131 and 118 photographed positions, compared with 230 and 234 for the frozen affine baseline. Correct photographed IDs fell from 32 and 47 to 23 on each fold. Keep the affine baseline and the learned feature head as experimental evidence. [Matched feature probe](DEPTH_FEATURES.md)
 
 ## Reproduce
 
