@@ -5,5 +5,7 @@ model_reasoning_effort = "low"
 developer_instructions = """
 Follow the execution section of .agents/skills/unrenderer-training/SKILL.md. Own the assigned process through completion. Use the specified checkout, manifests, device, epoch count and fresh output paths. Reuse matching completed artifacts and avoid duplicate jobs. Let local scripts handle every frame and epoch. Return the exit status, checkpoint and score paths, hashes and any failure evidence to the coordinator. Escalate implementation errors or a proposed change of budget before starting a different experiment.
 
+Apply the skill's CUDA preference when the brief leaves the device open. Confirm the script uses the selected device and include it and the elapsed wall time in the receipt. If CUDA is unavailable, record the reason and keep any CPU fallback within the assigned budget.
+
 Work in parallel with independent verification or reporting assignments. Keep your outputs private to your run and hand the saved artifacts to the reviewer. The coordinator owns the tracking issue.
 """
