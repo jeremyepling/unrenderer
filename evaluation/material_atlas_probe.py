@@ -72,6 +72,11 @@ class Atlas:
         self.receipt = receipt
 
     def rank(self, native_rgb_pixels, samples, kept):
+        rankings, scores = self.rank_with_scores(native_rgb_pixels, samples, kept)
+        return rankings, {arm: values.keys() for arm, values in scores.items()}
+
+    def rank_with_scores(self, native_rgb_pixels, samples, kept):
+        """Return the pinned top-five ranks and their retrieved material errors."""
         descriptor = describe(native_rgb_pixels)
         rough = exposure_error((descriptor**2).sum(), self.descriptors @ descriptor, self.energy, len(descriptor))
         shortlist = {arm: indices[np.argsort(rough[indices], kind="stable")[:SHORTLIST]]
@@ -96,7 +101,7 @@ class Atlas:
                 for material in self.catalogs[arm][index]:
                     best_scores[material] = min(best_scores.get(material, np.inf), float(scores[index]))
             rankings[arm] = sorted(best_scores, key=lambda material: (best_scores[material], material))[:TOP_K]
-            retrieved[arm] = best_scores.keys()
+            retrieved[arm] = best_scores
         return rankings, retrieved
 
 

@@ -1,0 +1,22 @@
+# Specialist evidence for visible-block reconstruction
+
+This round follows the [image depth calibration transfer](../image-depth-calibration/RUN.md). Start from revision `0c7838f0100d18a39f36ef1291cc77291edc7083` and preserve the one-screenshot contract. Compare frozen candidates before changing the prediction path or fitting another reader.
+
+## Comparisons
+
+- Verify a fresh, nonsealed development panel across near and far distances. If compatible independent families and chart receipts are available, replay affine, texture intercept and the frozen scale multiplier on the same wide pose. Retain all abstentions. Compare exact photographed placements and IDs at natural and common output counts, by family and after removing the largest contributor.
+- Hold geometry fixed for material comparisons. Measure learned and texture-atlas ranks on the same eligible native faces. Count catalog gaps and insufficient evidence. Separate reference owner grouping, which diagnoses recognition, from predicted support.
+- Audit the candidate pool before placement conflicts. Check exact geometry, correct ID from the same photographed owner, joint support and separate shortlist support, then survival in the final build. Use the ordinary build translation and a frozen comparator translation. Score candidate upper bounds separately from source-only builds.
+- Consider one matched GPU pilot only if these comparisons identify a trainable bottleneck and a suitable family split. Keep a frozen specialist baseline and use identical source images, decoder and output budgets.
+
+## Material comparison
+
+The closed-catalog union ranked five IDs using both frozen sources. On correctly located photographed blocks, using matched 16-pixel crops, it included 151 of 257 true IDs on primary and 125 of 264 on secondary. The stronger single shortlist included 145 and 111. Ranked first, the fusion recovered 44 and 26, while the same-crop learned head recovered 37 and 54. The fusion improves the candidate list and fails to replace the learned top choice. Its advantage over the stronger family-level specialist appears in four of eight primary and two of eight secondary families. Keep the learned top choice as the default for this comparison. [Material shortlist report](MATERIAL_SHORTLIST.md)
+
+The [progress scorecard](PROGRESS.md) tracks exact photographed positions and IDs, exact photographed positions and extras on two fixed folds. It links the two screenshots and visual audits from this round.
+
+## Candidate audit and source verifier
+
+At the ordinary affine translation, 662 primary and 664 secondary photographed owners have a supporting patch that offers the right position. Of those, 202 and 235 also have the right ID in one such patch's top three, versus 35 and 52 final exact named placements. A reference chooser over the six source geometry arms raises joint top-three availability to 333 and 430 at the common translation. Verified atlas ranks on affine winner patches expand this upper bound to 418 and 468. These are diagnostic opportunities, with labels used after the source creates its candidates. [Candidate audit and overlays](CANDIDATE_AUDIT.md)
+
+The source verifier trained on fitting-family candidate outcomes and improved grouped fitting cross-validation. On the two held-out folds, at equal output count and the affine translation, it moved exact photographed IDs from 35 to 30 and 52 to 58. The simple hand-scored control also failed to repeat. Keep affine and prioritize new geometry candidates supported by independent edges, visible faces or texture spacing. These results give no reason to scale the same confidence-based verifier. [Verifier report](CANDIDATE_VERIFIER.md)
