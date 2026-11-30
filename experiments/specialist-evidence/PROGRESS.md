@@ -31,3 +31,5 @@ These comparisons describe performance on the two familiar development folds. At
 ![Two screenshots and the reference-scored candidate and build overlays](candidate-owner-panels.png)
 
 The first panel shows the original RGB. The next panels show photographed blocks for which at least one fixed specialist proposes the exact coordinate, blocks also carrying a correct material among the same patch's top three, and photographed blocks retained by the affine build. The colors are a label-assisted audit of screenshot-derived candidates. All candidate builds are fixed before the scorer reads reference labels.
+
+[Open the 16-image review set with clean screenshots and builder prompts](review/README.md).

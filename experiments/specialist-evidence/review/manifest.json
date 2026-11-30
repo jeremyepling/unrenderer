@@ -1,0 +1,586 @@
+{
+  "base_audit_sha256": "cece284caed44b38bd6e3ffba7541037156e313b7f6ee78096db4133e04f1474",
+  "source_verifier_sha256": "c69374156daf11c2e528bdba28b69d7c72ddd6ac7260b1345aa06c4a4c28b6b7",
+  "review_count": 16,
+  "selection": "The two prior fixed comparison frames followed by sequential issue slots, eight families per fold. Each family is used once. Ties favor higher diagnostic count, then lexical frame ID. The optional candidate overlays use archived label-side evidence only.",
+  "coordinates": "XYXY in original screenshot pixels. Origin at top left with exclusive last coordinates. Clean JPEG dimensions match the retained source PNG; no overlay or crop is applied.",
+  "panel_notes": "The colored dots for extras are saved winner source patch footprints. The actual 3D voxel projections, explicit edges and texture rulers are not available.",
+  "frames": [
+    {
+      "case_id": "R01",
+      "frame_id": "screen-wall-07-v0-p0-near-frontal-afternoon",
+      "cohort": "primary",
+      "family": "screen-wall",
+      "angle": "near-frontal",
+      "issue": "fixed_geometry",
+      "inclusion": "Fixed screen-wall comparison",
+      "base_frame_receipt": "c559d9e2f7b92e31effb9c5db6c68736c9bb55ce69bd9ae90669a1a5479614f1",
+      "original_rgb_sha256": "8992af8c94c78b59704696f7d1a5e36efe0b4b33e0d7a959c166524c5d27d2cd",
+      "clean_copy": "R01-source.jpg",
+      "overlays": "R01-panels.jpg",
+      "source_size": [
+        1440,
+        900
+      ],
+      "panel_image_scale_xy": [
+        0.4166666666666667,
+        0.4166666666666667
+      ],
+      "focus_xyxy_source_pixels": [
+        659,
+        221,
+        999,
+        481
+      ],
+      "focus_label": "Eligible source owner without exact bank XYZ",
+      "projected_extra_voxels_available": false,
+      "extra_source_patches_available": true,
+      "visible": 306,
+      "exact": 74,
+      "joint": 43,
+      "retained": 9,
+      "extras": 798,
+      "verifier_change": -5
+    },
+    {
+      "case_id": "R02",
+      "frame_id": "split-doorway-07-v0-p0-near-frontal-afternoon",
+      "cohort": "secondary",
+      "family": "split-doorway",
+      "angle": "near-frontal",
+      "issue": "fixed_material",
+      "inclusion": "Fixed split-doorway comparison",
+      "base_frame_receipt": "1140557577b8694c7432f0345261d1c7c61c363618a58582fb41c5ddb49fad3c",
+      "original_rgb_sha256": "0dc8be655456be779cae1769d8096ef26b02fbe46869180403bcafd9e9071483",
+      "clean_copy": "R02-source.jpg",
+      "overlays": "R02-panels.jpg",
+      "source_size": [
+        1440,
+        900
+      ],
+      "panel_image_scale_xy": [
+        0.4166666666666667,
+        0.4166666666666667
+      ],
+      "focus_xyxy_source_pixels": [
+        789,
+        325,
+        1129,
+        585
+      ],
+      "focus_label": "Exact bank XYZ without the right ID at top three on that patch",
+      "projected_extra_voxels_available": false,
+      "extra_source_patches_available": true,
+      "visible": 211,
+      "exact": 55,
+      "joint": 4,
+      "retained": 2,
+      "extras": 897,
+      "verifier_change": -2
+    },
+    {
+      "case_id": "R03",
+      "frame_id": "corner-pavilion-07-v0-p0-near-frontal-afternoon",
+      "cohort": "secondary",
+      "family": "corner-pavilion",
+      "angle": "near-frontal",
+      "issue": "verifier_gain",
+      "inclusion": "Largest gain in exact owner and ID from common-shift verifier swaps",
+      "base_frame_receipt": "7b8c03106720f54ef67ad23722ed0bb34c897d70411fdc4c8f503a2a0db7d50a",
+      "original_rgb_sha256": "a21bbf7cf11d54c3a0e9c7afe0785a17fe4c749976e789d674572d0a9c51b8f1",
+      "clean_copy": "R03-source.jpg",
+      "overlays": "R03-panels.jpg",
+      "source_size": [
+        1440,
+        900
+      ],
+      "panel_image_scale_xy": [
+        0.4166666666666667,
+        0.4166666666666667
+      ],
+      "focus_xyxy_source_pixels": [
+        903,
+        249,
+        1243,
+        509
+      ],
+      "focus_label": "Exact decoded affine owner and ID",
+      "projected_extra_voxels_available": false,
+      "extra_source_patches_available": true,
+      "visible": 214,
+      "exact": 54,
+      "joint": 38,
+      "retained": 5,
+      "extras": 544,
+      "verifier_change": 8
+    },
+    {
+      "case_id": "R04",
+      "frame_id": "recessed-loggia-07-v0-p0-near-frontal-afternoon",
+      "cohort": "secondary",
+      "family": "recessed-loggia",
+      "angle": "near-frontal",
+      "issue": "verifier_regression",
+      "inclusion": "Largest loss in exact owner and ID from common-shift verifier swaps",
+      "base_frame_receipt": "b3c42d15a62c8a416ed883a2ba45c125627287f7ad282258795bfaec5eef4007",
+      "original_rgb_sha256": "3e3c38101f5a13ffe3e4ac92f7d34e67108eb428ab5aa91f6dda067bc44e93f9",
+      "clean_copy": "R04-source.jpg",
+      "overlays": "R04-panels.jpg",
+      "source_size": [
+        1440,
+        900
+      ],
+      "panel_image_scale_xy": [
+        0.4166666666666667,
+        0.4166666666666667
+      ],
+      "focus_xyxy_source_pixels": [
+        656,
+        303,
+        996,
+        563
+      ],
+      "focus_label": "Joint bank offer missing from the exact named affine output",
+      "projected_extra_voxels_available": false,
+      "extra_source_patches_available": true,
+      "visible": 361,
+      "exact": 62,
+      "joint": 45,
+      "retained": 14,
+      "extras": 731,
+      "verifier_change": -3
+    },
+    {
+      "case_id": "R05",
+      "frame_id": "offset-span-07-v0-p0-near-frontal-afternoon",
+      "cohort": "secondary",
+      "family": "offset-span",
+      "angle": "near-frontal",
+      "issue": "geometry_gap",
+      "inclusion": "Lowest exact own XYZ coverage among remaining families and this angle",
+      "base_frame_receipt": "e67ded6edc3648292863325cdbedf2b333378c5666a7b9a603220b4457d90e5a",
+      "original_rgb_sha256": "c2686b3052fcbe9b829d727efc701c33c8419cfb2b0555fcc9c65dfecbfe90d1",
+      "clean_copy": "R05-source.jpg",
+      "overlays": "R05-panels.jpg",
+      "source_size": [
+        1440,
+        900
+      ],
+      "panel_image_scale_xy": [
+        0.4166666666666667,
+        0.4166666666666667
+      ],
+      "focus_xyxy_source_pixels": [
+        399,
+        120,
+        739,
+        380
+      ],
+      "focus_label": "Eligible source owner without exact bank XYZ",
+      "projected_extra_voxels_available": false,
+      "extra_source_patches_available": true,
+      "visible": 90,
+      "exact": 7,
+      "joint": 5,
+      "retained": 0,
+      "extras": 500,
+      "verifier_change": 0
+    },
+    {
+      "case_id": "R06",
+      "frame_id": "open-belfry-18-v1-p1-left-afternoon",
+      "cohort": "secondary",
+      "family": "open-belfry",
+      "angle": "left",
+      "issue": "geometry_gap",
+      "inclusion": "Lowest exact own XYZ coverage among remaining families and this angle",
+      "base_frame_receipt": "b8c67ca2ac45325b88c4e75b48dd6341e97e350ad54c37bb73cc5dc7bfa2c62d",
+      "original_rgb_sha256": "a6a036d9cba2e11be10825d904ba51fc7fa429cb927f0dfc7266163a2d80fd83",
+      "clean_copy": "R06-source.jpg",
+      "overlays": "R06-panels.jpg",
+      "source_size": [
+        1440,
+        900
+      ],
+      "panel_image_scale_xy": [
+        0.4166666666666667,
+        0.4166666666666667
+      ],
+      "focus_xyxy_source_pixels": [
+        521,
+        422,
+        861,
+        682
+      ],
+      "focus_label": "Eligible source owner without exact bank XYZ",
+      "projected_extra_voxels_available": false,
+      "extra_source_patches_available": true,
+      "visible": 635,
+      "exact": 11,
+      "joint": 5,
+      "retained": 0,
+      "extras": 348,
+      "verifier_change": 0
+    },
+    {
+      "case_id": "R07",
+      "frame_id": "log-cabin-stoop-07-v0-p0-near-frontal-afternoon",
+      "cohort": "secondary",
+      "family": "log-cabin-stoop",
+      "angle": "near-frontal",
+      "issue": "geometry_strength",
+      "inclusion": "Highest exact own XYZ coverage among remaining families and this angle",
+      "base_frame_receipt": "f20a89b581f9b1248ac25235416cf5f65740e6dea5083af27700260c848a4683",
+      "original_rgb_sha256": "c92d8703fcb297de30324cd7450be131fbd229e065dc295c6d56b92a778e4a25",
+      "clean_copy": "R07-source.jpg",
+      "overlays": "R07-panels.jpg",
+      "source_size": [
+        1440,
+        900
+      ],
+      "panel_image_scale_xy": [
+        0.4166666666666667,
+        0.4166666666666667
+      ],
+      "focus_xyxy_source_pixels": [
+        545,
+        542,
+        885,
+        802
+      ],
+      "focus_label": "Owner with exact bank XYZ",
+      "projected_extra_voxels_available": false,
+      "extra_source_patches_available": true,
+      "visible": 509,
+      "exact": 281,
+      "joint": 58,
+      "retained": 3,
+      "extras": 561,
+      "verifier_change": 1
+    },
+    {
+      "case_id": "R08",
+      "frame_id": "hip-roof-18-v1-p1-left-afternoon",
+      "cohort": "primary",
+      "family": "hip-roof",
+      "angle": "left",
+      "issue": "geometry_strength",
+      "inclusion": "Highest exact own XYZ coverage among remaining families and this angle",
+      "base_frame_receipt": "ad74f16ed5e77857890f7156996d9d06b2613aa966f69c208aada5e714801bf9",
+      "original_rgb_sha256": "48b9af23929d16767474a32632cab94e58f8f86eabce60d57b91a52aac9498d1",
+      "clean_copy": "R08-source.jpg",
+      "overlays": "R08-panels.jpg",
+      "source_size": [
+        1440,
+        900
+      ],
+      "panel_image_scale_xy": [
+        0.4166666666666667,
+        0.4166666666666667
+      ],
+      "focus_xyxy_source_pixels": [
+        818,
+        66,
+        1158,
+        326
+      ],
+      "focus_label": "Owner with exact bank XYZ",
+      "projected_extra_voxels_available": false,
+      "extra_source_patches_available": true,
+      "visible": 425,
+      "exact": 172,
+      "joint": 28,
+      "retained": 0,
+      "extras": 538,
+      "verifier_change": 0
+    },
+    {
+      "case_id": "R09",
+      "frame_id": "cross-gable-18-v1-p1-left-afternoon",
+      "cohort": "secondary",
+      "family": "cross-gable",
+      "angle": "left",
+      "issue": "retention_strength",
+      "inclusion": "Highest decoded own top-1 retention among joint top-three owners in remaining families and this angle",
+      "base_frame_receipt": "add8c81a34af4956dd6c2f69280f33a479bb169a4f7f6f4b01223d42058582b3",
+      "original_rgb_sha256": "b99717e43e50f1403cc7f6628b59ef16b53b5e76fe291892aaf15ebe8cde5cc1",
+      "clean_copy": "R09-source.jpg",
+      "overlays": "R09-panels.jpg",
+      "source_size": [
+        1440,
+        900
+      ],
+      "panel_image_scale_xy": [
+        0.4166666666666667,
+        0.4166666666666667
+      ],
+      "focus_xyxy_source_pixels": [
+        327,
+        87,
+        667,
+        347
+      ],
+      "focus_label": "Exact decoded affine owner and ID",
+      "projected_extra_voxels_available": false,
+      "extra_source_patches_available": true,
+      "visible": 508,
+      "exact": 59,
+      "joint": 31,
+      "retained": 5,
+      "extras": 406,
+      "verifier_change": -1
+    },
+    {
+      "case_id": "R10",
+      "frame_id": "offset-piers-07-v0-p0-near-frontal-afternoon",
+      "cohort": "primary",
+      "family": "offset-piers",
+      "angle": "near-frontal",
+      "issue": "retention_strength",
+      "inclusion": "Highest decoded own top-1 retention among joint top-three owners in remaining families and this angle",
+      "base_frame_receipt": "56577bbee36a9cc0dac995d99c45cf6e342f8de7ae98d66621b0335b99f1f5d8",
+      "original_rgb_sha256": "99313e0fbfe2789635693e0ca3316251da2657c16a4bdfbc7e7adeeed9ae1595",
+      "clean_copy": "R10-source.jpg",
+      "overlays": "R10-panels.jpg",
+      "source_size": [
+        1440,
+        900
+      ],
+      "panel_image_scale_xy": [
+        0.4166666666666667,
+        0.4166666666666667
+      ],
+      "focus_xyxy_source_pixels": [
+        499,
+        99,
+        839,
+        359
+      ],
+      "focus_label": "Exact decoded affine owner and ID",
+      "projected_extra_voxels_available": false,
+      "extra_source_patches_available": true,
+      "visible": 163,
+      "exact": 24,
+      "joint": 16,
+      "retained": 6,
+      "extras": 720,
+      "verifier_change": 0
+    },
+    {
+      "case_id": "R11",
+      "frame_id": "staggered-monuments-07-v0-p0-near-frontal-afternoon",
+      "cohort": "primary",
+      "family": "staggered-monuments",
+      "angle": "near-frontal",
+      "issue": "shortlist_gap",
+      "inclusion": "Lowest joint top-three yield among exact-XYZ owners in remaining families and this angle",
+      "base_frame_receipt": "f312417da9c32410fa7b32ce2a71018bfb63f66a200d525271cc5724ffc8b4ff",
+      "original_rgb_sha256": "78246e1b256746c96e8ae6f830821984ebd229cf3559ffd3fcf00faa89bd489f",
+      "clean_copy": "R11-source.jpg",
+      "overlays": "R11-panels.jpg",
+      "source_size": [
+        1440,
+        900
+      ],
+      "panel_image_scale_xy": [
+        0.4166666666666667,
+        0.4166666666666667
+      ],
+      "focus_xyxy_source_pixels": [
+        841,
+        213,
+        1181,
+        473
+      ],
+      "focus_label": "Exact bank XYZ without the right ID at top three on that patch",
+      "projected_extra_voxels_available": false,
+      "extra_source_patches_available": true,
+      "visible": 73,
+      "exact": 26,
+      "joint": 1,
+      "retained": 0,
+      "extras": 299,
+      "verifier_change": 0
+    },
+    {
+      "case_id": "R12",
+      "frame_id": "market-court-18-v1-p1-left-afternoon",
+      "cohort": "secondary",
+      "family": "market-court",
+      "angle": "left",
+      "issue": "shortlist_gap",
+      "inclusion": "Lowest joint top-three yield among exact-XYZ owners in remaining families and this angle",
+      "base_frame_receipt": "d6292154f7e89c87765bf39ddb268407be78d2693d550510b472b1d1c9245362",
+      "original_rgb_sha256": "7df4ba9e8adef7cc0085812570fa3b6f7c565151efd4af3e11823c5135cc6ca3",
+      "clean_copy": "R12-source.jpg",
+      "overlays": "R12-panels.jpg",
+      "source_size": [
+        1440,
+        900
+      ],
+      "panel_image_scale_xy": [
+        0.4166666666666667,
+        0.4166666666666667
+      ],
+      "focus_xyxy_source_pixels": [
+        580,
+        532,
+        920,
+        792
+      ],
+      "focus_label": "Exact bank XYZ without the right ID at top three on that patch",
+      "projected_extra_voxels_available": false,
+      "extra_source_patches_available": true,
+      "visible": 233,
+      "exact": 70,
+      "joint": 6,
+      "retained": 0,
+      "extras": 471,
+      "verifier_change": 0
+    },
+    {
+      "case_id": "R13",
+      "frame_id": "zigzag-wall-07-v0-p0-near-frontal-afternoon",
+      "cohort": "primary",
+      "family": "zigzag-wall",
+      "angle": "near-frontal",
+      "issue": "shortlist_strength",
+      "inclusion": "Highest joint top-three yield among exact-XYZ owners in remaining families and this angle",
+      "base_frame_receipt": "350ae646f0a57cd35356e2658dfb13b5af7ab4611c98cd7caba686084929d75e",
+      "original_rgb_sha256": "49558335b6e79eaad10d95e11193483a7d84d82803ffd4461e9cd9ac047ee872",
+      "clean_copy": "R13-source.jpg",
+      "overlays": "R13-panels.jpg",
+      "source_size": [
+        1440,
+        900
+      ],
+      "panel_image_scale_xy": [
+        0.4166666666666667,
+        0.4166666666666667
+      ],
+      "focus_xyxy_source_pixels": [
+        389,
+        204,
+        729,
+        464
+      ],
+      "focus_label": "Owner with same-patch exact XYZ and a top-three ID",
+      "projected_extra_voxels_available": false,
+      "extra_source_patches_available": true,
+      "visible": 149,
+      "exact": 26,
+      "joint": 17,
+      "retained": 3,
+      "extras": 423,
+      "verifier_change": -2
+    },
+    {
+      "case_id": "R14",
+      "frame_id": "staggered-pavilions-18-v1-p1-left-afternoon",
+      "cohort": "primary",
+      "family": "staggered-pavilions",
+      "angle": "left",
+      "issue": "shortlist_strength",
+      "inclusion": "Highest joint top-three yield among exact-XYZ owners in remaining families and this angle",
+      "base_frame_receipt": "7a5b7e6a81ee28bbdb121b33fbb6f1fc5bd20c861370a857174efd354b02b552",
+      "original_rgb_sha256": "2a98cde4f6b5f187430195b5b8e48a4e16c5f3c83141b0b7e6d13235c7e0d14e",
+      "clean_copy": "R14-source.jpg",
+      "overlays": "R14-panels.jpg",
+      "source_size": [
+        1440,
+        900
+      ],
+      "panel_image_scale_xy": [
+        0.4166666666666667,
+        0.4166666666666667
+      ],
+      "focus_xyxy_source_pixels": [
+        422,
+        326,
+        762,
+        586
+      ],
+      "focus_label": "Owner with same-patch exact XYZ and a top-three ID",
+      "projected_extra_voxels_available": false,
+      "extra_source_patches_available": true,
+      "visible": 724,
+      "exact": 158,
+      "joint": 42,
+      "retained": 4,
+      "extras": 502,
+      "verifier_change": -1
+    },
+    {
+      "case_id": "R15",
+      "frame_id": "cantilever-balcony-07-v0-p0-near-frontal-afternoon",
+      "cohort": "primary",
+      "family": "cantilever-balcony",
+      "angle": "near-frontal",
+      "issue": "retention_gap",
+      "inclusion": "Most joint top-three owners missing from the decoded affine result among remaining families and this angle",
+      "base_frame_receipt": "dbd93ff250e37b6e3c15dbbaaa224f5ab76f09a93fc332bfeab36f038c7d3703",
+      "original_rgb_sha256": "e43e1482768adaa5ab60a9e1181df4083df99f19380208a65c61f7b79ad94fe6",
+      "clean_copy": "R15-source.jpg",
+      "overlays": "R15-panels.jpg",
+      "source_size": [
+        1440,
+        900
+      ],
+      "panel_image_scale_xy": [
+        0.4166666666666667,
+        0.4166666666666667
+      ],
+      "focus_xyxy_source_pixels": [
+        752,
+        474,
+        1092,
+        734
+      ],
+      "focus_label": "Joint bank offer missing from the exact named affine output",
+      "projected_extra_voxels_available": false,
+      "extra_source_patches_available": true,
+      "visible": 271,
+      "exact": 66,
+      "joint": 19,
+      "retained": 0,
+      "extras": 838,
+      "verifier_change": 0
+    },
+    {
+      "case_id": "R16",
+      "frame_id": "covered-bridge-18-v1-p1-left-afternoon",
+      "cohort": "primary",
+      "family": "covered-bridge",
+      "angle": "left",
+      "issue": "retention_gap",
+      "inclusion": "Most joint top-three owners missing from the decoded affine result among remaining families and this angle",
+      "base_frame_receipt": "62e19737e50d1ab3504da008cbaabebe598a8798c42458d9e4f7b78139c4078c",
+      "original_rgb_sha256": "9585ebf78eaab7c555a54ce8e8b80deffe15955b84915e256c7235f1dfe1996c",
+      "clean_copy": "R16-source.jpg",
+      "overlays": "R16-panels.jpg",
+      "source_size": [
+        1440,
+        900
+      ],
+      "panel_image_scale_xy": [
+        0.4166666666666667,
+        0.4166666666666667
+      ],
+      "focus_xyxy_source_pixels": [
+        480,
+        388,
+        820,
+        648
+      ],
+      "focus_label": "Joint bank offer missing from the exact named affine output",
+      "projected_extra_voxels_available": false,
+      "extra_source_patches_available": true,
+      "visible": 232,
+      "exact": 68,
+      "joint": 10,
+      "retained": 0,
+      "extras": 694,
+      "verifier_change": 0
+    }
+  ]
+}
