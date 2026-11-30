@@ -1,0 +1,193 @@
+{
+  "snapshot_sha256": "83b91b130c77d0d22c34562108e367ef18fcf807d81ad8442a9836235251149a",
+  "legacy_revision": "fb1c5e76d3ac0a51cbe00b277de9b51a19db17e9",
+  "frame_limit": null,
+  "atlas_sha256": "f33529ac90984827e82bf8720d8bd122e11f1386fb6c49a70379437a3c4c54a2",
+  "model_sha256": {
+    "depth": "fcf51f1b230362b28690bb9d1809bf0431f29cad20534e3f589bd7285547f20d",
+    "normal": "24eacb5dc7a2c54c7bc98f7de085ffbed79ad006ea5b664c2c2cdc02ff3a52f0"
+  },
+  "preprocessing": {
+    "provider": "CPUExecutionProvider",
+    "normal_max_side": 720,
+    "normal_tokens": 1200,
+    "depth_size": 518,
+    "threads": 2,
+    "normal_resize": "Lanczos",
+    "depth_resize": "DPT aspect-preserving, bicubic"
+  },
+  "archived_builder_sha256": "b30add7dec62871ce68b7a94a9211c1ca3895a5bfd07a91a1a020b299af92513",
+  "producer_sha256": "a0fd5474a70f831644aa0fd1246cc1a1d32c43847feb58a037828c2ad3e976be",
+  "complete": true,
+  "frames": [
+    {
+      "id": "front-015-arcade-full-noon",
+      "rgb_sha256": "778ba42a3661093d61cc6de1af0c4376d922ae8fd333bd97bd63a9167d3e8aec",
+      "charts_sha256": "56f072ac0ddd9944cab8407544d396a4751f4520eefefb42ed375d27eb9208e1",
+      "chart_count": 1,
+      "elapsed_seconds": 74.82489620000706
+    },
+    {
+      "id": "front-085-arcade-full-noon",
+      "rgb_sha256": "6a74cc2d2209e90988bc78f676d5146a0a7e80b8a507cee34a878e6ba7b2d6f1",
+      "charts_sha256": "cf7d95938b7c94538c4a78ce01916a10065d91274d5bcdfd64337d871151884c",
+      "chart_count": 3,
+      "elapsed_seconds": 48.70965319999959
+    },
+    {
+      "id": "front-006-bell-tower-full-noon",
+      "rgb_sha256": "941e5736bba3cedc3871c4c9ec4d7f7f139224976f72e88351b49c5aacade989",
+      "charts_sha256": "f97f1e182ad27d452031048080a057a311cfaf422b16cffefb82e21c90c3de43",
+      "chart_count": 1,
+      "elapsed_seconds": 51.13639850000618
+    },
+    {
+      "id": "front-020-bell-tower-full-noon",
+      "rgb_sha256": "d3b4fac192764ec730066c8cf52c44c13251eae603f305801057d9f8afb44ae9",
+      "charts_sha256": "b5863d3b3c2bddf08434ddd3add120905c8b3414c426b7ae5085776b2df5aef5",
+      "chart_count": 1,
+      "elapsed_seconds": 40.305964599974686
+    },
+    {
+      "id": "front-024-gabled-hall-full-noon",
+      "rgb_sha256": "09477964815ce964a2a44e5b414c210d6fcc86b367569d1d646f1bd635681df6",
+      "charts_sha256": "441116bc28f871574bcc55a22effe666e64673fdb7e2a8d3856540c1e4e7ec56",
+      "chart_count": 2,
+      "elapsed_seconds": 81.10213199999998
+    },
+    {
+      "id": "front-080-gabled-hall-full-noon",
+      "rgb_sha256": "e7a9806ed61cfe0a1a7b5f86654bc1718926742c83b930c8936a515281a8cec3",
+      "charts_sha256": "df84437c9258a223efc34ef5dc072a5fb20640c6bfc97c8e8bdb8f47cd4ff3b8",
+      "chart_count": 4,
+      "elapsed_seconds": 73.80323029999272
+    },
+    {
+      "id": "front-009-gatehouse-full-noon",
+      "rgb_sha256": "5d08d3ee0ac705d4c63146eee082819998ef7d8e2c76f2a267731c051094d2a3",
+      "charts_sha256": "4cde3b0327a037fcf5c132e5a21b4b1360dc80b2979aa52387d6bbecb4a3d358",
+      "chart_count": 2,
+      "elapsed_seconds": 81.0555646000139
+    },
+    {
+      "id": "front-065-gatehouse-full-noon",
+      "rgb_sha256": "bf511371eea97f66d2fa8e73f1b0cb4fa8280fbd4793cd5eedaaf6a399e42006",
+      "charts_sha256": "87489e4a7384281852a25c5b8500ae4680f96ac190296dbd2d17e9a2e1ebe231",
+      "chart_count": 5,
+      "elapsed_seconds": 80.78759049999644
+    },
+    {
+      "id": "front-036-observatory-full-noon",
+      "rgb_sha256": "b418427bacbb6b123550ab4413f3a9081db538ede75c4b02638d6ba9d9cc05c8",
+      "charts_sha256": "2a2e76b5033b4c75fdb2aa308c6b9e82cab0e6c0dd1bf06a91fa8329c31c88a3",
+      "chart_count": 0,
+      "elapsed_seconds": 50.74104229998193
+    },
+    {
+      "id": "front-078-observatory-full-noon",
+      "rgb_sha256": "bc890dfa6f8f88dc311413823d26c2fede0f38bdae42c771e0ce9e743674b796",
+      "charts_sha256": "2560c5517c1d23c9f4a30ae92a4b356bdaaf4069146441ec13d2442fd6091d49",
+      "chart_count": 1,
+      "elapsed_seconds": 59.78176449998864
+    },
+    {
+      "id": "front-005-portico-full-noon",
+      "rgb_sha256": "c5a71100a04837538ddee4e0c26031d7f64f3e192ad3b1cf7dd484b08735c7e5",
+      "charts_sha256": "f0ce83f32e281795776633e54ca4f7ae77f0f32e0c0fc15df759aaabedba438b",
+      "chart_count": 12,
+      "elapsed_seconds": 100.73135369998636
+    },
+    {
+      "id": "front-061-portico-full-noon",
+      "rgb_sha256": "6e59ff1b5d3253335c07dac12e8c5aa8dd28e4fd16aa611e5b837356c99d8e0c",
+      "charts_sha256": "274e6484eb008468dbc3b8afb83d2874c719f98e41728ac490e29f57b5a54e46",
+      "chart_count": 12,
+      "elapsed_seconds": 99.79412490001414
+    },
+    {
+      "id": "front-072-sawtooth-full-noon",
+      "rgb_sha256": "2ca3f037dcb406ac1c8d6071798796ac37ede7af24fdf518e9a196e5d9d6a44a",
+      "charts_sha256": "320e4d34ee5b1d485e01f315ec4dda779f476615a9d909e41873d76bdbfdeee1",
+      "chart_count": 3,
+      "elapsed_seconds": 62.97509259998333
+    },
+    {
+      "id": "front-086-sawtooth-full-noon",
+      "rgb_sha256": "149c37c4607e9231f6a84d3e78b792a0ca66bbb9c61c2cf1a4f513a05efdf8cf",
+      "charts_sha256": "f53ac441d8bb6e5bad272940d6a0c0a8657491799eb2fcf205b618872c920f5a",
+      "chart_count": 4,
+      "elapsed_seconds": 83.5153699000075
+    },
+    {
+      "id": "front-031-skybridge-full-noon",
+      "rgb_sha256": "64213a41828c2139e1fdaa7c6e81242baa30b33a7d155eb71a5ce1f2e4475ccf",
+      "charts_sha256": "310de5907131836a95e7a96333ed68edb3538d45ec0c02531874f34bd16afbcc",
+      "chart_count": 5,
+      "elapsed_seconds": 48.76018740001018
+    },
+    {
+      "id": "front-059-skybridge-full-noon",
+      "rgb_sha256": "01c678ab5ca1424b16272ef824ac4b3e61bb29ea872948c3b60712bce3ce9889",
+      "charts_sha256": "91923c4b0804b0677f031bf60995e3566f410ef25cf44223ed708a4e2db1301e",
+      "chart_count": 3,
+      "elapsed_seconds": 69.13662540001678
+    },
+    {
+      "id": "front-046-terrace-full-noon",
+      "rgb_sha256": "c1fedb713f12a547f40177b9aedf5dfc196f2821c850d861f2cd3513f618ae22",
+      "charts_sha256": "c228c13538929d025b5b4d5561c33d3d2a709c7e6192211af91a107a906bba7d",
+      "chart_count": 4,
+      "elapsed_seconds": 61.19808810000541
+    },
+    {
+      "id": "front-088-terrace-full-noon",
+      "rgb_sha256": "9772fea4ff387fd431bc27560fa90b38ac48fd9cca16e3c77ae9e9d6119fb1da",
+      "charts_sha256": "84a8f98ed821cda2a860ffb509ad14552a550d19106da20fecaa9b9fd2154103",
+      "chart_count": 4,
+      "elapsed_seconds": 57.74546940001892
+    },
+    {
+      "id": "front-063-viaduct-full-noon",
+      "rgb_sha256": "33187d9bb71f0ff860f1f2f9296a364720081196353c108afa699c2ceac0d0ff",
+      "charts_sha256": "942e5a4ab1bb0fd5cf8a7d19f76b116774bdb7b69514ca97bb218e0386d90661",
+      "chart_count": 3,
+      "elapsed_seconds": 84.0695093999966
+    },
+    {
+      "id": "front-021-viaduct-full-noon",
+      "rgb_sha256": "15da52d409ef36dbc6d5bd5dfdb29cd302f083de660c6666e1227cf212dd3b80",
+      "charts_sha256": "b4a8cf746daf87e32ccd69d1b8281b9fb3218d8e070133a3062e4ff188d8df5c",
+      "chart_count": 0,
+      "elapsed_seconds": 57.30940569998347
+    },
+    {
+      "id": "front-053-crane-full-noon",
+      "rgb_sha256": "bb38d9894300f11f0177166292bcabba907b6ac528cd73e7a6144bee8b50345e",
+      "charts_sha256": "14ca416c1beb84da9f5fb5e8205e25040814834d9895a88655304976bd3a59bc",
+      "chart_count": 2,
+      "elapsed_seconds": 35.67119880000246
+    },
+    {
+      "id": "front-025-crane-full-noon",
+      "rgb_sha256": "370140e6d0cdded17e3537f2ff3cfe7ecfd93b9d5a0eaf49142e7464660c9af2",
+      "charts_sha256": "ad28f913283bf5cd93ae47316ee0a6cb2702c04c72414b3f0896f3e51995bb8a",
+      "chart_count": 2,
+      "elapsed_seconds": 33.27157620000071
+    },
+    {
+      "id": "front-082-water-tower-full-noon",
+      "rgb_sha256": "5c3a4a48a9bc6fc1c39d7fd80e42958893968bfc1755c30304dd3a64a87c9d3a",
+      "charts_sha256": "d479efe17c49a1a6a52f3c65e4451ce4c14b3964800fe0bdbbf973b6508038f8",
+      "chart_count": 4,
+      "elapsed_seconds": 40.19458390001091
+    },
+    {
+      "id": "front-012-water-tower-full-noon",
+      "rgb_sha256": "8e933070eb09fbb7ba31704f8a3b225919da971f3571e20881f20fa5d50ae408",
+      "charts_sha256": "fb4e2ab5da8bdbcac7a39af311851bcadd111edf27f595aee3d5ccca468d71e4",
+      "chart_count": 3,
+      "elapsed_seconds": 71.42296289998922
+    }
+  ],
+  "elapsed_seconds": 1548.6906473000126
+}

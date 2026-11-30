@@ -35,3 +35,35 @@ The nearest trainable alternative was a pair of **241-parameter** depth residual
 ## Smallest useful follow-up
 
 Use the original four-image receipt and one of its fixed single-image subcases. First verify that perfect labeled owner outputs round-trip through decoding and report any candidate or consumer loss before changing weights. Then use short matched runs for a geometry-only current reader and the same head on frozen Depth Anything features. Give them the same owner samples, optimizer steps and output consumer. Record raw exact candidate recall, owner-conditioned recognition, decoded results, loss curves, synchronized fit wall time and GPU-profiler activity separately. Inspect a longer run or second learning rate only if exact owner recall is still rising at the matched cutoff. A simple lookup or overparameterized fit can be a positive control for the target and scorer on fitting images. It supplies no transfer result. Larger development fits should be earned by held-out gains in addition to this wiring and capacity check.
+
+## A time-budgeted test of learnability
+
+The existing native jobs took about eight seconds between checkpoint writes and stopped while end-task accuracy was still improving. Equal 800-step budgets are a fair historical comparison. They are a weak basis for declaring a ceiling. A longer run on one image is inexpensive enough to be useful once the target and decoder have a known reachable ceiling.
+
+| Order and proposed cap | Hold fixed and measure | Decision |
+| --- | --- | --- |
+| 1. Up to 2 CPU minutes | Export the exact sampled owner and material labels. Include the true training origin, the ordinary standalone alignment and the frozen learned control. Supply learned XYZ or learned IDs one at a time. Check that the perfect positive control emits every sampled owner with no extras. | A failure sends us to label construction or the decoder before training. Passing gives the smallest memorization unit a known target. |
+| 2. 5–10 GPU minutes | On one fixed image, run geometry-only and appearance-only small-head fits using reference owner samples. Keep preprocessing, optimizer and measured wall time comparable. Record exact owner candidates, owner-level ID accuracy with true groups, decoded hits and synchronized fit runtime. Include a geometry-plus-appearance fit if both isolated heads learn essentially perfectly. | Strong single-head fits plus weak joint fit point to objective weighting, shared capacity or gradient conflict. Weak predecode fit by only geometry points to target, context, architecture or optimization for geometry. |
+| 3. Up to another 10 GPU minutes | Repeat the promising objective on all four images with actual timing and checkpoints spaced by useful elapsed time. Compare the original 0.003 setting with at most one stable control or schedule if relevant. Continue a cheap run while exact-owner accuracy is rising materially. For geometry with good raw coverage but weak decode, repeat the same frozen predictions with a simpler owner-first consumer before training again. | As an engineering target, recover at least 95% of the positive control's attainable exact owner placements and IDs in their respective isolated heads. A plateau well short under both settings warrants a representation or context ablation. A good four-image fit followed by poor held-out families points to transfer and data coverage. |
+| 4. Conditional next compute block | Compare the same owner-balanced head on frozen Depth Anything features and the current RGB features. A pretrained feature probe changes the starting evidence cheaply. Unfreeze a small part of Depth Anything only if this paired test and development rank results show value, and compare to calibrated frozen depth. | A tiny fit is a capacity and wiring test. Give a pretrained or larger model further time only if repeatable held-out owner placement improves at the same prediction budget. |
+
+These caps are proposals, with GPU time measured on the actual runs. A pure per-image lookup can certify representability of the target through the consumer even when a trained image reader fails. A lookup says nothing about how learnable the structure is from a screenshot whose family the model has never seen. A synchronized end-to-end fit timer answers how long the run costs. Device profiling answers how much of that interval the GPU spends executing work.
+
+## Measured target-to-export round trip
+
+The six arms were tested on the original four images and verified the archived frozen build before opening reference targets. Ordinary results below use the same standalone objective. The "source foreground" arms replace only the indicated fields at predicted foreground patches with a known reference owner. False foreground votes are otherwise preserved.
+
+| Input to the original decoder | Correct positions | Photographed owners placed | Photographed owners placed and named | Extras |
+| --- | ---: | ---: | ---: | ---: |
+| Frozen RGB reader | 816 | 65 | 53 | 3,261 |
+| Reference coordinates only on source foreground | 1,484 | 1,482 | 1,163 | 168 |
+| Reference IDs only on source foreground | 816 | 65 | 65 | 3,261 |
+| Reference coordinates and IDs on source foreground | 1,484 | 1,482 | 1,482 | 168 |
+| All reference targets, preserving original false foreground | 1,490 | 1,488 | 1,488 | 168 |
+| All reference targets, including foreground | 1,490 | 1,490 | 1,490 | 0 |
+
+The full positive control also recovers all 1,490 attainable owners at the true training origin. The remaining 29 visible owners were unsampled. Under the observed fitting conditions, the first large loss is predicted exact coordinates. Source material names 1,163 of 1,482 correctly placed photographed owners after the coordinates are supplied. That leaves real recognition errors, and says nothing by itself about the substantially harder held-out palettes. Current foreground and winner selection can still emit extras and overwrite owners, but the baseline failure cannot be assigned to export alone. [Exact source replay and reference substitutions](pilot-fit-roundtrip-cuda.json)
+
+### GPU timing and parity
+
+The saved four-frame check also compared warm float32 inference on one CPU thread and the RTX 4080. Forward time was 0.523 seconds on CPU and 0.00381 seconds on CUDA (137×). CUDA upload, forward, vote conversion and download totaled 0.0155 seconds across the four frames. This measures the neural forward and transfers, with common preprocessing, warmups, NumPy geometry and scoring outside those figures. The entire double-device diagnostic took 8.01 seconds. All archived ordinary scores replayed. One rounded XYZ vote and 31,731 confident patch values differed between the devices. The diagnostic retained exact CPU predictions in all four frames. [Device results and parity details](pilot-fit-roundtrip-cuda.json)

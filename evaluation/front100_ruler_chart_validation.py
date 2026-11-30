@@ -22,6 +22,7 @@ MAX_ALIAS_RELATIVE_ERROR = 0.08
 MIN_ALIAS_OWNERS = 6
 MIN_DOMINANT_PLANE_FRACTION = 0.60
 HARMONIC_FACTORS = (0.25, 1 / 3, 0.5, 1.0, 2.0, 3.0, 4.0)
+FULL_BLOCK_LABEL_SCHEMA = "visible-block-labels/v1"
 
 
 def project_chart(chart, intrinsic):
@@ -59,6 +60,9 @@ def project_chart(chart, intrinsic):
 
 
 def reference_geometry(camera, labels):
+    # The verified Front100 full/noon producer emits unit-cube faces under this schema.
+    if labels.get("schema") != FULL_BLOCK_LABEL_SCHEMA:
+        raise ValueError("Chart validation requires the Front100 full-cube label schema")
     eye = np.asarray(camera["eye_world"], dtype=np.float64)
     rotation = np.asarray(camera["world_to_camera_rotation"], dtype=np.float64)
     inverse_intrinsic = np.linalg.inv(camera["K"])
@@ -88,9 +92,6 @@ def observe(projected, owners, visible, geometry):
             continue
         counts["photographed"] += 1
         block = visible[first]
-        if block["geometry_kind"] != "full_cube":
-            counts["non_cube"] += 1
-            continue
         plane, reference_normal, signed_plane_distance = faces[first]
         if outward @ reference_normal < NORMAL_COSINE:
             counts["normal_mismatch"] += 1

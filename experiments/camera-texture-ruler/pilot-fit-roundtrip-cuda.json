@@ -1,0 +1,5789 @@
+{
+  "scope": "Four fitting images, original frozen native regression, and reference-assisted decoder controls.",
+  "substitution": "XYZ and ID swaps replace one or both fields only where predicted foreground has a known first-hit owner. Full reference installs all sampled true foreground and removes background votes. Its separate false-foreground arm preserves original source background-label votes. Every arm reuses original per-patch confidence and strict winner and rounding rules.",
+  "origins": "The ordinary score fits one whole-build integer translation per arm. Fixed source scores reuse the original fitted translation. Fixed training-origin scores use the label target coordinate origin, the per-axis minimum visible XYZ. Native sampling uses the exact training and scoring nearest raster.",
+  "checkpoint_sha256": "03b17abe82dbe2dbc6b4050cf26f5222b9913acc59e4aca64872cdbc098073f0",
+  "snapshot_sha256": "b6c0890d7b046bba166c80f9e0e27b2583d6c867ffd619695adae217fda8aec7",
+  "archive_sha256": "a68f842112b27c35c25860e0f2584162839ea46578166746c0759945cfc3102a",
+  "evaluator_sha256": "1084efce0105f619d8b0fcf9b298bb463a2bb6570507479842db8f7f5c806a0c",
+  "visible_blocks": 1519,
+  "visible_blocks_sampled": 1490,
+  "cuda_comparison": {
+    "requested": true,
+    "device": "NVIDIA GeForce RTX 4080",
+    "warmups_per_device": 2,
+    "paired_timing": {
+      "frames": 4,
+      "cpu_forward_seconds": 0.5229672000277787,
+      "cuda_seconds": {
+        "upload_seconds": 0.009221900021657348,
+        "forward_seconds": 0.003814600029727444,
+        "forward_event_seconds": 0.0036017600893974303,
+        "votes_seconds": 0.000568699964787811,
+        "download_seconds": 0.0019207999866921455
+      },
+      "forward_wall_speedup": 137.0962082399882,
+      "adopted_frames": 0
+    }
+  },
+  "timing_scope": "Optional CUDA comparison uses warm synchronized float32 forwards and records host/device transfers independently. Source-image read, output decoding and reference scoring are outside forward timing. CPU and optional CUDA run side by side; elapsed time includes both.",
+  "arms": {
+    "frozen_source": {
+      "ordinary": {
+        "correct": 816,
+        "missing": 703,
+        "extras": 3261,
+        "correct_id": 676,
+        "own": 65,
+        "own_id": 53,
+        "placement_f1": 0.2916368834882059,
+        "typed_f1": 0.2416011436740529,
+        "frames": [
+          {
+            "id": "repeated-arcade-03-v0-p0-near-frontal-morning",
+            "family": "repeated-arcade",
+            "registration": [
+              383,
+              144,
+              9
+            ],
+            "correct": 134,
+            "missing": 130,
+            "extras": 528,
+            "correct_id": 125,
+            "position_id_f1": 0.26997840172786175,
+            "own": 15,
+            "own_id": 14
+          },
+          {
+            "id": "repeated-arcade-12-v1-p1-left-afternoon",
+            "family": "repeated-arcade",
+            "registration": [
+              1536,
+              143,
+              7
+            ],
+            "correct": 199,
+            "missing": 97,
+            "extras": 809,
+            "correct_id": 127,
+            "position_id_f1": 0.19478527607361965,
+            "own": 14,
+            "own_id": 5
+          },
+          {
+            "id": "gable-eaves-03-v0-p0-near-frontal-morning",
+            "family": "gable-eaves",
+            "registration": [
+              6524,
+              145,
+              7
+            ],
+            "correct": 190,
+            "missing": 283,
+            "extras": 834,
+            "correct_id": 169,
+            "position_id_f1": 0.22578490313961255,
+            "own": 7,
+            "own_id": 6
+          },
+          {
+            "id": "gable-eaves-12-v1-p1-left-afternoon",
+            "family": "gable-eaves",
+            "registration": [
+              1534,
+              145,
+              6
+            ],
+            "correct": 293,
+            "missing": 193,
+            "extras": 1090,
+            "correct_id": 255,
+            "position_id_f1": 0.27287319422150885,
+            "own": 29,
+            "own_id": 28
+          }
+        ],
+        "families": {
+          "gable-eaves": {
+            "correct": 483,
+            "missing": 476,
+            "extras": 1924,
+            "correct_id": 424,
+            "own": 36,
+            "own_id": 34,
+            "placement_f1": 0.28698752228163993,
+            "typed_f1": 0.2519310754604872
+          },
+          "repeated-arcade": {
+            "correct": 333,
+            "missing": 227,
+            "extras": 1337,
+            "correct_id": 252,
+            "own": 29,
+            "own_id": 19,
+            "placement_f1": 0.2986547085201794,
+            "typed_f1": 0.22600896860986547
+          }
+        }
+      },
+      "fixed_source_registration": {
+        "correct": 816,
+        "missing": 703,
+        "extras": 3261,
+        "correct_id": 676,
+        "own": 65,
+        "own_id": 53,
+        "placement_f1": 0.2916368834882059,
+        "typed_f1": 0.2416011436740529,
+        "frames": [
+          {
+            "id": "repeated-arcade-03-v0-p0-near-frontal-morning",
+            "family": "repeated-arcade",
+            "registration": [
+              383,
+              144,
+              9
+            ],
+            "correct": 134,
+            "correct_id": 125,
+            "own": 15,
+            "own_id": 14,
+            "extras": 528,
+            "missing": 130,
+            "position_id_f1": 0.26997840172786175
+          },
+          {
+            "id": "repeated-arcade-12-v1-p1-left-afternoon",
+            "family": "repeated-arcade",
+            "registration": [
+              1536,
+              143,
+              7
+            ],
+            "correct": 199,
+            "correct_id": 127,
+            "own": 14,
+            "own_id": 5,
+            "extras": 809,
+            "missing": 97,
+            "position_id_f1": 0.19478527607361965
+          },
+          {
+            "id": "gable-eaves-03-v0-p0-near-frontal-morning",
+            "family": "gable-eaves",
+            "registration": [
+              6524,
+              145,
+              7
+            ],
+            "correct": 190,
+            "correct_id": 169,
+            "own": 7,
+            "own_id": 6,
+            "extras": 834,
+            "missing": 283,
+            "position_id_f1": 0.22578490313961255
+          },
+          {
+            "id": "gable-eaves-12-v1-p1-left-afternoon",
+            "family": "gable-eaves",
+            "registration": [
+              1534,
+              145,
+              6
+            ],
+            "correct": 293,
+            "correct_id": 255,
+            "own": 29,
+            "own_id": 28,
+            "extras": 1090,
+            "missing": 193,
+            "position_id_f1": 0.27287319422150885
+          }
+        ],
+        "families": {
+          "gable-eaves": {
+            "correct": 483,
+            "missing": 476,
+            "extras": 1924,
+            "correct_id": 424,
+            "own": 36,
+            "own_id": 34,
+            "placement_f1": 0.28698752228163993,
+            "typed_f1": 0.2519310754604872
+          },
+          "repeated-arcade": {
+            "correct": 333,
+            "missing": 227,
+            "extras": 1337,
+            "correct_id": 252,
+            "own": 29,
+            "own_id": 19,
+            "placement_f1": 0.2986547085201794,
+            "typed_f1": 0.22600896860986547
+          }
+        }
+      },
+      "fixed_training_origin": {
+        "correct": 695,
+        "missing": 824,
+        "extras": 3382,
+        "correct_id": 595,
+        "own": 147,
+        "own_id": 134,
+        "placement_f1": 0.2483917083631165,
+        "typed_f1": 0.2126518942101501,
+        "frames": [
+          {
+            "id": "repeated-arcade-03-v0-p0-near-frontal-morning",
+            "family": "repeated-arcade",
+            "registration": [
+              384,
+              145,
+              9
+            ],
+            "correct": 120,
+            "correct_id": 108,
+            "own": 30,
+            "own_id": 29,
+            "extras": 542,
+            "missing": 144,
+            "position_id_f1": 0.23326133909287258
+          },
+          {
+            "id": "repeated-arcade-12-v1-p1-left-afternoon",
+            "family": "repeated-arcade",
+            "registration": [
+              1536,
+              145,
+              7
+            ],
+            "correct": 162,
+            "correct_id": 138,
+            "own": 42,
+            "own_id": 41,
+            "extras": 846,
+            "missing": 134,
+            "position_id_f1": 0.2116564417177914
+          },
+          {
+            "id": "gable-eaves-03-v0-p0-near-frontal-morning",
+            "family": "gable-eaves",
+            "registration": [
+              6524,
+              145,
+              9
+            ],
+            "correct": 140,
+            "correct_id": 126,
+            "own": 32,
+            "own_id": 29,
+            "extras": 884,
+            "missing": 333,
+            "position_id_f1": 0.1683366733466934
+          },
+          {
+            "id": "gable-eaves-12-v1-p1-left-afternoon",
+            "family": "gable-eaves",
+            "registration": [
+              1534,
+              145,
+              7
+            ],
+            "correct": 273,
+            "correct_id": 223,
+            "own": 43,
+            "own_id": 35,
+            "extras": 1110,
+            "missing": 213,
+            "position_id_f1": 0.2386302835741038
+          }
+        ],
+        "families": {
+          "gable-eaves": {
+            "correct": 413,
+            "missing": 546,
+            "extras": 1994,
+            "correct_id": 349,
+            "own": 75,
+            "own_id": 64,
+            "placement_f1": 0.24539512774806893,
+            "typed_f1": 0.2073677956030897
+          },
+          "repeated-arcade": {
+            "correct": 282,
+            "missing": 278,
+            "extras": 1388,
+            "correct_id": 246,
+            "own": 72,
+            "own_id": 70,
+            "placement_f1": 0.25291479820627805,
+            "typed_f1": 0.22062780269058296
+          }
+        }
+      }
+    },
+    "reference_xyz_on_source_foreground": {
+      "ordinary": {
+        "correct": 1484,
+        "missing": 35,
+        "extras": 168,
+        "correct_id": 1163,
+        "own": 1482,
+        "own_id": 1163,
+        "placement_f1": 0.9359823399558499,
+        "typed_f1": 0.7335225480920845,
+        "frames": [
+          {
+            "id": "repeated-arcade-03-v0-p0-near-frontal-morning",
+            "family": "repeated-arcade",
+            "registration": [
+              384,
+              145,
+              9
+            ],
+            "correct": 264,
+            "missing": 0,
+            "extras": 17,
+            "correct_id": 203,
+            "position_id_f1": 0.744954128440367,
+            "own": 264,
+            "own_id": 203
+          },
+          {
+            "id": "repeated-arcade-12-v1-p1-left-afternoon",
+            "family": "repeated-arcade",
+            "registration": [
+              1536,
+              145,
+              7
+            ],
+            "correct": 288,
+            "missing": 8,
+            "extras": 32,
+            "correct_id": 190,
+            "position_id_f1": 0.6168831168831169,
+            "own": 286,
+            "own_id": 190
+          },
+          {
+            "id": "gable-eaves-03-v0-p0-near-frontal-morning",
+            "family": "gable-eaves",
+            "registration": [
+              6524,
+              145,
+              9
+            ],
+            "correct": 450,
+            "missing": 23,
+            "extras": 41,
+            "correct_id": 379,
+            "position_id_f1": 0.7863070539419087,
+            "own": 450,
+            "own_id": 379
+          },
+          {
+            "id": "gable-eaves-12-v1-p1-left-afternoon",
+            "family": "gable-eaves",
+            "registration": [
+              1534,
+              145,
+              7
+            ],
+            "correct": 482,
+            "missing": 4,
+            "extras": 78,
+            "correct_id": 391,
+            "position_id_f1": 0.7476099426386233,
+            "own": 482,
+            "own_id": 391
+          }
+        ],
+        "families": {
+          "gable-eaves": {
+            "correct": 932,
+            "missing": 27,
+            "extras": 119,
+            "correct_id": 770,
+            "own": 932,
+            "own_id": 770,
+            "placement_f1": 0.9273631840796019,
+            "typed_f1": 0.7661691542288557
+          },
+          "repeated-arcade": {
+            "correct": 552,
+            "missing": 8,
+            "extras": 49,
+            "correct_id": 393,
+            "own": 550,
+            "own_id": 393,
+            "placement_f1": 0.9509043927648578,
+            "typed_f1": 0.6770025839793282
+          }
+        }
+      },
+      "fixed_source_registration": {
+        "correct": 826,
+        "missing": 693,
+        "extras": 826,
+        "correct_id": 708,
+        "own": 0,
+        "own_id": 0,
+        "placement_f1": 0.5209713024282561,
+        "typed_f1": 0.44654683065279094,
+        "frames": [
+          {
+            "id": "repeated-arcade-03-v0-p0-near-frontal-morning",
+            "family": "repeated-arcade",
+            "registration": [
+              383,
+              144,
+              9
+            ],
+            "correct": 80,
+            "correct_id": 56,
+            "own": 0,
+            "own_id": 0,
+            "extras": 201,
+            "missing": 184,
+            "position_id_f1": 0.20550458715596331
+          },
+          {
+            "id": "repeated-arcade-12-v1-p1-left-afternoon",
+            "family": "repeated-arcade",
+            "registration": [
+              1536,
+              143,
+              7
+            ],
+            "correct": 144,
+            "correct_id": 115,
+            "own": 0,
+            "own_id": 0,
+            "extras": 176,
+            "missing": 152,
+            "position_id_f1": 0.37337662337662336
+          },
+          {
+            "id": "gable-eaves-03-v0-p0-near-frontal-morning",
+            "family": "gable-eaves",
+            "registration": [
+              6524,
+              145,
+              7
+            ],
+            "correct": 256,
+            "correct_id": 228,
+            "own": 0,
+            "own_id": 0,
+            "extras": 235,
+            "missing": 217,
+            "position_id_f1": 0.4730290456431535
+          },
+          {
+            "id": "gable-eaves-12-v1-p1-left-afternoon",
+            "family": "gable-eaves",
+            "registration": [
+              1534,
+              145,
+              6
+            ],
+            "correct": 346,
+            "correct_id": 309,
+            "own": 0,
+            "own_id": 0,
+            "extras": 214,
+            "missing": 140,
+            "position_id_f1": 0.5908221797323135
+          }
+        ],
+        "families": {
+          "gable-eaves": {
+            "correct": 602,
+            "missing": 357,
+            "extras": 449,
+            "correct_id": 537,
+            "own": 0,
+            "own_id": 0,
+            "placement_f1": 0.5990049751243781,
+            "typed_f1": 0.5343283582089552
+          },
+          "repeated-arcade": {
+            "correct": 224,
+            "missing": 336,
+            "extras": 377,
+            "correct_id": 171,
+            "own": 0,
+            "own_id": 0,
+            "placement_f1": 0.3858742463393626,
+            "typed_f1": 0.29457364341085274
+          }
+        }
+      },
+      "fixed_training_origin": {
+        "correct": 1484,
+        "missing": 35,
+        "extras": 168,
+        "correct_id": 1163,
+        "own": 1482,
+        "own_id": 1163,
+        "placement_f1": 0.9359823399558499,
+        "typed_f1": 0.7335225480920845,
+        "frames": [
+          {
+            "id": "repeated-arcade-03-v0-p0-near-frontal-morning",
+            "family": "repeated-arcade",
+            "registration": [
+              384,
+              145,
+              9
+            ],
+            "correct": 264,
+            "correct_id": 203,
+            "own": 264,
+            "own_id": 203,
+            "extras": 17,
+            "missing": 0,
+            "position_id_f1": 0.744954128440367
+          },
+          {
+            "id": "repeated-arcade-12-v1-p1-left-afternoon",
+            "family": "repeated-arcade",
+            "registration": [
+              1536,
+              145,
+              7
+            ],
+            "correct": 288,
+            "correct_id": 190,
+            "own": 286,
+            "own_id": 190,
+            "extras": 32,
+            "missing": 8,
+            "position_id_f1": 0.6168831168831169
+          },
+          {
+            "id": "gable-eaves-03-v0-p0-near-frontal-morning",
+            "family": "gable-eaves",
+            "registration": [
+              6524,
+              145,
+              9
+            ],
+            "correct": 450,
+            "correct_id": 379,
+            "own": 450,
+            "own_id": 379,
+            "extras": 41,
+            "missing": 23,
+            "position_id_f1": 0.7863070539419087
+          },
+          {
+            "id": "gable-eaves-12-v1-p1-left-afternoon",
+            "family": "gable-eaves",
+            "registration": [
+              1534,
+              145,
+              7
+            ],
+            "correct": 482,
+            "correct_id": 391,
+            "own": 482,
+            "own_id": 391,
+            "extras": 78,
+            "missing": 4,
+            "position_id_f1": 0.7476099426386233
+          }
+        ],
+        "families": {
+          "gable-eaves": {
+            "correct": 932,
+            "missing": 27,
+            "extras": 119,
+            "correct_id": 770,
+            "own": 932,
+            "own_id": 770,
+            "placement_f1": 0.9273631840796019,
+            "typed_f1": 0.7661691542288557
+          },
+          "repeated-arcade": {
+            "correct": 552,
+            "missing": 8,
+            "extras": 49,
+            "correct_id": 393,
+            "own": 550,
+            "own_id": 393,
+            "placement_f1": 0.9509043927648578,
+            "typed_f1": 0.6770025839793282
+          }
+        }
+      }
+    },
+    "reference_id_on_source_foreground": {
+      "ordinary": {
+        "correct": 816,
+        "missing": 703,
+        "extras": 3261,
+        "correct_id": 668,
+        "own": 65,
+        "own_id": 65,
+        "placement_f1": 0.2916368834882059,
+        "typed_f1": 0.23874195854181557,
+        "frames": [
+          {
+            "id": "repeated-arcade-03-v0-p0-near-frontal-morning",
+            "family": "repeated-arcade",
+            "registration": [
+              383,
+              144,
+              9
+            ],
+            "correct": 134,
+            "missing": 130,
+            "extras": 528,
+            "correct_id": 127,
+            "position_id_f1": 0.27429805615550756,
+            "own": 15,
+            "own_id": 15
+          },
+          {
+            "id": "repeated-arcade-12-v1-p1-left-afternoon",
+            "family": "repeated-arcade",
+            "registration": [
+              1536,
+              143,
+              7
+            ],
+            "correct": 199,
+            "missing": 97,
+            "extras": 809,
+            "correct_id": 156,
+            "position_id_f1": 0.2392638036809816,
+            "own": 14,
+            "own_id": 14
+          },
+          {
+            "id": "gable-eaves-03-v0-p0-near-frontal-morning",
+            "family": "gable-eaves",
+            "registration": [
+              6524,
+              145,
+              7
+            ],
+            "correct": 190,
+            "missing": 283,
+            "extras": 834,
+            "correct_id": 145,
+            "position_id_f1": 0.19372077488309952,
+            "own": 7,
+            "own_id": 7
+          },
+          {
+            "id": "gable-eaves-12-v1-p1-left-afternoon",
+            "family": "gable-eaves",
+            "registration": [
+              1534,
+              145,
+              6
+            ],
+            "correct": 293,
+            "missing": 193,
+            "extras": 1090,
+            "correct_id": 240,
+            "position_id_f1": 0.2568218298555377,
+            "own": 29,
+            "own_id": 29
+          }
+        ],
+        "families": {
+          "gable-eaves": {
+            "correct": 483,
+            "missing": 476,
+            "extras": 1924,
+            "correct_id": 385,
+            "own": 36,
+            "own_id": 36,
+            "placement_f1": 0.28698752228163993,
+            "typed_f1": 0.22875816993464052
+          },
+          "repeated-arcade": {
+            "correct": 333,
+            "missing": 227,
+            "extras": 1337,
+            "correct_id": 283,
+            "own": 29,
+            "own_id": 29,
+            "placement_f1": 0.2986547085201794,
+            "typed_f1": 0.2538116591928251
+          }
+        }
+      },
+      "fixed_source_registration": {
+        "correct": 816,
+        "missing": 703,
+        "extras": 3261,
+        "correct_id": 668,
+        "own": 65,
+        "own_id": 65,
+        "placement_f1": 0.2916368834882059,
+        "typed_f1": 0.23874195854181557,
+        "frames": [
+          {
+            "id": "repeated-arcade-03-v0-p0-near-frontal-morning",
+            "family": "repeated-arcade",
+            "registration": [
+              383,
+              144,
+              9
+            ],
+            "correct": 134,
+            "correct_id": 127,
+            "own": 15,
+            "own_id": 15,
+            "extras": 528,
+            "missing": 130,
+            "position_id_f1": 0.27429805615550756
+          },
+          {
+            "id": "repeated-arcade-12-v1-p1-left-afternoon",
+            "family": "repeated-arcade",
+            "registration": [
+              1536,
+              143,
+              7
+            ],
+            "correct": 199,
+            "correct_id": 156,
+            "own": 14,
+            "own_id": 14,
+            "extras": 809,
+            "missing": 97,
+            "position_id_f1": 0.2392638036809816
+          },
+          {
+            "id": "gable-eaves-03-v0-p0-near-frontal-morning",
+            "family": "gable-eaves",
+            "registration": [
+              6524,
+              145,
+              7
+            ],
+            "correct": 190,
+            "correct_id": 145,
+            "own": 7,
+            "own_id": 7,
+            "extras": 834,
+            "missing": 283,
+            "position_id_f1": 0.19372077488309952
+          },
+          {
+            "id": "gable-eaves-12-v1-p1-left-afternoon",
+            "family": "gable-eaves",
+            "registration": [
+              1534,
+              145,
+              6
+            ],
+            "correct": 293,
+            "correct_id": 240,
+            "own": 29,
+            "own_id": 29,
+            "extras": 1090,
+            "missing": 193,
+            "position_id_f1": 0.2568218298555377
+          }
+        ],
+        "families": {
+          "gable-eaves": {
+            "correct": 483,
+            "missing": 476,
+            "extras": 1924,
+            "correct_id": 385,
+            "own": 36,
+            "own_id": 36,
+            "placement_f1": 0.28698752228163993,
+            "typed_f1": 0.22875816993464052
+          },
+          "repeated-arcade": {
+            "correct": 333,
+            "missing": 227,
+            "extras": 1337,
+            "correct_id": 283,
+            "own": 29,
+            "own_id": 29,
+            "placement_f1": 0.2986547085201794,
+            "typed_f1": 0.2538116591928251
+          }
+        }
+      },
+      "fixed_training_origin": {
+        "correct": 695,
+        "missing": 824,
+        "extras": 3382,
+        "correct_id": 598,
+        "own": 147,
+        "own_id": 147,
+        "placement_f1": 0.2483917083631165,
+        "typed_f1": 0.2137240886347391,
+        "frames": [
+          {
+            "id": "repeated-arcade-03-v0-p0-near-frontal-morning",
+            "family": "repeated-arcade",
+            "registration": [
+              384,
+              145,
+              9
+            ],
+            "correct": 120,
+            "correct_id": 109,
+            "own": 30,
+            "own_id": 30,
+            "extras": 542,
+            "missing": 144,
+            "position_id_f1": 0.23542116630669546
+          },
+          {
+            "id": "repeated-arcade-12-v1-p1-left-afternoon",
+            "family": "repeated-arcade",
+            "registration": [
+              1536,
+              145,
+              7
+            ],
+            "correct": 162,
+            "correct_id": 129,
+            "own": 42,
+            "own_id": 42,
+            "extras": 846,
+            "missing": 134,
+            "position_id_f1": 0.19785276073619631
+          },
+          {
+            "id": "gable-eaves-03-v0-p0-near-frontal-morning",
+            "family": "gable-eaves",
+            "registration": [
+              6524,
+              145,
+              9
+            ],
+            "correct": 140,
+            "correct_id": 134,
+            "own": 32,
+            "own_id": 32,
+            "extras": 884,
+            "missing": 333,
+            "position_id_f1": 0.1790247160988644
+          },
+          {
+            "id": "gable-eaves-12-v1-p1-left-afternoon",
+            "family": "gable-eaves",
+            "registration": [
+              1534,
+              145,
+              7
+            ],
+            "correct": 273,
+            "correct_id": 226,
+            "own": 43,
+            "own_id": 43,
+            "extras": 1110,
+            "missing": 213,
+            "position_id_f1": 0.24184055644729802
+          }
+        ],
+        "families": {
+          "gable-eaves": {
+            "correct": 413,
+            "missing": 546,
+            "extras": 1994,
+            "correct_id": 360,
+            "own": 75,
+            "own_id": 75,
+            "placement_f1": 0.24539512774806893,
+            "typed_f1": 0.21390374331550802
+          },
+          "repeated-arcade": {
+            "correct": 282,
+            "missing": 278,
+            "extras": 1388,
+            "correct_id": 238,
+            "own": 72,
+            "own_id": 72,
+            "placement_f1": 0.25291479820627805,
+            "typed_f1": 0.21345291479820627
+          }
+        }
+      }
+    },
+    "reference_xyz_and_id_on_source_foreground": {
+      "ordinary": {
+        "correct": 1484,
+        "missing": 35,
+        "extras": 168,
+        "correct_id": 1482,
+        "own": 1482,
+        "own_id": 1482,
+        "placement_f1": 0.9359823399558499,
+        "typed_f1": 0.934720908230842,
+        "frames": [
+          {
+            "id": "repeated-arcade-03-v0-p0-near-frontal-morning",
+            "family": "repeated-arcade",
+            "registration": [
+              384,
+              145,
+              9
+            ],
+            "correct": 264,
+            "missing": 0,
+            "extras": 17,
+            "correct_id": 264,
+            "position_id_f1": 0.9688073394495413,
+            "own": 264,
+            "own_id": 264
+          },
+          {
+            "id": "repeated-arcade-12-v1-p1-left-afternoon",
+            "family": "repeated-arcade",
+            "registration": [
+              1536,
+              145,
+              7
+            ],
+            "correct": 288,
+            "missing": 8,
+            "extras": 32,
+            "correct_id": 286,
+            "position_id_f1": 0.9285714285714286,
+            "own": 286,
+            "own_id": 286
+          },
+          {
+            "id": "gable-eaves-03-v0-p0-near-frontal-morning",
+            "family": "gable-eaves",
+            "registration": [
+              6524,
+              145,
+              9
+            ],
+            "correct": 450,
+            "missing": 23,
+            "extras": 41,
+            "correct_id": 450,
+            "position_id_f1": 0.9336099585062241,
+            "own": 450,
+            "own_id": 450
+          },
+          {
+            "id": "gable-eaves-12-v1-p1-left-afternoon",
+            "family": "gable-eaves",
+            "registration": [
+              1534,
+              145,
+              7
+            ],
+            "correct": 482,
+            "missing": 4,
+            "extras": 78,
+            "correct_id": 482,
+            "position_id_f1": 0.9216061185468452,
+            "own": 482,
+            "own_id": 482
+          }
+        ],
+        "families": {
+          "gable-eaves": {
+            "correct": 932,
+            "missing": 27,
+            "extras": 119,
+            "correct_id": 932,
+            "own": 932,
+            "own_id": 932,
+            "placement_f1": 0.9273631840796019,
+            "typed_f1": 0.9273631840796019
+          },
+          "repeated-arcade": {
+            "correct": 552,
+            "missing": 8,
+            "extras": 49,
+            "correct_id": 550,
+            "own": 550,
+            "own_id": 550,
+            "placement_f1": 0.9509043927648578,
+            "typed_f1": 0.9474590869939707
+          }
+        }
+      },
+      "fixed_source_registration": {
+        "correct": 826,
+        "missing": 693,
+        "extras": 826,
+        "correct_id": 742,
+        "own": 0,
+        "own_id": 0,
+        "placement_f1": 0.5209713024282561,
+        "typed_f1": 0.46799116997792495,
+        "frames": [
+          {
+            "id": "repeated-arcade-03-v0-p0-near-frontal-morning",
+            "family": "repeated-arcade",
+            "registration": [
+              383,
+              144,
+              9
+            ],
+            "correct": 80,
+            "correct_id": 76,
+            "own": 0,
+            "own_id": 0,
+            "extras": 201,
+            "missing": 184,
+            "position_id_f1": 0.27889908256880735
+          },
+          {
+            "id": "repeated-arcade-12-v1-p1-left-afternoon",
+            "family": "repeated-arcade",
+            "registration": [
+              1536,
+              143,
+              7
+            ],
+            "correct": 144,
+            "correct_id": 124,
+            "own": 0,
+            "own_id": 0,
+            "extras": 176,
+            "missing": 152,
+            "position_id_f1": 0.4025974025974026
+          },
+          {
+            "id": "gable-eaves-03-v0-p0-near-frontal-morning",
+            "family": "gable-eaves",
+            "registration": [
+              6524,
+              145,
+              7
+            ],
+            "correct": 256,
+            "correct_id": 239,
+            "own": 0,
+            "own_id": 0,
+            "extras": 235,
+            "missing": 217,
+            "position_id_f1": 0.495850622406639
+          },
+          {
+            "id": "gable-eaves-12-v1-p1-left-afternoon",
+            "family": "gable-eaves",
+            "registration": [
+              1534,
+              145,
+              6
+            ],
+            "correct": 346,
+            "correct_id": 303,
+            "own": 0,
+            "own_id": 0,
+            "extras": 214,
+            "missing": 140,
+            "position_id_f1": 0.5793499043977055
+          }
+        ],
+        "families": {
+          "gable-eaves": {
+            "correct": 602,
+            "missing": 357,
+            "extras": 449,
+            "correct_id": 542,
+            "own": 0,
+            "own_id": 0,
+            "placement_f1": 0.5990049751243781,
+            "typed_f1": 0.5393034825870647
+          },
+          "repeated-arcade": {
+            "correct": 224,
+            "missing": 336,
+            "extras": 377,
+            "correct_id": 200,
+            "own": 0,
+            "own_id": 0,
+            "placement_f1": 0.3858742463393626,
+            "typed_f1": 0.34453057708871665
+          }
+        }
+      },
+      "fixed_training_origin": {
+        "correct": 1484,
+        "missing": 35,
+        "extras": 168,
+        "correct_id": 1482,
+        "own": 1482,
+        "own_id": 1482,
+        "placement_f1": 0.9359823399558499,
+        "typed_f1": 0.934720908230842,
+        "frames": [
+          {
+            "id": "repeated-arcade-03-v0-p0-near-frontal-morning",
+            "family": "repeated-arcade",
+            "registration": [
+              384,
+              145,
+              9
+            ],
+            "correct": 264,
+            "correct_id": 264,
+            "own": 264,
+            "own_id": 264,
+            "extras": 17,
+            "missing": 0,
+            "position_id_f1": 0.9688073394495413
+          },
+          {
+            "id": "repeated-arcade-12-v1-p1-left-afternoon",
+            "family": "repeated-arcade",
+            "registration": [
+              1536,
+              145,
+              7
+            ],
+            "correct": 288,
+            "correct_id": 286,
+            "own": 286,
+            "own_id": 286,
+            "extras": 32,
+            "missing": 8,
+            "position_id_f1": 0.9285714285714286
+          },
+          {
+            "id": "gable-eaves-03-v0-p0-near-frontal-morning",
+            "family": "gable-eaves",
+            "registration": [
+              6524,
+              145,
+              9
+            ],
+            "correct": 450,
+            "correct_id": 450,
+            "own": 450,
+            "own_id": 450,
+            "extras": 41,
+            "missing": 23,
+            "position_id_f1": 0.9336099585062241
+          },
+          {
+            "id": "gable-eaves-12-v1-p1-left-afternoon",
+            "family": "gable-eaves",
+            "registration": [
+              1534,
+              145,
+              7
+            ],
+            "correct": 482,
+            "correct_id": 482,
+            "own": 482,
+            "own_id": 482,
+            "extras": 78,
+            "missing": 4,
+            "position_id_f1": 0.9216061185468452
+          }
+        ],
+        "families": {
+          "gable-eaves": {
+            "correct": 932,
+            "missing": 27,
+            "extras": 119,
+            "correct_id": 932,
+            "own": 932,
+            "own_id": 932,
+            "placement_f1": 0.9273631840796019,
+            "typed_f1": 0.9273631840796019
+          },
+          "repeated-arcade": {
+            "correct": 552,
+            "missing": 8,
+            "extras": 49,
+            "correct_id": 550,
+            "own": 550,
+            "own_id": 550,
+            "placement_f1": 0.9509043927648578,
+            "typed_f1": 0.9474590869939707
+          }
+        }
+      }
+    },
+    "full_reference": {
+      "ordinary": {
+        "correct": 1490,
+        "missing": 29,
+        "extras": 0,
+        "correct_id": 1490,
+        "own": 1490,
+        "own_id": 1490,
+        "placement_f1": 0.9903622465935527,
+        "typed_f1": 0.9903622465935527,
+        "frames": [
+          {
+            "id": "repeated-arcade-03-v0-p0-near-frontal-morning",
+            "family": "repeated-arcade",
+            "registration": [
+              384,
+              145,
+              9
+            ],
+            "correct": 264,
+            "missing": 0,
+            "extras": 0,
+            "correct_id": 264,
+            "position_id_f1": 1.0,
+            "own": 264,
+            "own_id": 264
+          },
+          {
+            "id": "repeated-arcade-12-v1-p1-left-afternoon",
+            "family": "repeated-arcade",
+            "registration": [
+              1536,
+              145,
+              7
+            ],
+            "correct": 288,
+            "missing": 8,
+            "extras": 0,
+            "correct_id": 288,
+            "position_id_f1": 0.9863013698630136,
+            "own": 288,
+            "own_id": 288
+          },
+          {
+            "id": "gable-eaves-03-v0-p0-near-frontal-morning",
+            "family": "gable-eaves",
+            "registration": [
+              6524,
+              145,
+              9
+            ],
+            "correct": 455,
+            "missing": 18,
+            "extras": 0,
+            "correct_id": 455,
+            "position_id_f1": 0.9806034482758621,
+            "own": 455,
+            "own_id": 455
+          },
+          {
+            "id": "gable-eaves-12-v1-p1-left-afternoon",
+            "family": "gable-eaves",
+            "registration": [
+              1534,
+              145,
+              7
+            ],
+            "correct": 483,
+            "missing": 3,
+            "extras": 0,
+            "correct_id": 483,
+            "position_id_f1": 0.9969040247678018,
+            "own": 483,
+            "own_id": 483
+          }
+        ],
+        "families": {
+          "gable-eaves": {
+            "correct": 938,
+            "missing": 21,
+            "extras": 0,
+            "correct_id": 938,
+            "own": 938,
+            "own_id": 938,
+            "placement_f1": 0.988929889298893,
+            "typed_f1": 0.988929889298893
+          },
+          "repeated-arcade": {
+            "correct": 552,
+            "missing": 8,
+            "extras": 0,
+            "correct_id": 552,
+            "own": 552,
+            "own_id": 552,
+            "placement_f1": 0.9928057553956835,
+            "typed_f1": 0.9928057553956835
+          }
+        }
+      },
+      "fixed_source_registration": {
+        "correct": 819,
+        "missing": 700,
+        "extras": 671,
+        "correct_id": 738,
+        "own": 0,
+        "own_id": 0,
+        "placement_f1": 0.5443668993020937,
+        "typed_f1": 0.4905284147557328,
+        "frames": [
+          {
+            "id": "repeated-arcade-03-v0-p0-near-frontal-morning",
+            "family": "repeated-arcade",
+            "registration": [
+              383,
+              144,
+              9
+            ],
+            "correct": 76,
+            "correct_id": 72,
+            "own": 0,
+            "own_id": 0,
+            "extras": 188,
+            "missing": 188,
+            "position_id_f1": 0.2727272727272727
+          },
+          {
+            "id": "repeated-arcade-12-v1-p1-left-afternoon",
+            "family": "repeated-arcade",
+            "registration": [
+              1536,
+              143,
+              7
+            ],
+            "correct": 143,
+            "correct_id": 124,
+            "own": 0,
+            "own_id": 0,
+            "extras": 145,
+            "missing": 153,
+            "position_id_f1": 0.4246575342465753
+          },
+          {
+            "id": "gable-eaves-03-v0-p0-near-frontal-morning",
+            "family": "gable-eaves",
+            "registration": [
+              6524,
+              145,
+              7
+            ],
+            "correct": 255,
+            "correct_id": 239,
+            "own": 0,
+            "own_id": 0,
+            "extras": 200,
+            "missing": 218,
+            "position_id_f1": 0.5150862068965517
+          },
+          {
+            "id": "gable-eaves-12-v1-p1-left-afternoon",
+            "family": "gable-eaves",
+            "registration": [
+              1534,
+              145,
+              6
+            ],
+            "correct": 345,
+            "correct_id": 303,
+            "own": 0,
+            "own_id": 0,
+            "extras": 138,
+            "missing": 141,
+            "position_id_f1": 0.6253869969040248
+          }
+        ],
+        "families": {
+          "gable-eaves": {
+            "correct": 600,
+            "missing": 359,
+            "extras": 338,
+            "correct_id": 542,
+            "own": 0,
+            "own_id": 0,
+            "placement_f1": 0.632577754348972,
+            "typed_f1": 0.5714285714285714
+          },
+          "repeated-arcade": {
+            "correct": 219,
+            "missing": 341,
+            "extras": 333,
+            "correct_id": 196,
+            "own": 0,
+            "own_id": 0,
+            "placement_f1": 0.39388489208633093,
+            "typed_f1": 0.35251798561151076
+          }
+        }
+      },
+      "fixed_training_origin": {
+        "correct": 1490,
+        "missing": 29,
+        "extras": 0,
+        "correct_id": 1490,
+        "own": 1490,
+        "own_id": 1490,
+        "placement_f1": 0.9903622465935527,
+        "typed_f1": 0.9903622465935527,
+        "frames": [
+          {
+            "id": "repeated-arcade-03-v0-p0-near-frontal-morning",
+            "family": "repeated-arcade",
+            "registration": [
+              384,
+              145,
+              9
+            ],
+            "correct": 264,
+            "correct_id": 264,
+            "own": 264,
+            "own_id": 264,
+            "extras": 0,
+            "missing": 0,
+            "position_id_f1": 1.0
+          },
+          {
+            "id": "repeated-arcade-12-v1-p1-left-afternoon",
+            "family": "repeated-arcade",
+            "registration": [
+              1536,
+              145,
+              7
+            ],
+            "correct": 288,
+            "correct_id": 288,
+            "own": 288,
+            "own_id": 288,
+            "extras": 0,
+            "missing": 8,
+            "position_id_f1": 0.9863013698630136
+          },
+          {
+            "id": "gable-eaves-03-v0-p0-near-frontal-morning",
+            "family": "gable-eaves",
+            "registration": [
+              6524,
+              145,
+              9
+            ],
+            "correct": 455,
+            "correct_id": 455,
+            "own": 455,
+            "own_id": 455,
+            "extras": 0,
+            "missing": 18,
+            "position_id_f1": 0.9806034482758621
+          },
+          {
+            "id": "gable-eaves-12-v1-p1-left-afternoon",
+            "family": "gable-eaves",
+            "registration": [
+              1534,
+              145,
+              7
+            ],
+            "correct": 483,
+            "correct_id": 483,
+            "own": 483,
+            "own_id": 483,
+            "extras": 0,
+            "missing": 3,
+            "position_id_f1": 0.9969040247678018
+          }
+        ],
+        "families": {
+          "gable-eaves": {
+            "correct": 938,
+            "missing": 21,
+            "extras": 0,
+            "correct_id": 938,
+            "own": 938,
+            "own_id": 938,
+            "placement_f1": 0.988929889298893,
+            "typed_f1": 0.988929889298893
+          },
+          "repeated-arcade": {
+            "correct": 552,
+            "missing": 8,
+            "extras": 0,
+            "correct_id": 552,
+            "own": 552,
+            "own_id": 552,
+            "placement_f1": 0.9928057553956835,
+            "typed_f1": 0.9928057553956835
+          }
+        }
+      }
+    },
+    "full_reference_with_source_false_foreground": {
+      "ordinary": {
+        "correct": 1490,
+        "missing": 29,
+        "extras": 168,
+        "correct_id": 1488,
+        "own": 1488,
+        "own_id": 1488,
+        "placement_f1": 0.937991816178785,
+        "typed_f1": 0.9367327667610954,
+        "frames": [
+          {
+            "id": "repeated-arcade-03-v0-p0-near-frontal-morning",
+            "family": "repeated-arcade",
+            "registration": [
+              384,
+              145,
+              9
+            ],
+            "correct": 264,
+            "missing": 0,
+            "extras": 17,
+            "correct_id": 264,
+            "position_id_f1": 0.9688073394495413,
+            "own": 264,
+            "own_id": 264
+          },
+          {
+            "id": "repeated-arcade-12-v1-p1-left-afternoon",
+            "family": "repeated-arcade",
+            "registration": [
+              1536,
+              145,
+              7
+            ],
+            "correct": 288,
+            "missing": 8,
+            "extras": 32,
+            "correct_id": 286,
+            "position_id_f1": 0.9285714285714286,
+            "own": 286,
+            "own_id": 286
+          },
+          {
+            "id": "gable-eaves-03-v0-p0-near-frontal-morning",
+            "family": "gable-eaves",
+            "registration": [
+              6524,
+              145,
+              9
+            ],
+            "correct": 455,
+            "missing": 18,
+            "extras": 41,
+            "correct_id": 455,
+            "position_id_f1": 0.9391124871001032,
+            "own": 455,
+            "own_id": 455
+          },
+          {
+            "id": "gable-eaves-12-v1-p1-left-afternoon",
+            "family": "gable-eaves",
+            "registration": [
+              1534,
+              145,
+              7
+            ],
+            "correct": 483,
+            "missing": 3,
+            "extras": 78,
+            "correct_id": 483,
+            "position_id_f1": 0.9226361031518625,
+            "own": 483,
+            "own_id": 483
+          }
+        ],
+        "families": {
+          "gable-eaves": {
+            "correct": 938,
+            "missing": 21,
+            "extras": 119,
+            "correct_id": 938,
+            "own": 938,
+            "own_id": 938,
+            "placement_f1": 0.9305555555555556,
+            "typed_f1": 0.9305555555555556
+          },
+          "repeated-arcade": {
+            "correct": 552,
+            "missing": 8,
+            "extras": 49,
+            "correct_id": 550,
+            "own": 550,
+            "own_id": 550,
+            "placement_f1": 0.9509043927648578,
+            "typed_f1": 0.9474590869939707
+          }
+        }
+      },
+      "fixed_source_registration": {
+        "correct": 826,
+        "missing": 693,
+        "extras": 832,
+        "correct_id": 742,
+        "own": 0,
+        "own_id": 0,
+        "placement_f1": 0.5199874095058231,
+        "typed_f1": 0.46710733396285803,
+        "frames": [
+          {
+            "id": "repeated-arcade-03-v0-p0-near-frontal-morning",
+            "family": "repeated-arcade",
+            "registration": [
+              383,
+              144,
+              9
+            ],
+            "correct": 80,
+            "correct_id": 76,
+            "own": 0,
+            "own_id": 0,
+            "extras": 201,
+            "missing": 184,
+            "position_id_f1": 0.27889908256880735
+          },
+          {
+            "id": "repeated-arcade-12-v1-p1-left-afternoon",
+            "family": "repeated-arcade",
+            "registration": [
+              1536,
+              143,
+              7
+            ],
+            "correct": 144,
+            "correct_id": 124,
+            "own": 0,
+            "own_id": 0,
+            "extras": 176,
+            "missing": 152,
+            "position_id_f1": 0.4025974025974026
+          },
+          {
+            "id": "gable-eaves-03-v0-p0-near-frontal-morning",
+            "family": "gable-eaves",
+            "registration": [
+              6524,
+              145,
+              7
+            ],
+            "correct": 256,
+            "correct_id": 239,
+            "own": 0,
+            "own_id": 0,
+            "extras": 240,
+            "missing": 217,
+            "position_id_f1": 0.4932920536635707
+          },
+          {
+            "id": "gable-eaves-12-v1-p1-left-afternoon",
+            "family": "gable-eaves",
+            "registration": [
+              1534,
+              145,
+              6
+            ],
+            "correct": 346,
+            "correct_id": 303,
+            "own": 0,
+            "own_id": 0,
+            "extras": 215,
+            "missing": 140,
+            "position_id_f1": 0.5787965616045845
+          }
+        ],
+        "families": {
+          "gable-eaves": {
+            "correct": 602,
+            "missing": 357,
+            "extras": 455,
+            "correct_id": 542,
+            "own": 0,
+            "own_id": 0,
+            "placement_f1": 0.5972222222222222,
+            "typed_f1": 0.5376984126984127
+          },
+          "repeated-arcade": {
+            "correct": 224,
+            "missing": 336,
+            "extras": 377,
+            "correct_id": 200,
+            "own": 0,
+            "own_id": 0,
+            "placement_f1": 0.3858742463393626,
+            "typed_f1": 0.34453057708871665
+          }
+        }
+      },
+      "fixed_training_origin": {
+        "correct": 1490,
+        "missing": 29,
+        "extras": 168,
+        "correct_id": 1488,
+        "own": 1488,
+        "own_id": 1488,
+        "placement_f1": 0.937991816178785,
+        "typed_f1": 0.9367327667610954,
+        "frames": [
+          {
+            "id": "repeated-arcade-03-v0-p0-near-frontal-morning",
+            "family": "repeated-arcade",
+            "registration": [
+              384,
+              145,
+              9
+            ],
+            "correct": 264,
+            "correct_id": 264,
+            "own": 264,
+            "own_id": 264,
+            "extras": 17,
+            "missing": 0,
+            "position_id_f1": 0.9688073394495413
+          },
+          {
+            "id": "repeated-arcade-12-v1-p1-left-afternoon",
+            "family": "repeated-arcade",
+            "registration": [
+              1536,
+              145,
+              7
+            ],
+            "correct": 288,
+            "correct_id": 286,
+            "own": 286,
+            "own_id": 286,
+            "extras": 32,
+            "missing": 8,
+            "position_id_f1": 0.9285714285714286
+          },
+          {
+            "id": "gable-eaves-03-v0-p0-near-frontal-morning",
+            "family": "gable-eaves",
+            "registration": [
+              6524,
+              145,
+              9
+            ],
+            "correct": 455,
+            "correct_id": 455,
+            "own": 455,
+            "own_id": 455,
+            "extras": 41,
+            "missing": 18,
+            "position_id_f1": 0.9391124871001032
+          },
+          {
+            "id": "gable-eaves-12-v1-p1-left-afternoon",
+            "family": "gable-eaves",
+            "registration": [
+              1534,
+              145,
+              7
+            ],
+            "correct": 483,
+            "correct_id": 483,
+            "own": 483,
+            "own_id": 483,
+            "extras": 78,
+            "missing": 3,
+            "position_id_f1": 0.9226361031518625
+          }
+        ],
+        "families": {
+          "gable-eaves": {
+            "correct": 938,
+            "missing": 21,
+            "extras": 119,
+            "correct_id": 938,
+            "own": 938,
+            "own_id": 938,
+            "placement_f1": 0.9305555555555556,
+            "typed_f1": 0.9305555555555556
+          },
+          "repeated-arcade": {
+            "correct": 552,
+            "missing": 8,
+            "extras": 49,
+            "correct_id": 550,
+            "own": 550,
+            "own_id": 550,
+            "placement_f1": 0.9509043927648578,
+            "typed_f1": 0.9474590869939707
+          }
+        }
+      }
+    }
+  },
+  "versus_source": {
+    "reference_xyz_on_source_foreground": {
+      "ordinary": {
+        "correct": {
+          "kept": 810,
+          "lost": 6,
+          "gained": 674
+        },
+        "own": {
+          "kept": 65,
+          "lost": 0,
+          "gained": 1417
+        },
+        "correct_id": {
+          "kept": 633,
+          "lost": 43,
+          "gained": 530
+        },
+        "own_id": {
+          "kept": 46,
+          "lost": 7,
+          "gained": 1117
+        },
+        "extras": {
+          "kept": 56,
+          "lost": 3205,
+          "gained": 112
+        },
+        "source_winners": {
+          "kept": 100,
+          "lost": 3977,
+          "gained": 1552
+        }
+      },
+      "fixed_source_registration": {
+        "correct": {
+          "kept": 485,
+          "lost": 331,
+          "gained": 341
+        },
+        "own": {
+          "kept": 0,
+          "lost": 65,
+          "gained": 0
+        },
+        "correct_id": {
+          "kept": 432,
+          "lost": 244,
+          "gained": 276
+        },
+        "own_id": {
+          "kept": 0,
+          "lost": 53,
+          "gained": 0
+        },
+        "extras": {
+          "kept": 376,
+          "lost": 2885,
+          "gained": 450
+        },
+        "source_winners": {
+          "kept": 100,
+          "lost": 3977,
+          "gained": 1552
+        }
+      },
+      "fixed_training_origin": {
+        "correct": {
+          "kept": 693,
+          "lost": 2,
+          "gained": 791
+        },
+        "own": {
+          "kept": 147,
+          "lost": 0,
+          "gained": 1335
+        },
+        "correct_id": {
+          "kept": 578,
+          "lost": 17,
+          "gained": 585
+        },
+        "own_id": {
+          "kept": 130,
+          "lost": 4,
+          "gained": 1033
+        },
+        "extras": {
+          "kept": 168,
+          "lost": 3214,
+          "gained": 0
+        },
+        "source_winners": {
+          "kept": 100,
+          "lost": 3977,
+          "gained": 1552
+        }
+      }
+    },
+    "reference_id_on_source_foreground": {
+      "ordinary": {
+        "correct": {
+          "kept": 816,
+          "lost": 0,
+          "gained": 0
+        },
+        "own": {
+          "kept": 65,
+          "lost": 0,
+          "gained": 0
+        },
+        "correct_id": {
+          "kept": 608,
+          "lost": 68,
+          "gained": 60
+        },
+        "own_id": {
+          "kept": 53,
+          "lost": 0,
+          "gained": 12
+        },
+        "extras": {
+          "kept": 3261,
+          "lost": 0,
+          "gained": 0
+        },
+        "source_winners": {
+          "kept": 4077,
+          "lost": 0,
+          "gained": 0
+        }
+      },
+      "fixed_source_registration": {
+        "correct": {
+          "kept": 816,
+          "lost": 0,
+          "gained": 0
+        },
+        "own": {
+          "kept": 65,
+          "lost": 0,
+          "gained": 0
+        },
+        "correct_id": {
+          "kept": 608,
+          "lost": 68,
+          "gained": 60
+        },
+        "own_id": {
+          "kept": 53,
+          "lost": 0,
+          "gained": 12
+        },
+        "extras": {
+          "kept": 3261,
+          "lost": 0,
+          "gained": 0
+        },
+        "source_winners": {
+          "kept": 4077,
+          "lost": 0,
+          "gained": 0
+        }
+      },
+      "fixed_training_origin": {
+        "correct": {
+          "kept": 695,
+          "lost": 0,
+          "gained": 0
+        },
+        "own": {
+          "kept": 147,
+          "lost": 0,
+          "gained": 0
+        },
+        "correct_id": {
+          "kept": 554,
+          "lost": 41,
+          "gained": 44
+        },
+        "own_id": {
+          "kept": 134,
+          "lost": 0,
+          "gained": 13
+        },
+        "extras": {
+          "kept": 3382,
+          "lost": 0,
+          "gained": 0
+        },
+        "source_winners": {
+          "kept": 4077,
+          "lost": 0,
+          "gained": 0
+        }
+      }
+    },
+    "reference_xyz_and_id_on_source_foreground": {
+      "ordinary": {
+        "correct": {
+          "kept": 810,
+          "lost": 6,
+          "gained": 674
+        },
+        "own": {
+          "kept": 65,
+          "lost": 0,
+          "gained": 1417
+        },
+        "correct_id": {
+          "kept": 671,
+          "lost": 5,
+          "gained": 811
+        },
+        "own_id": {
+          "kept": 53,
+          "lost": 0,
+          "gained": 1429
+        },
+        "extras": {
+          "kept": 56,
+          "lost": 3205,
+          "gained": 112
+        },
+        "source_winners": {
+          "kept": 100,
+          "lost": 3977,
+          "gained": 1552
+        }
+      },
+      "fixed_source_registration": {
+        "correct": {
+          "kept": 485,
+          "lost": 331,
+          "gained": 341
+        },
+        "own": {
+          "kept": 0,
+          "lost": 65,
+          "gained": 0
+        },
+        "correct_id": {
+          "kept": 410,
+          "lost": 266,
+          "gained": 332
+        },
+        "own_id": {
+          "kept": 0,
+          "lost": 53,
+          "gained": 0
+        },
+        "extras": {
+          "kept": 376,
+          "lost": 2885,
+          "gained": 450
+        },
+        "source_winners": {
+          "kept": 100,
+          "lost": 3977,
+          "gained": 1552
+        }
+      },
+      "fixed_training_origin": {
+        "correct": {
+          "kept": 693,
+          "lost": 2,
+          "gained": 791
+        },
+        "own": {
+          "kept": 147,
+          "lost": 0,
+          "gained": 1335
+        },
+        "correct_id": {
+          "kept": 594,
+          "lost": 1,
+          "gained": 888
+        },
+        "own_id": {
+          "kept": 134,
+          "lost": 0,
+          "gained": 1348
+        },
+        "extras": {
+          "kept": 168,
+          "lost": 3214,
+          "gained": 0
+        },
+        "source_winners": {
+          "kept": 100,
+          "lost": 3977,
+          "gained": 1552
+        }
+      }
+    },
+    "full_reference": {
+      "ordinary": {
+        "correct": {
+          "kept": 811,
+          "lost": 5,
+          "gained": 679
+        },
+        "own": {
+          "kept": 65,
+          "lost": 0,
+          "gained": 1425
+        },
+        "correct_id": {
+          "kept": 672,
+          "lost": 4,
+          "gained": 818
+        },
+        "own_id": {
+          "kept": 53,
+          "lost": 0,
+          "gained": 1437
+        },
+        "extras": {
+          "kept": 0,
+          "lost": 3261,
+          "gained": 0
+        },
+        "source_winners": {
+          "kept": 22,
+          "lost": 4055,
+          "gained": 1468
+        }
+      },
+      "fixed_source_registration": {
+        "correct": {
+          "kept": 478,
+          "lost": 338,
+          "gained": 341
+        },
+        "own": {
+          "kept": 0,
+          "lost": 65,
+          "gained": 0
+        },
+        "correct_id": {
+          "kept": 406,
+          "lost": 270,
+          "gained": 332
+        },
+        "own_id": {
+          "kept": 0,
+          "lost": 53,
+          "gained": 0
+        },
+        "extras": {
+          "kept": 215,
+          "lost": 3046,
+          "gained": 456
+        },
+        "source_winners": {
+          "kept": 22,
+          "lost": 4055,
+          "gained": 1468
+        }
+      },
+      "fixed_training_origin": {
+        "correct": {
+          "kept": 693,
+          "lost": 2,
+          "gained": 797
+        },
+        "own": {
+          "kept": 147,
+          "lost": 0,
+          "gained": 1343
+        },
+        "correct_id": {
+          "kept": 594,
+          "lost": 1,
+          "gained": 896
+        },
+        "own_id": {
+          "kept": 134,
+          "lost": 0,
+          "gained": 1356
+        },
+        "extras": {
+          "kept": 0,
+          "lost": 3382,
+          "gained": 0
+        },
+        "source_winners": {
+          "kept": 22,
+          "lost": 4055,
+          "gained": 1468
+        }
+      }
+    },
+    "full_reference_with_source_false_foreground": {
+      "ordinary": {
+        "correct": {
+          "kept": 811,
+          "lost": 5,
+          "gained": 679
+        },
+        "own": {
+          "kept": 65,
+          "lost": 0,
+          "gained": 1423
+        },
+        "correct_id": {
+          "kept": 672,
+          "lost": 4,
+          "gained": 816
+        },
+        "own_id": {
+          "kept": 53,
+          "lost": 0,
+          "gained": 1435
+        },
+        "extras": {
+          "kept": 56,
+          "lost": 3205,
+          "gained": 112
+        },
+        "source_winners": {
+          "kept": 99,
+          "lost": 3978,
+          "gained": 1559
+        }
+      },
+      "fixed_source_registration": {
+        "correct": {
+          "kept": 485,
+          "lost": 331,
+          "gained": 341
+        },
+        "own": {
+          "kept": 0,
+          "lost": 65,
+          "gained": 0
+        },
+        "correct_id": {
+          "kept": 410,
+          "lost": 266,
+          "gained": 332
+        },
+        "own_id": {
+          "kept": 0,
+          "lost": 53,
+          "gained": 0
+        },
+        "extras": {
+          "kept": 376,
+          "lost": 2885,
+          "gained": 456
+        },
+        "source_winners": {
+          "kept": 99,
+          "lost": 3978,
+          "gained": 1559
+        }
+      },
+      "fixed_training_origin": {
+        "correct": {
+          "kept": 693,
+          "lost": 2,
+          "gained": 797
+        },
+        "own": {
+          "kept": 147,
+          "lost": 0,
+          "gained": 1341
+        },
+        "correct_id": {
+          "kept": 594,
+          "lost": 1,
+          "gained": 894
+        },
+        "own_id": {
+          "kept": 134,
+          "lost": 0,
+          "gained": 1354
+        },
+        "extras": {
+          "kept": 168,
+          "lost": 3214,
+          "gained": 0
+        },
+        "source_winners": {
+          "kept": 99,
+          "lost": 3978,
+          "gained": 1559
+        }
+      }
+    }
+  },
+  "frames": [
+    {
+      "id": "repeated-arcade-03-v0-p0-near-frontal-morning",
+      "family": "repeated-arcade",
+      "frame_sha256": "26766e1133de2ff0f75c2561d72ab8a14ea29352cb4213ee9950c09be81a486d",
+      "control_matched": true,
+      "visible_blocks": 264,
+      "visible_blocks_sampled": 264,
+      "reference_foreground_patches": 33648,
+      "source_foreground_patches": 33259,
+      "retained_false_source_patches": 48,
+      "missed_reference_patches": 437,
+      "scores": {
+        "frozen_source": {
+          "ordinary": {
+            "id": "repeated-arcade-03-v0-p0-near-frontal-morning",
+            "family": "repeated-arcade",
+            "registration": [
+              383,
+              144,
+              9
+            ],
+            "correct": 134,
+            "missing": 130,
+            "extras": 528,
+            "correct_id": 125,
+            "position_id_f1": 0.26997840172786175,
+            "own": 15,
+            "own_id": 14
+          },
+          "fixed_source_registration": {
+            "id": "repeated-arcade-03-v0-p0-near-frontal-morning",
+            "family": "repeated-arcade",
+            "registration": [
+              383,
+              144,
+              9
+            ],
+            "correct": 134,
+            "correct_id": 125,
+            "own": 15,
+            "own_id": 14,
+            "extras": 528,
+            "missing": 130,
+            "position_id_f1": 0.26997840172786175
+          },
+          "fixed_training_origin": {
+            "id": "repeated-arcade-03-v0-p0-near-frontal-morning",
+            "family": "repeated-arcade",
+            "registration": [
+              384,
+              145,
+              9
+            ],
+            "correct": 120,
+            "correct_id": 108,
+            "own": 30,
+            "own_id": 29,
+            "extras": 542,
+            "missing": 144,
+            "position_id_f1": 0.23326133909287258
+          }
+        },
+        "reference_xyz_on_source_foreground": {
+          "ordinary": {
+            "id": "repeated-arcade-03-v0-p0-near-frontal-morning",
+            "family": "repeated-arcade",
+            "registration": [
+              384,
+              145,
+              9
+            ],
+            "correct": 264,
+            "missing": 0,
+            "extras": 17,
+            "correct_id": 203,
+            "position_id_f1": 0.744954128440367,
+            "own": 264,
+            "own_id": 203
+          },
+          "fixed_source_registration": {
+            "id": "repeated-arcade-03-v0-p0-near-frontal-morning",
+            "family": "repeated-arcade",
+            "registration": [
+              383,
+              144,
+              9
+            ],
+            "correct": 80,
+            "correct_id": 56,
+            "own": 0,
+            "own_id": 0,
+            "extras": 201,
+            "missing": 184,
+            "position_id_f1": 0.20550458715596331
+          },
+          "fixed_training_origin": {
+            "id": "repeated-arcade-03-v0-p0-near-frontal-morning",
+            "family": "repeated-arcade",
+            "registration": [
+              384,
+              145,
+              9
+            ],
+            "correct": 264,
+            "correct_id": 203,
+            "own": 264,
+            "own_id": 203,
+            "extras": 17,
+            "missing": 0,
+            "position_id_f1": 0.744954128440367
+          }
+        },
+        "reference_id_on_source_foreground": {
+          "ordinary": {
+            "id": "repeated-arcade-03-v0-p0-near-frontal-morning",
+            "family": "repeated-arcade",
+            "registration": [
+              383,
+              144,
+              9
+            ],
+            "correct": 134,
+            "missing": 130,
+            "extras": 528,
+            "correct_id": 127,
+            "position_id_f1": 0.27429805615550756,
+            "own": 15,
+            "own_id": 15
+          },
+          "fixed_source_registration": {
+            "id": "repeated-arcade-03-v0-p0-near-frontal-morning",
+            "family": "repeated-arcade",
+            "registration": [
+              383,
+              144,
+              9
+            ],
+            "correct": 134,
+            "correct_id": 127,
+            "own": 15,
+            "own_id": 15,
+            "extras": 528,
+            "missing": 130,
+            "position_id_f1": 0.27429805615550756
+          },
+          "fixed_training_origin": {
+            "id": "repeated-arcade-03-v0-p0-near-frontal-morning",
+            "family": "repeated-arcade",
+            "registration": [
+              384,
+              145,
+              9
+            ],
+            "correct": 120,
+            "correct_id": 109,
+            "own": 30,
+            "own_id": 30,
+            "extras": 542,
+            "missing": 144,
+            "position_id_f1": 0.23542116630669546
+          }
+        },
+        "reference_xyz_and_id_on_source_foreground": {
+          "ordinary": {
+            "id": "repeated-arcade-03-v0-p0-near-frontal-morning",
+            "family": "repeated-arcade",
+            "registration": [
+              384,
+              145,
+              9
+            ],
+            "correct": 264,
+            "missing": 0,
+            "extras": 17,
+            "correct_id": 264,
+            "position_id_f1": 0.9688073394495413,
+            "own": 264,
+            "own_id": 264
+          },
+          "fixed_source_registration": {
+            "id": "repeated-arcade-03-v0-p0-near-frontal-morning",
+            "family": "repeated-arcade",
+            "registration": [
+              383,
+              144,
+              9
+            ],
+            "correct": 80,
+            "correct_id": 76,
+            "own": 0,
+            "own_id": 0,
+            "extras": 201,
+            "missing": 184,
+            "position_id_f1": 0.27889908256880735
+          },
+          "fixed_training_origin": {
+            "id": "repeated-arcade-03-v0-p0-near-frontal-morning",
+            "family": "repeated-arcade",
+            "registration": [
+              384,
+              145,
+              9
+            ],
+            "correct": 264,
+            "correct_id": 264,
+            "own": 264,
+            "own_id": 264,
+            "extras": 17,
+            "missing": 0,
+            "position_id_f1": 0.9688073394495413
+          }
+        },
+        "full_reference": {
+          "ordinary": {
+            "id": "repeated-arcade-03-v0-p0-near-frontal-morning",
+            "family": "repeated-arcade",
+            "registration": [
+              384,
+              145,
+              9
+            ],
+            "correct": 264,
+            "missing": 0,
+            "extras": 0,
+            "correct_id": 264,
+            "position_id_f1": 1.0,
+            "own": 264,
+            "own_id": 264
+          },
+          "fixed_source_registration": {
+            "id": "repeated-arcade-03-v0-p0-near-frontal-morning",
+            "family": "repeated-arcade",
+            "registration": [
+              383,
+              144,
+              9
+            ],
+            "correct": 76,
+            "correct_id": 72,
+            "own": 0,
+            "own_id": 0,
+            "extras": 188,
+            "missing": 188,
+            "position_id_f1": 0.2727272727272727
+          },
+          "fixed_training_origin": {
+            "id": "repeated-arcade-03-v0-p0-near-frontal-morning",
+            "family": "repeated-arcade",
+            "registration": [
+              384,
+              145,
+              9
+            ],
+            "correct": 264,
+            "correct_id": 264,
+            "own": 264,
+            "own_id": 264,
+            "extras": 0,
+            "missing": 0,
+            "position_id_f1": 1.0
+          }
+        },
+        "full_reference_with_source_false_foreground": {
+          "ordinary": {
+            "id": "repeated-arcade-03-v0-p0-near-frontal-morning",
+            "family": "repeated-arcade",
+            "registration": [
+              384,
+              145,
+              9
+            ],
+            "correct": 264,
+            "missing": 0,
+            "extras": 17,
+            "correct_id": 264,
+            "position_id_f1": 0.9688073394495413,
+            "own": 264,
+            "own_id": 264
+          },
+          "fixed_source_registration": {
+            "id": "repeated-arcade-03-v0-p0-near-frontal-morning",
+            "family": "repeated-arcade",
+            "registration": [
+              383,
+              144,
+              9
+            ],
+            "correct": 80,
+            "correct_id": 76,
+            "own": 0,
+            "own_id": 0,
+            "extras": 201,
+            "missing": 184,
+            "position_id_f1": 0.27889908256880735
+          },
+          "fixed_training_origin": {
+            "id": "repeated-arcade-03-v0-p0-near-frontal-morning",
+            "family": "repeated-arcade",
+            "registration": [
+              384,
+              145,
+              9
+            ],
+            "correct": 264,
+            "correct_id": 264,
+            "own": 264,
+            "own_id": 264,
+            "extras": 17,
+            "missing": 0,
+            "position_id_f1": 0.9688073394495413
+          }
+        }
+      },
+      "evidence": {
+        "frozen_source": {
+          "active_foreground_patches": 33259,
+          "active_false_source_patches": 48,
+          "false_source_winners": 4,
+          "decoded_build_sha256": "c503560ad1957d84d7e5a9ccbbd600fe2afb6f1a54158d5f7585329e0b7560aa"
+        },
+        "reference_xyz_on_source_foreground": {
+          "active_foreground_patches": 33259,
+          "active_false_source_patches": 48,
+          "false_source_winners": 17,
+          "decoded_build_sha256": "db430d5b223e91952d928af33c46601b34be06c8914a834d4a3876a21605adf1"
+        },
+        "reference_id_on_source_foreground": {
+          "active_foreground_patches": 33259,
+          "active_false_source_patches": 48,
+          "false_source_winners": 4,
+          "decoded_build_sha256": "253788d84d81606ac49c749a975e4a996b477ace6d4c2215aadd37a3f66179c6"
+        },
+        "reference_xyz_and_id_on_source_foreground": {
+          "active_foreground_patches": 33259,
+          "active_false_source_patches": 48,
+          "false_source_winners": 17,
+          "decoded_build_sha256": "6a954921a16c35f31ecc5ad18abb9387be495503065651abdc0c409cc14438b8"
+        },
+        "full_reference": {
+          "active_foreground_patches": 33648,
+          "active_false_source_patches": 0,
+          "false_source_winners": 0,
+          "decoded_build_sha256": "31181276150bbfd7dde38402854f78602dbf8838c6b6c39a2c6cc73e43ea1715"
+        },
+        "full_reference_with_source_false_foreground": {
+          "active_foreground_patches": 33696,
+          "active_false_source_patches": 48,
+          "false_source_winners": 17,
+          "decoded_build_sha256": "7d172e1a1053d3ca645c40bcd6e01af83354cb56d4d16d394fd5dc5f4f1aa9b2"
+        }
+      },
+      "cpu_timing": {
+        "forward_seconds": 0.16519699999480508,
+        "votes_seconds": 0.0032478000211995095
+      },
+      "cuda": {
+        "used_for_builds": false,
+        "fallback_reason": "CUDA did not exactly replay CPU votes and archive score",
+        "rounded_xyz_exact": false,
+        "ids_exact": true,
+        "confidence_exact": false,
+        "winners_exact": true,
+        "build_exact": false,
+        "changed_rounded_xyz_patches": 1,
+        "changed_id_patches": 0,
+        "changed_confidence_patches": 31731,
+        "cpu_winners_absent_on_cuda": 0,
+        "cuda_winners_absent_on_cpu": 0,
+        "timing": {
+          "upload_seconds": 0.0022003000194672495,
+          "forward_seconds": 0.0008228000078815967,
+          "forward_event_seconds": 0.0007778880000114441,
+          "votes_seconds": 0.00010750000365078449,
+          "download_seconds": 0.0005113999941386282
+        },
+        "archived_ordinary_score_exact": true
+      },
+      "score_and_reference_seconds": 0.8593595999991521,
+      "versus_source": {
+        "reference_xyz_on_source_foreground": {
+          "ordinary": {
+            "correct": {
+              "kept": 134,
+              "lost": 0,
+              "gained": 130
+            },
+            "own": {
+              "kept": 15,
+              "lost": 0,
+              "gained": 249
+            },
+            "correct_id": {
+              "kept": 124,
+              "lost": 1,
+              "gained": 79
+            },
+            "own_id": {
+              "kept": 13,
+              "lost": 1,
+              "gained": 190
+            },
+            "extras": {
+              "kept": 4,
+              "lost": 524,
+              "gained": 13
+            },
+            "source_winners": {
+              "kept": 8,
+              "lost": 654,
+              "gained": 273
+            }
+          },
+          "fixed_source_registration": {
+            "correct": {
+              "kept": 52,
+              "lost": 82,
+              "gained": 28
+            },
+            "own": {
+              "kept": 0,
+              "lost": 15,
+              "gained": 0
+            },
+            "correct_id": {
+              "kept": 47,
+              "lost": 78,
+              "gained": 9
+            },
+            "own_id": {
+              "kept": 0,
+              "lost": 14,
+              "gained": 0
+            },
+            "extras": {
+              "kept": 85,
+              "lost": 443,
+              "gained": 116
+            },
+            "source_winners": {
+              "kept": 8,
+              "lost": 654,
+              "gained": 273
+            }
+          },
+          "fixed_training_origin": {
+            "correct": {
+              "kept": 120,
+              "lost": 0,
+              "gained": 144
+            },
+            "own": {
+              "kept": 30,
+              "lost": 0,
+              "gained": 234
+            },
+            "correct_id": {
+              "kept": 107,
+              "lost": 1,
+              "gained": 96
+            },
+            "own_id": {
+              "kept": 28,
+              "lost": 1,
+              "gained": 175
+            },
+            "extras": {
+              "kept": 17,
+              "lost": 525,
+              "gained": 0
+            },
+            "source_winners": {
+              "kept": 8,
+              "lost": 654,
+              "gained": 273
+            }
+          }
+        },
+        "reference_id_on_source_foreground": {
+          "ordinary": {
+            "correct": {
+              "kept": 134,
+              "lost": 0,
+              "gained": 0
+            },
+            "own": {
+              "kept": 15,
+              "lost": 0,
+              "gained": 0
+            },
+            "correct_id": {
+              "kept": 121,
+              "lost": 4,
+              "gained": 6
+            },
+            "own_id": {
+              "kept": 14,
+              "lost": 0,
+              "gained": 1
+            },
+            "extras": {
+              "kept": 528,
+              "lost": 0,
+              "gained": 0
+            },
+            "source_winners": {
+              "kept": 662,
+              "lost": 0,
+              "gained": 0
+            }
+          },
+          "fixed_source_registration": {
+            "correct": {
+              "kept": 134,
+              "lost": 0,
+              "gained": 0
+            },
+            "own": {
+              "kept": 15,
+              "lost": 0,
+              "gained": 0
+            },
+            "correct_id": {
+              "kept": 121,
+              "lost": 4,
+              "gained": 6
+            },
+            "own_id": {
+              "kept": 14,
+              "lost": 0,
+              "gained": 1
+            },
+            "extras": {
+              "kept": 528,
+              "lost": 0,
+              "gained": 0
+            },
+            "source_winners": {
+              "kept": 662,
+              "lost": 0,
+              "gained": 0
+            }
+          },
+          "fixed_training_origin": {
+            "correct": {
+              "kept": 120,
+              "lost": 0,
+              "gained": 0
+            },
+            "own": {
+              "kept": 30,
+              "lost": 0,
+              "gained": 0
+            },
+            "correct_id": {
+              "kept": 102,
+              "lost": 6,
+              "gained": 7
+            },
+            "own_id": {
+              "kept": 29,
+              "lost": 0,
+              "gained": 1
+            },
+            "extras": {
+              "kept": 542,
+              "lost": 0,
+              "gained": 0
+            },
+            "source_winners": {
+              "kept": 662,
+              "lost": 0,
+              "gained": 0
+            }
+          }
+        },
+        "reference_xyz_and_id_on_source_foreground": {
+          "ordinary": {
+            "correct": {
+              "kept": 134,
+              "lost": 0,
+              "gained": 130
+            },
+            "own": {
+              "kept": 15,
+              "lost": 0,
+              "gained": 249
+            },
+            "correct_id": {
+              "kept": 125,
+              "lost": 0,
+              "gained": 139
+            },
+            "own_id": {
+              "kept": 14,
+              "lost": 0,
+              "gained": 250
+            },
+            "extras": {
+              "kept": 4,
+              "lost": 524,
+              "gained": 13
+            },
+            "source_winners": {
+              "kept": 8,
+              "lost": 654,
+              "gained": 273
+            }
+          },
+          "fixed_source_registration": {
+            "correct": {
+              "kept": 52,
+              "lost": 82,
+              "gained": 28
+            },
+            "own": {
+              "kept": 0,
+              "lost": 15,
+              "gained": 0
+            },
+            "correct_id": {
+              "kept": 45,
+              "lost": 80,
+              "gained": 31
+            },
+            "own_id": {
+              "kept": 0,
+              "lost": 14,
+              "gained": 0
+            },
+            "extras": {
+              "kept": 85,
+              "lost": 443,
+              "gained": 116
+            },
+            "source_winners": {
+              "kept": 8,
+              "lost": 654,
+              "gained": 273
+            }
+          },
+          "fixed_training_origin": {
+            "correct": {
+              "kept": 120,
+              "lost": 0,
+              "gained": 144
+            },
+            "own": {
+              "kept": 30,
+              "lost": 0,
+              "gained": 234
+            },
+            "correct_id": {
+              "kept": 108,
+              "lost": 0,
+              "gained": 156
+            },
+            "own_id": {
+              "kept": 29,
+              "lost": 0,
+              "gained": 235
+            },
+            "extras": {
+              "kept": 17,
+              "lost": 525,
+              "gained": 0
+            },
+            "source_winners": {
+              "kept": 8,
+              "lost": 654,
+              "gained": 273
+            }
+          }
+        },
+        "full_reference": {
+          "ordinary": {
+            "correct": {
+              "kept": 134,
+              "lost": 0,
+              "gained": 130
+            },
+            "own": {
+              "kept": 15,
+              "lost": 0,
+              "gained": 249
+            },
+            "correct_id": {
+              "kept": 125,
+              "lost": 0,
+              "gained": 139
+            },
+            "own_id": {
+              "kept": 14,
+              "lost": 0,
+              "gained": 250
+            },
+            "extras": {
+              "kept": 0,
+              "lost": 528,
+              "gained": 0
+            },
+            "source_winners": {
+              "kept": 4,
+              "lost": 658,
+              "gained": 260
+            }
+          },
+          "fixed_source_registration": {
+            "correct": {
+              "kept": 48,
+              "lost": 86,
+              "gained": 28
+            },
+            "own": {
+              "kept": 0,
+              "lost": 15,
+              "gained": 0
+            },
+            "correct_id": {
+              "kept": 41,
+              "lost": 84,
+              "gained": 31
+            },
+            "own_id": {
+              "kept": 0,
+              "lost": 14,
+              "gained": 0
+            },
+            "extras": {
+              "kept": 72,
+              "lost": 456,
+              "gained": 116
+            },
+            "source_winners": {
+              "kept": 4,
+              "lost": 658,
+              "gained": 260
+            }
+          },
+          "fixed_training_origin": {
+            "correct": {
+              "kept": 120,
+              "lost": 0,
+              "gained": 144
+            },
+            "own": {
+              "kept": 30,
+              "lost": 0,
+              "gained": 234
+            },
+            "correct_id": {
+              "kept": 108,
+              "lost": 0,
+              "gained": 156
+            },
+            "own_id": {
+              "kept": 29,
+              "lost": 0,
+              "gained": 235
+            },
+            "extras": {
+              "kept": 0,
+              "lost": 542,
+              "gained": 0
+            },
+            "source_winners": {
+              "kept": 4,
+              "lost": 658,
+              "gained": 260
+            }
+          }
+        },
+        "full_reference_with_source_false_foreground": {
+          "ordinary": {
+            "correct": {
+              "kept": 134,
+              "lost": 0,
+              "gained": 130
+            },
+            "own": {
+              "kept": 15,
+              "lost": 0,
+              "gained": 249
+            },
+            "correct_id": {
+              "kept": 125,
+              "lost": 0,
+              "gained": 139
+            },
+            "own_id": {
+              "kept": 14,
+              "lost": 0,
+              "gained": 250
+            },
+            "extras": {
+              "kept": 4,
+              "lost": 524,
+              "gained": 13
+            },
+            "source_winners": {
+              "kept": 8,
+              "lost": 654,
+              "gained": 273
+            }
+          },
+          "fixed_source_registration": {
+            "correct": {
+              "kept": 52,
+              "lost": 82,
+              "gained": 28
+            },
+            "own": {
+              "kept": 0,
+              "lost": 15,
+              "gained": 0
+            },
+            "correct_id": {
+              "kept": 45,
+              "lost": 80,
+              "gained": 31
+            },
+            "own_id": {
+              "kept": 0,
+              "lost": 14,
+              "gained": 0
+            },
+            "extras": {
+              "kept": 85,
+              "lost": 443,
+              "gained": 116
+            },
+            "source_winners": {
+              "kept": 8,
+              "lost": 654,
+              "gained": 273
+            }
+          },
+          "fixed_training_origin": {
+            "correct": {
+              "kept": 120,
+              "lost": 0,
+              "gained": 144
+            },
+            "own": {
+              "kept": 30,
+              "lost": 0,
+              "gained": 234
+            },
+            "correct_id": {
+              "kept": 108,
+              "lost": 0,
+              "gained": 156
+            },
+            "own_id": {
+              "kept": 29,
+              "lost": 0,
+              "gained": 235
+            },
+            "extras": {
+              "kept": 17,
+              "lost": 525,
+              "gained": 0
+            },
+            "source_winners": {
+              "kept": 8,
+              "lost": 654,
+              "gained": 273
+            }
+          }
+        }
+      }
+    },
+    {
+      "id": "repeated-arcade-12-v1-p1-left-afternoon",
+      "family": "repeated-arcade",
+      "frame_sha256": "9b09a73ecd8795719082e4062b70cb125c2c945fa22df45d111177d233c89f9d",
+      "control_matched": true,
+      "visible_blocks": 296,
+      "visible_blocks_sampled": 288,
+      "reference_foreground_patches": 24391,
+      "source_foreground_patches": 24302,
+      "retained_false_source_patches": 48,
+      "missed_reference_patches": 137,
+      "scores": {
+        "frozen_source": {
+          "ordinary": {
+            "id": "repeated-arcade-12-v1-p1-left-afternoon",
+            "family": "repeated-arcade",
+            "registration": [
+              1536,
+              143,
+              7
+            ],
+            "correct": 199,
+            "missing": 97,
+            "extras": 809,
+            "correct_id": 127,
+            "position_id_f1": 0.19478527607361965,
+            "own": 14,
+            "own_id": 5
+          },
+          "fixed_source_registration": {
+            "id": "repeated-arcade-12-v1-p1-left-afternoon",
+            "family": "repeated-arcade",
+            "registration": [
+              1536,
+              143,
+              7
+            ],
+            "correct": 199,
+            "correct_id": 127,
+            "own": 14,
+            "own_id": 5,
+            "extras": 809,
+            "missing": 97,
+            "position_id_f1": 0.19478527607361965
+          },
+          "fixed_training_origin": {
+            "id": "repeated-arcade-12-v1-p1-left-afternoon",
+            "family": "repeated-arcade",
+            "registration": [
+              1536,
+              145,
+              7
+            ],
+            "correct": 162,
+            "correct_id": 138,
+            "own": 42,
+            "own_id": 41,
+            "extras": 846,
+            "missing": 134,
+            "position_id_f1": 0.2116564417177914
+          }
+        },
+        "reference_xyz_on_source_foreground": {
+          "ordinary": {
+            "id": "repeated-arcade-12-v1-p1-left-afternoon",
+            "family": "repeated-arcade",
+            "registration": [
+              1536,
+              145,
+              7
+            ],
+            "correct": 288,
+            "missing": 8,
+            "extras": 32,
+            "correct_id": 190,
+            "position_id_f1": 0.6168831168831169,
+            "own": 286,
+            "own_id": 190
+          },
+          "fixed_source_registration": {
+            "id": "repeated-arcade-12-v1-p1-left-afternoon",
+            "family": "repeated-arcade",
+            "registration": [
+              1536,
+              143,
+              7
+            ],
+            "correct": 144,
+            "correct_id": 115,
+            "own": 0,
+            "own_id": 0,
+            "extras": 176,
+            "missing": 152,
+            "position_id_f1": 0.37337662337662336
+          },
+          "fixed_training_origin": {
+            "id": "repeated-arcade-12-v1-p1-left-afternoon",
+            "family": "repeated-arcade",
+            "registration": [
+              1536,
+              145,
+              7
+            ],
+            "correct": 288,
+            "correct_id": 190,
+            "own": 286,
+            "own_id": 190,
+            "extras": 32,
+            "missing": 8,
+            "position_id_f1": 0.6168831168831169
+          }
+        },
+        "reference_id_on_source_foreground": {
+          "ordinary": {
+            "id": "repeated-arcade-12-v1-p1-left-afternoon",
+            "family": "repeated-arcade",
+            "registration": [
+              1536,
+              143,
+              7
+            ],
+            "correct": 199,
+            "missing": 97,
+            "extras": 809,
+            "correct_id": 156,
+            "position_id_f1": 0.2392638036809816,
+            "own": 14,
+            "own_id": 14
+          },
+          "fixed_source_registration": {
+            "id": "repeated-arcade-12-v1-p1-left-afternoon",
+            "family": "repeated-arcade",
+            "registration": [
+              1536,
+              143,
+              7
+            ],
+            "correct": 199,
+            "correct_id": 156,
+            "own": 14,
+            "own_id": 14,
+            "extras": 809,
+            "missing": 97,
+            "position_id_f1": 0.2392638036809816
+          },
+          "fixed_training_origin": {
+            "id": "repeated-arcade-12-v1-p1-left-afternoon",
+            "family": "repeated-arcade",
+            "registration": [
+              1536,
+              145,
+              7
+            ],
+            "correct": 162,
+            "correct_id": 129,
+            "own": 42,
+            "own_id": 42,
+            "extras": 846,
+            "missing": 134,
+            "position_id_f1": 0.19785276073619631
+          }
+        },
+        "reference_xyz_and_id_on_source_foreground": {
+          "ordinary": {
+            "id": "repeated-arcade-12-v1-p1-left-afternoon",
+            "family": "repeated-arcade",
+            "registration": [
+              1536,
+              145,
+              7
+            ],
+            "correct": 288,
+            "missing": 8,
+            "extras": 32,
+            "correct_id": 286,
+            "position_id_f1": 0.9285714285714286,
+            "own": 286,
+            "own_id": 286
+          },
+          "fixed_source_registration": {
+            "id": "repeated-arcade-12-v1-p1-left-afternoon",
+            "family": "repeated-arcade",
+            "registration": [
+              1536,
+              143,
+              7
+            ],
+            "correct": 144,
+            "correct_id": 124,
+            "own": 0,
+            "own_id": 0,
+            "extras": 176,
+            "missing": 152,
+            "position_id_f1": 0.4025974025974026
+          },
+          "fixed_training_origin": {
+            "id": "repeated-arcade-12-v1-p1-left-afternoon",
+            "family": "repeated-arcade",
+            "registration": [
+              1536,
+              145,
+              7
+            ],
+            "correct": 288,
+            "correct_id": 286,
+            "own": 286,
+            "own_id": 286,
+            "extras": 32,
+            "missing": 8,
+            "position_id_f1": 0.9285714285714286
+          }
+        },
+        "full_reference": {
+          "ordinary": {
+            "id": "repeated-arcade-12-v1-p1-left-afternoon",
+            "family": "repeated-arcade",
+            "registration": [
+              1536,
+              145,
+              7
+            ],
+            "correct": 288,
+            "missing": 8,
+            "extras": 0,
+            "correct_id": 288,
+            "position_id_f1": 0.9863013698630136,
+            "own": 288,
+            "own_id": 288
+          },
+          "fixed_source_registration": {
+            "id": "repeated-arcade-12-v1-p1-left-afternoon",
+            "family": "repeated-arcade",
+            "registration": [
+              1536,
+              143,
+              7
+            ],
+            "correct": 143,
+            "correct_id": 124,
+            "own": 0,
+            "own_id": 0,
+            "extras": 145,
+            "missing": 153,
+            "position_id_f1": 0.4246575342465753
+          },
+          "fixed_training_origin": {
+            "id": "repeated-arcade-12-v1-p1-left-afternoon",
+            "family": "repeated-arcade",
+            "registration": [
+              1536,
+              145,
+              7
+            ],
+            "correct": 288,
+            "correct_id": 288,
+            "own": 288,
+            "own_id": 288,
+            "extras": 0,
+            "missing": 8,
+            "position_id_f1": 0.9863013698630136
+          }
+        },
+        "full_reference_with_source_false_foreground": {
+          "ordinary": {
+            "id": "repeated-arcade-12-v1-p1-left-afternoon",
+            "family": "repeated-arcade",
+            "registration": [
+              1536,
+              145,
+              7
+            ],
+            "correct": 288,
+            "missing": 8,
+            "extras": 32,
+            "correct_id": 286,
+            "position_id_f1": 0.9285714285714286,
+            "own": 286,
+            "own_id": 286
+          },
+          "fixed_source_registration": {
+            "id": "repeated-arcade-12-v1-p1-left-afternoon",
+            "family": "repeated-arcade",
+            "registration": [
+              1536,
+              143,
+              7
+            ],
+            "correct": 144,
+            "correct_id": 124,
+            "own": 0,
+            "own_id": 0,
+            "extras": 176,
+            "missing": 152,
+            "position_id_f1": 0.4025974025974026
+          },
+          "fixed_training_origin": {
+            "id": "repeated-arcade-12-v1-p1-left-afternoon",
+            "family": "repeated-arcade",
+            "registration": [
+              1536,
+              145,
+              7
+            ],
+            "correct": 288,
+            "correct_id": 286,
+            "own": 286,
+            "own_id": 286,
+            "extras": 32,
+            "missing": 8,
+            "position_id_f1": 0.9285714285714286
+          }
+        }
+      },
+      "evidence": {
+        "frozen_source": {
+          "active_foreground_patches": 24302,
+          "active_false_source_patches": 48,
+          "false_source_winners": 21,
+          "decoded_build_sha256": "778822095fab52f3698de2e22121d42cdd48cc394646132b9dfc09ab1a7db98d"
+        },
+        "reference_xyz_on_source_foreground": {
+          "active_foreground_patches": 24302,
+          "active_false_source_patches": 48,
+          "false_source_winners": 34,
+          "decoded_build_sha256": "a831325e6cb6018e008d638516de6a7bbd795f34b4b9f8bea0f92b203eb30fce"
+        },
+        "reference_id_on_source_foreground": {
+          "active_foreground_patches": 24302,
+          "active_false_source_patches": 48,
+          "false_source_winners": 21,
+          "decoded_build_sha256": "cd94ba13edb0c45e504e37f4666826577644c9e7b294b75f587321429bdffe77"
+        },
+        "reference_xyz_and_id_on_source_foreground": {
+          "active_foreground_patches": 24302,
+          "active_false_source_patches": 48,
+          "false_source_winners": 34,
+          "decoded_build_sha256": "834924f79134d8d234f23c8f096f3b66760ead702ef7c0002b059933939062b6"
+        },
+        "full_reference": {
+          "active_foreground_patches": 24391,
+          "active_false_source_patches": 0,
+          "false_source_winners": 0,
+          "decoded_build_sha256": "a05d5a80f5a2d90898b3829179fb8b3646059ddb7d44a328c1f6224a0b70d2ba"
+        },
+        "full_reference_with_source_false_foreground": {
+          "active_foreground_patches": 24439,
+          "active_false_source_patches": 48,
+          "false_source_winners": 34,
+          "decoded_build_sha256": "3a6ccb1f4c19ef7e8ecc62432c94cfa1d18ff21fce4b81b62a145dbfce1400a4"
+        }
+      },
+      "cpu_timing": {
+        "forward_seconds": 0.10242740000830963,
+        "votes_seconds": 0.001760699989972636
+      },
+      "cuda": {
+        "used_for_builds": false,
+        "fallback_reason": "CUDA did not exactly replay CPU votes and archive score",
+        "rounded_xyz_exact": false,
+        "ids_exact": true,
+        "confidence_exact": false,
+        "winners_exact": true,
+        "build_exact": false,
+        "changed_rounded_xyz_patches": 3,
+        "changed_id_patches": 0,
+        "changed_confidence_patches": 17336,
+        "cpu_winners_absent_on_cuda": 0,
+        "cuda_winners_absent_on_cpu": 0,
+        "timing": {
+          "upload_seconds": 0.002190400002291426,
+          "forward_seconds": 0.0011017000069841743,
+          "forward_event_seconds": 0.0010440640449523926,
+          "votes_seconds": 0.00016639998648315668,
+          "download_seconds": 0.00046579999616369605
+        },
+        "archived_ordinary_score_exact": true
+      },
+      "score_and_reference_seconds": 1.0924245000060182,
+      "versus_source": {
+        "reference_xyz_on_source_foreground": {
+          "ordinary": {
+            "correct": {
+              "kept": 198,
+              "lost": 1,
+              "gained": 90
+            },
+            "own": {
+              "kept": 14,
+              "lost": 0,
+              "gained": 272
+            },
+            "correct_id": {
+              "kept": 113,
+              "lost": 14,
+              "gained": 77
+            },
+            "own_id": {
+              "kept": 5,
+              "lost": 0,
+              "gained": 185
+            },
+            "extras": {
+              "kept": 8,
+              "lost": 801,
+              "gained": 24
+            },
+            "source_winners": {
+              "kept": 28,
+              "lost": 980,
+              "gained": 292
+            }
+          },
+          "fixed_source_registration": {
+            "correct": {
+              "kept": 108,
+              "lost": 91,
+              "gained": 36
+            },
+            "own": {
+              "kept": 0,
+              "lost": 14,
+              "gained": 0
+            },
+            "correct_id": {
+              "kept": 92,
+              "lost": 35,
+              "gained": 23
+            },
+            "own_id": {
+              "kept": 0,
+              "lost": 5,
+              "gained": 0
+            },
+            "extras": {
+              "kept": 86,
+              "lost": 723,
+              "gained": 90
+            },
+            "source_winners": {
+              "kept": 28,
+              "lost": 980,
+              "gained": 292
+            }
+          },
+          "fixed_training_origin": {
+            "correct": {
+              "kept": 162,
+              "lost": 0,
+              "gained": 126
+            },
+            "own": {
+              "kept": 42,
+              "lost": 0,
+              "gained": 244
+            },
+            "correct_id": {
+              "kept": 131,
+              "lost": 7,
+              "gained": 59
+            },
+            "own_id": {
+              "kept": 41,
+              "lost": 0,
+              "gained": 149
+            },
+            "extras": {
+              "kept": 32,
+              "lost": 814,
+              "gained": 0
+            },
+            "source_winners": {
+              "kept": 28,
+              "lost": 980,
+              "gained": 292
+            }
+          }
+        },
+        "reference_id_on_source_foreground": {
+          "ordinary": {
+            "correct": {
+              "kept": 199,
+              "lost": 0,
+              "gained": 0
+            },
+            "own": {
+              "kept": 14,
+              "lost": 0,
+              "gained": 0
+            },
+            "correct_id": {
+              "kept": 124,
+              "lost": 3,
+              "gained": 32
+            },
+            "own_id": {
+              "kept": 5,
+              "lost": 0,
+              "gained": 9
+            },
+            "extras": {
+              "kept": 809,
+              "lost": 0,
+              "gained": 0
+            },
+            "source_winners": {
+              "kept": 1008,
+              "lost": 0,
+              "gained": 0
+            }
+          },
+          "fixed_source_registration": {
+            "correct": {
+              "kept": 199,
+              "lost": 0,
+              "gained": 0
+            },
+            "own": {
+              "kept": 14,
+              "lost": 0,
+              "gained": 0
+            },
+            "correct_id": {
+              "kept": 124,
+              "lost": 3,
+              "gained": 32
+            },
+            "own_id": {
+              "kept": 5,
+              "lost": 0,
+              "gained": 9
+            },
+            "extras": {
+              "kept": 809,
+              "lost": 0,
+              "gained": 0
+            },
+            "source_winners": {
+              "kept": 1008,
+              "lost": 0,
+              "gained": 0
+            }
+          },
+          "fixed_training_origin": {
+            "correct": {
+              "kept": 162,
+              "lost": 0,
+              "gained": 0
+            },
+            "own": {
+              "kept": 42,
+              "lost": 0,
+              "gained": 0
+            },
+            "correct_id": {
+              "kept": 124,
+              "lost": 14,
+              "gained": 5
+            },
+            "own_id": {
+              "kept": 41,
+              "lost": 0,
+              "gained": 1
+            },
+            "extras": {
+              "kept": 846,
+              "lost": 0,
+              "gained": 0
+            },
+            "source_winners": {
+              "kept": 1008,
+              "lost": 0,
+              "gained": 0
+            }
+          }
+        },
+        "reference_xyz_and_id_on_source_foreground": {
+          "ordinary": {
+            "correct": {
+              "kept": 198,
+              "lost": 1,
+              "gained": 90
+            },
+            "own": {
+              "kept": 14,
+              "lost": 0,
+              "gained": 272
+            },
+            "correct_id": {
+              "kept": 127,
+              "lost": 0,
+              "gained": 159
+            },
+            "own_id": {
+              "kept": 5,
+              "lost": 0,
+              "gained": 281
+            },
+            "extras": {
+              "kept": 8,
+              "lost": 801,
+              "gained": 24
+            },
+            "source_winners": {
+              "kept": 28,
+              "lost": 980,
+              "gained": 292
+            }
+          },
+          "fixed_source_registration": {
+            "correct": {
+              "kept": 108,
+              "lost": 91,
+              "gained": 36
+            },
+            "own": {
+              "kept": 0,
+              "lost": 14,
+              "gained": 0
+            },
+            "correct_id": {
+              "kept": 93,
+              "lost": 34,
+              "gained": 31
+            },
+            "own_id": {
+              "kept": 0,
+              "lost": 5,
+              "gained": 0
+            },
+            "extras": {
+              "kept": 86,
+              "lost": 723,
+              "gained": 90
+            },
+            "source_winners": {
+              "kept": 28,
+              "lost": 980,
+              "gained": 292
+            }
+          },
+          "fixed_training_origin": {
+            "correct": {
+              "kept": 162,
+              "lost": 0,
+              "gained": 126
+            },
+            "own": {
+              "kept": 42,
+              "lost": 0,
+              "gained": 244
+            },
+            "correct_id": {
+              "kept": 138,
+              "lost": 0,
+              "gained": 148
+            },
+            "own_id": {
+              "kept": 41,
+              "lost": 0,
+              "gained": 245
+            },
+            "extras": {
+              "kept": 32,
+              "lost": 814,
+              "gained": 0
+            },
+            "source_winners": {
+              "kept": 28,
+              "lost": 980,
+              "gained": 292
+            }
+          }
+        },
+        "full_reference": {
+          "ordinary": {
+            "correct": {
+              "kept": 198,
+              "lost": 1,
+              "gained": 90
+            },
+            "own": {
+              "kept": 14,
+              "lost": 0,
+              "gained": 274
+            },
+            "correct_id": {
+              "kept": 127,
+              "lost": 0,
+              "gained": 161
+            },
+            "own_id": {
+              "kept": 5,
+              "lost": 0,
+              "gained": 283
+            },
+            "extras": {
+              "kept": 0,
+              "lost": 809,
+              "gained": 0
+            },
+            "source_winners": {
+              "kept": 7,
+              "lost": 1001,
+              "gained": 281
+            }
+          },
+          "fixed_source_registration": {
+            "correct": {
+              "kept": 107,
+              "lost": 92,
+              "gained": 36
+            },
+            "own": {
+              "kept": 0,
+              "lost": 14,
+              "gained": 0
+            },
+            "correct_id": {
+              "kept": 93,
+              "lost": 34,
+              "gained": 31
+            },
+            "own_id": {
+              "kept": 0,
+              "lost": 5,
+              "gained": 0
+            },
+            "extras": {
+              "kept": 55,
+              "lost": 754,
+              "gained": 90
+            },
+            "source_winners": {
+              "kept": 7,
+              "lost": 1001,
+              "gained": 281
+            }
+          },
+          "fixed_training_origin": {
+            "correct": {
+              "kept": 162,
+              "lost": 0,
+              "gained": 126
+            },
+            "own": {
+              "kept": 42,
+              "lost": 0,
+              "gained": 246
+            },
+            "correct_id": {
+              "kept": 138,
+              "lost": 0,
+              "gained": 150
+            },
+            "own_id": {
+              "kept": 41,
+              "lost": 0,
+              "gained": 247
+            },
+            "extras": {
+              "kept": 0,
+              "lost": 846,
+              "gained": 0
+            },
+            "source_winners": {
+              "kept": 7,
+              "lost": 1001,
+              "gained": 281
+            }
+          }
+        },
+        "full_reference_with_source_false_foreground": {
+          "ordinary": {
+            "correct": {
+              "kept": 198,
+              "lost": 1,
+              "gained": 90
+            },
+            "own": {
+              "kept": 14,
+              "lost": 0,
+              "gained": 272
+            },
+            "correct_id": {
+              "kept": 127,
+              "lost": 0,
+              "gained": 159
+            },
+            "own_id": {
+              "kept": 5,
+              "lost": 0,
+              "gained": 281
+            },
+            "extras": {
+              "kept": 8,
+              "lost": 801,
+              "gained": 24
+            },
+            "source_winners": {
+              "kept": 28,
+              "lost": 980,
+              "gained": 292
+            }
+          },
+          "fixed_source_registration": {
+            "correct": {
+              "kept": 108,
+              "lost": 91,
+              "gained": 36
+            },
+            "own": {
+              "kept": 0,
+              "lost": 14,
+              "gained": 0
+            },
+            "correct_id": {
+              "kept": 93,
+              "lost": 34,
+              "gained": 31
+            },
+            "own_id": {
+              "kept": 0,
+              "lost": 5,
+              "gained": 0
+            },
+            "extras": {
+              "kept": 86,
+              "lost": 723,
+              "gained": 90
+            },
+            "source_winners": {
+              "kept": 28,
+              "lost": 980,
+              "gained": 292
+            }
+          },
+          "fixed_training_origin": {
+            "correct": {
+              "kept": 162,
+              "lost": 0,
+              "gained": 126
+            },
+            "own": {
+              "kept": 42,
+              "lost": 0,
+              "gained": 244
+            },
+            "correct_id": {
+              "kept": 138,
+              "lost": 0,
+              "gained": 148
+            },
+            "own_id": {
+              "kept": 41,
+              "lost": 0,
+              "gained": 245
+            },
+            "extras": {
+              "kept": 32,
+              "lost": 814,
+              "gained": 0
+            },
+            "source_winners": {
+              "kept": 28,
+              "lost": 980,
+              "gained": 292
+            }
+          }
+        }
+      }
+    },
+    {
+      "id": "gable-eaves-03-v0-p0-near-frontal-morning",
+      "family": "gable-eaves",
+      "frame_sha256": "152d1efa2ee0ef3d4313dd399962445863dad251e4c791e1d20b60291e42a7de",
+      "control_matched": true,
+      "visible_blocks": 473,
+      "visible_blocks_sampled": 455,
+      "reference_foreground_patches": 22317,
+      "source_foreground_patches": 22222,
+      "retained_false_source_patches": 78,
+      "missed_reference_patches": 173,
+      "scores": {
+        "frozen_source": {
+          "ordinary": {
+            "id": "gable-eaves-03-v0-p0-near-frontal-morning",
+            "family": "gable-eaves",
+            "registration": [
+              6524,
+              145,
+              7
+            ],
+            "correct": 190,
+            "missing": 283,
+            "extras": 834,
+            "correct_id": 169,
+            "position_id_f1": 0.22578490313961255,
+            "own": 7,
+            "own_id": 6
+          },
+          "fixed_source_registration": {
+            "id": "gable-eaves-03-v0-p0-near-frontal-morning",
+            "family": "gable-eaves",
+            "registration": [
+              6524,
+              145,
+              7
+            ],
+            "correct": 190,
+            "correct_id": 169,
+            "own": 7,
+            "own_id": 6,
+            "extras": 834,
+            "missing": 283,
+            "position_id_f1": 0.22578490313961255
+          },
+          "fixed_training_origin": {
+            "id": "gable-eaves-03-v0-p0-near-frontal-morning",
+            "family": "gable-eaves",
+            "registration": [
+              6524,
+              145,
+              9
+            ],
+            "correct": 140,
+            "correct_id": 126,
+            "own": 32,
+            "own_id": 29,
+            "extras": 884,
+            "missing": 333,
+            "position_id_f1": 0.1683366733466934
+          }
+        },
+        "reference_xyz_on_source_foreground": {
+          "ordinary": {
+            "id": "gable-eaves-03-v0-p0-near-frontal-morning",
+            "family": "gable-eaves",
+            "registration": [
+              6524,
+              145,
+              9
+            ],
+            "correct": 450,
+            "missing": 23,
+            "extras": 41,
+            "correct_id": 379,
+            "position_id_f1": 0.7863070539419087,
+            "own": 450,
+            "own_id": 379
+          },
+          "fixed_source_registration": {
+            "id": "gable-eaves-03-v0-p0-near-frontal-morning",
+            "family": "gable-eaves",
+            "registration": [
+              6524,
+              145,
+              7
+            ],
+            "correct": 256,
+            "correct_id": 228,
+            "own": 0,
+            "own_id": 0,
+            "extras": 235,
+            "missing": 217,
+            "position_id_f1": 0.4730290456431535
+          },
+          "fixed_training_origin": {
+            "id": "gable-eaves-03-v0-p0-near-frontal-morning",
+            "family": "gable-eaves",
+            "registration": [
+              6524,
+              145,
+              9
+            ],
+            "correct": 450,
+            "correct_id": 379,
+            "own": 450,
+            "own_id": 379,
+            "extras": 41,
+            "missing": 23,
+            "position_id_f1": 0.7863070539419087
+          }
+        },
+        "reference_id_on_source_foreground": {
+          "ordinary": {
+            "id": "gable-eaves-03-v0-p0-near-frontal-morning",
+            "family": "gable-eaves",
+            "registration": [
+              6524,
+              145,
+              7
+            ],
+            "correct": 190,
+            "missing": 283,
+            "extras": 834,
+            "correct_id": 145,
+            "position_id_f1": 0.19372077488309952,
+            "own": 7,
+            "own_id": 7
+          },
+          "fixed_source_registration": {
+            "id": "gable-eaves-03-v0-p0-near-frontal-morning",
+            "family": "gable-eaves",
+            "registration": [
+              6524,
+              145,
+              7
+            ],
+            "correct": 190,
+            "correct_id": 145,
+            "own": 7,
+            "own_id": 7,
+            "extras": 834,
+            "missing": 283,
+            "position_id_f1": 0.19372077488309952
+          },
+          "fixed_training_origin": {
+            "id": "gable-eaves-03-v0-p0-near-frontal-morning",
+            "family": "gable-eaves",
+            "registration": [
+              6524,
+              145,
+              9
+            ],
+            "correct": 140,
+            "correct_id": 134,
+            "own": 32,
+            "own_id": 32,
+            "extras": 884,
+            "missing": 333,
+            "position_id_f1": 0.1790247160988644
+          }
+        },
+        "reference_xyz_and_id_on_source_foreground": {
+          "ordinary": {
+            "id": "gable-eaves-03-v0-p0-near-frontal-morning",
+            "family": "gable-eaves",
+            "registration": [
+              6524,
+              145,
+              9
+            ],
+            "correct": 450,
+            "missing": 23,
+            "extras": 41,
+            "correct_id": 450,
+            "position_id_f1": 0.9336099585062241,
+            "own": 450,
+            "own_id": 450
+          },
+          "fixed_source_registration": {
+            "id": "gable-eaves-03-v0-p0-near-frontal-morning",
+            "family": "gable-eaves",
+            "registration": [
+              6524,
+              145,
+              7
+            ],
+            "correct": 256,
+            "correct_id": 239,
+            "own": 0,
+            "own_id": 0,
+            "extras": 235,
+            "missing": 217,
+            "position_id_f1": 0.495850622406639
+          },
+          "fixed_training_origin": {
+            "id": "gable-eaves-03-v0-p0-near-frontal-morning",
+            "family": "gable-eaves",
+            "registration": [
+              6524,
+              145,
+              9
+            ],
+            "correct": 450,
+            "correct_id": 450,
+            "own": 450,
+            "own_id": 450,
+            "extras": 41,
+            "missing": 23,
+            "position_id_f1": 0.9336099585062241
+          }
+        },
+        "full_reference": {
+          "ordinary": {
+            "id": "gable-eaves-03-v0-p0-near-frontal-morning",
+            "family": "gable-eaves",
+            "registration": [
+              6524,
+              145,
+              9
+            ],
+            "correct": 455,
+            "missing": 18,
+            "extras": 0,
+            "correct_id": 455,
+            "position_id_f1": 0.9806034482758621,
+            "own": 455,
+            "own_id": 455
+          },
+          "fixed_source_registration": {
+            "id": "gable-eaves-03-v0-p0-near-frontal-morning",
+            "family": "gable-eaves",
+            "registration": [
+              6524,
+              145,
+              7
+            ],
+            "correct": 255,
+            "correct_id": 239,
+            "own": 0,
+            "own_id": 0,
+            "extras": 200,
+            "missing": 218,
+            "position_id_f1": 0.5150862068965517
+          },
+          "fixed_training_origin": {
+            "id": "gable-eaves-03-v0-p0-near-frontal-morning",
+            "family": "gable-eaves",
+            "registration": [
+              6524,
+              145,
+              9
+            ],
+            "correct": 455,
+            "correct_id": 455,
+            "own": 455,
+            "own_id": 455,
+            "extras": 0,
+            "missing": 18,
+            "position_id_f1": 0.9806034482758621
+          }
+        },
+        "full_reference_with_source_false_foreground": {
+          "ordinary": {
+            "id": "gable-eaves-03-v0-p0-near-frontal-morning",
+            "family": "gable-eaves",
+            "registration": [
+              6524,
+              145,
+              9
+            ],
+            "correct": 455,
+            "missing": 18,
+            "extras": 41,
+            "correct_id": 455,
+            "position_id_f1": 0.9391124871001032,
+            "own": 455,
+            "own_id": 455
+          },
+          "fixed_source_registration": {
+            "id": "gable-eaves-03-v0-p0-near-frontal-morning",
+            "family": "gable-eaves",
+            "registration": [
+              6524,
+              145,
+              7
+            ],
+            "correct": 256,
+            "correct_id": 239,
+            "own": 0,
+            "own_id": 0,
+            "extras": 240,
+            "missing": 217,
+            "position_id_f1": 0.4932920536635707
+          },
+          "fixed_training_origin": {
+            "id": "gable-eaves-03-v0-p0-near-frontal-morning",
+            "family": "gable-eaves",
+            "registration": [
+              6524,
+              145,
+              9
+            ],
+            "correct": 455,
+            "correct_id": 455,
+            "own": 455,
+            "own_id": 455,
+            "extras": 41,
+            "missing": 18,
+            "position_id_f1": 0.9391124871001032
+          }
+        }
+      },
+      "evidence": {
+        "frozen_source": {
+          "active_foreground_patches": 22222,
+          "active_false_source_patches": 78,
+          "false_source_winners": 11,
+          "decoded_build_sha256": "f5ba15e2363a9a65b72315b0b1e677276cec7120ae3b5caad496a47c62198f18"
+        },
+        "reference_xyz_on_source_foreground": {
+          "active_foreground_patches": 22222,
+          "active_false_source_patches": 78,
+          "false_source_winners": 41,
+          "decoded_build_sha256": "eaffd4c0334034bb24b572d1fd40e708d1d89367865622f7b116ceaf6047257a"
+        },
+        "reference_id_on_source_foreground": {
+          "active_foreground_patches": 22222,
+          "active_false_source_patches": 78,
+          "false_source_winners": 11,
+          "decoded_build_sha256": "88494b0d325eb159795cd7b2e3273adc33f450adad44347b466c1c60ed2cd59e"
+        },
+        "reference_xyz_and_id_on_source_foreground": {
+          "active_foreground_patches": 22222,
+          "active_false_source_patches": 78,
+          "false_source_winners": 41,
+          "decoded_build_sha256": "82fdae4a338fba21d077b5fab4f607202654f89da1071d7ac23d2afaa9942767"
+        },
+        "full_reference": {
+          "active_foreground_patches": 22317,
+          "active_false_source_patches": 0,
+          "false_source_winners": 0,
+          "decoded_build_sha256": "18a68d482b3b45d9f97a1e9d2dc08244ec4c36513551b77fed0f6990d77ce26a"
+        },
+        "full_reference_with_source_false_foreground": {
+          "active_foreground_patches": 22395,
+          "active_false_source_patches": 78,
+          "false_source_winners": 41,
+          "decoded_build_sha256": "5106ee9ae909b53bb771c3300b102bc388292d212f63e31f3d0b31f1450d95c5"
+        }
+      },
+      "cpu_timing": {
+        "forward_seconds": 0.1234452000062447,
+        "votes_seconds": 0.0019277999817859381
+      },
+      "cuda": {
+        "used_for_builds": false,
+        "fallback_reason": "CUDA did not exactly replay CPU votes and archive score",
+        "rounded_xyz_exact": true,
+        "ids_exact": true,
+        "confidence_exact": false,
+        "winners_exact": true,
+        "build_exact": false,
+        "changed_rounded_xyz_patches": 0,
+        "changed_id_patches": 0,
+        "changed_confidence_patches": 20111,
+        "cpu_winners_absent_on_cuda": 0,
+        "cuda_winners_absent_on_cpu": 0,
+        "timing": {
+          "upload_seconds": 0.002562600013334304,
+          "forward_seconds": 0.0009763000125531107,
+          "forward_event_seconds": 0.0009207680225372315,
+          "votes_seconds": 0.00014689998351968825,
+          "download_seconds": 0.00039739999920129776
+        },
+        "archived_ordinary_score_exact": true
+      },
+      "score_and_reference_seconds": 1.657925699983025,
+      "versus_source": {
+        "reference_xyz_on_source_foreground": {
+          "ordinary": {
+            "correct": {
+              "kept": 187,
+              "lost": 3,
+              "gained": 263
+            },
+            "own": {
+              "kept": 7,
+              "lost": 0,
+              "gained": 443
+            },
+            "correct_id": {
+              "kept": 155,
+              "lost": 14,
+              "gained": 224
+            },
+            "own_id": {
+              "kept": 6,
+              "lost": 0,
+              "gained": 373
+            },
+            "extras": {
+              "kept": 11,
+              "lost": 823,
+              "gained": 30
+            },
+            "source_winners": {
+              "kept": 17,
+              "lost": 1007,
+              "gained": 474
+            }
+          },
+          "fixed_source_registration": {
+            "correct": {
+              "kept": 103,
+              "lost": 87,
+              "gained": 153
+            },
+            "own": {
+              "kept": 0,
+              "lost": 7,
+              "gained": 0
+            },
+            "correct_id": {
+              "kept": 101,
+              "lost": 68,
+              "gained": 127
+            },
+            "own_id": {
+              "kept": 0,
+              "lost": 6,
+              "gained": 0
+            },
+            "extras": {
+              "kept": 77,
+              "lost": 757,
+              "gained": 158
+            },
+            "source_winners": {
+              "kept": 17,
+              "lost": 1007,
+              "gained": 474
+            }
+          },
+          "fixed_training_origin": {
+            "correct": {
+              "kept": 139,
+              "lost": 1,
+              "gained": 311
+            },
+            "own": {
+              "kept": 32,
+              "lost": 0,
+              "gained": 418
+            },
+            "correct_id": {
+              "kept": 124,
+              "lost": 2,
+              "gained": 255
+            },
+            "own_id": {
+              "kept": 28,
+              "lost": 1,
+              "gained": 351
+            },
+            "extras": {
+              "kept": 41,
+              "lost": 843,
+              "gained": 0
+            },
+            "source_winners": {
+              "kept": 17,
+              "lost": 1007,
+              "gained": 474
+            }
+          }
+        },
+        "reference_id_on_source_foreground": {
+          "ordinary": {
+            "correct": {
+              "kept": 190,
+              "lost": 0,
+              "gained": 0
+            },
+            "own": {
+              "kept": 7,
+              "lost": 0,
+              "gained": 0
+            },
+            "correct_id": {
+              "kept": 133,
+              "lost": 36,
+              "gained": 12
+            },
+            "own_id": {
+              "kept": 6,
+              "lost": 0,
+              "gained": 1
+            },
+            "extras": {
+              "kept": 834,
+              "lost": 0,
+              "gained": 0
+            },
+            "source_winners": {
+              "kept": 1024,
+              "lost": 0,
+              "gained": 0
+            }
+          },
+          "fixed_source_registration": {
+            "correct": {
+              "kept": 190,
+              "lost": 0,
+              "gained": 0
+            },
+            "own": {
+              "kept": 7,
+              "lost": 0,
+              "gained": 0
+            },
+            "correct_id": {
+              "kept": 133,
+              "lost": 36,
+              "gained": 12
+            },
+            "own_id": {
+              "kept": 6,
+              "lost": 0,
+              "gained": 1
+            },
+            "extras": {
+              "kept": 834,
+              "lost": 0,
+              "gained": 0
+            },
+            "source_winners": {
+              "kept": 1024,
+              "lost": 0,
+              "gained": 0
+            }
+          },
+          "fixed_training_origin": {
+            "correct": {
+              "kept": 140,
+              "lost": 0,
+              "gained": 0
+            },
+            "own": {
+              "kept": 32,
+              "lost": 0,
+              "gained": 0
+            },
+            "correct_id": {
+              "kept": 121,
+              "lost": 5,
+              "gained": 13
+            },
+            "own_id": {
+              "kept": 29,
+              "lost": 0,
+              "gained": 3
+            },
+            "extras": {
+              "kept": 884,
+              "lost": 0,
+              "gained": 0
+            },
+            "source_winners": {
+              "kept": 1024,
+              "lost": 0,
+              "gained": 0
+            }
+          }
+        },
+        "reference_xyz_and_id_on_source_foreground": {
+          "ordinary": {
+            "correct": {
+              "kept": 187,
+              "lost": 3,
+              "gained": 263
+            },
+            "own": {
+              "kept": 7,
+              "lost": 0,
+              "gained": 443
+            },
+            "correct_id": {
+              "kept": 166,
+              "lost": 3,
+              "gained": 284
+            },
+            "own_id": {
+              "kept": 6,
+              "lost": 0,
+              "gained": 444
+            },
+            "extras": {
+              "kept": 11,
+              "lost": 823,
+              "gained": 30
+            },
+            "source_winners": {
+              "kept": 17,
+              "lost": 1007,
+              "gained": 474
+            }
+          },
+          "fixed_source_registration": {
+            "correct": {
+              "kept": 103,
+              "lost": 87,
+              "gained": 153
+            },
+            "own": {
+              "kept": 0,
+              "lost": 7,
+              "gained": 0
+            },
+            "correct_id": {
+              "kept": 90,
+              "lost": 79,
+              "gained": 149
+            },
+            "own_id": {
+              "kept": 0,
+              "lost": 6,
+              "gained": 0
+            },
+            "extras": {
+              "kept": 77,
+              "lost": 757,
+              "gained": 158
+            },
+            "source_winners": {
+              "kept": 17,
+              "lost": 1007,
+              "gained": 474
+            }
+          },
+          "fixed_training_origin": {
+            "correct": {
+              "kept": 139,
+              "lost": 1,
+              "gained": 311
+            },
+            "own": {
+              "kept": 32,
+              "lost": 0,
+              "gained": 418
+            },
+            "correct_id": {
+              "kept": 125,
+              "lost": 1,
+              "gained": 325
+            },
+            "own_id": {
+              "kept": 29,
+              "lost": 0,
+              "gained": 421
+            },
+            "extras": {
+              "kept": 41,
+              "lost": 843,
+              "gained": 0
+            },
+            "source_winners": {
+              "kept": 17,
+              "lost": 1007,
+              "gained": 474
+            }
+          }
+        },
+        "full_reference": {
+          "ordinary": {
+            "correct": {
+              "kept": 187,
+              "lost": 3,
+              "gained": 268
+            },
+            "own": {
+              "kept": 7,
+              "lost": 0,
+              "gained": 448
+            },
+            "correct_id": {
+              "kept": 166,
+              "lost": 3,
+              "gained": 289
+            },
+            "own_id": {
+              "kept": 6,
+              "lost": 0,
+              "gained": 449
+            },
+            "extras": {
+              "kept": 0,
+              "lost": 834,
+              "gained": 0
+            },
+            "source_winners": {
+              "kept": 6,
+              "lost": 1018,
+              "gained": 449
+            }
+          },
+          "fixed_source_registration": {
+            "correct": {
+              "kept": 102,
+              "lost": 88,
+              "gained": 153
+            },
+            "own": {
+              "kept": 0,
+              "lost": 7,
+              "gained": 0
+            },
+            "correct_id": {
+              "kept": 90,
+              "lost": 79,
+              "gained": 149
+            },
+            "own_id": {
+              "kept": 0,
+              "lost": 6,
+              "gained": 0
+            },
+            "extras": {
+              "kept": 37,
+              "lost": 797,
+              "gained": 163
+            },
+            "source_winners": {
+              "kept": 6,
+              "lost": 1018,
+              "gained": 449
+            }
+          },
+          "fixed_training_origin": {
+            "correct": {
+              "kept": 139,
+              "lost": 1,
+              "gained": 316
+            },
+            "own": {
+              "kept": 32,
+              "lost": 0,
+              "gained": 423
+            },
+            "correct_id": {
+              "kept": 125,
+              "lost": 1,
+              "gained": 330
+            },
+            "own_id": {
+              "kept": 29,
+              "lost": 0,
+              "gained": 426
+            },
+            "extras": {
+              "kept": 0,
+              "lost": 884,
+              "gained": 0
+            },
+            "source_winners": {
+              "kept": 6,
+              "lost": 1018,
+              "gained": 449
+            }
+          }
+        },
+        "full_reference_with_source_false_foreground": {
+          "ordinary": {
+            "correct": {
+              "kept": 187,
+              "lost": 3,
+              "gained": 268
+            },
+            "own": {
+              "kept": 7,
+              "lost": 0,
+              "gained": 448
+            },
+            "correct_id": {
+              "kept": 166,
+              "lost": 3,
+              "gained": 289
+            },
+            "own_id": {
+              "kept": 6,
+              "lost": 0,
+              "gained": 449
+            },
+            "extras": {
+              "kept": 11,
+              "lost": 823,
+              "gained": 30
+            },
+            "source_winners": {
+              "kept": 17,
+              "lost": 1007,
+              "gained": 479
+            }
+          },
+          "fixed_source_registration": {
+            "correct": {
+              "kept": 103,
+              "lost": 87,
+              "gained": 153
+            },
+            "own": {
+              "kept": 0,
+              "lost": 7,
+              "gained": 0
+            },
+            "correct_id": {
+              "kept": 90,
+              "lost": 79,
+              "gained": 149
+            },
+            "own_id": {
+              "kept": 0,
+              "lost": 6,
+              "gained": 0
+            },
+            "extras": {
+              "kept": 77,
+              "lost": 757,
+              "gained": 163
+            },
+            "source_winners": {
+              "kept": 17,
+              "lost": 1007,
+              "gained": 479
+            }
+          },
+          "fixed_training_origin": {
+            "correct": {
+              "kept": 139,
+              "lost": 1,
+              "gained": 316
+            },
+            "own": {
+              "kept": 32,
+              "lost": 0,
+              "gained": 423
+            },
+            "correct_id": {
+              "kept": 125,
+              "lost": 1,
+              "gained": 330
+            },
+            "own_id": {
+              "kept": 29,
+              "lost": 0,
+              "gained": 426
+            },
+            "extras": {
+              "kept": 41,
+              "lost": 843,
+              "gained": 0
+            },
+            "source_winners": {
+              "kept": 17,
+              "lost": 1007,
+              "gained": 479
+            }
+          }
+        }
+      }
+    },
+    {
+      "id": "gable-eaves-12-v1-p1-left-afternoon",
+      "family": "gable-eaves",
+      "frame_sha256": "27d908509f2ec49f8be4de273b6af97eb24b48bc2dcb5dd2635209a96ae96b5c",
+      "control_matched": true,
+      "visible_blocks": 486,
+      "visible_blocks_sampled": 483,
+      "reference_foreground_patches": 20760,
+      "source_foreground_patches": 20778,
+      "retained_false_source_patches": 120,
+      "missed_reference_patches": 102,
+      "scores": {
+        "frozen_source": {
+          "ordinary": {
+            "id": "gable-eaves-12-v1-p1-left-afternoon",
+            "family": "gable-eaves",
+            "registration": [
+              1534,
+              145,
+              6
+            ],
+            "correct": 293,
+            "missing": 193,
+            "extras": 1090,
+            "correct_id": 255,
+            "position_id_f1": 0.27287319422150885,
+            "own": 29,
+            "own_id": 28
+          },
+          "fixed_source_registration": {
+            "id": "gable-eaves-12-v1-p1-left-afternoon",
+            "family": "gable-eaves",
+            "registration": [
+              1534,
+              145,
+              6
+            ],
+            "correct": 293,
+            "correct_id": 255,
+            "own": 29,
+            "own_id": 28,
+            "extras": 1090,
+            "missing": 193,
+            "position_id_f1": 0.27287319422150885
+          },
+          "fixed_training_origin": {
+            "id": "gable-eaves-12-v1-p1-left-afternoon",
+            "family": "gable-eaves",
+            "registration": [
+              1534,
+              145,
+              7
+            ],
+            "correct": 273,
+            "correct_id": 223,
+            "own": 43,
+            "own_id": 35,
+            "extras": 1110,
+            "missing": 213,
+            "position_id_f1": 0.2386302835741038
+          }
+        },
+        "reference_xyz_on_source_foreground": {
+          "ordinary": {
+            "id": "gable-eaves-12-v1-p1-left-afternoon",
+            "family": "gable-eaves",
+            "registration": [
+              1534,
+              145,
+              7
+            ],
+            "correct": 482,
+            "missing": 4,
+            "extras": 78,
+            "correct_id": 391,
+            "position_id_f1": 0.7476099426386233,
+            "own": 482,
+            "own_id": 391
+          },
+          "fixed_source_registration": {
+            "id": "gable-eaves-12-v1-p1-left-afternoon",
+            "family": "gable-eaves",
+            "registration": [
+              1534,
+              145,
+              6
+            ],
+            "correct": 346,
+            "correct_id": 309,
+            "own": 0,
+            "own_id": 0,
+            "extras": 214,
+            "missing": 140,
+            "position_id_f1": 0.5908221797323135
+          },
+          "fixed_training_origin": {
+            "id": "gable-eaves-12-v1-p1-left-afternoon",
+            "family": "gable-eaves",
+            "registration": [
+              1534,
+              145,
+              7
+            ],
+            "correct": 482,
+            "correct_id": 391,
+            "own": 482,
+            "own_id": 391,
+            "extras": 78,
+            "missing": 4,
+            "position_id_f1": 0.7476099426386233
+          }
+        },
+        "reference_id_on_source_foreground": {
+          "ordinary": {
+            "id": "gable-eaves-12-v1-p1-left-afternoon",
+            "family": "gable-eaves",
+            "registration": [
+              1534,
+              145,
+              6
+            ],
+            "correct": 293,
+            "missing": 193,
+            "extras": 1090,
+            "correct_id": 240,
+            "position_id_f1": 0.2568218298555377,
+            "own": 29,
+            "own_id": 29
+          },
+          "fixed_source_registration": {
+            "id": "gable-eaves-12-v1-p1-left-afternoon",
+            "family": "gable-eaves",
+            "registration": [
+              1534,
+              145,
+              6
+            ],
+            "correct": 293,
+            "correct_id": 240,
+            "own": 29,
+            "own_id": 29,
+            "extras": 1090,
+            "missing": 193,
+            "position_id_f1": 0.2568218298555377
+          },
+          "fixed_training_origin": {
+            "id": "gable-eaves-12-v1-p1-left-afternoon",
+            "family": "gable-eaves",
+            "registration": [
+              1534,
+              145,
+              7
+            ],
+            "correct": 273,
+            "correct_id": 226,
+            "own": 43,
+            "own_id": 43,
+            "extras": 1110,
+            "missing": 213,
+            "position_id_f1": 0.24184055644729802
+          }
+        },
+        "reference_xyz_and_id_on_source_foreground": {
+          "ordinary": {
+            "id": "gable-eaves-12-v1-p1-left-afternoon",
+            "family": "gable-eaves",
+            "registration": [
+              1534,
+              145,
+              7
+            ],
+            "correct": 482,
+            "missing": 4,
+            "extras": 78,
+            "correct_id": 482,
+            "position_id_f1": 0.9216061185468452,
+            "own": 482,
+            "own_id": 482
+          },
+          "fixed_source_registration": {
+            "id": "gable-eaves-12-v1-p1-left-afternoon",
+            "family": "gable-eaves",
+            "registration": [
+              1534,
+              145,
+              6
+            ],
+            "correct": 346,
+            "correct_id": 303,
+            "own": 0,
+            "own_id": 0,
+            "extras": 214,
+            "missing": 140,
+            "position_id_f1": 0.5793499043977055
+          },
+          "fixed_training_origin": {
+            "id": "gable-eaves-12-v1-p1-left-afternoon",
+            "family": "gable-eaves",
+            "registration": [
+              1534,
+              145,
+              7
+            ],
+            "correct": 482,
+            "correct_id": 482,
+            "own": 482,
+            "own_id": 482,
+            "extras": 78,
+            "missing": 4,
+            "position_id_f1": 0.9216061185468452
+          }
+        },
+        "full_reference": {
+          "ordinary": {
+            "id": "gable-eaves-12-v1-p1-left-afternoon",
+            "family": "gable-eaves",
+            "registration": [
+              1534,
+              145,
+              7
+            ],
+            "correct": 483,
+            "missing": 3,
+            "extras": 0,
+            "correct_id": 483,
+            "position_id_f1": 0.9969040247678018,
+            "own": 483,
+            "own_id": 483
+          },
+          "fixed_source_registration": {
+            "id": "gable-eaves-12-v1-p1-left-afternoon",
+            "family": "gable-eaves",
+            "registration": [
+              1534,
+              145,
+              6
+            ],
+            "correct": 345,
+            "correct_id": 303,
+            "own": 0,
+            "own_id": 0,
+            "extras": 138,
+            "missing": 141,
+            "position_id_f1": 0.6253869969040248
+          },
+          "fixed_training_origin": {
+            "id": "gable-eaves-12-v1-p1-left-afternoon",
+            "family": "gable-eaves",
+            "registration": [
+              1534,
+              145,
+              7
+            ],
+            "correct": 483,
+            "correct_id": 483,
+            "own": 483,
+            "own_id": 483,
+            "extras": 0,
+            "missing": 3,
+            "position_id_f1": 0.9969040247678018
+          }
+        },
+        "full_reference_with_source_false_foreground": {
+          "ordinary": {
+            "id": "gable-eaves-12-v1-p1-left-afternoon",
+            "family": "gable-eaves",
+            "registration": [
+              1534,
+              145,
+              7
+            ],
+            "correct": 483,
+            "missing": 3,
+            "extras": 78,
+            "correct_id": 483,
+            "position_id_f1": 0.9226361031518625,
+            "own": 483,
+            "own_id": 483
+          },
+          "fixed_source_registration": {
+            "id": "gable-eaves-12-v1-p1-left-afternoon",
+            "family": "gable-eaves",
+            "registration": [
+              1534,
+              145,
+              6
+            ],
+            "correct": 346,
+            "correct_id": 303,
+            "own": 0,
+            "own_id": 0,
+            "extras": 215,
+            "missing": 140,
+            "position_id_f1": 0.5787965616045845
+          },
+          "fixed_training_origin": {
+            "id": "gable-eaves-12-v1-p1-left-afternoon",
+            "family": "gable-eaves",
+            "registration": [
+              1534,
+              145,
+              7
+            ],
+            "correct": 483,
+            "correct_id": 483,
+            "own": 483,
+            "own_id": 483,
+            "extras": 78,
+            "missing": 3,
+            "position_id_f1": 0.9226361031518625
+          }
+        }
+      },
+      "evidence": {
+        "frozen_source": {
+          "active_foreground_patches": 20778,
+          "active_false_source_patches": 120,
+          "false_source_winners": 44,
+          "decoded_build_sha256": "0538f17362b806cd359a997b8de5388f847f6bf9449202f74e2c880f378ebb0b"
+        },
+        "reference_xyz_on_source_foreground": {
+          "active_foreground_patches": 20778,
+          "active_false_source_patches": 120,
+          "false_source_winners": 78,
+          "decoded_build_sha256": "34c0a507fda044f6a838543049088b59bfc0bca84fd76eec52780be563c8c7ae"
+        },
+        "reference_id_on_source_foreground": {
+          "active_foreground_patches": 20778,
+          "active_false_source_patches": 120,
+          "false_source_winners": 44,
+          "decoded_build_sha256": "5e75b6f4ae0029d696d34ddc1b30deaa2b725fd3e767e441f7b5868335571bf6"
+        },
+        "reference_xyz_and_id_on_source_foreground": {
+          "active_foreground_patches": 20778,
+          "active_false_source_patches": 120,
+          "false_source_winners": 78,
+          "decoded_build_sha256": "c0438384dc2d69c5f097d49ba953d608ea89d0e8edb3dcbae1aae4a2d48bfb46"
+        },
+        "full_reference": {
+          "active_foreground_patches": 20760,
+          "active_false_source_patches": 0,
+          "false_source_winners": 0,
+          "decoded_build_sha256": "b6c3edec91c63ee1b4f699122482f62f60a043ee0e6f4a59460337ac7ded7c2d"
+        },
+        "full_reference_with_source_false_foreground": {
+          "active_foreground_patches": 20880,
+          "active_false_source_patches": 120,
+          "false_source_winners": 78,
+          "decoded_build_sha256": "f85b8807ebe447dd0946ba67f7b4d607bdf6c810a3460db97e7f46cbf3ef9416"
+        }
+      },
+      "cpu_timing": {
+        "forward_seconds": 0.13189760001841933,
+        "votes_seconds": 0.0021899999992456287
+      },
+      "cuda": {
+        "used_for_builds": false,
+        "fallback_reason": "CUDA did not exactly replay CPU votes and archive score",
+        "rounded_xyz_exact": false,
+        "ids_exact": true,
+        "confidence_exact": false,
+        "winners_exact": true,
+        "build_exact": false,
+        "changed_rounded_xyz_patches": 4,
+        "changed_id_patches": 0,
+        "changed_confidence_patches": 18193,
+        "cpu_winners_absent_on_cuda": 0,
+        "cuda_winners_absent_on_cpu": 0,
+        "timing": {
+          "upload_seconds": 0.002268599986564368,
+          "forward_seconds": 0.0009138000023085624,
+          "forward_event_seconds": 0.0008590400218963623,
+          "votes_seconds": 0.00014789999113418162,
+          "download_seconds": 0.0005461999971885234
+        },
+        "archived_ordinary_score_exact": true
+      },
+      "score_and_reference_seconds": 2.2178406000020914,
+      "versus_source": {
+        "reference_xyz_on_source_foreground": {
+          "ordinary": {
+            "correct": {
+              "kept": 291,
+              "lost": 2,
+              "gained": 191
+            },
+            "own": {
+              "kept": 29,
+              "lost": 0,
+              "gained": 453
+            },
+            "correct_id": {
+              "kept": 241,
+              "lost": 14,
+              "gained": 150
+            },
+            "own_id": {
+              "kept": 22,
+              "lost": 6,
+              "gained": 369
+            },
+            "extras": {
+              "kept": 33,
+              "lost": 1057,
+              "gained": 45
+            },
+            "source_winners": {
+              "kept": 47,
+              "lost": 1336,
+              "gained": 513
+            }
+          },
+          "fixed_source_registration": {
+            "correct": {
+              "kept": 222,
+              "lost": 71,
+              "gained": 124
+            },
+            "own": {
+              "kept": 0,
+              "lost": 29,
+              "gained": 0
+            },
+            "correct_id": {
+              "kept": 192,
+              "lost": 63,
+              "gained": 117
+            },
+            "own_id": {
+              "kept": 0,
+              "lost": 28,
+              "gained": 0
+            },
+            "extras": {
+              "kept": 128,
+              "lost": 962,
+              "gained": 86
+            },
+            "source_winners": {
+              "kept": 47,
+              "lost": 1336,
+              "gained": 513
+            }
+          },
+          "fixed_training_origin": {
+            "correct": {
+              "kept": 272,
+              "lost": 1,
+              "gained": 210
+            },
+            "own": {
+              "kept": 43,
+              "lost": 0,
+              "gained": 439
+            },
+            "correct_id": {
+              "kept": 216,
+              "lost": 7,
+              "gained": 175
+            },
+            "own_id": {
+              "kept": 33,
+              "lost": 2,
+              "gained": 358
+            },
+            "extras": {
+              "kept": 78,
+              "lost": 1032,
+              "gained": 0
+            },
+            "source_winners": {
+              "kept": 47,
+              "lost": 1336,
+              "gained": 513
+            }
+          }
+        },
+        "reference_id_on_source_foreground": {
+          "ordinary": {
+            "correct": {
+              "kept": 293,
+              "lost": 0,
+              "gained": 0
+            },
+            "own": {
+              "kept": 29,
+              "lost": 0,
+              "gained": 0
+            },
+            "correct_id": {
+              "kept": 230,
+              "lost": 25,
+              "gained": 10
+            },
+            "own_id": {
+              "kept": 28,
+              "lost": 0,
+              "gained": 1
+            },
+            "extras": {
+              "kept": 1090,
+              "lost": 0,
+              "gained": 0
+            },
+            "source_winners": {
+              "kept": 1383,
+              "lost": 0,
+              "gained": 0
+            }
+          },
+          "fixed_source_registration": {
+            "correct": {
+              "kept": 293,
+              "lost": 0,
+              "gained": 0
+            },
+            "own": {
+              "kept": 29,
+              "lost": 0,
+              "gained": 0
+            },
+            "correct_id": {
+              "kept": 230,
+              "lost": 25,
+              "gained": 10
+            },
+            "own_id": {
+              "kept": 28,
+              "lost": 0,
+              "gained": 1
+            },
+            "extras": {
+              "kept": 1090,
+              "lost": 0,
+              "gained": 0
+            },
+            "source_winners": {
+              "kept": 1383,
+              "lost": 0,
+              "gained": 0
+            }
+          },
+          "fixed_training_origin": {
+            "correct": {
+              "kept": 273,
+              "lost": 0,
+              "gained": 0
+            },
+            "own": {
+              "kept": 43,
+              "lost": 0,
+              "gained": 0
+            },
+            "correct_id": {
+              "kept": 207,
+              "lost": 16,
+              "gained": 19
+            },
+            "own_id": {
+              "kept": 35,
+              "lost": 0,
+              "gained": 8
+            },
+            "extras": {
+              "kept": 1110,
+              "lost": 0,
+              "gained": 0
+            },
+            "source_winners": {
+              "kept": 1383,
+              "lost": 0,
+              "gained": 0
+            }
+          }
+        },
+        "reference_xyz_and_id_on_source_foreground": {
+          "ordinary": {
+            "correct": {
+              "kept": 291,
+              "lost": 2,
+              "gained": 191
+            },
+            "own": {
+              "kept": 29,
+              "lost": 0,
+              "gained": 453
+            },
+            "correct_id": {
+              "kept": 253,
+              "lost": 2,
+              "gained": 229
+            },
+            "own_id": {
+              "kept": 28,
+              "lost": 0,
+              "gained": 454
+            },
+            "extras": {
+              "kept": 33,
+              "lost": 1057,
+              "gained": 45
+            },
+            "source_winners": {
+              "kept": 47,
+              "lost": 1336,
+              "gained": 513
+            }
+          },
+          "fixed_source_registration": {
+            "correct": {
+              "kept": 222,
+              "lost": 71,
+              "gained": 124
+            },
+            "own": {
+              "kept": 0,
+              "lost": 29,
+              "gained": 0
+            },
+            "correct_id": {
+              "kept": 182,
+              "lost": 73,
+              "gained": 121
+            },
+            "own_id": {
+              "kept": 0,
+              "lost": 28,
+              "gained": 0
+            },
+            "extras": {
+              "kept": 128,
+              "lost": 962,
+              "gained": 86
+            },
+            "source_winners": {
+              "kept": 47,
+              "lost": 1336,
+              "gained": 513
+            }
+          },
+          "fixed_training_origin": {
+            "correct": {
+              "kept": 272,
+              "lost": 1,
+              "gained": 210
+            },
+            "own": {
+              "kept": 43,
+              "lost": 0,
+              "gained": 439
+            },
+            "correct_id": {
+              "kept": 223,
+              "lost": 0,
+              "gained": 259
+            },
+            "own_id": {
+              "kept": 35,
+              "lost": 0,
+              "gained": 447
+            },
+            "extras": {
+              "kept": 78,
+              "lost": 1032,
+              "gained": 0
+            },
+            "source_winners": {
+              "kept": 47,
+              "lost": 1336,
+              "gained": 513
+            }
+          }
+        },
+        "full_reference": {
+          "ordinary": {
+            "correct": {
+              "kept": 292,
+              "lost": 1,
+              "gained": 191
+            },
+            "own": {
+              "kept": 29,
+              "lost": 0,
+              "gained": 454
+            },
+            "correct_id": {
+              "kept": 254,
+              "lost": 1,
+              "gained": 229
+            },
+            "own_id": {
+              "kept": 28,
+              "lost": 0,
+              "gained": 455
+            },
+            "extras": {
+              "kept": 0,
+              "lost": 1090,
+              "gained": 0
+            },
+            "source_winners": {
+              "kept": 5,
+              "lost": 1378,
+              "gained": 478
+            }
+          },
+          "fixed_source_registration": {
+            "correct": {
+              "kept": 221,
+              "lost": 72,
+              "gained": 124
+            },
+            "own": {
+              "kept": 0,
+              "lost": 29,
+              "gained": 0
+            },
+            "correct_id": {
+              "kept": 182,
+              "lost": 73,
+              "gained": 121
+            },
+            "own_id": {
+              "kept": 0,
+              "lost": 28,
+              "gained": 0
+            },
+            "extras": {
+              "kept": 51,
+              "lost": 1039,
+              "gained": 87
+            },
+            "source_winners": {
+              "kept": 5,
+              "lost": 1378,
+              "gained": 478
+            }
+          },
+          "fixed_training_origin": {
+            "correct": {
+              "kept": 272,
+              "lost": 1,
+              "gained": 211
+            },
+            "own": {
+              "kept": 43,
+              "lost": 0,
+              "gained": 440
+            },
+            "correct_id": {
+              "kept": 223,
+              "lost": 0,
+              "gained": 260
+            },
+            "own_id": {
+              "kept": 35,
+              "lost": 0,
+              "gained": 448
+            },
+            "extras": {
+              "kept": 0,
+              "lost": 1110,
+              "gained": 0
+            },
+            "source_winners": {
+              "kept": 5,
+              "lost": 1378,
+              "gained": 478
+            }
+          }
+        },
+        "full_reference_with_source_false_foreground": {
+          "ordinary": {
+            "correct": {
+              "kept": 292,
+              "lost": 1,
+              "gained": 191
+            },
+            "own": {
+              "kept": 29,
+              "lost": 0,
+              "gained": 454
+            },
+            "correct_id": {
+              "kept": 254,
+              "lost": 1,
+              "gained": 229
+            },
+            "own_id": {
+              "kept": 28,
+              "lost": 0,
+              "gained": 455
+            },
+            "extras": {
+              "kept": 33,
+              "lost": 1057,
+              "gained": 45
+            },
+            "source_winners": {
+              "kept": 46,
+              "lost": 1337,
+              "gained": 515
+            }
+          },
+          "fixed_source_registration": {
+            "correct": {
+              "kept": 222,
+              "lost": 71,
+              "gained": 124
+            },
+            "own": {
+              "kept": 0,
+              "lost": 29,
+              "gained": 0
+            },
+            "correct_id": {
+              "kept": 182,
+              "lost": 73,
+              "gained": 121
+            },
+            "own_id": {
+              "kept": 0,
+              "lost": 28,
+              "gained": 0
+            },
+            "extras": {
+              "kept": 128,
+              "lost": 962,
+              "gained": 87
+            },
+            "source_winners": {
+              "kept": 46,
+              "lost": 1337,
+              "gained": 515
+            }
+          },
+          "fixed_training_origin": {
+            "correct": {
+              "kept": 272,
+              "lost": 1,
+              "gained": 211
+            },
+            "own": {
+              "kept": 43,
+              "lost": 0,
+              "gained": 440
+            },
+            "correct_id": {
+              "kept": 223,
+              "lost": 0,
+              "gained": 260
+            },
+            "own_id": {
+              "kept": 35,
+              "lost": 0,
+              "gained": 448
+            },
+            "extras": {
+              "kept": 78,
+              "lost": 1032,
+              "gained": 0
+            },
+            "source_winners": {
+              "kept": 46,
+              "lost": 1337,
+              "gained": 515
+            }
+          }
+        }
+      }
+    }
+  ],
+  "elapsed_seconds": 8.013750099984463,
+  "device": "cpu",
+  "torch": "2.11.0+cu128"
+}

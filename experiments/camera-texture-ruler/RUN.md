@@ -31,3 +31,42 @@ There are 43,017 visible reference coordinates. Ordinary position F1 rose from 1
 The legacy depth field covered 40,498 photographed owners. Mean absolute center-depth error was **41.72 blocks**, signed error was −41.49 blocks and 124 owners were within half a block. Improving orientation made the geometry control more useful for testing depth and did not establish an improvement in exact typed reconstruction across families. [Per-frame scores](pose-only.json) · [unchanged source-cache provenance](cache.receipt.json)
 
 The independent Astra Medium checkpoint favored a narrow two-scalar reference replay while source charts finished. It asked whether a scalar restores nearby ordering and reduces far-range error, whether the same owner improvements survive a common prediction budget, and whether benefits hold across families. It also favored checking whether reference targets can round-trip on the four fitting images before concluding that weak fitting was a capacity or optimizer problem. [Pilot fit audit](PILOT_FIT.md) · [Strategic assessment](STRATEGY.md)
+
+## Checkpoint 2: reference-only metric depth
+
+Two fits each receive one number per image from the real photographed owners. One adjusts the frozen inverse-depth intercept. The other multiplies the original depths by the median true-to-predicted owner depth ratio. Both use the same 40,498 sampled owners, wide source pose, predicted rays, source foreground and IDs, and voxel winner rule. The multiplier ranges from 0.526 to 3.917 with median 1.750. Neither method can deploy with its reference-fitted value.
+
+| Depth input with wide source pose | Mean absolute depth error | Owners within half a block | Ordinary photographed owners / exact IDs | Ordinary extras | Common-count photographed owners / exact IDs | Common-count extras |
+| --- | ---: | ---: | ---: | ---: | ---: | ---: |
+| Frozen affine | 41.72 | 124 | 206 / 15 | 9,772 | 196 / 14 | 8,064 |
+| Reference inverse intercept | 14.75 | 2,058 | 872 / 60 | 67,500 | 649 / 53 | 9,303 |
+| Reference multiplier | 2.37 | 10,961 | 2,996 / 149 | 46,184 | 1,089 / 68 | 7,657 |
+
+The multiplier reduces depth error from 38.06 to 1.40 blocks in the 33–64 range and from 54.67 to 4.02 in the 64–96 range. It preserves the existing 70.32% correct ordering for 3.82 million owner pairs whose true depths differ by half to one block. No foreground patch hits the new distance clip in that arm. The inverse-intercept arm requires a positivity bound on nine images, clips 6,625 patches at the far end, and ties 25,744 nearby-depth pairs compared with 1,011 for the control and multiplier.
+
+At common count, the multiplier adds 984 correctly placed photographed owners and loses 91. For exact named owners it adds 63 and loses nine. Ten families improve in owner placements, one is even and skybridge regresses from 34 to 26. The pooled owner gain remains +512 without gabled hall, the highest owner-gain family. The pooled typed-owner gain remains +32 without arcade, the highest typed-owner-gain family. The multiplier raises overall placement F1 from 14.67% to 16.15% at that budget and leaves overall typed coordinate F1 at about 1.15%. The output budget helps distinguish a real ownership gain from the unconstrained arm's large expansion.
+
+**Measured implication.** Better global scale can preserve useful local ordering and recover some exact placements with this decoder. Mean depth alone would miss the extra-block explosion. Even with scale supplied, 68 of 43,017 visible blocks are both placed and named from their own pixels at the common budget. Evidence for predicting the scale from RGB and the remaining gaps in local geometry, placement selection and recognition are separate questions. This oracle compares two scalar mappings and grants truth. [Per-family, range and constraint diagnostics](scale-oracle.json)
+
+## Texture-ruler factorial
+
+The screenshot-only ruler used frozen archived texture charts, projected full-cell sizes and independent source confidence checks to adjust the inverse-depth intercept before assembly. It accepted eight of 24 images. Ten abstained on the predeclared absolute intercept change bound, five lacked sufficient independent support, and one had disagreeing chart estimates. The 16 abstentions replayed the exact affine builds.
+
+| Pose and depth | Ordinary coordinate hits | Ordinary photographed owners / exact IDs | Ordinary extras | Common-count coordinate hits | Common-count photographed owners / exact IDs | Common-count extras |
+| --- | ---: | ---: | ---: | ---: | ---: | ---: |
+| Legacy + affine | 3,383 | 145 / 10 | 11,233 | 3,246 | 142 / 10 | 9,896 |
+| Wide + affine | 4,179 | 206 / 15 | 9,772 | 4,124 | 204 / 15 | 9,018 |
+| Legacy + source ruler | 3,714 | 407 / 26 | 13,926 | 3,077 | 294 / 15 | 10,065 |
+| Wide + source ruler | 4,853 | 628 / 35 | 12,228 | 4,134 | 466 / 24 | 9,008 |
+
+The analysis uses a common count across all four arms and therefore has a different cap from the pose-only or scalar comparisons. For wide pose at that budget, the ruler gained 293 photographed owner placements and lost 31. It kept 13 correctly named owners, gained 11 and lost two. The exact owner-ID increase of nine falls to five when leaving out either arcade or bell tower, the largest contributing families at +4 each. Correct typed coordinates, which can include a wrong source owner, fell by 19. On the four archive validation views, the wide-pose comparison increases photographed owners from six to 29, with two exact named owners on either side.
+
+The eight accepted images cover 3,500 of 40,498 depth-scored photographed owners. Depth MAE is 10.06 → 1.65 blocks there, and half-block accuracy improves from 124 to 774 owners. The 16 abstained images account for 36,998 owners with 44.71-block MAE. Overall MAE moves 41.72 → 40.99. The combined source arm adds 2,456 extras over wide pose at its natural threshold. This supports the usefulness of some source metric anchors and a capped wide-pose/ruler challenger. The gains are too small in typed accuracy and too limited in depth and family coverage for promotion. The tested source correction adjusts an inverse-depth intercept. The stronger reference multiplier is a distinct hypothesis.
+
+The source chart producer took 1,549 CPU wall seconds for 81 charts on 24 images. The cached factorial took 139 seconds, including about 18 seconds of source replay and 121 seconds of scoring. Charts use the pinned archived runtime. [Source chart provenance](charts.receipt.json) · [Compact factorial receipt](factorial.json)
+
+### Reference-only validation of emitted charts
+
+The chart audit assesses the same visible ray on a full-cube reference face after requiring signed-normal agreement. It uses the dominant physical plane and measures owner-weighted metric depth. Of 81 emitted charts, 70 were evaluable on textured support and 41 passed the frozen metric measurement rule. Among 36 source-eligible charts, 32 passed. Some charts exhibited double- or triple-pitch signatures. No reference chart was used to change prediction.
+
+A chart that provides good evidence on one plane can fail the frame-level rule. Rejected frames contain 18 good textured charts, and nine of the ten frames that exceeded the inverse-intercept shift bound have at least one. In the first arcade frame, 1,421 signed-face owners were within half a block and median center-depth error was 0.049 blocks. The rule still abstained because the implied intercept change was too large. The evidence supports testing whether a rank-preserving multiplier can use those anchors on a fresh panel. It does not authorize loosening the intercept threshold on this panel. The audit sees emitted charts only. [Reference chart audit](chart-validation.json)
