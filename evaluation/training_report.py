@@ -1,7 +1,11 @@
 """Score fixed checkpoints on a frozen development cohort and render ownership evidence."""
 import argparse
 from collections import Counter
+from concurrent.futures import ProcessPoolExecutor
+from contextlib import nullcontext
+from functools import partial
 import json
+from multiprocessing import get_context
 from pathlib import Path
 
 import numpy as np
@@ -64,38 +68,61 @@ def summarize(rows):
             "typed_f1": 2*totals["correct_id"]/denom if denom else 1}
 
 
+def score_frame(task, *, root, split, checkpoint, panel_dir, panel_indices):
+    index, entry = task
+    rgb, owners, visible = frame(root, entry, split)
+    build = predict(rgb, checkpoint)
+    result = score(build, visible)
+    traced = trace(build, owners, visible, result["registration"])
+    truth = {tuple(b["xyz_world"]): b["block_id"] for b in visible.values()}
+    row = dict(id=entry["id"], family=entry["family"], **result,
+               own=sum(own for own, _ in traced.values()),
+               own_id=sum(own and material == truth.get(p) for p, (own, material) in traced.items()))
+    texture = None
+    if index in panel_indices:
+        name = entry["id"] + ".png"
+        panel(rgb, owners, visible, traced, panel_dir / name)
+        texture = f"![{entry['id']}]({name})"
+    return row, texture
+
+
+def single_threaded():
+    torch.set_num_threads(1)
+
+
 def main():
     parser = argparse.ArgumentParser()
     for arg in ("root", "snapshot", "out"):
         parser.add_argument("--"+arg, type=Path, required=True)
     parser.add_argument("--checkpoints", nargs="+", type=Path, required=True)
     parser.add_argument("--split", choices=("train", "validation"), default="validation")
+    parser.add_argument("--workers", type=int, default=1, help="Number of CPU workers for per-frame scoring.")
     args = parser.parse_args()
-    torch.set_num_threads(1)
+    if args.workers < 1:
+        parser.error("--workers must be positive")
+    single_threaded()
     args.out.mkdir(parents=True, exist_ok=False)
     frames = json.loads(args.snapshot.read_text())["frames"]
     if not frames or len({e["id"] for e in frames}) != len(frames):
         raise ValueError("Expected distinct cohort frames")
     results = []
     texture = []
-    for checkpoint in args.checkpoints:
-        rows = []
-        for index, entry in enumerate(frames):
-            rgb, owners, visible = frame(args.root, entry, args.split)
-            build = predict(rgb, checkpoint)
-            result = score(build, visible)
-            traced = trace(build, owners, visible, result["registration"])
-            truth = {tuple(b["xyz_world"]): b["block_id"] for b in visible.values()}
-            rows.append(dict(id=entry["id"], family=entry["family"], **result,
-                             own=sum(own for own, _ in traced.values()),
-                             own_id=sum(own and material == truth.get(p)
-                                        for p, (own, material) in traced.items())))
-            if checkpoint == args.checkpoints[-1] and index in (0, len(frames)//2+1):
-                name = entry["id"]+".png"
-                panel(rgb, owners, visible, traced, args.out/name)
-                texture.append(f"![{entry['id']}]({name})")
-        results.append(dict(checkpoint=checkpoint.name, sha256=digest(checkpoint),
-                            **summarize(rows), frames=rows))
+    workers = min(args.workers, len(frames))
+    pool = (ProcessPoolExecutor(max_workers=workers, mp_context=get_context("spawn"), initializer=single_threaded)
+            if workers > 1 else nullcontext())
+    with pool as executor:
+        score_all = executor.map if executor else map
+        for checkpoint in args.checkpoints:
+            panel_indices = (0, len(frames) // 2 + 1) if checkpoint == args.checkpoints[-1] else ()
+            score_one = partial(score_frame, root=args.root, split=args.split, checkpoint=checkpoint,
+                                panel_dir=args.out, panel_indices=panel_indices)
+            rows = []
+            for row, image in score_all(score_one, enumerate(frames)):
+                rows.append(row)
+                if image:
+                    texture.append(image)
+            results.append(dict(checkpoint=checkpoint.name, sha256=digest(checkpoint),
+                                **summarize(rows), frames=rows))
     receipt = dict(snapshot=digest(args.snapshot), split=args.split,
                    torch=str(torch.__version__), checkpoints=results)
     (args.out/"scores.json").write_text(json.dumps(receipt, indent=2)+"\n")

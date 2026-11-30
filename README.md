@@ -23,3 +23,14 @@ The build JSON contains integer positions in a common relative frame, predicted 
 ## Training reports
 
 See the [live training report](https://unrenderer-training-review.vercel.app/pilot-01/) and [reproduction commands](experiments/pilot-01/RUN.md). The dedicated [dataset producer](https://github.com/jeremyepling/unrenderer-dataset-creation) owns capture and labels. First-hit supervision and visual scoring run offline against frozen training and validation manifests.
+
+For a new native fit, use the full producer data root. With CUDA PyTorch and enough GPU memory for the prepared samples, `--device cuda --device-resident` uploads them once. `--loss-report-interval` batches loss transfers and curve writes, while still recording every epoch and flushing on checkpoint epochs. Repeat `--save-epoch` to retain additional weights from the same optimizer run.
+
+```powershell
+$dataRoot = 'D:/MinecraftDatasets/visible-block-training-v1'
+$run = 'runs/native-fit'
+unrenderer-train --root $dataRoot --snapshot datasets/pilot-01/train.json --epochs 40 --native-ownership --device cuda --device-resident --track --loss-report-interval 8 --save-epoch 10 --out "$run/reader.pt"
+python -m evaluation.training_report --root $dataRoot --snapshot datasets/pilot-01/validation.json --checkpoints "$run/reader.epoch-10.pt" "$run/reader.pt" --workers 4 --out "$run/validation"
+```
+
+The trainer defaults to CPU, one-epoch reporting and checkpoints at the existing `--track` milestones. Reports default to one CPU worker. Several workers can speed up larger reports, and a single worker avoids process startup on small reports.
