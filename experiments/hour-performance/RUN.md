@@ -50,6 +50,8 @@ At zero logit the balanced readout links only 1.31% of predicted-foreground adja
 
 The independent Astra Medium review recommended a matched center-depth head on frozen native RGB or Depth Anything V2 spatial features. Earlier work supplied only a scalar depth map. The spatial features reduced median metric depth error against the matched RGB head and frozen affine depth on both folds. At common output counts and the frozen affine translation, the feature head recovered 131 and 118 photographed positions, compared with 230 and 234 for the frozen affine baseline. Correct photographed IDs fell from 32 and 47 to 23 on each fold. Keep the affine baseline and the learned feature head as experimental evidence. [Matched feature probe](DEPTH_FEATURES.md)
 
+A replay split the fitted residual into an image-wide median and a spatial remainder. The median alone preserved the frozen affine near-pair depth order and lowered median depth error on both folds. With common output counts and translation it raised correctly placed and named photographed owners from 32 to 41 on the primary fold and lowered them from 47 to 29 on the secondary fold. The result leaves affine as the reference and supports testing image-wide metric calibration as a simpler candidate. [Residual replay](DEPTH_RESIDUAL.md)
+
 ## Reproduce
 
 ```powershell

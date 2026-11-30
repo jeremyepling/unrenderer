@@ -1,0 +1,3056 @@
+{
+  "raw_scores_sha256": "d3a2b976116817b75f60860cf4355b7a9ebdc6ad46ba99073fe414f393f7f20b",
+  "original_probe_sha256": "9840ef6f996cb34adbffed81de398657358137933ed6a68ce660cce94f710e3c",
+  "head_checkpoint_sha256": "dc4ab975fa52fd7ae7787b1dbce6017183f342e4dc7dda507bc6c0cfb4a566da",
+  "code_sha256": {
+    "decomposition": "9bfe8cea8aca8f06e80deb535437be0bf8e104b809a105bfee4a39b74707c4a6",
+    "evaluation": "da6546d6dc6a647577d9d9ed52891ac1c3040b0726c9c3145f4cad8dc7263fc1"
+  },
+  "optimization_updates": 0,
+  "elapsed_seconds": 63.72282929997891,
+  "method": "Compare the source-predicted foreground median residual and the zero-median spatial remainder over the same frozen affine field, using the original positive depth clamp.",
+  "frame_count_fields": [
+    "correct",
+    "missing",
+    "extras",
+    "correct_id",
+    "own",
+    "own_id"
+  ],
+  "folds": {
+    "primary": {
+      "producer_split": "train",
+      "frames": [
+        {
+          "id": "screen-wall-07-v0-p0-near-frontal-afternoon",
+          "family": "screen-wall",
+          "equal_output_count": 570,
+          "build_sha256": {
+            "learned_depth": "a10b4a3f5f29cb419e805e917e12c8642ce3cf3a9dac6b5ae2e70e0818504475",
+            "v1_global_affine": "7f7f4d22712cd355dbb19606c3b3004d0364a8a199b4e1cedce2eeec465030ef",
+            "depth_anything_v2_residual": "352e806b4773a4e5a295525b873755e3129837f2473068118b5825ffc7b263cf",
+            "v2_foreground_median_residual": "9a3f5f52dc6a3a00cc2f33be958e27712c8277942c424e3884fc96ae64c41e18",
+            "v2_zero_median_spatial_residual": "c404f3fe3234c6fefbbca4546cca65fb18ce7cbc78ed23aae6e4e4ce43b1942d"
+          }
+        },
+        {
+          "id": "screen-wall-18-v1-p1-left-afternoon",
+          "family": "screen-wall",
+          "equal_output_count": 638,
+          "build_sha256": {
+            "learned_depth": "dcd16a23ab025c054801a2c494826d91899b08db43fe13cbfd3781bce4358b7f",
+            "v1_global_affine": "496cbe6004d0a244d0ae98a9d324833d13267f8633fad7a4b4a4e669a97029ea",
+            "depth_anything_v2_residual": "c54352371ed4c9c51791362693366349f081549ffc0669c39d35ca0bf37f88d2",
+            "v2_foreground_median_residual": "68953bc6d4c2ab10d7d6c5717eb1ea7d9ecaf622b90469b2e9bbf11cab741611",
+            "v2_zero_median_spatial_residual": "f6f8ea95372b88d0766009c48417516b89718069fb652f6545c20a414a767c3f"
+          }
+        },
+        {
+          "id": "zigzag-wall-07-v0-p0-near-frontal-afternoon",
+          "family": "zigzag-wall",
+          "equal_output_count": 464,
+          "build_sha256": {
+            "learned_depth": "f7aa9a0ab919c751357e1ffcf158c6d2570d336f52a7c50076dc7f153b142842",
+            "v1_global_affine": "c18e394e8821b3fe04ff7066cc414a0f6d19d7bff6c47c7d75954eb976844175",
+            "depth_anything_v2_residual": "746f9ed76516da3c6fff898856c82b8f9b2787a4de286e3d622cd7d435994ccf",
+            "v2_foreground_median_residual": "5e32f7cad1e348078e441ded6dd4d147d5763a3016b119dbe8e91c92a4c9f1db",
+            "v2_zero_median_spatial_residual": "f173c982ae7532316a9d7853ef07a23184978947f7bf9e288acce074cc33acd9"
+          }
+        },
+        {
+          "id": "zigzag-wall-18-v1-p1-left-afternoon",
+          "family": "zigzag-wall",
+          "equal_output_count": 803,
+          "build_sha256": {
+            "learned_depth": "f045d63c1dd52fe44ccca8e52de51ab89b926969e3e11c5d61e82d7393f08a4e",
+            "v1_global_affine": "5650d50393fbe52ecf35e4b3f21b85be9ec4ef2df4173cf8cd47192ad93aa848",
+            "depth_anything_v2_residual": "aa72245af4c02bbe3e19b14ec47da2bb2e63e1bf85b74491a9bff72fe0a992c3",
+            "v2_foreground_median_residual": "b7730e934fb495ffd28f35faa53bd028710b0b658586dad752ac6ab5baa9b06f",
+            "v2_zero_median_spatial_residual": "d34688fcf104591d1bc37941e646ac47769bbe9d3028e285c2bcc640c105b2c3"
+          }
+        },
+        {
+          "id": "offset-piers-07-v0-p0-near-frontal-afternoon",
+          "family": "offset-piers",
+          "equal_output_count": 559,
+          "build_sha256": {
+            "learned_depth": "61888c7d1110750c4f1e555704c61730b9aa49ce9adbbbd7e9b77a0524968646",
+            "v1_global_affine": "977f2cac2c8fed8ffcbebffeeb41b6ab8052ebdda3daac06097a0e0fea5eb2c5",
+            "depth_anything_v2_residual": "9cca9cbfb528a758529776fccb9916a3dd7d16292d3bafa325c7b4ef86132b66",
+            "v2_foreground_median_residual": "1d99be6bbb7bd45475fe252002120db861c29dfe8ef7d898b19f33626c66cd0b",
+            "v2_zero_median_spatial_residual": "11b187e9dc6e7e9259dbdcda554bd0f3eefbcd0df5005375a6f14ab8bdbdbe3b"
+          }
+        },
+        {
+          "id": "offset-piers-18-v1-p1-left-afternoon",
+          "family": "offset-piers",
+          "equal_output_count": 753,
+          "build_sha256": {
+            "learned_depth": "9ad5bfcbceed23bf13b0d5d4c4f82a2b39b26fd56bf5fda728cd46053092bfe3",
+            "v1_global_affine": "c15534228fed02e18bf5fba635ad325857ab515737e6ef1463f80e549b219e02",
+            "depth_anything_v2_residual": "a4599d9f57d34c821e20d2be82e271b5cc72a6e56b016407a9440a27b079e9e2",
+            "v2_foreground_median_residual": "e1a11a1a9f8157c6201f7d3ed59a4d1aa85049f621389f61744d8d8cc53f446d",
+            "v2_zero_median_spatial_residual": "90f4cfc13bb937816a5f53f4c25d74074fae795a5792761498d017185f0238e3"
+          }
+        },
+        {
+          "id": "cantilever-balcony-07-v0-p0-near-frontal-afternoon",
+          "family": "cantilever-balcony",
+          "equal_output_count": 711,
+          "build_sha256": {
+            "learned_depth": "d0e33b28e4e8df1e85436880e6a6129f03738c1fd34d744aeb6b799d0d6b716e",
+            "v1_global_affine": "b3c5b84f9cd52288b44fb9c118b9eac06029c86e2f2c35b12532a1d4c71b773c",
+            "depth_anything_v2_residual": "d650fef8c7595a6faacd92709fa69d4c84513c14225104cb32cdfedcb0c793aa",
+            "v2_foreground_median_residual": "781c1d125404b8883114d1cdc3d387db06bff5209b2516ed4d1c4f32c0dcb3ee",
+            "v2_zero_median_spatial_residual": "cb86d4f5dca4156258e32586e416be508e573ce27f3de4759b9964ec1121e093"
+          }
+        },
+        {
+          "id": "cantilever-balcony-18-v1-p1-left-afternoon",
+          "family": "cantilever-balcony",
+          "equal_output_count": 553,
+          "build_sha256": {
+            "learned_depth": "0d9a4f01bb26098fc6d1cd08ab455f01b67f6935c8966dab748fd0942c02a608",
+            "v1_global_affine": "7618c1e918b74b33e655cb88d4c7f9e572c62e6c2e74020bd17caab754157c7f",
+            "depth_anything_v2_residual": "f8448edc10e72f640d113164903c82ad059020f92a7ca539caf93a63fc952e3d",
+            "v2_foreground_median_residual": "0fb01509c2e181cbdfd95224b30607930dae36ae590311f1ecbb7d7e86ab35b1",
+            "v2_zero_median_spatial_residual": "2ebfb11e42bd6e2359f604f738a9de713d6f22acfae8aa8d37730cdcf167501f"
+          }
+        },
+        {
+          "id": "hip-roof-07-v0-p0-near-frontal-afternoon",
+          "family": "hip-roof",
+          "equal_output_count": 384,
+          "build_sha256": {
+            "learned_depth": "7440047cb3a16c9804ff617f0e67236a01a8941cd75088ad40193bf03960003a",
+            "v1_global_affine": "abf4295ab007b4efd102a4ceb53f5d2463af5c022741172c0206e3391303e0f6",
+            "depth_anything_v2_residual": "2c7c90331543928a2a44ae2d4994d7361b78a151eb60c50a8b602909762de543",
+            "v2_foreground_median_residual": "48a23de7d52764b8b0bd943000a058db6180a19f55ad77e65741b0d8a0d6c758",
+            "v2_zero_median_spatial_residual": "b9ffdf21a527482618058ceebff441223390809b5a85ac0cd1f094cb4dbcc05e"
+          }
+        },
+        {
+          "id": "hip-roof-18-v1-p1-left-afternoon",
+          "family": "hip-roof",
+          "equal_output_count": 669,
+          "build_sha256": {
+            "learned_depth": "268248b5380ccbd2ef5cb9637779b4a2d65b53941560a504cb39e04c712aaebc",
+            "v1_global_affine": "325c00f4382d3878ef60073d91fbdc6d03488ec8a5246de4d3da7b060e0630c4",
+            "depth_anything_v2_residual": "29c02b5204294bbe35fec4c9fc25e2604d6e1f208d882f2fea9776bc19a6998c",
+            "v2_foreground_median_residual": "63c02d9a5a44ca8a484977ff1edae6f48c8fc3dbbc30c5ae30a956573f46c80b",
+            "v2_zero_median_spatial_residual": "2a95e09e3f8213b8f3289e4ce632c07e5eb1f9d4e56ffdb97983f04ab4daf64d"
+          }
+        },
+        {
+          "id": "covered-bridge-07-v0-p0-near-frontal-afternoon",
+          "family": "covered-bridge",
+          "equal_output_count": 609,
+          "build_sha256": {
+            "learned_depth": "4075bbe38a8d674b6dbec171d53b57baaf3e8436039f6fa3e7d2c08102832b83",
+            "v1_global_affine": "6a4cceef3c5b3a211e63b1424db82822b3b2e6d95d24b0f2bffb04972387e558",
+            "depth_anything_v2_residual": "9b0e17b6b6b3a02e8ea794a2bda540bcd46f924dff318fb4392c3ada810dec76",
+            "v2_foreground_median_residual": "9347d08286d96576a5d350c9ed2bbc52c16e98ba41141cebd599913cdeee7146",
+            "v2_zero_median_spatial_residual": "8728b2efd727669a945cedb1f72130f51fa5a747ff054c64deaff9ca0e134744"
+          }
+        },
+        {
+          "id": "covered-bridge-18-v1-p1-left-afternoon",
+          "family": "covered-bridge",
+          "equal_output_count": 573,
+          "build_sha256": {
+            "learned_depth": "a44191a47138354f019321fd05f80a6071771fefb47a57dc6475b1e3578e0a20",
+            "v1_global_affine": "8e7e671d7308ec82ca2164b09bb23b2748ae7dc2bf8b0623b0fab47e6847139a",
+            "depth_anything_v2_residual": "330354100535fbc7ba0c9a4bc15ef15bce3ccaee3772905355b79e026ff34c6f",
+            "v2_foreground_median_residual": "583d98e6799a1ad70c0f2d935930d8479875cb603c99c62e70c8261e13c04018",
+            "v2_zero_median_spatial_residual": "23286ddfdfac0c19b5a60add9b3ccc47649a3ada0598945e72003d44666917b3"
+          }
+        },
+        {
+          "id": "staggered-pavilions-07-v0-p0-near-frontal-afternoon",
+          "family": "staggered-pavilions",
+          "equal_output_count": 400,
+          "build_sha256": {
+            "learned_depth": "6c5b203b12ef756a24fdd5abe6a80e1844e500b2a91f223937f32fce8705bf6b",
+            "v1_global_affine": "0eb845a4a0ae6115e989b452065088d0a5ec5252385d80e8ee72e884a1caf3de",
+            "depth_anything_v2_residual": "dd6642a21b466033870bbbfe89239a580ffaf286e60add857cef6775518eb052",
+            "v2_foreground_median_residual": "5f4a95641bda294fab2f0f823de53ed0f91231050fe9516366095ccd9ece1ffb",
+            "v2_zero_median_spatial_residual": "e2a10b4e849afb689895bcbc3e0295f4ddeb25002a4dc41c754d21c001475805"
+          }
+        },
+        {
+          "id": "staggered-pavilions-18-v1-p1-left-afternoon",
+          "family": "staggered-pavilions",
+          "equal_output_count": 601,
+          "build_sha256": {
+            "learned_depth": "9a78fd13b78e5703e7c1451f5466e9979f1f32c49ba339bf6a018f029e21ea11",
+            "v1_global_affine": "65f654fd4722130f3b1f3e1e8fd90faad806e3912bffed20e5eda2fa082709c6",
+            "depth_anything_v2_residual": "8e8c023172397862202c47e0f2f5f0963d7451d4ba4f0742d5698873433524ea",
+            "v2_foreground_median_residual": "da9109f4dca710e10705996c285ebf1e634e4666efcb2b184438ba5413c1fc02",
+            "v2_zero_median_spatial_residual": "5bf6836e28a258f6b64b645ddf3b69b4e080e34836c2cec7e99d8c8c2e5ede54"
+          }
+        },
+        {
+          "id": "staggered-monuments-07-v0-p0-near-frontal-afternoon",
+          "family": "staggered-monuments",
+          "equal_output_count": 314,
+          "build_sha256": {
+            "learned_depth": "d0893159b0be8900b88248e6ac50ed47d867287b4f45c341e527f2477b368369",
+            "v1_global_affine": "23e7547df37159a3ea02d9dc561e35ac8b8c2d57eb59e89bf2f781ac3c186680",
+            "depth_anything_v2_residual": "2f417e7d91f4ddcc1e48e4072e574ed0307f93a126359aaaa717cb87a1d9ae8b",
+            "v2_foreground_median_residual": "558bdd249fcf74b09dcf7f076ca2f6995fc755570f76ec04f924166f00bf7c77",
+            "v2_zero_median_spatial_residual": "3f8f99b59455e42d7984368741ab86ef97d5955ec8b172a70ca175abf95b2482"
+          }
+        },
+        {
+          "id": "staggered-monuments-18-v1-p1-left-afternoon",
+          "family": "staggered-monuments",
+          "equal_output_count": 245,
+          "build_sha256": {
+            "learned_depth": "53f134b783cecb2628e709642fab1a07fd39b1cffe8e3a8e8477ce491105f286",
+            "v1_global_affine": "d2b0d1865b15829b2fed3b841b7bfa21f445bc8ddea86baa150ba9e988cfd500",
+            "depth_anything_v2_residual": "1869e232427a39e691fda3f02d4a34abf37651f6c7349f0636db346d04033f84",
+            "v2_foreground_median_residual": "4513a3e4689ad27f9311078b9b39506c3a72004ccf0ca9fec8880d53f34203f7",
+            "v2_zero_median_spatial_residual": "746a3d0060d905a6a41e25e931e3839ea090cada243ccd2d41de6749806b4833"
+          }
+        }
+      ],
+      "foreground_residual_median_blocks": {
+        "screen-wall-07-v0-p0-near-frontal-afternoon": -1.3341373205184937,
+        "screen-wall-18-v1-p1-left-afternoon": 0.24399685859680176,
+        "zigzag-wall-07-v0-p0-near-frontal-afternoon": -1.35911226272583,
+        "zigzag-wall-18-v1-p1-left-afternoon": 1.329098105430603,
+        "offset-piers-07-v0-p0-near-frontal-afternoon": -1.407663106918335,
+        "offset-piers-18-v1-p1-left-afternoon": 2.6883490085601807,
+        "cantilever-balcony-07-v0-p0-near-frontal-afternoon": -1.9488780498504639,
+        "cantilever-balcony-18-v1-p1-left-afternoon": 1.607172966003418,
+        "hip-roof-07-v0-p0-near-frontal-afternoon": -1.0533618927001953,
+        "hip-roof-18-v1-p1-left-afternoon": 1.957749605178833,
+        "covered-bridge-07-v0-p0-near-frontal-afternoon": -2.5787100791931152,
+        "covered-bridge-18-v1-p1-left-afternoon": 0.6224385499954224,
+        "staggered-pavilions-07-v0-p0-near-frontal-afternoon": -1.286487102508545,
+        "staggered-pavilions-18-v1-p1-left-afternoon": 3.188920021057129,
+        "staggered-monuments-07-v0-p0-near-frontal-afternoon": -1.444040298461914,
+        "staggered-monuments-18-v1-p1-left-afternoon": 2.264655590057373
+      },
+      "arms": {
+        "learned_depth": {
+          "owner_depth": {
+            "owner_count": 4305,
+            "within_half_block": 340,
+            "median_absolute_error_blocks": 3.4528451364825514,
+            "median_bias_blocks": -1.3122335931193625,
+            "near_depth_pair_order": {
+              "pairs": 61928,
+              "correct": 33069,
+              "tied": 0,
+              "accuracy": 0.5339910864229428
+            }
+          },
+          "candidate_owners": {
+            "ordinary_shift": {
+              "owners": 4305,
+              "any_exact_xyz": 380,
+              "any_exact_xyz_and_id": 89
+            },
+            "affine_shift": {
+              "owners": 4305,
+              "any_exact_xyz": 121,
+              "any_exact_xyz_and_id": 11
+            }
+          },
+          "builds": {
+            "ordinary": {
+              "summary": {
+                "correct": 1594,
+                "missing": 2971,
+                "extras": 7614,
+                "correct_id": 193,
+                "own": 137,
+                "own_id": 33,
+                "placement_f1": 0.23146736368256735,
+                "typed_f1": 0.028025847672983373
+              },
+              "family_counts": {
+                "cantilever-balcony": [195, 452, 1069, 4, 26, 0],
+                "covered-bridge": [158, 238, 1109, 3, 11, 0],
+                "hip-roof": [226, 501, 827, 14, 18, 1],
+                "offset-piers": [289, 170, 1023, 25, 10, 6],
+                "screen-wall": [216, 402, 992, 82, 55, 26],
+                "staggered-monuments": [51, 109, 592, 3, 10, 0],
+                "staggered-pavilions": [259, 912, 742, 45, 6, 0],
+                "zigzag-wall": [200, 187, 1260, 17, 1, 0]
+              },
+              "frame_counts": [
+                [97, 209, 473, 46, 47, 24],
+                [119, 193, 519, 36, 8, 2],
+                [68, 81, 589, 9, 0, 0],
+                [132, 106, 671, 8, 1, 0],
+                [97, 66, 462, 20, 9, 6],
+                [192, 104, 561, 5, 1, 0],
+                [76, 195, 635, 1, 1, 0],
+                [119, 257, 434, 3, 25, 0],
+                [93, 209, 291, 12, 1, 0],
+                [133, 292, 536, 2, 17, 1],
+                [84, 80, 610, 0, 5, 0],
+                [74, 158, 499, 3, 6, 0],
+                [75, 372, 325, 20, 0, 0],
+                [184, 540, 417, 25, 6, 0],
+                [24, 49, 374, 0, 7, 0],
+                [27, 60, 218, 3, 3, 0]
+              ],
+              "frame_registrations": [
+                [5009, 142, 16],
+                [6144, 157, 10],
+                [400, 155, 13],
+                [1532, 156, 6],
+                [8071, 155, 9],
+                [9228, 160, 11],
+                [3457, 144, 17],
+                [4610, 151, 13],
+                [11141, 156, 8],
+                [12300, 162, 17],
+                [6529, 148, 13],
+                [7681, 151, 12],
+                [1931, 158, 12],
+                [3074, 150, 15],
+                [9598, 155, 10],
+                [10759, 155, 12]
+              ]
+            },
+            "equal_output": {
+              "summary": {
+                "correct": 1573,
+                "missing": 2992,
+                "extras": 7273,
+                "correct_id": 189,
+                "own": 134,
+                "own_id": 33,
+                "placement_f1": 0.23458355081649393,
+                "typed_f1": 0.028185817612407724
+              },
+              "family_counts": {
+                "cantilever-balcony": [195, 452, 1069, 4, 26, 0],
+                "covered-bridge": [154, 242, 1028, 3, 11, 0],
+                "hip-roof": [226, 501, 827, 14, 18, 1],
+                "offset-piers": [289, 170, 1023, 25, 10, 6],
+                "screen-wall": [216, 402, 992, 82, 55, 26],
+                "staggered-monuments": [47, 113, 512, 3, 7, 0],
+                "staggered-pavilions": [259, 912, 742, 45, 6, 0],
+                "zigzag-wall": [187, 200, 1080, 13, 1, 0]
+              },
+              "frame_counts": [
+                [97, 209, 473, 46, 47, 24],
+                [119, 193, 519, 36, 8, 2],
+                [55, 94, 409, 5, 0, 0],
+                [132, 106, 671, 8, 1, 0],
+                [97, 66, 462, 20, 9, 6],
+                [192, 104, 561, 5, 1, 0],
+                [76, 195, 635, 1, 1, 0],
+                [119, 257, 434, 3, 25, 0],
+                [93, 209, 291, 12, 1, 0],
+                [133, 292, 536, 2, 17, 1],
+                [80, 84, 529, 0, 5, 0],
+                [74, 158, 499, 3, 6, 0],
+                [75, 372, 325, 20, 0, 0],
+                [184, 540, 417, 25, 6, 0],
+                [20, 53, 294, 0, 4, 0],
+                [27, 60, 218, 3, 3, 0]
+              ],
+              "frame_registrations": [
+                [5009, 142, 16],
+                [6144, 157, 10],
+                [400, 155, 13],
+                [1532, 156, 6],
+                [8071, 155, 9],
+                [9228, 160, 11],
+                [3457, 144, 17],
+                [4610, 151, 13],
+                [11141, 156, 8],
+                [12300, 162, 17],
+                [6529, 148, 13],
+                [7681, 151, 12],
+                [1931, 158, 12],
+                [3074, 150, 15],
+                [9598, 155, 10],
+                [10759, 155, 12]
+              ]
+            },
+            "affine_shift": {
+              "summary": {
+                "correct": 740,
+                "missing": 3825,
+                "extras": 8468,
+                "correct_id": 78,
+                "own": 51,
+                "own_id": 6,
+                "placement_f1": 0.10745661802076527,
+                "typed_f1": 0.011326508385972555
+              },
+              "family_counts": {
+                "cantilever-balcony": [109, 538, 1155, 7, 16, 0],
+                "covered-bridge": [116, 280, 1151, 2, 14, 0],
+                "hip-roof": [146, 581, 907, 8, 15, 0],
+                "offset-piers": [108, 351, 1204, 17, 1, 1],
+                "screen-wall": [69, 549, 1139, 16, 4, 4],
+                "staggered-monuments": [27, 133, 616, 0, 0, 0],
+                "staggered-pavilions": [106, 1065, 895, 20, 0, 0],
+                "zigzag-wall": [59, 328, 1401, 8, 1, 1]
+              },
+              "frame_counts": [
+                [41, 265, 529, 14, 4, 4],
+                [28, 284, 610, 2, 0, 0],
+                [28, 121, 629, 8, 1, 1],
+                [31, 207, 772, 0, 0, 0],
+                [16, 147, 543, 16, 1, 1],
+                [92, 204, 661, 1, 0, 0],
+                [28, 243, 683, 1, 0, 0],
+                [81, 295, 472, 6, 16, 0],
+                [24, 278, 360, 5, 0, 0],
+                [122, 303, 547, 3, 15, 0],
+                [57, 107, 637, 0, 11, 0],
+                [59, 173, 514, 2, 3, 0],
+                [12, 435, 388, 6, 0, 0],
+                [94, 630, 507, 14, 0, 0],
+                [6, 67, 392, 0, 0, 0],
+                [21, 66, 224, 0, 0, 0]
+              ],
+              "frame_registrations": [
+                [5009, 143, 18],
+                [6143, 158, 15],
+                [394, 155, 14],
+                [1534, 156, 10],
+                [8072, 153, 14],
+                [9225, 158, 13],
+                [3455, 143, 15],
+                [4609, 152, 14],
+                [11142, 157, 9],
+                [12299, 161, 16],
+                [6528, 149, 12],
+                [7680, 151, 13],
+                [1926, 158, 16],
+                [3076, 147, 12],
+                [9598, 155, 18],
+                [10754, 155, 19]
+              ]
+            },
+            "equal_output_affine_shift": {
+              "summary": {
+                "correct": 730,
+                "missing": 3835,
+                "extras": 8116,
+                "correct_id": 77,
+                "own": 51,
+                "own_id": 6,
+                "placement_f1": 0.10886585638654836,
+                "typed_f1": 0.011483110879129073
+              },
+              "family_counts": {
+                "cantilever-balcony": [109, 538, 1155, 7, 16, 0],
+                "covered-bridge": [114, 282, 1068, 2, 14, 0],
+                "hip-roof": [146, 581, 907, 8, 15, 0],
+                "offset-piers": [108, 351, 1204, 17, 1, 1],
+                "screen-wall": [69, 549, 1139, 16, 4, 4],
+                "staggered-monuments": [27, 133, 532, 0, 0, 0],
+                "staggered-pavilions": [106, 1065, 895, 20, 0, 0],
+                "zigzag-wall": [51, 336, 1216, 7, 1, 1]
+              },
+              "frame_counts": [
+                [41, 265, 529, 14, 4, 4],
+                [28, 284, 610, 2, 0, 0],
+                [20, 129, 444, 7, 1, 1],
+                [31, 207, 772, 0, 0, 0],
+                [16, 147, 543, 16, 1, 1],
+                [92, 204, 661, 1, 0, 0],
+                [28, 243, 683, 1, 0, 0],
+                [81, 295, 472, 6, 16, 0],
+                [24, 278, 360, 5, 0, 0],
+                [122, 303, 547, 3, 15, 0],
+                [55, 109, 554, 0, 11, 0],
+                [59, 173, 514, 2, 3, 0],
+                [12, 435, 388, 6, 0, 0],
+                [94, 630, 507, 14, 0, 0],
+                [6, 67, 308, 0, 0, 0],
+                [21, 66, 224, 0, 0, 0]
+              ],
+              "frame_registrations": [
+                [5009, 143, 18],
+                [6143, 158, 15],
+                [394, 155, 14],
+                [1534, 156, 10],
+                [8072, 153, 14],
+                [9225, 158, 13],
+                [3455, 143, 15],
+                [4609, 152, 14],
+                [11142, 157, 9],
+                [12299, 161, 16],
+                [6528, 149, 12],
+                [7680, 151, 13],
+                [1926, 158, 16],
+                [3076, 147, 12],
+                [9598, 155, 18],
+                [10754, 155, 19]
+              ]
+            }
+          }
+        },
+        "v1_global_affine": {
+          "owner_depth": {
+            "owner_count": 4305,
+            "within_half_block": 347,
+            "median_absolute_error_blocks": 2.7122193165473387,
+            "median_bias_blocks": 1.296310179267607,
+            "near_depth_pair_order": {
+              "pairs": 61928,
+              "correct": 45381,
+              "tied": 0,
+              "accuracy": 0.7328026094819791
+            }
+          },
+          "candidate_owners": {
+            "ordinary_shift": {
+              "owners": 4305,
+              "any_exact_xyz": 662,
+              "any_exact_xyz_and_id": 124
+            },
+            "affine_shift": {
+              "owners": 4305,
+              "any_exact_xyz": 662,
+              "any_exact_xyz_and_id": 124
+            }
+          },
+          "builds": {
+            "ordinary": {
+              "summary": {
+                "correct": 2109,
+                "missing": 2456,
+                "extras": 9207,
+                "correct_id": 307,
+                "own": 257,
+                "own_id": 35,
+                "placement_f1": 0.2656004029972924,
+                "typed_f1": 0.038662552735973806
+              },
+              "family_counts": {
+                "cantilever-balcony": [363, 284, 1374, 20, 33, 1],
+                "covered-bridge": [184, 212, 1317, 0, 17, 0],
+                "hip-roof": [329, 398, 958, 63, 65, 3],
+                "offset-piers": [299, 160, 1389, 54, 14, 6],
+                "screen-wall": [242, 376, 1498, 70, 44, 16],
+                "staggered-monuments": [67, 93, 547, 2, 20, 2],
+                "staggered-pavilions": [378, 793, 1023, 72, 45, 4],
+                "zigzag-wall": [247, 140, 1101, 26, 19, 3]
+              },
+              "frame_counts": [
+                [118, 188, 798, 39, 22, 9],
+                [124, 188, 700, 31, 22, 7],
+                [84, 65, 423, 12, 13, 3],
+                [163, 75, 678, 14, 6, 0],
+                [101, 62, 720, 53, 11, 6],
+                [198, 98, 669, 1, 3, 0],
+                [159, 112, 838, 1, 18, 0],
+                [204, 172, 536, 19, 15, 1],
+                [142, 160, 420, 31, 34, 3],
+                [187, 238, 538, 32, 31, 0],
+                [79, 85, 623, 0, 11, 0],
+                [105, 127, 694, 0, 6, 0],
+                [136, 311, 521, 35, 14, 0],
+                [242, 482, 502, 37, 31, 4],
+                [30, 43, 299, 0, 9, 0],
+                [37, 50, 248, 2, 11, 2]
+              ],
+              "frame_registrations": [
+                [5009, 143, 18],
+                [6143, 158, 15],
+                [394, 155, 14],
+                [1534, 156, 10],
+                [8072, 153, 14],
+                [9225, 158, 13],
+                [3455, 143, 15],
+                [4609, 152, 14],
+                [11142, 157, 9],
+                [12299, 161, 16],
+                [6528, 149, 12],
+                [7680, 151, 13],
+                [1926, 158, 16],
+                [3076, 147, 12],
+                [9598, 155, 18],
+                [10754, 155, 19]
+              ]
+            },
+            "equal_output": {
+              "summary": {
+                "correct": 1881,
+                "missing": 2684,
+                "extras": 6965,
+                "correct_id": 279,
+                "own": 229,
+                "own_id": 32,
+                "placement_f1": 0.2805159943330102,
+                "typed_f1": 0.04160763552307807
+              },
+              "family_counts": {
+                "cantilever-balcony": [331, 316, 933, 16, 33, 1],
+                "covered-bridge": [167, 229, 1015, 0, 14, 0],
+                "hip-roof": [294, 433, 759, 62, 60, 2],
+                "offset-piers": [271, 188, 1041, 50, 14, 6],
+                "screen-wall": [200, 418, 1008, 64, 33, 14],
+                "staggered-monuments": [61, 99, 498, 2, 19, 2],
+                "staggered-pavilions": [313, 858, 688, 60, 37, 4],
+                "zigzag-wall": [244, 143, 1023, 25, 19, 3]
+              },
+              "frame_counts": [
+                [92, 214, 478, 33, 16, 7],
+                [108, 204, 530, 31, 17, 7],
+                [81, 68, 383, 11, 13, 3],
+                [163, 75, 640, 14, 6, 0],
+                [79, 84, 480, 49, 11, 6],
+                [192, 104, 561, 1, 3, 0],
+                [144, 127, 567, 0, 18, 0],
+                [187, 189, 366, 16, 15, 1],
+                [119, 183, 265, 30, 29, 2],
+                [175, 250, 494, 32, 31, 0],
+                [72, 92, 537, 0, 10, 0],
+                [95, 137, 478, 0, 4, 0],
+                [96, 351, 304, 27, 9, 0],
+                [217, 507, 384, 33, 28, 4],
+                [30, 43, 284, 0, 9, 0],
+                [31, 56, 214, 2, 10, 2]
+              ],
+              "frame_registrations": [
+                [5009, 143, 18],
+                [6143, 158, 15],
+                [394, 155, 14],
+                [1534, 156, 10],
+                [8072, 153, 14],
+                [9225, 158, 13],
+                [3455, 143, 15],
+                [4609, 152, 14],
+                [11142, 157, 9],
+                [12299, 161, 16],
+                [6528, 149, 12],
+                [7680, 151, 13],
+                [1926, 158, 16],
+                [3076, 147, 12],
+                [9598, 155, 18],
+                [10754, 155, 19]
+              ]
+            },
+            "affine_shift": {
+              "summary": {
+                "correct": 2109,
+                "missing": 2456,
+                "extras": 9207,
+                "correct_id": 307,
+                "own": 257,
+                "own_id": 35,
+                "placement_f1": 0.2656004029972924,
+                "typed_f1": 0.038662552735973806
+              },
+              "family_counts": {
+                "cantilever-balcony": [363, 284, 1374, 20, 33, 1],
+                "covered-bridge": [184, 212, 1317, 0, 17, 0],
+                "hip-roof": [329, 398, 958, 63, 65, 3],
+                "offset-piers": [299, 160, 1389, 54, 14, 6],
+                "screen-wall": [242, 376, 1498, 70, 44, 16],
+                "staggered-monuments": [67, 93, 547, 2, 20, 2],
+                "staggered-pavilions": [378, 793, 1023, 72, 45, 4],
+                "zigzag-wall": [247, 140, 1101, 26, 19, 3]
+              },
+              "frame_counts": [
+                [118, 188, 798, 39, 22, 9],
+                [124, 188, 700, 31, 22, 7],
+                [84, 65, 423, 12, 13, 3],
+                [163, 75, 678, 14, 6, 0],
+                [101, 62, 720, 53, 11, 6],
+                [198, 98, 669, 1, 3, 0],
+                [159, 112, 838, 1, 18, 0],
+                [204, 172, 536, 19, 15, 1],
+                [142, 160, 420, 31, 34, 3],
+                [187, 238, 538, 32, 31, 0],
+                [79, 85, 623, 0, 11, 0],
+                [105, 127, 694, 0, 6, 0],
+                [136, 311, 521, 35, 14, 0],
+                [242, 482, 502, 37, 31, 4],
+                [30, 43, 299, 0, 9, 0],
+                [37, 50, 248, 2, 11, 2]
+              ],
+              "frame_registrations": [
+                [5009, 143, 18],
+                [6143, 158, 15],
+                [394, 155, 14],
+                [1534, 156, 10],
+                [8072, 153, 14],
+                [9225, 158, 13],
+                [3455, 143, 15],
+                [4609, 152, 14],
+                [11142, 157, 9],
+                [12299, 161, 16],
+                [6528, 149, 12],
+                [7680, 151, 13],
+                [1926, 158, 16],
+                [3076, 147, 12],
+                [9598, 155, 18],
+                [10754, 155, 19]
+              ]
+            },
+            "equal_output_affine_shift": {
+              "summary": {
+                "correct": 1881,
+                "missing": 2684,
+                "extras": 6965,
+                "correct_id": 279,
+                "own": 229,
+                "own_id": 32,
+                "placement_f1": 0.2805159943330102,
+                "typed_f1": 0.04160763552307807
+              },
+              "family_counts": {
+                "cantilever-balcony": [331, 316, 933, 16, 33, 1],
+                "covered-bridge": [167, 229, 1015, 0, 14, 0],
+                "hip-roof": [294, 433, 759, 62, 60, 2],
+                "offset-piers": [271, 188, 1041, 50, 14, 6],
+                "screen-wall": [200, 418, 1008, 64, 33, 14],
+                "staggered-monuments": [61, 99, 498, 2, 19, 2],
+                "staggered-pavilions": [313, 858, 688, 60, 37, 4],
+                "zigzag-wall": [244, 143, 1023, 25, 19, 3]
+              },
+              "frame_counts": [
+                [92, 214, 478, 33, 16, 7],
+                [108, 204, 530, 31, 17, 7],
+                [81, 68, 383, 11, 13, 3],
+                [163, 75, 640, 14, 6, 0],
+                [79, 84, 480, 49, 11, 6],
+                [192, 104, 561, 1, 3, 0],
+                [144, 127, 567, 0, 18, 0],
+                [187, 189, 366, 16, 15, 1],
+                [119, 183, 265, 30, 29, 2],
+                [175, 250, 494, 32, 31, 0],
+                [72, 92, 537, 0, 10, 0],
+                [95, 137, 478, 0, 4, 0],
+                [96, 351, 304, 27, 9, 0],
+                [217, 507, 384, 33, 28, 4],
+                [30, 43, 284, 0, 9, 0],
+                [31, 56, 214, 2, 10, 2]
+              ],
+              "frame_registrations": [
+                [5009, 143, 18],
+                [6143, 158, 15],
+                [394, 155, 14],
+                [1534, 156, 10],
+                [8072, 153, 14],
+                [9225, 158, 13],
+                [3455, 143, 15],
+                [4609, 152, 14],
+                [11142, 157, 9],
+                [12299, 161, 16],
+                [6528, 149, 12],
+                [7680, 151, 13],
+                [1926, 158, 16],
+                [3076, 147, 12],
+                [9598, 155, 18],
+                [10754, 155, 19]
+              ]
+            }
+          }
+        },
+        "depth_anything_v2_residual": {
+          "owner_depth": {
+            "owner_count": 4305,
+            "within_half_block": 372,
+            "median_absolute_error_blocks": 2.469037630640017,
+            "median_bias_blocks": 1.6934640663871363,
+            "near_depth_pair_order": {
+              "pairs": 61928,
+              "correct": 42241,
+              "tied": 0,
+              "accuracy": 0.6820985660767342
+            }
+          },
+          "candidate_owners": {
+            "ordinary_shift": {
+              "owners": 4305,
+              "any_exact_xyz": 632,
+              "any_exact_xyz_and_id": 175
+            },
+            "affine_shift": {
+              "owners": 4305,
+              "any_exact_xyz": 447,
+              "any_exact_xyz_and_id": 114
+            }
+          },
+          "builds": {
+            "ordinary": {
+              "summary": {
+                "correct": 2487,
+                "missing": 2078,
+                "extras": 11156,
+                "correct_id": 427,
+                "own": 292,
+                "own_id": 56,
+                "placement_f1": 0.273176625659051,
+                "typed_f1": 0.046902460456942005
+              },
+              "family_counts": {
+                "cantilever-balcony": [464, 183, 1744, 29, 36, 6],
+                "covered-bridge": [219, 177, 1419, 1, 20, 0],
+                "hip-roof": [411, 316, 1279, 81, 80, 17],
+                "offset-piers": [305, 154, 1791, 65, 37, 10],
+                "screen-wall": [275, 343, 1614, 116, 38, 19],
+                "staggered-monuments": [79, 81, 616, 0, 32, 0],
+                "staggered-pavilions": [468, 703, 1385, 106, 14, 2],
+                "zigzag-wall": [266, 121, 1308, 29, 35, 2]
+              },
+              "frame_counts": [
+                [131, 175, 795, 54, 20, 10],
+                [144, 168, 819, 62, 18, 9],
+                [87, 62, 395, 13, 30, 2],
+                [179, 59, 913, 16, 5, 0],
+                [97, 66, 779, 53, 7, 6],
+                [208, 88, 1012, 12, 30, 4],
+                [188, 83, 865, 4, 14, 0],
+                [276, 100, 879, 25, 22, 6],
+                [147, 155, 524, 33, 61, 11],
+                [264, 161, 755, 48, 19, 6],
+                [109, 55, 618, 0, 20, 0],
+                [110, 122, 801, 1, 0, 0],
+                [143, 304, 614, 54, 14, 2],
+                [325, 399, 771, 52, 0, 0],
+                [44, 29, 315, 0, 25, 0],
+                [35, 52, 301, 0, 7, 0]
+              ],
+              "frame_registrations": [
+                [5008, 144, 18],
+                [6143, 160, 16],
+                [394, 155, 14],
+                [1534, 156, 11],
+                [8072, 154, 15],
+                [9225, 162, 14],
+                [3457, 143, 17],
+                [4609, 152, 17],
+                [11142, 157, 10],
+                [12299, 161, 16],
+                [6529, 148, 9],
+                [7685, 152, 12],
+                [1926, 158, 16],
+                [3074, 147, 13],
+                [9599, 154, 17],
+                [10753, 157, 20]
+              ]
+            },
+            "equal_output": {
+              "summary": {
+                "correct": 1929,
+                "missing": 2636,
+                "extras": 6917,
+                "correct_id": 325,
+                "own": 234,
+                "own_id": 44,
+                "placement_f1": 0.2876742972187011,
+                "typed_f1": 0.048467675788531804
+              },
+              "family_counts": {
+                "cantilever-balcony": [360, 287, 904, 17, 25, 4],
+                "covered-bridge": [185, 211, 997, 1, 19, 0],
+                "hip-roof": [319, 408, 734, 73, 62, 14],
+                "offset-piers": [240, 219, 1072, 49, 28, 7],
+                "screen-wall": [206, 412, 1002, 93, 26, 16],
+                "staggered-monuments": [75, 85, 484, 0, 32, 0],
+                "staggered-pavilions": [292, 879, 709, 65, 7, 1],
+                "zigzag-wall": [252, 135, 1015, 27, 35, 2]
+              },
+              "frame_counts": [
+                [94, 212, 476, 40, 14, 9],
+                [112, 200, 526, 53, 12, 7],
+                [87, 62, 377, 13, 30, 2],
+                [165, 73, 638, 14, 5, 0],
+                [74, 89, 485, 43, 5, 5],
+                [166, 130, 587, 6, 23, 2],
+                [173, 98, 538, 2, 13, 0],
+                [187, 189, 366, 15, 12, 4],
+                [112, 190, 272, 31, 52, 10],
+                [207, 218, 462, 42, 10, 4],
+                [95, 69, 514, 0, 19, 0],
+                [90, 142, 483, 1, 0, 0],
+                [73, 374, 327, 36, 7, 1],
+                [219, 505, 382, 29, 0, 0],
+                [43, 30, 271, 0, 25, 0],
+                [32, 55, 213, 0, 7, 0]
+              ],
+              "frame_registrations": [
+                [5008, 144, 18],
+                [6143, 160, 16],
+                [394, 155, 14],
+                [1534, 156, 11],
+                [8072, 154, 15],
+                [9225, 162, 14],
+                [3457, 143, 17],
+                [4609, 152, 17],
+                [11142, 157, 10],
+                [12299, 161, 16],
+                [6529, 148, 9],
+                [7685, 152, 12],
+                [1926, 158, 16],
+                [3074, 147, 13],
+                [9599, 154, 17],
+                [10753, 157, 20]
+              ]
+            },
+            "affine_shift": {
+              "summary": {
+                "correct": 2008,
+                "missing": 2557,
+                "extras": 11635,
+                "correct_id": 347,
+                "own": 197,
+                "own_id": 33,
+                "placement_f1": 0.22056239015817222,
+                "typed_f1": 0.03811511423550088
+              },
+              "family_counts": {
+                "cantilever-balcony": [377, 270, 1831, 4, 17, 0],
+                "covered-bridge": [100, 296, 1538, 5, 11, 1],
+                "hip-roof": [389, 338, 1301, 83, 37, 10],
+                "offset-piers": [288, 171, 1808, 62, 13, 3],
+                "screen-wall": [227, 391, 1662, 81, 43, 14],
+                "staggered-monuments": [39, 121, 656, 1, 6, 1],
+                "staggered-pavilions": [367, 804, 1486, 87, 34, 2],
+                "zigzag-wall": [221, 166, 1353, 24, 36, 2]
+              },
+              "frame_counts": [
+                [90, 216, 836, 25, 32, 9],
+                [137, 175, 826, 56, 11, 5],
+                [87, 62, 395, 13, 30, 2],
+                [134, 104, 958, 11, 6, 0],
+                [96, 67, 780, 54, 12, 3],
+                [192, 104, 1028, 8, 1, 0],
+                [163, 108, 890, 4, 0, 0],
+                [214, 162, 941, 0, 17, 0],
+                [125, 177, 546, 35, 18, 4],
+                [264, 161, 755, 48, 19, 6],
+                [24, 140, 703, 0, 2, 0],
+                [76, 156, 835, 5, 9, 1],
+                [143, 304, 614, 54, 14, 2],
+                [224, 500, 872, 33, 20, 0],
+                [18, 55, 341, 0, 2, 0],
+                [21, 66, 315, 1, 4, 1]
+              ],
+              "frame_registrations": [
+                [5009, 143, 18],
+                [6143, 158, 15],
+                [394, 155, 14],
+                [1534, 156, 10],
+                [8072, 153, 14],
+                [9225, 158, 13],
+                [3455, 143, 15],
+                [4609, 152, 14],
+                [11142, 157, 9],
+                [12299, 161, 16],
+                [6528, 149, 12],
+                [7680, 151, 13],
+                [1926, 158, 16],
+                [3076, 147, 12],
+                [9598, 155, 18],
+                [10754, 155, 19]
+              ]
+            },
+            "equal_output_affine_shift": {
+              "summary": {
+                "correct": 1458,
+                "missing": 3107,
+                "extras": 7388,
+                "correct_id": 277,
+                "own": 130,
+                "own_id": 23,
+                "placement_f1": 0.2174334501528596,
+                "typed_f1": 0.04130937290284095
+              },
+              "family_counts": {
+                "cantilever-balcony": [266, 381, 998, 0, 3, 0],
+                "covered-bridge": [75, 321, 1107, 5, 5, 1],
+                "hip-roof": [295, 432, 758, 75, 20, 7],
+                "offset-piers": [207, 252, 1105, 50, 11, 3],
+                "screen-wall": [160, 458, 1048, 63, 28, 8],
+                "staggered-monuments": [29, 131, 530, 1, 5, 1],
+                "staggered-pavilions": [210, 961, 791, 59, 22, 1],
+                "zigzag-wall": [216, 171, 1051, 24, 36, 2]
+              },
+              "frame_counts": [
+                [52, 254, 518, 17, 19, 3],
+                [108, 204, 530, 46, 9, 5],
+                [87, 62, 377, 13, 30, 2],
+                [129, 109, 674, 11, 6, 0],
+                [68, 95, 491, 43, 11, 3],
+                [139, 157, 614, 7, 0, 0],
+                [135, 136, 576, 0, 0, 0],
+                [131, 245, 422, 0, 3, 0],
+                [88, 214, 296, 33, 10, 3],
+                [207, 218, 462, 42, 10, 4],
+                [21, 143, 588, 0, 1, 0],
+                [54, 178, 519, 5, 4, 1],
+                [73, 374, 327, 36, 7, 1],
+                [137, 587, 464, 23, 15, 0],
+                [16, 57, 298, 0, 2, 0],
+                [13, 74, 232, 1, 3, 1]
+              ],
+              "frame_registrations": [
+                [5009, 143, 18],
+                [6143, 158, 15],
+                [394, 155, 14],
+                [1534, 156, 10],
+                [8072, 153, 14],
+                [9225, 158, 13],
+                [3455, 143, 15],
+                [4609, 152, 14],
+                [11142, 157, 9],
+                [12299, 161, 16],
+                [6528, 149, 12],
+                [7680, 151, 13],
+                [1926, 158, 16],
+                [3076, 147, 12],
+                [9598, 155, 18],
+                [10754, 155, 19]
+              ]
+            }
+          }
+        },
+        "v2_foreground_median_residual": {
+          "owner_depth": {
+            "owner_count": 4305,
+            "within_half_block": 419,
+            "median_absolute_error_blocks": 2.5980129033066675,
+            "median_bias_blocks": 1.7713860626306968,
+            "near_depth_pair_order": {
+              "pairs": 61928,
+              "correct": 45381,
+              "tied": 0,
+              "accuracy": 0.7328026094819791
+            }
+          },
+          "candidate_owners": {
+            "ordinary_shift": {
+              "owners": 4305,
+              "any_exact_xyz": 626,
+              "any_exact_xyz_and_id": 178
+            },
+            "affine_shift": {
+              "owners": 4305,
+              "any_exact_xyz": 587,
+              "any_exact_xyz_and_id": 137
+            }
+          },
+          "builds": {
+            "ordinary": {
+              "summary": {
+                "correct": 2181,
+                "missing": 2384,
+                "extras": 9191,
+                "correct_id": 353,
+                "own": 232,
+                "own_id": 56,
+                "placement_f1": 0.27370270439856936,
+                "typed_f1": 0.044299429001694174
+              },
+              "family_counts": {
+                "cantilever-balcony": [394, 253, 1306, 27, 74, 10],
+                "covered-bridge": [184, 212, 1269, 0, 14, 0],
+                "hip-roof": [343, 384, 974, 72, 27, 7],
+                "offset-piers": [290, 169, 1449, 61, 11, 4],
+                "screen-wall": [251, 367, 1435, 72, 29, 16],
+                "staggered-monuments": [68, 92, 545, 4, 18, 3],
+                "staggered-pavilions": [396, 775, 1109, 86, 29, 13],
+                "zigzag-wall": [255, 132, 1104, 31, 30, 3]
+              },
+              "frame_counts": [
+                [126, 180, 725, 36, 9, 8],
+                [125, 187, 710, 36, 20, 8],
+                [78, 71, 386, 14, 26, 3],
+                [177, 61, 718, 17, 4, 0],
+                [102, 61, 662, 52, 8, 4],
+                [188, 108, 787, 9, 3, 0],
+                [179, 92, 694, 6, 42, 2],
+                [215, 161, 612, 21, 32, 8],
+                [142, 160, 380, 30, 18, 3],
+                [201, 224, 594, 42, 9, 4],
+                [84, 80, 525, 0, 14, 0],
+                [100, 132, 744, 0, 0, 0],
+                [117, 330, 499, 47, 3, 3],
+                [279, 445, 610, 39, 26, 10],
+                [33, 40, 281, 0, 10, 0],
+                [35, 52, 264, 4, 8, 3]
+              ],
+              "frame_registrations": [
+                [5008, 144, 18],
+                [6143, 158, 15],
+                [394, 155, 14],
+                [1533, 156, 9],
+                [8071, 153, 14],
+                [9226, 159, 14],
+                [3457, 143, 16],
+                [4609, 152, 14],
+                [11143, 157, 9],
+                [12300, 161, 16],
+                [6529, 149, 11],
+                [7680, 150, 12],
+                [1926, 159, 16],
+                [3075, 145, 13],
+                [9599, 154, 18],
+                [10754, 155, 18]
+              ]
+            },
+            "equal_output": {
+              "summary": {
+                "correct": 1947,
+                "missing": 2618,
+                "extras": 6899,
+                "correct_id": 325,
+                "own": 215,
+                "own_id": 54,
+                "placement_f1": 0.2903586608008351,
+                "typed_f1": 0.048467675788531804
+              },
+              "family_counts": {
+                "cantilever-balcony": [368, 279, 896, 26, 71, 10],
+                "covered-bridge": [159, 237, 1023, 0, 14, 0],
+                "hip-roof": [316, 411, 737, 67, 23, 6],
+                "offset-piers": [252, 207, 1060, 58, 9, 4],
+                "screen-wall": [224, 394, 984, 65, 27, 15],
+                "staggered-monuments": [61, 99, 498, 4, 15, 3],
+                "staggered-pavilions": [313, 858, 688, 74, 26, 13],
+                "zigzag-wall": [254, 133, 1013, 31, 30, 3]
+              },
+              "frame_counts": [
+                [113, 193, 457, 30, 8, 7],
+                [111, 201, 527, 35, 19, 8],
+                [78, 71, 386, 14, 26, 3],
+                [176, 62, 627, 17, 4, 0],
+                [80, 83, 479, 49, 8, 4],
+                [172, 124, 581, 9, 1, 0],
+                [170, 101, 541, 6, 40, 2],
+                [198, 178, 355, 20, 31, 8],
+                [127, 175, 257, 28, 17, 2],
+                [189, 236, 480, 39, 6, 4],
+                [84, 80, 525, 0, 14, 0],
+                [75, 157, 498, 0, 0, 0],
+                [90, 357, 310, 40, 3, 3],
+                [223, 501, 378, 34, 23, 10],
+                [33, 40, 281, 0, 10, 0],
+                [28, 59, 217, 4, 5, 3]
+              ],
+              "frame_registrations": [
+                [5008, 144, 18],
+                [6143, 158, 15],
+                [394, 155, 14],
+                [1533, 156, 9],
+                [8071, 153, 14],
+                [9226, 159, 14],
+                [3457, 143, 16],
+                [4609, 152, 14],
+                [11143, 157, 9],
+                [12300, 161, 16],
+                [6529, 149, 11],
+                [7680, 150, 12],
+                [1926, 159, 16],
+                [3075, 145, 13],
+                [9599, 154, 18],
+                [10754, 155, 18]
+              ]
+            },
+            "affine_shift": {
+              "summary": {
+                "correct": 1877,
+                "missing": 2688,
+                "extras": 9495,
+                "correct_id": 301,
+                "own": 238,
+                "own_id": 43,
+                "placement_f1": 0.23555248792118968,
+                "typed_f1": 0.03777373407793186
+              },
+              "family_counts": {
+                "cantilever-balcony": [368, 279, 1332, 24, 40, 8],
+                "covered-bridge": [160, 236, 1293, 0, 15, 0],
+                "hip-roof": [314, 413, 1003, 65, 51, 2],
+                "offset-piers": [242, 217, 1497, 57, 18, 7],
+                "screen-wall": [229, 389, 1457, 72, 55, 17],
+                "staggered-monuments": [51, 109, 562, 0, 9, 0],
+                "staggered-pavilions": [325, 846, 1180, 66, 18, 6],
+                "zigzag-wall": [188, 199, 1171, 17, 32, 3]
+              },
+              "frame_counts": [
+                [104, 202, 747, 36, 35, 9],
+                [125, 187, 710, 36, 20, 8],
+                [78, 71, 386, 14, 26, 3],
+                [110, 128, 785, 3, 6, 0],
+                [95, 68, 669, 51, 16, 7],
+                [147, 149, 828, 6, 2, 0],
+                [153, 118, 720, 3, 8, 0],
+                [215, 161, 612, 21, 32, 8],
+                [136, 166, 386, 30, 27, 1],
+                [178, 247, 617, 35, 24, 1],
+                [65, 99, 544, 0, 6, 0],
+                [95, 137, 749, 0, 9, 0],
+                [114, 333, 502, 35, 12, 5],
+                [211, 513, 678, 31, 6, 1],
+                [17, 56, 297, 0, 2, 0],
+                [34, 53, 265, 0, 7, 0]
+              ],
+              "frame_registrations": [
+                [5009, 143, 18],
+                [6143, 158, 15],
+                [394, 155, 14],
+                [1534, 156, 10],
+                [8072, 153, 14],
+                [9225, 158, 13],
+                [3455, 143, 15],
+                [4609, 152, 14],
+                [11142, 157, 9],
+                [12299, 161, 16],
+                [6528, 149, 12],
+                [7680, 151, 13],
+                [1926, 158, 16],
+                [3076, 147, 12],
+                [9598, 155, 18],
+                [10754, 155, 19]
+              ]
+            },
+            "equal_output_affine_shift": {
+              "summary": {
+                "correct": 1657,
+                "missing": 2908,
+                "extras": 7189,
+                "correct_id": 265,
+                "own": 211,
+                "own_id": 41,
+                "placement_f1": 0.2471105808664529,
+                "typed_f1": 0.03951979718141824
+              },
+              "family_counts": {
+                "cantilever-balcony": [341, 306, 923, 21, 38, 8],
+                "covered-bridge": [149, 247, 1033, 0, 12, 0],
+                "hip-roof": [282, 445, 771, 62, 41, 2],
+                "offset-piers": [213, 246, 1099, 46, 15, 7],
+                "screen-wall": [196, 422, 1012, 64, 51, 17],
+                "staggered-monuments": [45, 115, 514, 0, 7, 0],
+                "staggered-pavilions": [249, 922, 752, 55, 15, 4],
+                "zigzag-wall": [182, 205, 1085, 17, 32, 3]
+              },
+              "frame_counts": [
+                [85, 221, 485, 29, 32, 9],
+                [111, 201, 527, 35, 19, 8],
+                [78, 71, 386, 14, 26, 3],
+                [104, 134, 699, 3, 6, 0],
+                [74, 89, 485, 41, 13, 7],
+                [139, 157, 614, 5, 2, 0],
+                [143, 128, 568, 1, 7, 0],
+                [198, 178, 355, 20, 31, 8],
+                [116, 186, 268, 28, 18, 1],
+                [166, 259, 503, 34, 23, 1],
+                [65, 99, 544, 0, 6, 0],
+                [84, 148, 489, 0, 6, 0],
+                [81, 366, 319, 28, 11, 4],
+                [168, 556, 433, 27, 4, 0],
+                [17, 56, 297, 0, 2, 0],
+                [28, 59, 217, 0, 5, 0]
+              ],
+              "frame_registrations": [
+                [5009, 143, 18],
+                [6143, 158, 15],
+                [394, 155, 14],
+                [1534, 156, 10],
+                [8072, 153, 14],
+                [9225, 158, 13],
+                [3455, 143, 15],
+                [4609, 152, 14],
+                [11142, 157, 9],
+                [12299, 161, 16],
+                [6528, 149, 12],
+                [7680, 151, 13],
+                [1926, 158, 16],
+                [3076, 147, 12],
+                [9598, 155, 18],
+                [10754, 155, 19]
+              ]
+            }
+          }
+        },
+        "v2_zero_median_spatial_residual": {
+          "owner_depth": {
+            "owner_count": 4305,
+            "within_half_block": 411,
+            "median_absolute_error_blocks": 2.738468845431342,
+            "median_bias_blocks": 1.2054867464816752,
+            "near_depth_pair_order": {
+              "pairs": 61928,
+              "correct": 42241,
+              "tied": 0,
+              "accuracy": 0.6820985660767342
+            }
+          },
+          "candidate_owners": {
+            "ordinary_shift": {
+              "owners": 4305,
+              "any_exact_xyz": 659,
+              "any_exact_xyz_and_id": 162
+            },
+            "affine_shift": {
+              "owners": 4305,
+              "any_exact_xyz": 394,
+              "any_exact_xyz_and_id": 77
+            }
+          },
+          "builds": {
+            "ordinary": {
+              "summary": {
+                "correct": 2441,
+                "missing": 2124,
+                "extras": 11187,
+                "correct_id": 412,
+                "own": 290,
+                "own_id": 64,
+                "placement_f1": 0.26834496784477546,
+                "typed_f1": 0.04529214533062167
+              },
+              "family_counts": {
+                "cantilever-balcony": [446, 201, 1829, 20, 52, 4],
+                "covered-bridge": [203, 193, 1561, 1, 24, 0],
+                "hip-roof": [435, 292, 1202, 89, 88, 24],
+                "offset-piers": [302, 157, 1672, 57, 12, 2],
+                "screen-wall": [265, 353, 1671, 106, 35, 25],
+                "staggered-monuments": [77, 83, 619, 0, 29, 0],
+                "staggered-pavilions": [443, 728, 1312, 115, 26, 8],
+                "zigzag-wall": [270, 117, 1321, 24, 24, 1]
+              },
+              "frame_counts": [
+                [120, 186, 873, 48, 12, 11],
+                [145, 167, 798, 58, 23, 14],
+                [90, 59, 464, 13, 11, 1],
+                [180, 58, 857, 11, 13, 0],
+                [95, 68, 867, 49, 8, 2],
+                [207, 89, 805, 8, 4, 0],
+                [168, 103, 1038, 1, 19, 0],
+                [278, 98, 791, 19, 33, 4],
+                [191, 111, 550, 46, 85, 24],
+                [244, 181, 652, 43, 3, 0],
+                [92, 72, 779, 0, 19, 0],
+                [111, 121, 782, 1, 5, 0],
+                [164, 283, 676, 66, 12, 8],
+                [279, 445, 636, 49, 14, 0],
+                [44, 29, 348, 0, 18, 0],
+                [33, 54, 271, 0, 11, 0]
+              ],
+              "frame_registrations": [
+                [5008, 144, 18],
+                [6143, 159, 16],
+                [394, 155, 14],
+                [1534, 160, 12],
+                [8072, 153, 14],
+                [9225, 159, 14],
+                [3455, 143, 15],
+                [4609, 152, 17],
+                [11142, 158, 10],
+                [12298, 161, 16],
+                [6527, 148, 8],
+                [7681, 150, 12],
+                [1927, 159, 16],
+                [3075, 149, 14],
+                [9598, 154, 16],
+                [10753, 157, 20]
+              ]
+            },
+            "equal_output": {
+              "summary": {
+                "correct": 1851,
+                "missing": 2714,
+                "extras": 6995,
+                "correct_id": 332,
+                "own": 216,
+                "own_id": 51,
+                "placement_f1": 0.27604205502945345,
+                "typed_f1": 0.04951159495936172
+              },
+              "family_counts": {
+                "cantilever-balcony": [344, 303, 920, 7, 36, 0],
+                "covered-bridge": [147, 249, 1035, 1, 17, 0],
+                "hip-roof": [323, 404, 730, 76, 61, 20],
+                "offset-piers": [234, 225, 1078, 45, 11, 2],
+                "screen-wall": [198, 420, 1010, 89, 24, 20],
+                "staggered-monuments": [69, 91, 490, 0, 27, 0],
+                "staggered-pavilions": [281, 890, 720, 91, 21, 8],
+                "zigzag-wall": [255, 132, 1012, 23, 19, 1]
+              },
+              "frame_counts": [
+                [78, 228, 492, 36, 8, 7],
+                [120, 192, 518, 53, 16, 13],
+                [82, 67, 382, 12, 9, 1],
+                [173, 65, 630, 11, 10, 0],
+                [60, 103, 499, 37, 7, 2],
+                [174, 122, 579, 8, 4, 0],
+                [135, 136, 576, 0, 17, 0],
+                [209, 167, 344, 7, 19, 0],
+                [117, 185, 267, 37, 60, 20],
+                [206, 219, 463, 39, 1, 0],
+                [75, 89, 534, 0, 15, 0],
+                [72, 160, 501, 1, 2, 0],
+                [78, 369, 322, 48, 10, 8],
+                [203, 521, 398, 43, 11, 0],
+                [40, 33, 274, 0, 17, 0],
+                [29, 58, 216, 0, 10, 0]
+              ],
+              "frame_registrations": [
+                [5008, 144, 18],
+                [6143, 159, 16],
+                [394, 155, 14],
+                [1534, 160, 12],
+                [8072, 153, 14],
+                [9225, 159, 14],
+                [3455, 143, 15],
+                [4609, 152, 17],
+                [11142, 158, 10],
+                [12298, 161, 16],
+                [6527, 148, 8],
+                [7681, 150, 12],
+                [1927, 159, 16],
+                [3075, 149, 14],
+                [9598, 154, 16],
+                [10753, 157, 20]
+              ]
+            },
+            "affine_shift": {
+              "summary": {
+                "correct": 1891,
+                "missing": 2674,
+                "extras": 11737,
+                "correct_id": 310,
+                "own": 177,
+                "own_id": 23,
+                "placement_f1": 0.20788215247622713,
+                "typed_f1": 0.03407904138954543
+              },
+              "family_counts": {
+                "cantilever-balcony": [364, 283, 1911, 2, 22, 0],
+                "covered-bridge": [106, 290, 1658, 5, 14, 1],
+                "hip-roof": [363, 364, 1274, 68, 53, 4],
+                "offset-piers": [287, 172, 1687, 51, 11, 2],
+                "screen-wall": [235, 383, 1701, 88, 35, 13],
+                "staggered-monuments": [49, 111, 647, 2, 14, 2],
+                "staggered-pavilions": [286, 885, 1469, 77, 14, 0],
+                "zigzag-wall": [201, 186, 1390, 17, 14, 1]
+              },
+              "frame_counts": [
+                [96, 210, 897, 36, 23, 7],
+                [139, 173, 804, 52, 12, 6],
+                [90, 59, 464, 13, 11, 1],
+                [111, 127, 926, 4, 3, 0],
+                [95, 68, 867, 49, 8, 2],
+                [192, 104, 820, 2, 3, 0],
+                [168, 103, 1038, 1, 19, 0],
+                [196, 180, 873, 1, 3, 0],
+                [120, 182, 621, 25, 35, 4],
+                [243, 182, 653, 43, 18, 0],
+                [29, 135, 842, 0, 4, 0],
+                [77, 155, 816, 5, 10, 1],
+                [137, 310, 703, 45, 8, 0],
+                [149, 575, 766, 32, 6, 0],
+                [28, 45, 364, 0, 9, 0],
+                [21, 66, 283, 2, 5, 2]
+              ],
+              "frame_registrations": [
+                [5009, 143, 18],
+                [6143, 158, 15],
+                [394, 155, 14],
+                [1534, 156, 10],
+                [8072, 153, 14],
+                [9225, 158, 13],
+                [3455, 143, 15],
+                [4609, 152, 14],
+                [11142, 157, 9],
+                [12299, 161, 16],
+                [6528, 149, 12],
+                [7680, 151, 13],
+                [1926, 158, 16],
+                [3076, 147, 12],
+                [9598, 155, 18],
+                [10754, 155, 19]
+              ]
+            },
+            "equal_output_affine_shift": {
+              "summary": {
+                "correct": 1372,
+                "missing": 3193,
+                "extras": 7474,
+                "correct_id": 232,
+                "own": 112,
+                "own_id": 19,
+                "placement_f1": 0.20460815748266348,
+                "typed_f1": 0.03459846394750578
+              },
+              "family_counts": {
+                "cantilever-balcony": [279, 368, 985, 0, 17, 0],
+                "covered-bridge": [75, 321, 1107, 5, 7, 1],
+                "hip-roof": [260, 467, 793, 51, 25, 2],
+                "offset-piers": [220, 239, 1092, 38, 7, 2],
+                "screen-wall": [162, 456, 1046, 70, 26, 11],
+                "staggered-monuments": [37, 123, 522, 2, 11, 2],
+                "staggered-pavilions": [159, 1012, 842, 51, 8, 0],
+                "zigzag-wall": [180, 207, 1087, 15, 11, 1]
+              },
+              "frame_counts": [
+                [56, 250, 514, 22, 16, 5],
+                [106, 206, 532, 48, 10, 6],
+                [82, 67, 382, 12, 9, 1],
+                [98, 140, 705, 3, 2, 0],
+                [60, 103, 499, 37, 7, 2],
+                [160, 136, 593, 1, 0, 0],
+                [135, 136, 576, 0, 17, 0],
+                [144, 232, 409, 0, 0, 0],
+                [53, 249, 331, 11, 10, 2],
+                [207, 218, 462, 40, 15, 0],
+                [18, 146, 591, 0, 1, 0],
+                [57, 175, 516, 5, 6, 1],
+                [54, 393, 346, 28, 4, 0],
+                [105, 619, 496, 23, 4, 0],
+                [22, 51, 292, 0, 7, 0],
+                [15, 72, 230, 2, 4, 2]
+              ],
+              "frame_registrations": [
+                [5009, 143, 18],
+                [6143, 158, 15],
+                [394, 155, 14],
+                [1534, 156, 10],
+                [8072, 153, 14],
+                [9225, 158, 13],
+                [3455, 143, 15],
+                [4609, 152, 14],
+                [11142, 157, 9],
+                [12299, 161, 16],
+                [6528, 149, 12],
+                [7680, 151, 13],
+                [1926, 158, 16],
+                [3076, 147, 12],
+                [9598, 155, 18],
+                [10754, 155, 19]
+              ]
+            }
+          }
+        }
+      }
+    },
+    "secondary": {
+      "producer_split": "validation",
+      "frames": [
+        {
+          "id": "split-doorway-07-v0-p0-near-frontal-afternoon",
+          "family": "split-doorway",
+          "equal_output_count": 858,
+          "build_sha256": {
+            "learned_depth": "d8ac05ef130a3d1f7e0680788106f85e37d0d2cb7c53be7b7a31194a7378115d",
+            "v1_global_affine": "e80af97fcce2e331931278c81b274672d312020e283aca3c80c60e4defe61a91",
+            "depth_anything_v2_residual": "e4ba0775a9ffff8c0c0f930ab10490085b5e3c512e2816fa60af165274d53ce8",
+            "v2_foreground_median_residual": "9efd249332eda25623eeb9446f64c5c2c1f11ba036aa164b1ebb882a2a9fe0d6",
+            "v2_zero_median_spatial_residual": "b0647a3e6f254c200b62ad95dbf43e5d18c789a44aea4504615afcec12f9955b"
+          }
+        },
+        {
+          "id": "split-doorway-18-v1-p1-left-afternoon",
+          "family": "split-doorway",
+          "equal_output_count": 681,
+          "build_sha256": {
+            "learned_depth": "577c346fc195bda98ca278419a9792c35923838cd0f82692810202bc434a97eb",
+            "v1_global_affine": "4b0ffc13d2ad9c021a0e07c71b8c240b25cf44815aca59f45f2606a6db7910c3",
+            "depth_anything_v2_residual": "6aa29b8e347b7f931bcfea2c97cc3112e560bb24b2de3a00850d671df39cdad6",
+            "v2_foreground_median_residual": "4f2299c0eff39cb0f9720502e664b52cdca51f6f8f229425edbdd95255eaf1cf",
+            "v2_zero_median_spatial_residual": "259575b809749111766dab14acc779cd40e2163cadb356ca81fc8453e7f79e67"
+          }
+        },
+        {
+          "id": "corner-pavilion-07-v0-p0-near-frontal-afternoon",
+          "family": "corner-pavilion",
+          "equal_output_count": 581,
+          "build_sha256": {
+            "learned_depth": "def8a94186e1f44953c95600aefec498e98e933265308b010fbb82640e1bccb3",
+            "v1_global_affine": "b44bb3e31d00f8d551cdcd2c1bdad9bacf6b646fa613c61892875d876fe6546f",
+            "depth_anything_v2_residual": "84780274d9f7061c1f2f8a634ceb201b9c89e80857b260f4e447050e077dacde",
+            "v2_foreground_median_residual": "74db49aed32e4c58e508cf0b30f46ad78aba66f890b47777a2d537f728a1d458",
+            "v2_zero_median_spatial_residual": "7d09a7b8f4b9405e4290aa0b6ce9f177660fd1ee9dccc99eb6df2790c19414ae"
+          }
+        },
+        {
+          "id": "corner-pavilion-18-v1-p1-left-afternoon",
+          "family": "corner-pavilion",
+          "equal_output_count": 412,
+          "build_sha256": {
+            "learned_depth": "d1bd0b69856e1f6c51cf51613d76dd6ab01b7133b6ceca2aa1fa6efd8370cbac",
+            "v1_global_affine": "55e5c51d0a4125a806270508d0dfde48cc87f6e34df46a41977bcbf47e873405",
+            "depth_anything_v2_residual": "b52c20b7633ab6f1d217941b65059795b4d0c528684aca6e10c7dc7bd6f1a03e",
+            "v2_foreground_median_residual": "c633603637df1e856d3c4757114be2a711d54405b24952be3c6b09375f114f78",
+            "v2_zero_median_spatial_residual": "46dc87027b170e802fcf145327047512fccacd9b280db84a59f75fdd34a11003"
+          }
+        },
+        {
+          "id": "recessed-loggia-07-v0-p0-near-frontal-afternoon",
+          "family": "recessed-loggia",
+          "equal_output_count": 664,
+          "build_sha256": {
+            "learned_depth": "d6e22758ebd5712ef4cc9071db9d6f3fb396a8f6558fbd175f392247978d9bc5",
+            "v1_global_affine": "8d26252d07600c36e260f74c6d4d99f08eb9c4ee991d7f06d5cea2e507f85ea1",
+            "depth_anything_v2_residual": "1653fed4dc94d67c6c23167f8122f837e3c1ead01eb90a4d48b19cdeb1cfc7fe",
+            "v2_foreground_median_residual": "e7a598abf5329d8365f611f81d8c4a2a4160ea613c911b68c73c5d36d19fe505",
+            "v2_zero_median_spatial_residual": "a6af245ea5f3956c446b0da2fa7b9e97a1870fd3689a70cb093998be9167dfb8"
+          }
+        },
+        {
+          "id": "recessed-loggia-18-v1-p1-left-afternoon",
+          "family": "recessed-loggia",
+          "equal_output_count": 721,
+          "build_sha256": {
+            "learned_depth": "52b84dacfabdff6edc6065a5e240c195a620c52602cb939fe24dec0ad62476eb",
+            "v1_global_affine": "95a79dc929fd76a7286ab4f0e1a20d0a1a261720a1e45dbf3946cca63c546c3b",
+            "depth_anything_v2_residual": "66b6db7767bbbc7b6b3fd8a07da35395c21a7c427550e1b85500ad681e29b7b2",
+            "v2_foreground_median_residual": "d29ac4cc87398c83d986a13b701c4e7be2696db46ab8bc77bbdc77abc7c5ac08",
+            "v2_zero_median_spatial_residual": "2cc7905b9ffa9e3e1ecd112a614f5dae8863f309a7c74c768e19f555257a887a"
+          }
+        },
+        {
+          "id": "log-cabin-stoop-07-v0-p0-near-frontal-afternoon",
+          "family": "log-cabin-stoop",
+          "equal_output_count": 511,
+          "build_sha256": {
+            "learned_depth": "ff97d4a8a35e90d2775a613543acc74c920c4a375de8b4438f5835d09c92e2e8",
+            "v1_global_affine": "079a4c54e583c1057940390d2b4884fa7a43b0578a68291be60682f57906f60e",
+            "depth_anything_v2_residual": "87408be8f6eb71f6f1415bdb16ff6c8768b7fccddea9013cf96e76298a0b09b0",
+            "v2_foreground_median_residual": "f01a1e6a760e7014d2996aa4e720b36016776bb60a491301240c098c2258d227",
+            "v2_zero_median_spatial_residual": "20dbbf9f7c338ce0bfacc00ddbe77416b07cd742d87a2719fb75351462d3aec0"
+          }
+        },
+        {
+          "id": "log-cabin-stoop-18-v1-p1-left-afternoon",
+          "family": "log-cabin-stoop",
+          "equal_output_count": 513,
+          "build_sha256": {
+            "learned_depth": "1bc4d34402a7af0629658e457592ac9c7fff7bf8cbdebbd22c840d51a3af267e",
+            "v1_global_affine": "2336eae8390a9879c6859be491581f5dd711c0d47cb41cc249cc9c87ceede1d8",
+            "depth_anything_v2_residual": "a959774dc0b51ccb19b5f22df6c67f066a9730125862be6a8a357346abcf230c",
+            "v2_foreground_median_residual": "8d649c2af58b79ddbf093406d23d3ff01a18f0b89ade076e9edf2cc5bea1b2c8",
+            "v2_zero_median_spatial_residual": "68fc76dd4ae03e5f33729b0b5c0eb088a0efdbf017163099ebdc1e06126caf03"
+          }
+        },
+        {
+          "id": "cross-gable-07-v0-p0-near-frontal-afternoon",
+          "family": "cross-gable",
+          "equal_output_count": 597,
+          "build_sha256": {
+            "learned_depth": "2c662251eb7513688ab12e8892415e5dcbfc35add56c9f0f057bd06bdaa955c9",
+            "v1_global_affine": "b63f1bff14b233bc84f7187795874b79341ac2885fa0f7b0161d5aa5a66b783b",
+            "depth_anything_v2_residual": "51ed5f14796c48770a659629a7a326b42ddabf07b0633c51afbec2d1c6676e75",
+            "v2_foreground_median_residual": "5c57d4b5eb98aa090ae4f0129fdb0f84bf2f9ba869fb4f9fa84a67ab48a18f5f",
+            "v2_zero_median_spatial_residual": "4b7438f7474bb3b030035030201b5cfb1bba70ae57d788104a376086cbcd70e9"
+          }
+        },
+        {
+          "id": "cross-gable-18-v1-p1-left-afternoon",
+          "family": "cross-gable",
+          "equal_output_count": 545,
+          "build_sha256": {
+            "learned_depth": "2462369e0d1f5b8d066b863d3281aef2068b5efefa5ee1c19b216fe1a5349ff9",
+            "v1_global_affine": "9c6aa1bdee4b189172c84b038b5bb08e62aa00c2a269397749dfd176c5496968",
+            "depth_anything_v2_residual": "b05d145d65133363f6d72224bd374283516299f3aecd899b2eae4f49bdb05720",
+            "v2_foreground_median_residual": "8b5289c2d883741d28e194780714ea3f07bfb5215ae02be09a7e553bdc384387",
+            "v2_zero_median_spatial_residual": "b0df0585f1599db8f84360531af19e8d1e1a19bd51bf6895e194debb723c4f85"
+          }
+        },
+        {
+          "id": "offset-span-07-v0-p0-near-frontal-afternoon",
+          "family": "offset-span",
+          "equal_output_count": 500,
+          "build_sha256": {
+            "learned_depth": "4a0ed5ea3b98b8a43d77329de6addd9c412920a60409430895c6c19f3c7d728e",
+            "v1_global_affine": "3c9f41202120489fb0926e3d8c675ed99948ca0cf4df88b4723fd1045572542e",
+            "depth_anything_v2_residual": "a690ffb6fef6987f15d3794ceef2c4bfbd755be9143d6ef7a7f99afa98fee7e5",
+            "v2_foreground_median_residual": "9b3b9f2fc4c3147922c7ae22844e6e135f77358f5d6d0694d348e33f4d962b69",
+            "v2_zero_median_spatial_residual": "9e3efcd7ae4373bb7b54c8c4faeade1e6de0ab20887e864a342e8db74814a89f"
+          }
+        },
+        {
+          "id": "offset-span-18-v1-p1-left-afternoon",
+          "family": "offset-span",
+          "equal_output_count": 471,
+          "build_sha256": {
+            "learned_depth": "fc9a9b9d56ed925ad978eebd3993979307935936070b5f925d9acfc339210acd",
+            "v1_global_affine": "af35ae0af5343ac6ac3473fbece63b10e70b9eb89ae945fa71662bf466a66b15",
+            "depth_anything_v2_residual": "faf90e9db4a1ec629042d3471c395fb950ae57dbcf97e04b19d15dbd6421cac3",
+            "v2_foreground_median_residual": "fcea9062a75f80fa4f3442e78691e6b442f3137af5474e4c4284958b80084197",
+            "v2_zero_median_spatial_residual": "235e123a2f8ba1f53f7dae61dd8f5b5d127c0cb8c8bd98afdb60c90f54a904a9"
+          }
+        },
+        {
+          "id": "open-belfry-07-v0-p0-near-frontal-afternoon",
+          "family": "open-belfry",
+          "equal_output_count": 392,
+          "build_sha256": {
+            "learned_depth": "748a7183fca3b927722c616b8c9e9086e0ec35f1a8729c1f8df8a361f9fbefe7",
+            "v1_global_affine": "4c2b53c855bd0c7557ccdd0fe99886ff1d572029b4b959a1d276e46805d51cb8",
+            "depth_anything_v2_residual": "271eec4f17ee2a8be07d48bbfd1b51c12deed352dd3d7ed02bf0c1ad2659ea1f",
+            "v2_foreground_median_residual": "7f8874910a3dc20663076d0e57ad920d90515ee3cfb80e601f9cc88b7afad1f0",
+            "v2_zero_median_spatial_residual": "0273caae693d1df6e2c0abe3902f02802c697a0935af4fddf5cb281a068ce473"
+          }
+        },
+        {
+          "id": "open-belfry-18-v1-p1-left-afternoon",
+          "family": "open-belfry",
+          "equal_output_count": 507,
+          "build_sha256": {
+            "learned_depth": "0e37e2032fb25e79a3e23533cef16640964e7df9462884e70b45df8541dd0046",
+            "v1_global_affine": "9067a56e50fa819db76760f2d933d2a30c68337036ce634fb505c8d8ffc2ce8e",
+            "depth_anything_v2_residual": "dde6620a6b53728ce60c3dfee73ae29ba1ada288a42b4f22b3b001f1460c320b",
+            "v2_foreground_median_residual": "ba25e6202f09d2b7938f162ee3472a42b93651bfba4519be37b3112792aaa6a4",
+            "v2_zero_median_spatial_residual": "9feabf5cefb4e3d083a83bdc76b3721d15b7526efde6761ffb90410c88989c21"
+          }
+        },
+        {
+          "id": "market-court-07-v0-p0-near-frontal-afternoon",
+          "family": "market-court",
+          "equal_output_count": 590,
+          "build_sha256": {
+            "learned_depth": "a82241be9d5b5c358dd868ceac3429738ed25f02b7afd6339654430bb2136e57",
+            "v1_global_affine": "59b0e5682d570d560e1f1dd63f07be2188cbc04218bffaaff8a215596ae70a63",
+            "depth_anything_v2_residual": "864e647102a22bac129d7ac895085676b534f354772af163ec1f3737c31d098a",
+            "v2_foreground_median_residual": "a8fd4ea033a30cc70c8e08dd5797ca98c5e81b386cc957bf61cc11ddff844509",
+            "v2_zero_median_spatial_residual": "b2d0417f4c870793d037f9290a576be67223a1bb83449a6ea9298d5ec10e23c8"
+          }
+        },
+        {
+          "id": "market-court-18-v1-p1-left-afternoon",
+          "family": "market-court",
+          "equal_output_count": 555,
+          "build_sha256": {
+            "learned_depth": "094734a5ed8ea312c3fe01d581561d293eae25c8b25b76bfdd04b4f0c70a4a95",
+            "v1_global_affine": "30508c07d67a67af08a6399179040b4df92ce6343baa82ac52ed9d954bad3989",
+            "depth_anything_v2_residual": "15b49e36e53f5ff754eed7b14d1168079ca94f3bc92e65560332952086d37002",
+            "v2_foreground_median_residual": "008b244bbfd0ac09b90c29b985a3255558eac3f58cf615fd04a54c67b9488fed",
+            "v2_zero_median_spatial_residual": "d2a3b158c9ab3494d02c56169039a0681a4127898e816d1d850daff9572f71cc"
+          }
+        }
+      ],
+      "foreground_residual_median_blocks": {
+        "split-doorway-07-v0-p0-near-frontal-afternoon": -1.3199031352996826,
+        "split-doorway-18-v1-p1-left-afternoon": 1.2895050048828125,
+        "corner-pavilion-07-v0-p0-near-frontal-afternoon": -1.1170003414154053,
+        "corner-pavilion-18-v1-p1-left-afternoon": 2.656588077545166,
+        "recessed-loggia-07-v0-p0-near-frontal-afternoon": -2.6352291107177734,
+        "recessed-loggia-18-v1-p1-left-afternoon": 3.3396859169006348,
+        "log-cabin-stoop-07-v0-p0-near-frontal-afternoon": -0.7695437073707581,
+        "log-cabin-stoop-18-v1-p1-left-afternoon": 3.4760947227478027,
+        "cross-gable-07-v0-p0-near-frontal-afternoon": -1.0814292430877686,
+        "cross-gable-18-v1-p1-left-afternoon": 4.561112880706787,
+        "offset-span-07-v0-p0-near-frontal-afternoon": -1.4954884052276611,
+        "offset-span-18-v1-p1-left-afternoon": 1.6069986820220947,
+        "open-belfry-07-v0-p0-near-frontal-afternoon": -1.0891244411468506,
+        "open-belfry-18-v1-p1-left-afternoon": 4.267205238342285,
+        "market-court-07-v0-p0-near-frontal-afternoon": -0.9244565963745117,
+        "market-court-18-v1-p1-left-afternoon": 3.166935682296753
+      },
+      "arms": {
+        "learned_depth": {
+          "owner_depth": {
+            "owner_count": 5218,
+            "within_half_block": 325,
+            "median_absolute_error_blocks": 4.871125593266591,
+            "median_bias_blocks": -4.245004350260187,
+            "near_depth_pair_order": {
+              "pairs": 79739,
+              "correct": 43547,
+              "tied": 0,
+              "accuracy": 0.5461192139354645
+            }
+          },
+          "candidate_owners": {
+            "ordinary_shift": {
+              "owners": 5218,
+              "any_exact_xyz": 475,
+              "any_exact_xyz_and_id": 71
+            },
+            "affine_shift": {
+              "owners": 5218,
+              "any_exact_xyz": 216,
+              "any_exact_xyz_and_id": 29
+            }
+          },
+          "builds": {
+            "ordinary": {
+              "summary": {
+                "correct": 1621,
+                "missing": 3877,
+                "extras": 7576,
+                "correct_id": 170,
+                "own": 222,
+                "own_id": 28,
+                "placement_f1": 0.22061925825110582,
+                "typed_f1": 0.023137121469887716
+              },
+              "family_counts": {
+                "corner-pavilion": [161, 363, 832, 3, 28, 0],
+                "cross-gable": [251, 678, 891, 8, 23, 0],
+                "log-cabin-stoop": [243, 696, 781, 21, 48, 9],
+                "market-court": [122, 232, 1023, 14, 35, 8],
+                "offset-span": [131, 94, 909, 9, 37, 0],
+                "open-belfry": [248, 800, 663, 20, 1, 0],
+                "recessed-loggia": [253, 715, 1132, 58, 0, 0],
+                "split-doorway": [212, 299, 1345, 37, 50, 11]
+              },
+              "frame_counts": [
+                [87, 124, 771, 23, 2, 0],
+                [125, 175, 574, 14, 48, 11],
+                [54, 160, 527, 3, 0, 0],
+                [107, 203, 305, 0, 28, 0],
+                [111, 250, 553, 44, 0, 0],
+                [142, 465, 579, 14, 0, 0],
+                [127, 382, 384, 21, 36, 9],
+                [116, 314, 397, 0, 12, 0],
+                [130, 291, 467, 7, 23, 0],
+                [121, 387, 424, 1, 0, 0],
+                [33, 57, 529, 9, 0, 0],
+                [98, 37, 380, 0, 37, 0],
+                [96, 317, 296, 14, 1, 0],
+                [152, 483, 367, 6, 0, 0],
+                [48, 73, 542, 14, 11, 8],
+                [74, 159, 481, 0, 24, 0]
+              ],
+              "frame_registrations": [
+                [6540, 155, 15],
+                [7687, 158, 13],
+                [1920, 148, 16],
+                [3072, 157, 12],
+                [9619, 154, 7],
+                [10760, 154, 7],
+                [5003, 158, 14],
+                [6145, 157, 11],
+                [396, 159, 14],
+                [1544, 156, 10],
+                [8062, 146, 13],
+                [9225, 160, 14],
+                [3466, 163, 12],
+                [4617, 159, 13],
+                [11138, 147, 13],
+                [12293, 152, 18]
+              ]
+            },
+            "equal_output": {
+              "summary": {
+                "correct": 1612,
+                "missing": 3886,
+                "extras": 7486,
+                "correct_id": 170,
+                "own": 222,
+                "own_id": 28,
+                "placement_f1": 0.22088243354343656,
+                "typed_f1": 0.023294053165250753
+              },
+              "family_counts": {
+                "corner-pavilion": [161, 363, 832, 3, 28, 0],
+                "cross-gable": [251, 678, 891, 8, 23, 0],
+                "log-cabin-stoop": [243, 696, 781, 21, 48, 9],
+                "market-court": [122, 232, 1023, 14, 35, 8],
+                "offset-span": [127, 98, 844, 9, 37, 0],
+                "open-belfry": [244, 804, 655, 20, 1, 0],
+                "recessed-loggia": [253, 715, 1132, 58, 0, 0],
+                "split-doorway": [211, 300, 1328, 37, 50, 11]
+              },
+              "frame_counts": [
+                [87, 124, 771, 23, 2, 0],
+                [124, 176, 557, 14, 48, 11],
+                [54, 160, 527, 3, 0, 0],
+                [107, 203, 305, 0, 28, 0],
+                [111, 250, 553, 44, 0, 0],
+                [142, 465, 579, 14, 0, 0],
+                [127, 382, 384, 21, 36, 9],
+                [116, 314, 397, 0, 12, 0],
+                [130, 291, 467, 7, 23, 0],
+                [121, 387, 424, 1, 0, 0],
+                [30, 60, 470, 9, 0, 0],
+                [97, 38, 374, 0, 37, 0],
+                [96, 317, 296, 14, 1, 0],
+                [148, 487, 359, 6, 0, 0],
+                [48, 73, 542, 14, 11, 8],
+                [74, 159, 481, 0, 24, 0]
+              ],
+              "frame_registrations": [
+                [6540, 155, 15],
+                [7687, 158, 13],
+                [1920, 148, 16],
+                [3072, 157, 12],
+                [9619, 154, 7],
+                [10760, 154, 7],
+                [5003, 158, 14],
+                [6145, 157, 11],
+                [396, 159, 14],
+                [1544, 156, 10],
+                [8062, 146, 13],
+                [9225, 160, 14],
+                [3466, 163, 12],
+                [4617, 159, 13],
+                [11138, 147, 13],
+                [12293, 152, 18]
+              ]
+            },
+            "affine_shift": {
+              "summary": {
+                "correct": 904,
+                "missing": 4594,
+                "extras": 8293,
+                "correct_id": 77,
+                "own": 85,
+                "own_id": 2,
+                "placement_f1": 0.12303504593399116,
+                "typed_f1": 0.010479755018713848
+              },
+              "family_counts": {
+                "corner-pavilion": [131, 393, 862, 0, 29, 0],
+                "cross-gable": [236, 693, 906, 48, 11, 1],
+                "log-cabin-stoop": [165, 774, 859, 5, 18, 0],
+                "market-court": [92, 262, 1053, 12, 18, 0],
+                "offset-span": [28, 197, 1012, 6, 0, 0],
+                "open-belfry": [100, 948, 811, 5, 8, 1],
+                "recessed-loggia": [106, 862, 1279, 1, 0, 0],
+                "split-doorway": [46, 465, 1511, 0, 1, 0]
+              },
+              "frame_counts": [
+                [0, 211, 858, 0, 0, 0],
+                [46, 254, 653, 0, 1, 0],
+                [24, 190, 557, 0, 1, 0],
+                [107, 203, 305, 0, 28, 0],
+                [0, 361, 664, 0, 0, 0],
+                [106, 501, 615, 1, 0, 0],
+                [82, 427, 429, 5, 10, 0],
+                [83, 347, 430, 0, 8, 0],
+                [122, 299, 475, 39, 7, 1],
+                [114, 394, 431, 9, 4, 0],
+                [22, 68, 540, 6, 0, 0],
+                [6, 129, 472, 0, 0, 0],
+                [39, 374, 353, 5, 8, 1],
+                [61, 574, 458, 0, 0, 0],
+                [22, 99, 568, 12, 3, 0],
+                [70, 163, 485, 0, 15, 0]
+              ],
+              "frame_registrations": [
+                [6534, 158, 19],
+                [7686, 157, 16],
+                [1917, 151, 12],
+                [3072, 157, 12],
+                [9616, 157, 20],
+                [10754, 152, 13],
+                [5003, 157, 12],
+                [6144, 157, 12],
+                [395, 159, 12],
+                [1540, 162, 15],
+                [8064, 146, 12],
+                [9228, 161, 10],
+                [3466, 161, 13],
+                [4615, 159, 15],
+                [11140, 149, 20],
+                [12293, 151, 18]
+              ]
+            },
+            "equal_output_affine_shift": {
+              "summary": {
+                "correct": 901,
+                "missing": 4597,
+                "extras": 8197,
+                "correct_id": 76,
+                "own": 85,
+                "own_id": 2,
+                "placement_f1": 0.123458481775829,
+                "typed_f1": 0.010413812003288572
+              },
+              "family_counts": {
+                "corner-pavilion": [131, 393, 862, 0, 29, 0],
+                "cross-gable": [236, 693, 906, 48, 11, 1],
+                "log-cabin-stoop": [165, 774, 859, 5, 18, 0],
+                "market-court": [92, 262, 1053, 12, 18, 0],
+                "offset-span": [27, 198, 944, 5, 0, 0],
+                "open-belfry": [100, 948, 799, 5, 8, 1],
+                "recessed-loggia": [106, 862, 1279, 1, 0, 0],
+                "split-doorway": [44, 467, 1495, 0, 1, 0]
+              },
+              "frame_counts": [
+                [0, 211, 858, 0, 0, 0],
+                [44, 256, 637, 0, 1, 0],
+                [24, 190, 557, 0, 1, 0],
+                [107, 203, 305, 0, 28, 0],
+                [0, 361, 664, 0, 0, 0],
+                [106, 501, 615, 1, 0, 0],
+                [82, 427, 429, 5, 10, 0],
+                [83, 347, 430, 0, 8, 0],
+                [122, 299, 475, 39, 7, 1],
+                [114, 394, 431, 9, 4, 0],
+                [21, 69, 479, 5, 0, 0],
+                [6, 129, 465, 0, 0, 0],
+                [39, 374, 353, 5, 8, 1],
+                [61, 574, 446, 0, 0, 0],
+                [22, 99, 568, 12, 3, 0],
+                [70, 163, 485, 0, 15, 0]
+              ],
+              "frame_registrations": [
+                [6534, 158, 19],
+                [7686, 157, 16],
+                [1917, 151, 12],
+                [3072, 157, 12],
+                [9616, 157, 20],
+                [10754, 152, 13],
+                [5003, 157, 12],
+                [6144, 157, 12],
+                [395, 159, 12],
+                [1540, 162, 15],
+                [8064, 146, 12],
+                [9228, 161, 10],
+                [3466, 161, 13],
+                [4615, 159, 15],
+                [11140, 149, 20],
+                [12293, 151, 18]
+              ]
+            }
+          }
+        },
+        "v1_global_affine": {
+          "owner_depth": {
+            "owner_count": 5218,
+            "within_half_block": 598,
+            "median_absolute_error_blocks": 3.5576286890724065,
+            "median_bias_blocks": -1.908915543594457,
+            "near_depth_pair_order": {
+              "pairs": 79739,
+              "correct": 55876,
+              "tied": 0,
+              "accuracy": 0.7007361516949047
+            }
+          },
+          "candidate_owners": {
+            "ordinary_shift": {
+              "owners": 5218,
+              "any_exact_xyz": 664,
+              "any_exact_xyz_and_id": 161
+            },
+            "affine_shift": {
+              "owners": 5218,
+              "any_exact_xyz": 664,
+              "any_exact_xyz_and_id": 161
+            }
+          },
+          "builds": {
+            "ordinary": {
+              "summary": {
+                "correct": 2161,
+                "missing": 3337,
+                "extras": 8454,
+                "correct_id": 348,
+                "own": 264,
+                "own_id": 52,
+                "placement_f1": 0.26823062123751007,
+                "typed_f1": 0.043194935766151556
+              },
+              "family_counts": {
+                "corner-pavilion": [234, 290, 899, 45, 56, 7],
+                "cross-gable": [336, 593, 1018, 86, 18, 8],
+                "log-cabin-stoop": [386, 553, 1014, 20, 52, 3],
+                "market-court": [138, 216, 1228, 11, 23, 0],
+                "offset-span": [112, 113, 905, 16, 15, 0],
+                "open-belfry": [309, 739, 671, 45, 43, 17],
+                "recessed-loggia": [393, 575, 1290, 78, 29, 14],
+                "split-doorway": [253, 258, 1429, 47, 28, 3]
+              },
+              "frame_counts": [
+                [104, 107, 897, 10, 22, 2],
+                [149, 151, 532, 37, 6, 1],
+                [100, 114, 544, 40, 24, 5],
+                [134, 176, 355, 5, 32, 2],
+                [215, 146, 731, 74, 29, 14],
+                [178, 429, 559, 4, 0, 0],
+                [261, 248, 561, 17, 33, 3],
+                [125, 305, 453, 3, 19, 0],
+                [195, 226, 612, 56, 11, 3],
+                [141, 367, 406, 30, 7, 5],
+                [46, 44, 500, 16, 3, 0],
+                [66, 69, 405, 0, 12, 0],
+                [150, 263, 323, 29, 41, 17],
+                [159, 476, 348, 16, 2, 0],
+                [48, 73, 757, 11, 7, 0],
+                [90, 143, 471, 0, 16, 0]
+              ],
+              "frame_registrations": [
+                [6534, 158, 19],
+                [7686, 157, 16],
+                [1917, 151, 12],
+                [3072, 157, 12],
+                [9616, 157, 20],
+                [10754, 152, 13],
+                [5003, 157, 12],
+                [6144, 157, 12],
+                [395, 159, 12],
+                [1540, 162, 15],
+                [8064, 146, 12],
+                [9228, 161, 10],
+                [3466, 161, 13],
+                [4615, 159, 15],
+                [11140, 149, 20],
+                [12293, 151, 18]
+              ]
+            },
+            "equal_output": {
+              "summary": {
+                "correct": 1974,
+                "missing": 3524,
+                "extras": 7124,
+                "correct_id": 323,
+                "own": 234,
+                "own_id": 47,
+                "placement_f1": 0.2704850644012058,
+                "typed_f1": 0.04425870101397643
+              },
+              "family_counts": {
+                "corner-pavilion": [227, 297, 766, 43, 55, 6],
+                "cross-gable": [303, 626, 839, 80, 14, 7],
+                "log-cabin-stoop": [299, 640, 725, 18, 38, 3],
+                "market-court": [131, 223, 1014, 11, 21, 0],
+                "offset-span": [111, 114, 860, 15, 15, 0],
+                "open-belfry": [301, 747, 598, 45, 42, 17],
+                "recessed-loggia": [358, 610, 1027, 67, 23, 12],
+                "split-doorway": [244, 267, 1295, 44, 26, 2]
+              },
+              "frame_counts": [
+                [95, 116, 763, 7, 20, 1],
+                [149, 151, 532, 37, 6, 1],
+                [100, 114, 481, 40, 24, 5],
+                [127, 183, 285, 3, 31, 1],
+                [180, 181, 484, 63, 23, 12],
+                [178, 429, 543, 4, 0, 0],
+                [184, 325, 327, 15, 21, 3],
+                [115, 315, 398, 3, 17, 0],
+                [163, 258, 434, 50, 7, 2],
+                [140, 368, 405, 30, 7, 5],
+                [45, 45, 455, 15, 3, 0],
+                [66, 69, 405, 0, 12, 0],
+                [142, 271, 250, 29, 40, 17],
+                [159, 476, 348, 16, 2, 0],
+                [43, 78, 547, 11, 6, 0],
+                [88, 145, 467, 0, 15, 0]
+              ],
+              "frame_registrations": [
+                [6534, 158, 19],
+                [7686, 157, 16],
+                [1917, 151, 12],
+                [3072, 157, 12],
+                [9616, 157, 20],
+                [10754, 152, 13],
+                [5003, 157, 12],
+                [6144, 157, 12],
+                [395, 159, 12],
+                [1540, 162, 15],
+                [8064, 146, 12],
+                [9228, 161, 10],
+                [3466, 161, 13],
+                [4615, 159, 15],
+                [11140, 149, 20],
+                [12293, 151, 18]
+              ]
+            },
+            "affine_shift": {
+              "summary": {
+                "correct": 2161,
+                "missing": 3337,
+                "extras": 8454,
+                "correct_id": 348,
+                "own": 264,
+                "own_id": 52,
+                "placement_f1": 0.26823062123751007,
+                "typed_f1": 0.043194935766151556
+              },
+              "family_counts": {
+                "corner-pavilion": [234, 290, 899, 45, 56, 7],
+                "cross-gable": [336, 593, 1018, 86, 18, 8],
+                "log-cabin-stoop": [386, 553, 1014, 20, 52, 3],
+                "market-court": [138, 216, 1228, 11, 23, 0],
+                "offset-span": [112, 113, 905, 16, 15, 0],
+                "open-belfry": [309, 739, 671, 45, 43, 17],
+                "recessed-loggia": [393, 575, 1290, 78, 29, 14],
+                "split-doorway": [253, 258, 1429, 47, 28, 3]
+              },
+              "frame_counts": [
+                [104, 107, 897, 10, 22, 2],
+                [149, 151, 532, 37, 6, 1],
+                [100, 114, 544, 40, 24, 5],
+                [134, 176, 355, 5, 32, 2],
+                [215, 146, 731, 74, 29, 14],
+                [178, 429, 559, 4, 0, 0],
+                [261, 248, 561, 17, 33, 3],
+                [125, 305, 453, 3, 19, 0],
+                [195, 226, 612, 56, 11, 3],
+                [141, 367, 406, 30, 7, 5],
+                [46, 44, 500, 16, 3, 0],
+                [66, 69, 405, 0, 12, 0],
+                [150, 263, 323, 29, 41, 17],
+                [159, 476, 348, 16, 2, 0],
+                [48, 73, 757, 11, 7, 0],
+                [90, 143, 471, 0, 16, 0]
+              ],
+              "frame_registrations": [
+                [6534, 158, 19],
+                [7686, 157, 16],
+                [1917, 151, 12],
+                [3072, 157, 12],
+                [9616, 157, 20],
+                [10754, 152, 13],
+                [5003, 157, 12],
+                [6144, 157, 12],
+                [395, 159, 12],
+                [1540, 162, 15],
+                [8064, 146, 12],
+                [9228, 161, 10],
+                [3466, 161, 13],
+                [4615, 159, 15],
+                [11140, 149, 20],
+                [12293, 151, 18]
+              ]
+            },
+            "equal_output_affine_shift": {
+              "summary": {
+                "correct": 1974,
+                "missing": 3524,
+                "extras": 7124,
+                "correct_id": 323,
+                "own": 234,
+                "own_id": 47,
+                "placement_f1": 0.2704850644012058,
+                "typed_f1": 0.04425870101397643
+              },
+              "family_counts": {
+                "corner-pavilion": [227, 297, 766, 43, 55, 6],
+                "cross-gable": [303, 626, 839, 80, 14, 7],
+                "log-cabin-stoop": [299, 640, 725, 18, 38, 3],
+                "market-court": [131, 223, 1014, 11, 21, 0],
+                "offset-span": [111, 114, 860, 15, 15, 0],
+                "open-belfry": [301, 747, 598, 45, 42, 17],
+                "recessed-loggia": [358, 610, 1027, 67, 23, 12],
+                "split-doorway": [244, 267, 1295, 44, 26, 2]
+              },
+              "frame_counts": [
+                [95, 116, 763, 7, 20, 1],
+                [149, 151, 532, 37, 6, 1],
+                [100, 114, 481, 40, 24, 5],
+                [127, 183, 285, 3, 31, 1],
+                [180, 181, 484, 63, 23, 12],
+                [178, 429, 543, 4, 0, 0],
+                [184, 325, 327, 15, 21, 3],
+                [115, 315, 398, 3, 17, 0],
+                [163, 258, 434, 50, 7, 2],
+                [140, 368, 405, 30, 7, 5],
+                [45, 45, 455, 15, 3, 0],
+                [66, 69, 405, 0, 12, 0],
+                [142, 271, 250, 29, 40, 17],
+                [159, 476, 348, 16, 2, 0],
+                [43, 78, 547, 11, 6, 0],
+                [88, 145, 467, 0, 15, 0]
+              ],
+              "frame_registrations": [
+                [6534, 158, 19],
+                [7686, 157, 16],
+                [1917, 151, 12],
+                [3072, 157, 12],
+                [9616, 157, 20],
+                [10754, 152, 13],
+                [5003, 157, 12],
+                [6144, 157, 12],
+                [395, 159, 12],
+                [1540, 162, 15],
+                [8064, 146, 12],
+                [9228, 161, 10],
+                [3466, 161, 13],
+                [4615, 159, 15],
+                [11140, 149, 20],
+                [12293, 151, 18]
+              ]
+            }
+          }
+        },
+        "depth_anything_v2_residual": {
+          "owner_depth": {
+            "owner_count": 5218,
+            "within_half_block": 741,
+            "median_absolute_error_blocks": 2.3036005112257634,
+            "median_bias_blocks": -0.30449063426587486,
+            "near_depth_pair_order": {
+              "pairs": 79739,
+              "correct": 51126,
+              "tied": 0,
+              "accuracy": 0.6411668067068812
+            }
+          },
+          "candidate_owners": {
+            "ordinary_shift": {
+              "owners": 5218,
+              "any_exact_xyz": 795,
+              "any_exact_xyz_and_id": 112
+            },
+            "affine_shift": {
+              "owners": 5218,
+              "any_exact_xyz": 443,
+              "any_exact_xyz_and_id": 96
+            }
+          },
+          "builds": {
+            "ordinary": {
+              "summary": {
+                "correct": 2683,
+                "missing": 2815,
+                "extras": 11217,
+                "correct_id": 277,
+                "own": 349,
+                "own_id": 55,
+                "placement_f1": 0.2766264563357047,
+                "typed_f1": 0.02855964532426023
+              },
+              "family_counts": {
+                "corner-pavilion": [319, 205, 1415, 9, 45, 1],
+                "cross-gable": [452, 477, 1454, 52, 62, 21],
+                "log-cabin-stoop": [521, 418, 1359, 6, 60, 2],
+                "market-court": [142, 212, 1490, 18, 15, 3],
+                "offset-span": [125, 100, 982, 19, 32, 12],
+                "open-belfry": [335, 713, 991, 78, 15, 5],
+                "recessed-loggia": [529, 439, 1778, 70, 84, 8],
+                "split-doorway": [260, 251, 1748, 25, 36, 3]
+              },
+              "frame_counts": [
+                [105, 106, 941, 3, 8, 0],
+                [155, 145, 807, 22, 28, 3],
+                [101, 113, 650, 6, 16, 1],
+                [218, 92, 765, 3, 29, 0],
+                [242, 119, 805, 67, 52, 8],
+                [287, 320, 973, 3, 32, 0],
+                [296, 213, 624, 5, 52, 2],
+                [225, 205, 735, 1, 8, 0],
+                [235, 186, 747, 49, 62, 21],
+                [217, 291, 707, 3, 0, 0],
+                [51, 39, 466, 19, 18, 12],
+                [74, 61, 516, 0, 14, 0],
+                [134, 279, 416, 23, 12, 4],
+                [201, 434, 575, 55, 3, 1],
+                [57, 64, 766, 18, 3, 3],
+                [85, 148, 724, 0, 12, 0]
+              ],
+              "frame_registrations": [
+                [6535, 157, 20],
+                [7688, 158, 13],
+                [1919, 151, 16],
+                [3071, 158, 12],
+                [9615, 155, 19],
+                [10755, 153, 11],
+                [5002, 157, 13],
+                [6145, 158, 9],
+                [396, 158, 12],
+                [1542, 159, 11],
+                [8062, 146, 11],
+                [9227, 161, 11],
+                [3467, 161, 11],
+                [4616, 165, 15],
+                [11137, 151, 20],
+                [12296, 151, 12]
+              ]
+            },
+            "equal_output": {
+              "summary": {
+                "correct": 2009,
+                "missing": 3489,
+                "extras": 7089,
+                "correct_id": 204,
+                "own": 256,
+                "own_id": 44,
+                "placement_f1": 0.2752808988764045,
+                "typed_f1": 0.027952863798300906
+              },
+              "family_counts": {
+                "corner-pavilion": [213, 311, 780, 7, 30, 1],
+                "cross-gable": [340, 589, 802, 40, 52, 19],
+                "log-cabin-stoop": [329, 610, 695, 1, 31, 0],
+                "market-court": [120, 234, 1025, 18, 15, 3],
+                "offset-span": [118, 107, 853, 19, 30, 12],
+                "open-belfry": [266, 782, 633, 52, 15, 5],
+                "recessed-loggia": [392, 576, 993, 48, 54, 4],
+                "split-doorway": [231, 280, 1308, 19, 29, 0]
+              },
+              "frame_counts": [
+                [90, 121, 768, 1, 5, 0],
+                [141, 159, 540, 18, 24, 0],
+                [94, 120, 487, 6, 16, 1],
+                [119, 191, 293, 1, 14, 0],
+                [176, 185, 488, 45, 37, 4],
+                [216, 391, 505, 3, 17, 0],
+                [170, 339, 341, 1, 31, 0],
+                [159, 271, 354, 0, 0, 0],
+                [187, 234, 410, 40, 52, 19],
+                [153, 355, 392, 0, 0, 0],
+                [51, 39, 449, 19, 18, 12],
+                [67, 68, 404, 0, 12, 0],
+                [113, 300, 279, 21, 12, 4],
+                [153, 482, 354, 31, 3, 1],
+                [51, 70, 539, 18, 3, 3],
+                [69, 164, 486, 0, 12, 0]
+              ],
+              "frame_registrations": [
+                [6535, 157, 20],
+                [7688, 158, 13],
+                [1919, 151, 16],
+                [3071, 158, 12],
+                [9615, 155, 19],
+                [10755, 153, 11],
+                [5002, 157, 13],
+                [6145, 158, 9],
+                [396, 158, 12],
+                [1542, 159, 11],
+                [8062, 146, 11],
+                [9227, 161, 11],
+                [3467, 161, 11],
+                [4616, 165, 15],
+                [11137, 151, 20],
+                [12296, 151, 12]
+              ]
+            },
+            "affine_shift": {
+              "summary": {
+                "correct": 1989,
+                "missing": 3509,
+                "extras": 11911,
+                "correct_id": 244,
+                "own": 164,
+                "own_id": 26,
+                "placement_f1": 0.2050726879059697,
+                "typed_f1": 0.025157232704402517
+              },
+              "family_counts": {
+                "corner-pavilion": [276, 248, 1458, 35, 40, 12],
+                "cross-gable": [322, 607, 1584, 52, 32, 2],
+                "log-cabin-stoop": [425, 514, 1455, 14, 54, 3],
+                "market-court": [102, 252, 1530, 6, 13, 0],
+                "offset-span": [108, 117, 999, 14, 11, 0],
+                "open-belfry": [226, 822, 1100, 20, 0, 0],
+                "recessed-loggia": [361, 607, 1946, 48, 6, 6],
+                "split-doorway": [169, 342, 1839, 55, 8, 3]
+              },
+              "frame_counts": [
+                [69, 142, 977, 18, 7, 3],
+                [100, 200, 862, 37, 1, 0],
+                [84, 130, 667, 35, 17, 12],
+                [192, 118, 791, 0, 23, 0],
+                [119, 242, 928, 48, 6, 6],
+                [242, 365, 1018, 0, 0, 0],
+                [253, 256, 667, 14, 40, 3],
+                [172, 258, 788, 0, 14, 0],
+                [196, 225, 786, 42, 18, 2],
+                [126, 382, 798, 10, 14, 0],
+                [46, 44, 471, 14, 1, 0],
+                [62, 73, 528, 0, 10, 0],
+                [79, 334, 471, 2, 0, 0],
+                [147, 488, 629, 18, 0, 0],
+                [44, 77, 779, 6, 6, 0],
+                [58, 175, 751, 0, 7, 0]
+              ],
+              "frame_registrations": [
+                [6534, 158, 19],
+                [7686, 157, 16],
+                [1917, 151, 12],
+                [3072, 157, 12],
+                [9616, 157, 20],
+                [10754, 152, 13],
+                [5003, 157, 12],
+                [6144, 157, 12],
+                [395, 159, 12],
+                [1540, 162, 15],
+                [8064, 146, 12],
+                [9228, 161, 10],
+                [3466, 161, 13],
+                [4615, 159, 15],
+                [11140, 149, 20],
+                [12293, 151, 18]
+              ]
+            },
+            "equal_output_affine_shift": {
+              "summary": {
+                "correct": 1383,
+                "missing": 4115,
+                "extras": 7715,
+                "correct_id": 187,
+                "own": 118,
+                "own_id": 23,
+                "placement_f1": 0.1895039736914223,
+                "typed_f1": 0.02562345848177583
+              },
+              "family_counts": {
+                "corner-pavilion": [177, 347, 816, 35, 32, 12],
+                "cross-gable": [227, 702, 915, 35, 21, 2],
+                "log-cabin-stoop": [268, 671, 756, 12, 34, 3],
+                "market-court": [84, 270, 1061, 6, 12, 0],
+                "offset-span": [105, 120, 866, 14, 11, 0],
+                "open-belfry": [162, 886, 737, 11, 0, 0],
+                "recessed-loggia": [226, 742, 1159, 30, 5, 5],
+                "split-doorway": [134, 377, 1405, 44, 3, 1]
+              },
+              "frame_counts": [
+                [58, 153, 800, 15, 3, 1],
+                [76, 224, 605, 29, 0, 0],
+                [79, 135, 502, 35, 17, 12],
+                [98, 212, 314, 0, 15, 0],
+                [73, 288, 591, 30, 5, 5],
+                [153, 454, 568, 0, 0, 0],
+                [165, 344, 346, 12, 27, 3],
+                [103, 327, 410, 0, 7, 0],
+                [144, 277, 453, 32, 13, 2],
+                [83, 425, 462, 3, 8, 0],
+                [45, 45, 455, 14, 1, 0],
+                [60, 75, 411, 0, 10, 0],
+                [65, 348, 327, 1, 0, 0],
+                [97, 538, 410, 10, 0, 0],
+                [38, 83, 552, 6, 6, 0],
+                [46, 187, 509, 0, 6, 0]
+              ],
+              "frame_registrations": [
+                [6534, 158, 19],
+                [7686, 157, 16],
+                [1917, 151, 12],
+                [3072, 157, 12],
+                [9616, 157, 20],
+                [10754, 152, 13],
+                [5003, 157, 12],
+                [6144, 157, 12],
+                [395, 159, 12],
+                [1540, 162, 15],
+                [8064, 146, 12],
+                [9228, 161, 10],
+                [3466, 161, 13],
+                [4615, 159, 15],
+                [11140, 149, 20],
+                [12293, 151, 18]
+              ]
+            }
+          }
+        },
+        "v2_foreground_median_residual": {
+          "owner_depth": {
+            "owner_count": 5218,
+            "within_half_block": 440,
+            "median_absolute_error_blocks": 2.3175866896269213,
+            "median_bias_blocks": -0.5643091456580382,
+            "near_depth_pair_order": {
+              "pairs": 79739,
+              "correct": 55876,
+              "tied": 0,
+              "accuracy": 0.7007361516949047
+            }
+          },
+          "candidate_owners": {
+            "ordinary_shift": {
+              "owners": 5218,
+              "any_exact_xyz": 759,
+              "any_exact_xyz_and_id": 166
+            },
+            "affine_shift": {
+              "owners": 5218,
+              "any_exact_xyz": 481,
+              "any_exact_xyz_and_id": 123
+            }
+          },
+          "builds": {
+            "ordinary": {
+              "summary": {
+                "correct": 2245,
+                "missing": 3253,
+                "extras": 8777,
+                "correct_id": 373,
+                "own": 296,
+                "own_id": 54,
+                "placement_f1": 0.2717917675544794,
+                "typed_f1": 0.04515738498789346
+              },
+              "family_counts": {
+                "corner-pavilion": [263, 261, 925, 32, 30, 3],
+                "cross-gable": [363, 566, 1102, 87, 61, 8],
+                "log-cabin-stoop": [394, 545, 1090, 11, 33, 0],
+                "market-court": [134, 220, 1257, 14, 13, 2],
+                "offset-span": [114, 111, 897, 14, 13, 0],
+                "open-belfry": [316, 732, 745, 78, 27, 5],
+                "recessed-loggia": [415, 553, 1323, 88, 79, 27],
+                "split-doorway": [246, 265, 1438, 49, 40, 9]
+              },
+              "frame_counts": [
+                [107, 104, 856, 14, 12, 2],
+                [139, 161, 582, 35, 28, 7],
+                [104, 110, 482, 27, 10, 3],
+                [159, 151, 443, 5, 20, 0],
+                [239, 122, 600, 77, 77, 25],
+                [176, 431, 723, 11, 2, 2],
+                [234, 275, 546, 11, 16, 0],
+                [160, 270, 544, 0, 17, 0],
+                [198, 223, 585, 56, 7, 2],
+                [165, 343, 517, 31, 54, 6],
+                [45, 45, 455, 14, 2, 0],
+                [69, 66, 442, 0, 11, 0],
+                [127, 286, 329, 21, 21, 2],
+                [189, 446, 416, 57, 6, 3],
+                [52, 69, 707, 14, 3, 2],
+                [82, 151, 550, 0, 10, 0]
+              ],
+              "frame_registrations": [
+                [6535, 158, 19],
+                [7686, 158, 16],
+                [1918, 151, 13],
+                [3072, 158, 12],
+                [9615, 156, 20],
+                [10755, 153, 15],
+                [5002, 157, 12],
+                [6147, 158, 8],
+                [395, 159, 12],
+                [1541, 162, 15],
+                [8064, 146, 12],
+                [9228, 161, 10],
+                [3466, 161, 13],
+                [4616, 165, 15],
+                [11137, 151, 21],
+                [12294, 151, 18]
+              ]
+            },
+            "equal_output": {
+              "summary": {
+                "correct": 2041,
+                "missing": 3457,
+                "extras": 7057,
+                "correct_id": 348,
+                "own": 265,
+                "own_id": 51,
+                "placement_f1": 0.27966566182515756,
+                "typed_f1": 0.04768429706768978
+              },
+              "family_counts": {
+                "corner-pavilion": [259, 265, 734, 32, 30, 3],
+                "cross-gable": [334, 595, 808, 80, 56, 7],
+                "log-cabin-stoop": [306, 633, 718, 10, 21, 0],
+                "market-court": [120, 234, 1025, 14, 9, 2],
+                "offset-span": [111, 114, 860, 14, 13, 0],
+                "open-belfry": [291, 757, 608, 71, 27, 5],
+                "recessed-loggia": [385, 583, 1000, 79, 71, 25],
+                "split-doorway": [235, 276, 1304, 48, 38, 9]
+              },
+              "frame_counts": [
+                [97, 114, 761, 13, 10, 2],
+                [138, 162, 543, 35, 28, 7],
+                [104, 110, 477, 27, 10, 3],
+                [155, 155, 257, 5, 20, 0],
+                [220, 141, 444, 70, 70, 24],
+                [165, 442, 556, 9, 1, 1],
+                [157, 352, 354, 10, 6, 0],
+                [149, 281, 364, 0, 15, 0],
+                [183, 238, 414, 52, 7, 2],
+                [151, 357, 394, 28, 49, 5],
+                [45, 45, 455, 14, 2, 0],
+                [66, 69, 405, 0, 11, 0],
+                [120, 293, 272, 21, 21, 2],
+                [171, 464, 336, 50, 6, 3],
+                [45, 76, 545, 14, 3, 2],
+                [75, 158, 480, 0, 6, 0]
+              ],
+              "frame_registrations": [
+                [6535, 158, 19],
+                [7686, 158, 16],
+                [1918, 151, 13],
+                [3072, 158, 12],
+                [9615, 156, 20],
+                [10755, 153, 15],
+                [5002, 157, 12],
+                [6147, 158, 8],
+                [395, 159, 12],
+                [1541, 162, 15],
+                [8064, 146, 12],
+                [9228, 161, 10],
+                [3466, 161, 13],
+                [4616, 165, 15],
+                [11137, 151, 21],
+                [12294, 151, 18]
+              ]
+            },
+            "affine_shift": {
+              "summary": {
+                "correct": 1868,
+                "missing": 3630,
+                "extras": 9154,
+                "correct_id": 309,
+                "own": 167,
+                "own_id": 29,
+                "placement_f1": 0.2261501210653753,
+                "typed_f1": 0.037409200968523
+              },
+              "family_counts": {
+                "corner-pavilion": [246, 278, 942, 42, 36, 13],
+                "cross-gable": [305, 624, 1160, 77, 15, 2],
+                "log-cabin-stoop": [350, 589, 1134, 15, 35, 3],
+                "market-court": [112, 242, 1279, 11, 12, 0],
+                "offset-span": [114, 111, 897, 14, 13, 0],
+                "open-belfry": [241, 807, 820, 35, 21, 2],
+                "recessed-loggia": [270, 698, 1468, 59, 8, 5],
+                "split-doorway": [230, 281, 1454, 56, 27, 4]
+              },
+              "frame_counts": [
+                [103, 108, 860, 14, 22, 3],
+                [127, 173, 594, 42, 5, 1],
+                [92, 122, 494, 37, 25, 13],
+                [154, 156, 448, 5, 11, 0],
+                [122, 239, 717, 57, 8, 5],
+                [148, 459, 751, 2, 0, 0],
+                [226, 283, 554, 15, 22, 3],
+                [124, 306, 580, 0, 13, 0],
+                [198, 223, 585, 56, 7, 2],
+                [107, 401, 575, 21, 8, 0],
+                [45, 45, 455, 14, 2, 0],
+                [69, 66, 442, 0, 11, 0],
+                [127, 286, 329, 21, 21, 2],
+                [114, 521, 491, 14, 0, 0],
+                [44, 77, 715, 11, 5, 0],
+                [68, 165, 564, 0, 7, 0]
+              ],
+              "frame_registrations": [
+                [6534, 158, 19],
+                [7686, 157, 16],
+                [1917, 151, 12],
+                [3072, 157, 12],
+                [9616, 157, 20],
+                [10754, 152, 13],
+                [5003, 157, 12],
+                [6144, 157, 12],
+                [395, 159, 12],
+                [1540, 162, 15],
+                [8064, 146, 12],
+                [9228, 161, 10],
+                [3466, 161, 13],
+                [4615, 159, 15],
+                [11140, 149, 20],
+                [12293, 151, 18]
+              ]
+            },
+            "equal_output_affine_shift": {
+              "summary": {
+                "correct": 1673,
+                "missing": 3825,
+                "extras": 7425,
+                "correct_id": 292,
+                "own": 159,
+                "own_id": 29,
+                "placement_f1": 0.22924088791449712,
+                "typed_f1": 0.040010961907371884
+              },
+              "family_counts": {
+                "corner-pavilion": [236, 288, 757, 42, 36, 13],
+                "cross-gable": [273, 656, 869, 71, 13, 2],
+                "log-cabin-stoop": [274, 665, 750, 14, 31, 3],
+                "market-court": [103, 251, 1042, 10, 10, 0],
+                "offset-span": [111, 114, 860, 14, 13, 0],
+                "open-belfry": [219, 829, 680, 33, 21, 2],
+                "recessed-loggia": [239, 729, 1146, 53, 8, 5],
+                "split-doorway": [218, 293, 1321, 55, 27, 4]
+              },
+              "frame_counts": [
+                [93, 118, 765, 13, 22, 3],
+                [125, 175, 556, 42, 5, 1],
+                [92, 122, 489, 37, 25, 13],
+                [144, 166, 268, 5, 11, 0],
+                [107, 254, 557, 52, 8, 5],
+                [132, 475, 589, 1, 0, 0],
+                [170, 339, 341, 14, 19, 3],
+                [104, 326, 409, 0, 12, 0],
+                [183, 238, 414, 52, 7, 2],
+                [90, 418, 455, 19, 6, 0],
+                [45, 45, 455, 14, 2, 0],
+                [66, 69, 405, 0, 11, 0],
+                [120, 293, 272, 21, 21, 2],
+                [99, 536, 408, 12, 0, 0],
+                [40, 81, 550, 10, 5, 0],
+                [63, 170, 492, 0, 5, 0]
+              ],
+              "frame_registrations": [
+                [6534, 158, 19],
+                [7686, 157, 16],
+                [1917, 151, 12],
+                [3072, 157, 12],
+                [9616, 157, 20],
+                [10754, 152, 13],
+                [5003, 157, 12],
+                [6144, 157, 12],
+                [395, 159, 12],
+                [1540, 162, 15],
+                [8064, 146, 12],
+                [9228, 161, 10],
+                [3466, 161, 13],
+                [4615, 159, 15],
+                [11140, 149, 20],
+                [12293, 151, 18]
+              ]
+            }
+          }
+        },
+        "v2_zero_median_spatial_residual": {
+          "owner_depth": {
+            "owner_count": 5218,
+            "within_half_block": 382,
+            "median_absolute_error_blocks": 3.770027669031365,
+            "median_bias_blocks": -1.8762351121027177,
+            "near_depth_pair_order": {
+              "pairs": 79739,
+              "correct": 51126,
+              "tied": 0,
+              "accuracy": 0.6411668067068812
+            }
+          },
+          "candidate_owners": {
+            "ordinary_shift": {
+              "owners": 5218,
+              "any_exact_xyz": 700,
+              "any_exact_xyz_and_id": 94
+            },
+            "affine_shift": {
+              "owners": 5218,
+              "any_exact_xyz": 530,
+              "any_exact_xyz_and_id": 109
+            }
+          },
+          "builds": {
+            "ordinary": {
+              "summary": {
+                "correct": 2504,
+                "missing": 2994,
+                "extras": 10887,
+                "correct_id": 237,
+                "own": 299,
+                "own_id": 41,
+                "placement_f1": 0.2651278521891048,
+                "typed_f1": 0.02509397003547038
+              },
+              "family_counts": {
+                "corner-pavilion": [306, 218, 1330, 3, 52, 0],
+                "cross-gable": [418, 511, 1381, 56, 50, 13],
+                "log-cabin-stoop": [471, 468, 1260, 10, 72, 3],
+                "market-court": [126, 228, 1450, 16, 7, 2],
+                "offset-span": [124, 101, 974, 19, 32, 0],
+                "open-belfry": [341, 707, 904, 45, 19, 12],
+                "recessed-loggia": [451, 517, 1822, 59, 39, 8],
+                "split-doorway": [267, 244, 1766, 29, 28, 3]
+              },
+              "frame_counts": [
+                [110, 101, 987, 7, 13, 0],
+                [157, 143, 779, 22, 15, 3],
+                [101, 113, 692, 1, 16, 0],
+                [205, 105, 638, 2, 36, 0],
+                [222, 139, 997, 56, 36, 8],
+                [229, 378, 825, 3, 3, 0],
+                [303, 206, 656, 9, 58, 3],
+                [168, 262, 604, 1, 14, 0],
+                [252, 169, 829, 56, 44, 13],
+                [166, 342, 552, 0, 6, 0],
+                [46, 44, 531, 19, 2, 0],
+                [78, 57, 443, 0, 30, 0],
+                [152, 261, 449, 27, 19, 12],
+                [189, 446, 455, 18, 0, 0],
+                [55, 66, 821, 16, 5, 2],
+                [71, 162, 629, 0, 2, 0]
+              ],
+              "frame_registrations": [
+                [6534, 158, 20],
+                [7688, 157, 13],
+                [1917, 152, 15],
+                [3071, 157, 13],
+                [9618, 156, 19],
+                [10754, 152, 13],
+                [5003, 157, 13],
+                [6145, 156, 10],
+                [397, 159, 12],
+                [1543, 157, 12],
+                [8064, 146, 12],
+                [9227, 160, 11],
+                [3467, 161, 10],
+                [4615, 159, 16],
+                [11139, 148, 19],
+                [12294, 152, 15]
+              ]
+            },
+            "equal_output": {
+              "summary": {
+                "correct": 1852,
+                "missing": 3646,
+                "extras": 7246,
+                "correct_id": 156,
+                "own": 231,
+                "own_id": 33,
+                "placement_f1": 0.25376815565908467,
+                "typed_f1": 0.02137571937517128
+              },
+              "family_counts": {
+                "corner-pavilion": [203, 321, 790, 3, 35, 0],
+                "cross-gable": [310, 619, 832, 30, 42, 11],
+                "log-cabin-stoop": [313, 626, 711, 4, 52, 0],
+                "market-court": [101, 253, 1044, 11, 7, 2],
+                "offset-span": [118, 107, 853, 19, 30, 0],
+                "open-belfry": [284, 764, 615, 36, 17, 10],
+                "recessed-loggia": [299, 669, 1086, 35, 24, 8],
+                "split-doorway": [224, 287, 1315, 18, 24, 2]
+              },
+              "frame_counts": [
+                [83, 128, 775, 0, 12, 0],
+                [141, 159, 540, 18, 12, 2],
+                [80, 134, 501, 1, 13, 0],
+                [123, 187, 289, 2, 22, 0],
+                [121, 240, 543, 34, 21, 8],
+                [178, 429, 543, 1, 3, 0],
+                [183, 326, 328, 3, 40, 0],
+                [130, 300, 383, 1, 12, 0],
+                [170, 251, 427, 30, 36, 11],
+                [140, 368, 405, 0, 6, 0],
+                [46, 44, 454, 19, 2, 0],
+                [72, 63, 399, 0, 28, 0],
+                [124, 289, 268, 24, 17, 10],
+                [160, 475, 347, 12, 0, 0],
+                [39, 82, 551, 11, 5, 2],
+                [62, 171, 493, 0, 2, 0]
+              ],
+              "frame_registrations": [
+                [6534, 158, 20],
+                [7688, 157, 13],
+                [1917, 152, 15],
+                [3071, 157, 13],
+                [9618, 156, 19],
+                [10754, 152, 13],
+                [5003, 157, 13],
+                [6145, 156, 10],
+                [397, 159, 12],
+                [1543, 157, 12],
+                [8064, 146, 12],
+                [9227, 160, 11],
+                [3467, 161, 10],
+                [4615, 159, 16],
+                [11139, 148, 19],
+                [12294, 152, 15]
+              ]
+            },
+            "affine_shift": {
+              "summary": {
+                "correct": 2154,
+                "missing": 3344,
+                "extras": 11237,
+                "correct_id": 294,
+                "own": 211,
+                "own_id": 35,
+                "placement_f1": 0.22806924665149028,
+                "typed_f1": 0.031129228651596168
+              },
+              "family_counts": {
+                "corner-pavilion": [281, 243, 1355, 36, 42, 6],
+                "cross-gable": [365, 564, 1434, 65, 36, 9],
+                "log-cabin-stoop": [427, 512, 1304, 16, 64, 4],
+                "market-court": [104, 250, 1472, 5, 20, 0],
+                "offset-span": [74, 151, 1024, 19, 4, 0],
+                "open-belfry": [277, 771, 968, 27, 6, 4],
+                "recessed-loggia": [411, 557, 1862, 70, 26, 11],
+                "split-doorway": [215, 296, 1818, 56, 13, 1]
+              },
+              "frame_counts": [
+                [91, 120, 1006, 14, 9, 1],
+                [124, 176, 812, 42, 4, 0],
+                [77, 137, 716, 33, 12, 6],
+                [204, 106, 639, 3, 30, 0],
+                [182, 179, 1037, 67, 23, 11],
+                [229, 378, 825, 3, 3, 0],
+                [285, 224, 674, 14, 46, 4],
+                [142, 288, 630, 2, 18, 0],
+                [229, 192, 852, 47, 31, 7],
+                [136, 372, 582, 18, 5, 2],
+                [46, 44, 531, 19, 2, 0],
+                [28, 107, 493, 0, 2, 0],
+                [89, 324, 512, 5, 4, 4],
+                [188, 447, 456, 22, 2, 0],
+                [40, 81, 836, 5, 6, 0],
+                [64, 169, 636, 0, 14, 0]
+              ],
+              "frame_registrations": [
+                [6534, 158, 19],
+                [7686, 157, 16],
+                [1917, 151, 12],
+                [3072, 157, 12],
+                [9616, 157, 20],
+                [10754, 152, 13],
+                [5003, 157, 12],
+                [6144, 157, 12],
+                [395, 159, 12],
+                [1540, 162, 15],
+                [8064, 146, 12],
+                [9228, 161, 10],
+                [3466, 161, 13],
+                [4615, 159, 15],
+                [11140, 149, 20],
+                [12293, 151, 18]
+              ]
+            },
+            "equal_output_affine_shift": {
+              "summary": {
+                "correct": 1532,
+                "missing": 3966,
+                "extras": 7566,
+                "correct_id": 180,
+                "own": 124,
+                "own_id": 15,
+                "placement_f1": 0.20992052617155385,
+                "typed_f1": 0.02466429158673609
+              },
+              "family_counts": {
+                "corner-pavilion": [188, 336, 805, 31, 27, 6],
+                "cross-gable": [245, 684, 897, 30, 14, 4],
+                "log-cabin-stoop": [265, 674, 759, 10, 38, 3],
+                "market-court": [90, 264, 1055, 4, 20, 0],
+                "offset-span": [73, 152, 898, 19, 4, 0],
+                "open-belfry": [219, 829, 680, 16, 2, 0],
+                "recessed-loggia": [279, 689, 1106, 26, 12, 2],
+                "split-doorway": [173, 338, 1366, 44, 7, 0]
+              },
+              "frame_counts": [
+                [71, 140, 787, 7, 6, 0],
+                [102, 198, 579, 37, 1, 0],
+                [68, 146, 513, 31, 12, 6],
+                [120, 190, 292, 0, 15, 0],
+                [101, 260, 563, 25, 9, 2],
+                [178, 429, 543, 1, 3, 0],
+                [168, 341, 343, 10, 25, 3],
+                [97, 333, 416, 0, 13, 0],
+                [146, 275, 451, 22, 12, 3],
+                [99, 409, 446, 8, 2, 1],
+                [46, 44, 454, 19, 2, 0],
+                [27, 108, 444, 0, 2, 0],
+                [60, 353, 332, 0, 0, 0],
+                [159, 476, 348, 16, 2, 0],
+                [32, 89, 558, 4, 6, 0],
+                [58, 175, 497, 0, 14, 0]
+              ],
+              "frame_registrations": [
+                [6534, 158, 19],
+                [7686, 157, 16],
+                [1917, 151, 12],
+                [3072, 157, 12],
+                [9616, 157, 20],
+                [10754, 152, 13],
+                [5003, 157, 12],
+                [6144, 157, 12],
+                [395, 159, 12],
+                [1540, 162, 15],
+                [8064, 146, 12],
+                [9228, 161, 10],
+                [3466, 161, 13],
+                [4615, 159, 15],
+                [11140, 149, 20],
+                [12293, 151, 18]
+              ]
+            }
+          }
+        }
+      }
+    }
+  }
+}
