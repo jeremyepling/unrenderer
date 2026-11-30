@@ -67,3 +67,88 @@ The full positive control also recovers all 1,490 attainable owners at the true 
 ### GPU timing and parity
 
 The saved four-frame check also compared warm float32 inference on one CPU thread and the RTX 4080. Forward time was 0.523 seconds on CPU and 0.00381 seconds on CUDA (137×). CUDA upload, forward, vote conversion and download totaled 0.0155 seconds across the four frames. This measures the neural forward and transfers, with common preprocessing, warmups, NumPy geometry and scoring outside those figures. The entire double-device diagnostic took 8.01 seconds. All archived ordinary scores replayed. One rounded XYZ vote and 31,731 confident patch values differed between the devices. The diagnostic retained exact CPU predictions in all four frames. [Device results and parity details](pilot-fit-roundtrip-cuda.json)
+
+## Longer GPU comparison on the same four fitting images
+
+Both CUDA arms use the same data, initialization seed, Adam learning rate and unchanged native trainer as the historical arms. The four-image classification vocabulary and coordinate output bounds are derived only from these fitting images. These results test fitting capacity and time budget. They do not answer held-out transfer.
+
+| Learner | Updates | Correct positions | Missing | Extras | Photographed owners placed and named | Typed coordinate F1 |
+| --- | ---: | ---: | ---: | ---: | ---: | ---: |
+| Native regression, historical | 800 | 816 | 703 | 3,261 | 53 | 24.16% |
+| Native regression | 4,000 | 1,319 | 200 | 2,645 | 493 | 45.19% |
+| Native regression | 8,000 | 1,250 | 269 | 3,162 | 335 | 38.34% |
+| Native integer, historical | 800 | 541 | 978 | 669 | 115 | 34.74% |
+| Native integer | 4,000 | 1,170 | 349 | 650 | 392 | 65.71% |
+| Native integer | 8,000 | 1,441 | 78 | 498 | 711 | 81.49% |
+
+The longer run demonstrates that 800 updates were substantially too few to judge fit. Doubling from 4,000 to 8,000 helps the integer representation and hurts the archived regression score. End-to-end selection and exact coordinates disagree even with better fitting. At 8,000 updates the integer arm offers at least one exact XYZ and ID vote for **1,359 of 1,490 sampled owners** when given the reference training origin and true groups. The corresponding regression count is 905. The integer reader decodes 711 typed photographed owners at its ordinary registration. These measures do not share a registration protocol, so their difference is diagnostic headroom rather than a literal count of discarded correct blocks. [Long decoded scores](long-scores.json) · [Integer candidate coverage](long-integer-headroom.json) · [Regression candidate coverage](long-regression-headroom.json)
+
+### One-image geometry-only ablation
+
+Train on the first snapshot image only. Compare joint native regression with the same initialization, data and geometry objective with the appearance and affinity losses disabled. Score both using identical reference foreground and IDs for this geometry-only diagnostic, with no learned appearance or confidence deciding winner ties. The reference target has 264 sampled owners.
+
+| Arm | Updates | Owners with an exact XYZ candidate | Photographed owners selected correctly | Coordinate hits | Extras |
+| --- | ---: | ---: | ---: | ---: | ---: |
+| Joint | 200 | 111 | 29 | 131 | 510 |
+| Joint | 800 | 183 | 70 | 196 | 302 |
+| Joint | 2,000 | 242 | 40 | 248 | 481 |
+| Geometry only | 200 | 118 | 26 | 144 | 408 |
+| Geometry only | 800 | 212 | 49 | 233 | 421 |
+| Geometry only | 2,000 | 234 | 75 | 248 | 319 |
+
+At 2,000 updates both arms provide candidate XYZ for nearly 90% of the owners and produce identical coordinate counts. The geometry-only arm selects 35 more actual photographed owners with 162 fewer extras despite having eight fewer correct candidate owners. Its learned material head was not used to score the comparison. Removing auxiliary losses changes the distribution of errors and conflicts. This single-image fixed-origin control cannot establish a general advantage for separating models or losses. It establishes a reason to test candidate selection once support is high enough. The process completed in 25.4 seconds wall time, of which the recorded CUDA event intervals bracket about 9.80 seconds for joint updates and 7.36 seconds for geometry-only updates. [Matched one-image receipt](single-image-fit.json)
+
+### Existing grouping on the improved checkpoint
+
+With the 8,000-update integer checkpoint fixed, independent votes retain 711 correctly placed and named photographed owners. Learned affinity grouping reduces this to nine, with 30 coordinate hits and five extras. Adding its XYZ compatibility gate yields 18 correctly typed owners, 151 coordinate hits and 129 extras. Independent yields 1,441 coordinate hits and 498 extras. Fewer extras accompany a collapse in recall. The old connected grouping fails even after substantial gains in available coordinate candidates. This comparison does not rule out a different grouping or candidate selection design. [Plain affinity](long-affinity-scores.json) · [Affinity with local XYZ check](long-affinity-xyz-scores.json)
+
+### Training budget endpoint and measured RTX use
+
+A fresh integer replay kept Adam's step history from initialization and went to 4,000 epochs (16,000 updates). The frozen 8,000-update checkpoint remains the preferred fitting comparator.
+
+| Integer update count | Correct positions | Missing | Extras | Typed coordinate F1 | Photographed owners placed and named | Sampled owners with an exact XYZ and ID candidate |
+| --- | ---: | ---: | ---: | ---: | ---: | ---: |
+| 8,000 | 1,441 | 78 | 498 | 81.49% | 711 | 1,359 |
+| 16,000 | 1,412 | 107 | 646 | 78.00% | 711 | 1,331 |
+
+This is a repeat from the same initialization, not a restarted optimizer. The 16,000-update job omits per-epoch curve writes. It is one later checkpoint for one setting and seed, and gives a concrete stopping point for this recipe. It establishes neither a model-class ceiling nor generalization. Scores and exact candidate counts are available for both endpoints. [Longer integer score](integer-16000-scores.json) · [Longer integer candidate coverage](integer-16000-headroom.json)
+
+Process-wall timing was **111.71 seconds** for 8,000 regression updates, **126.58 seconds** for 8,000 integer updates and **221.47 seconds** for the fresh 16,000-update integer replay. Total fit-process wall time across these three was 7.66 minutes. The separate one-image two-arm process adds 25.4 seconds. That puts the four CUDA fit processes at about **8.09 wall minutes** including startup and data preparation. Actual device-active minutes are not inferred from these wall timers. The saved 16,000-update device trace has 220 samples, peaks at 55% utilization and uses up to 6,179 MiB total device memory. The one-image trace peaks at 79% across its shorter run. The timing receipt preserves the two original wall times. The 8,000-update integer sampler overwrote the regression telemetry file, so there is no durable regression utilization trace.
+
+For future small fits, keep repeated inputs and targets on the GPU and aggregate logging at checkpoints to reduce per-update host synchronization. Check throughput before increasing the number of independent GPU jobs. For full-image evaluation, move the forward computation where exactness is understood and parallelize independent CPU registration and chart jobs separately. The warm forward speedup does not remove the dominant CPU costs of the chart pipeline. [Fit timings and checkpoint hashes](gpu-run.receipt.json) · [Integer GPU samples](integer-16000-gpu-samples.csv) · [One-image GPU samples](single-image-gpu-samples.csv)
+
+### Owner aggregation with frozen 8,000-update weights
+
+Give the selector the true photographed owner for each predicted-positive patch. Exclude false foreground from the grouped policies and from a separate ungrouped control. Grouped policies still choose only model-predicted XYZ and ID. Compare choosing the most confident single patch and choosing the modal joint (XYZ, ID) vote within that known group. The ordinary and fixed-training-origin scores coincide on all four images.
+
+| Selector | Correct positions | Missing | Extras | Photographed owners placed and named |
+| --- | ---: | ---: | ---: | ---: |
+| Original independent | 1,441 | 78 | 498 | 711 |
+| Independent restricted to known source-positive owners | 1,441 | 78 | 487 | 713 |
+| Strongest patch per true owner | 974 | 545 | 66 | 669 |
+| Most frequent joint vote per true owner | 1,192 | 327 | 43 | 1,038 |
+
+The joint vote selection helps all four images and both families. It reduces accidental coordinate matches and emits fewer blocks. Evidence from the correct photographed owner and ID increases from 711 to 1,038 even though raw coordinate hits decrease. Removing false foreground alone explains two of those recovered hits and 11 removed extras. This is a direct reference-grouped measurement of the value of coherent selection with the current candidates. It does not supply a source-only owner grouping algorithm. The strongest-patch policy loses typed owners even when its groups are correct. A next source-only grouping experiment should keep the joint vote policy fixed and reintroduce predicted groups, with a candidate or group abstention rather than filling a weakly supported cell. [Reference owner aggregation](owner-aggregation.json)
+
+### Replay the CUDA budget checks
+
+The commands use a fresh output directory in the experiment worktree. Score each saved checkpoint on the same tiny manifest with evaluation.training_report using --split train and --decoder independent. The eight-thousand-update integer result is the frozen input to the reference aggregation.
+
+```powershell
+$env:PYTHONPATH = 'src;.'
+$env:OPENBLAS_NUM_THREADS = '1'
+$root = 'D:/MinecraftDatasets/visible-block-training-v1'
+$tiny = 'datasets/pilot-01/tiny-train.json'
+$out = 'runs/front100-ruler/gpu-long'
+$torch = '../../minecraft-image-reconstruction/runs/front100-pretrained-pilot/depth/venv/Scripts/python.exe'
+$common = @('--root', $root, '--snapshot', $tiny, '--seed', '17', '--native-ownership', '--device', 'cuda')
+
+& $torch -m training.train @common --epochs 2000 --track --out "$out/regression/reader.pt"
+& $torch -m training.train @common --epochs 2000 --track --native-coordinate-classification --out "$out/integer/reader.pt"
+& $torch -m training.train @common --epochs 4000 --native-coordinate-classification --out "$out/integer-4000/reader.pt"
+& $torch -m evaluation.pilot_single_image_fit --root $root --snapshot $tiny --device cuda --out 'runs/front100-ruler/single-image-fit.json'
+& $torch -m evaluation.pilot_fit_roundtrip --root $root --compare-cuda --out 'runs/front100-ruler/pilot-fit-roundtrip-cuda.json'
+& $torch -m evaluation.pilot_fit_owner_aggregation --root $root --out "$out/owner-aggregation.json"
+```
+
+Use the exact scored checkpoints for diagnostic replay. The owner aggregation pins the recorded checkpoint and score hashes. A fresh training process on another device or software build can legitimately produce different bytes. A new readout should receive a new experiment ID.

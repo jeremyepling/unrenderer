@@ -1,0 +1,85 @@
+{
+  "checkpoint": "e2fa7a0a06aaf5f34a1061bfff3980a200dcd348aad6aaf0c4d16cc49f48f201",
+  "manifest": "b6c0890d7b046bba166c80f9e0e27b2583d6c867ffd619695adae217fda8aec7",
+  "origin": "reference minimum visible coordinate on each axis",
+  "split": "train",
+  "torch": "2.11.0+cu128",
+  "frames": [
+    {
+      "id": "repeated-arcade-03-v0-p0-near-frontal-morning",
+      "visible_blocks": 264,
+      "sampled_blocks": 264,
+      "any_foreground_vote": 264,
+      "any_correct_id_vote": 264,
+      "any_exact_xyz_vote": 242,
+      "any_exact_xyz_and_id_vote": 242,
+      "correct_id_with_reference_owner": 261,
+      "foreground_samples": 33638,
+      "foreground_on_reference_background": 10,
+      "true_foreground_samples": 33648,
+      "exact_xyz_on_foreground": 22276,
+      "exact_axis_on_foreground": {
+        "x": 26141,
+        "y": 30205,
+        "z": 31391
+      }
+    },
+    {
+      "id": "repeated-arcade-12-v1-p1-left-afternoon",
+      "visible_blocks": 296,
+      "sampled_blocks": 288,
+      "any_foreground_vote": 288,
+      "any_correct_id_vote": 286,
+      "any_exact_xyz_vote": 259,
+      "any_exact_xyz_and_id_vote": 257,
+      "correct_id_with_reference_owner": 285,
+      "foreground_samples": 24388,
+      "foreground_on_reference_background": 10,
+      "true_foreground_samples": 24391,
+      "exact_xyz_on_foreground": 15928,
+      "exact_axis_on_foreground": {
+        "x": 19660,
+        "y": 20818,
+        "z": 23188
+      }
+    },
+    {
+      "id": "gable-eaves-03-v0-p0-near-frontal-morning",
+      "visible_blocks": 473,
+      "sampled_blocks": 455,
+      "any_foreground_vote": 455,
+      "any_correct_id_vote": 455,
+      "any_exact_xyz_vote": 395,
+      "any_exact_xyz_and_id_vote": 395,
+      "correct_id_with_reference_owner": 455,
+      "foreground_samples": 22300,
+      "foreground_on_reference_background": 18,
+      "true_foreground_samples": 22317,
+      "exact_xyz_on_foreground": 14237,
+      "exact_axis_on_foreground": {
+        "x": 16627,
+        "y": 20994,
+        "z": 20366
+      }
+    },
+    {
+      "id": "gable-eaves-12-v1-p1-left-afternoon",
+      "visible_blocks": 486,
+      "sampled_blocks": 483,
+      "any_foreground_vote": 483,
+      "any_correct_id_vote": 479,
+      "any_exact_xyz_vote": 442,
+      "any_exact_xyz_and_id_vote": 437,
+      "correct_id_with_reference_owner": 474,
+      "foreground_samples": 20774,
+      "foreground_on_reference_background": 30,
+      "true_foreground_samples": 20760,
+      "exact_xyz_on_foreground": 13612,
+      "exact_axis_on_foreground": {
+        "x": 17859,
+        "y": 18392,
+        "z": 17498
+      }
+    }
+  ]
+}

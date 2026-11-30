@@ -1,0 +1,44 @@
+{
+  "checkout": "C:\\code\\minecraft\\unrenderer-worktrees\\camera-relative",
+  "branch": "experiment/camera-texture-ruler",
+  "head": "ad14406bbd8b69942cbfa1ac0439ff04487f030d",
+  "snapshot": "datasets/pilot-01/tiny-train.json",
+  "snapshot_sha256": "B6C0890D7B046BBA166C80F9E0E27B2583D6C867FFD619695ADAE217FDA8AEC7",
+  "trainer": "training/train.py",
+  "trainer_sha256": "B7CD1BC21AFB41AF443685D71C874F7972CBAC827E245D736366AD9D50BABA0C",
+  "device": "NVIDIA GeForce RTX 4080",
+  "torch": "2.11.0+cu128",
+  "seed": 17,
+  "adam_lr": 0.003,
+  "regression_2000_wall_seconds": 111.7085889,
+  "integer_2000_wall_seconds": 126.5846452,
+  "integer_4000_replay_wall_seconds": 221.4675495,
+  "checkpoint_sha256": {
+    "runs/front100-ruler/gpu-long/integer-4000/reader.pt": "E2FA7A0A06AAF5F34A1061BFFF3980A200DCD348AAD6AAF0C4D16CC49F48F201",
+    "runs/front100-ruler/gpu-long/regression/reader.pt": "046EF407FF73106632C55874A48184E52F0B63D32DE5278C39FDD6D0D9DD2370",
+    "runs/front100-ruler/gpu-long/integer/reader.pt": "4ED5DC2120FD1FD41CE4A4960D17AC68A5E46585134F05A5650F386BD0822E80",
+    "runs/front100-ruler/gpu-long/integer/reader.epoch-1000.pt": "426EBB87DCA7F3DF2B0A848FA4C138726E12E63DB89991780930A17FB6380BC7",
+    "runs/front100-ruler/gpu-long/regression/reader.epoch-1000.pt": "B4E804C6C270E50CEDB689B41B6492D3705D8E0165E0FF44BAB99C03322AD790"
+  },
+  "telemetry": {
+    "integer_2000_coverage": "Only integer arm; file replaced regression arm sample file",
+    "integer_4000_util_min_percent": 1.0,
+    "integer_4000_file": "telemetry/integer-4000-nvidia-smi.csv",
+    "integer_2000_observed_memory_mib": 6179,
+    "integer_2000_file": "telemetry/nvidia-smi.csv",
+    "integer_2000_observed_util_range_percent": "34-45",
+    "integer_4000_util_max_percent": 55.0,
+    "integer_4000_sample_count": 220,
+    "integer_4000_memory_mib": "5622,5831,6177,6179"
+  },
+  "artifacts": [
+    "regression/reader.curve.json",
+    "integer/reader.curve.json",
+    "score/scores.json",
+    "regression/vote-headroom.json",
+    "integer/vote-headroom.json",
+    "integer-4000/fit.log",
+    "score-4000/scores.json",
+    "integer-4000/vote-headroom.json"
+  ]
+}

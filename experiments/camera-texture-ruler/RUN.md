@@ -70,3 +70,46 @@ The source chart producer took 1,549 CPU wall seconds for 81 charts on 24 images
 The chart audit assesses the same visible ray on a full-cube reference face after requiring signed-normal agreement. It uses the dominant physical plane and measures owner-weighted metric depth. Of 81 emitted charts, 70 were evaluable on textured support and 41 passed the frozen metric measurement rule. Among 36 source-eligible charts, 32 passed. Some charts exhibited double- or triple-pitch signatures. No reference chart was used to change prediction.
 
 A chart that provides good evidence on one plane can fail the frame-level rule. Rejected frames contain 18 good textured charts, and nine of the ten frames that exceeded the inverse-intercept shift bound have at least one. In the first arcade frame, 1,421 signed-face owners were within half a block and median center-depth error was 0.049 blocks. The rule still abstained because the implied intercept change was too large. The evidence supports testing whether a rank-preserving multiplier can use those anchors on a fresh panel. It does not authorize loosening the intercept threshold on this panel. The audit sees emitted charts only. [Reference chart audit](chart-validation.json)
+
+### Source-only calibration formula replay
+
+On the already-scored panel, keep the eight original acceptances, chart representatives, witness pixels, wide pose and decoder fixed. For each accepted chart, take the median ratio of its metric block-center depth to the affine depth at the same source witness. Take the median of those chart ratios and multiply the affine map once. The 16 abstentions reproduced exactly. This is an exploratory choice of formula after the reference result, with the source gate unchanged.
+
+| Depth with wide pose | Ordinary photographed owners / exact IDs | Ordinary extras | Common-count photographed owners / exact IDs | Common-count extras |
+| --- | ---: | ---: | ---: | ---: |
+| Affine | 206 / 15 | 9,772 | 204 / 15 | 9,072 |
+| Source inverse intercept | 628 / 35 | 12,228 | 468 / 24 | 9,060 |
+| Source multiplier | 611 / 42 | 10,984 | 523 / 40 | 8,895 |
+
+Among the eight accepted images, the multiplier reduces MAE over the 2,210 photographed owners not sampled at any witness center from 1.92 to 1.64 blocks versus the intercept. It improves half-block recovery for those owners from 437 to 655. At equal count it adds 252 photographed placements, loses 197, adds 22 correctly named owners and loses six. Arcade contributes all 16 net additional correctly named owners versus the intercept. It contributes 20 of the net 25 versus affine. At natural size the multiplier emits fewer extras than the intercept and still emits 1,212 more than affine.
+
+**Decision.** Carry a source multiplier as a challenger, alongside the affine and original intercept controls. Keep all three experimental. Test broad-distance calibration and an independent guard on new families before claiming transfer. The result gives a concrete alternative to loosening the old inverse-intercept guard. Source support and independent verification remain necessary because fitted scale can be wrong and exact typed gains are concentrated. [Matched multiplier receipt](multiplier.json)
+
+## Reproduction
+
+Replay from this branch in an installed checkout with the pinned archive and local weights listed in the receipts. All outputs below use worktree-private paths. The chart producer uses the cached ONNX/OpenCV runtime. The scorer and diagnostics use the saved PyTorch environment.
+
+```powershell
+$env:PYTHONPATH = 'src;.'
+$env:OPENBLAS_NUM_THREADS = '1'
+$archive = '../../minecraft-image-reconstruction'
+$fixtures = '../../workspace/artifacts/reconstruction-fixtures/floating-front-100-v1-java26.3'
+$runtime = '../../workspace/artifacts/reconstruction-fixtures/runtime'
+$snapshot = 'datasets/front100-ruler/full-noon.json'
+$out = 'runs/front100-ruler'
+$torch = "$archive/runs/front100-pretrained-pilot/depth/venv/Scripts/python.exe"
+$onnx = 'C:/Users/jerem/.cache/codex-runtimes/codex-primary-runtime/dependencies/python/python.exe'
+
+& $onnx -m evaluation.cache_front100_vision --fixture-root $fixtures --snapshot $snapshot --legacy $archive --runtime $runtime --out "$out/cache"
+& $onnx -m evaluation.texture_metric_scale --fixture-root $fixtures --snapshot $snapshot --legacy $archive --runtime $runtime --atlas "$fixtures/atlas" --out "$out/charts"
+& $torch -m evaluation.front100_camera_ruler --fixture-root $fixtures --snapshot $snapshot --cache "$out/cache" --pose-only --out "$out/pose-only.json"
+& $torch -m evaluation.front100_camera_ruler --fixture-root $fixtures --snapshot $snapshot --cache "$out/cache" --charts "$out/charts" --out "$out/factorial.json"
+& $torch -m evaluation.front100_ruler_scale_oracle --fixture-root $fixtures --snapshot $snapshot --cache "$out/cache" --pose-receipt "$out/pose-only.json" --out "$out/scale-oracle.json"
+& $torch -m evaluation.front100_ruler_chart_validation --fixture-root $fixtures --snapshot $snapshot --cache "$out/cache" --charts "$out/charts" --ruler-scores "$out/factorial.json" --out "$out/chart-validation.json"
+& $torch -m evaluation.front100_ruler_multiplier --fixture-root $fixtures --snapshot $snapshot --cache "$out/cache" --charts "$out/charts" --factorial-receipt "$out/factorial.json" --out "$out/multiplier.json"
+```
+
+The reference scalar command pins the delivered pose-only receipt, including its elapsed time. Use the archived copy of that receipt as its input when replaying. The source caches and labels consumed by the comparison are fingerprinted in the receipts. The Front 100 comparisons use frozen checkpoints. The separate CUDA budget experiments on the original tiny dataset are documented in [the fitting audit](PILOT_FIT.md).
+
+
+Several diagnostic replays pin the byte hashes of the original cache and score receipts, including recorded timings. Use the original worktree-private products in `runs/front100-ruler` for exact replay. A new end-to-end timing capture gets new receipt hashes. The saved snapshot and exact score receipts use Windows CRLF bytes. The pinned source ruler code hash is for LF source. Checkout conversion can alter the raw digest without changing JSON values or code behavior.
