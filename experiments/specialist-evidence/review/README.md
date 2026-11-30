@@ -4,7 +4,7 @@ Review any subset. For a quick pass, start with **R05** for a grid anchor, **R04
 
 Every clean RGB is an unmarked 1440 × 900 copy. The dashed box on a panel gives a starting region, and the tables list its corners in the original image. The origin is the top-left pixel. Marks anywhere on the source are welcome. The [frame manifest](manifest.json) ties each case to its full frame ID, split, original RGB hash and score.
 
-You can also send a voice note or text description with the case ID and a landmark. For example, name the bottom-left joint or the first upright from the left. [R01 builder feedback and test ideas](R01-feedback.md)
+You can also send a voice note or text description with the case ID and a landmark. For example, name the bottom-left joint or the first upright from the left. [R01 builder feedback](R01-feedback.md) · [R02 builder feedback](R02-feedback.md)
 
 ![R02 shows the observed RGB, bank geometry, joint geometry and material candidates, and what survived affine decoding.](R02-panels.jpg)
 

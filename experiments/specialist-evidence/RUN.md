@@ -28,3 +28,7 @@ On 24 withheld layouts from 12 previously studied families outside the frozen ca
 ## Builder review
 
 Use the [16-case review set](review/README.md) for coarse markup or voice notes. The review covers ruler anchors, shadow and depth, material evidence and preservation of visible joins or openings. Screen-wall feedback adds one-block scale as a working hypothesis, shadows and contact as setback evidence, alignment across the upright bases, and foreshortening as an independent depth cue. Keep these observations as hypotheses for other layouts and lighting variants. [Screen-wall feedback](review/R01-feedback.md)
+
+Split-doorway feedback distinguishes complete borders that can be counted, interior texture repeats that need the atlas to resolve size, and a larger wall corner that can anchor the phase of a full brick tile. Each cue proposes a ruler on its own visible plane. [Split-doorway feedback](review/R02-feedback.md)
+
+As a first check on the shadow observation, 30 matched noon and afternoon image pairs from 15 other families held the camera and geometry fixed. RGB contrast distinguished same-facing depth steps from coplanar boundaries at about 0.79 pooled AUC. Combining same-polarity contrast across views gave no lift under these mild lighting changes. This measures edge plausibility. The test does not identify shade-caused edges or place blocks in signed depth order. [Lighting diagnostic](LIGHTING_EDGES.md)
