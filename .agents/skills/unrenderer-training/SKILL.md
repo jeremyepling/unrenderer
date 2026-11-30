@@ -13,7 +13,7 @@ The coordinator chooses the experiment, compute budget and acceptance measure. A
 | New authorized fit with changed training inputs, objective or settings | One runner executes the specified experiment. Monitoring stays with its owner. |
 | Same checkpoint, changed scorer or missing scores | Runner scores the existing weights. A presentation-only change needs only the report generator and saved scores. |
 | “Which checkpoint should we use?” or “Why did the build get worse?” | Reviewer compares saved results once the relevant scores exist. A fresh fit requires a separate experimental reason. |
-| Training is progressing normally | Collect scripted metrics at planned checkpoints. Start a reviewer mid-run only when its answer could change an authorized stop or continuation decision. |
+| Training is progressing normally | Collect scripted metrics at planned checkpoints. Start a mid-run review when its answer or Jeremy's visual judgment could change the next authorized experiment. |
 | An anomalous result could reflect leakage, faulty labels or a scoring error | Coordinator investigates the specific evidence and may assign an Astra reviewer. Hold affected comparisons when their validity is in question. |
 | Publish an already approved report or check an in-game export | Use the authorized publishing workflow or the workspace playtester respectively. Neither task calls for training. |
 
@@ -32,6 +32,16 @@ The local Python process performs fitting and per-image scoring. Wait on that pr
 ## Analysis
 
 Delegate interpretation to `training_report_reviewer` using GPT-6.2 Sol with medium reasoning when there is a decision to make. Pass the receipt, score JSON, loss curve and fixed review panels. Separate training-set memorization from held-out-family performance. Check position-plus-ID F1, photographed ownership, misses and extras. Give one evidence-based recommendation and identify what the results leave unresolved.
+
+### Review longer runs with Jeremy
+
+At the end of a longer experiment round, lead with three counts and their change from the prior comparable baseline: photographed blocks placed at the exact coordinate with the exact ID, photographed blocks placed correctly regardless of ID, and extras. Include the visible-block denominator, split, output count and registration policy. Keep each trend on the same frozen panel and scoring policy. Compare natural and common output counts when available. Give a plain verdict about improved builds, better intermediate evidence, or a failed test. Call out unfinished comparisons and give the next decision.
+
+Ask the runner or report owner to assemble up to 20 distinct development examples, aiming for 15–20 when there are enough informative cases. Reuse saved outputs and deterministic case selection. Include fixed comparison cases plus a mix of gains, failures and regressions across families and relevant conditions. Show the original RGB and paired overlays for available stages, such as observed faces or edges, local rulers or position votes, material alternatives and assembled blocks. Identify unavailable stages and label reference-only overlays. Identify each image by its frame ID. Offer short, specific review prompts about where Jeremy would anchor a ruler, which face he trusts, what distinguishes a shadow from a depth step, or which mistake costs more to fix. Group related prompts so he can review any subset.
+
+Accept circles, rough lines, arrows, and text notes on a copy of the original screenshot. Preserve the unmarked source and display scale or crop coordinates, so a coarse mark can be mapped back to the original. Record the frame, region, observation and testable implication. Treat these marks as review feedback and reserve independent examples to test changes inspired by them.
+
+During a longer run, the coordinator should send a focused screenshot and question when Jeremy's answer could change the next experiment or resolve a visually ambiguous result. Pause the dependent decision while the answer is pending. Keep active jobs and independent work running. Use the end-of-round review for questions that can wait.
 
 Return routine implementation fixes to a Sol worker. For consequential uncertainty such as a suspected label leak or a change in learning objective, send the specific question and evidence to the coordinator for deeper analysis. Use GPT-6.2 Astra high for that decision if needed. Reuse completed analysis when a later request only needs report generation or publication.
 
