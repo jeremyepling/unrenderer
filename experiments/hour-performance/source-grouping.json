@@ -1,0 +1,4063 @@
+{
+  "scope": "Four original fitting frames in two families. Frozen weights, CPU inference.",
+  "policies": {
+    "independent": "Archived highest-confidence evidence per occupied coordinate.",
+    "labeled_independent": "Independent with false foreground removed by labels (reference only).",
+    "voxel_pool": "Global exact-XYZ buckets, with modal ID and unchanged coordinate support.",
+    "affinity": "Existing nonnegative learned-affinity connected components.",
+    "affinity_xyz": "Existing affinity components with neighboring XYZ difference at most one per axis.",
+    "local_anchor": "Connected exact-XYZ cores of at least 3 patches. A remaining patch can join a core within one XYZ step if that core has a unique most frequent local anchor with at least two supporting core patches in its 8-neighborhood. Other patches keep their exact-XYZ component, minus absorbed members. Halos never propagate.",
+    "local_anchor_abstain": "Local anchors with groups dropped when the winning exact XYZ and ID has one vote.",
+    "reference_owner": "True first-hit owner per predicted foreground patch; false foreground excluded (reference only)."
+  },
+  "hashes": {
+    "snapshot": "b6c0890d7b046bba166c80f9e0e27b2583d6c867ffd619695adae217fda8aec7",
+    "checkpoint": "4ed5dc2120fd1fd41ce4a4960d17ac68a5e46585134f05a5650f386bd0822e80",
+    "archive": "97470c0067f4df117d2b88a5eab13cf1d5ae6b71b8c04746e705c6c30719cbe4"
+  },
+  "evaluator_sha256": "494569f2f94a2ef05b18d687623277a47e6e935f71173ed9aeafe94daea1cabc",
+  "torch_version": "2.11.0+cu128",
+  "cpu_threads": 1,
+  "reducer": "Group by arm, select exact XYZ and ID plurality, tie by highest supporting patch confidence then row-major order; final coordinate collision uses unchanged confidence rule.",
+  "verification": "Independent entry point, archived independent/labeled/reference-owner scores in both registrations, and exact voxel coordinate support verified on every image.",
+  "scoring": "Same one-translation ordinary scoring and one fixed training-origin translation. Paired preservation counts use only the training origin.",
+  "arms": {
+    "independent": {
+      "ordinary": {
+        "correct": 1441,
+        "missing": 78,
+        "extras": 498,
+        "correct_id": 1409,
+        "own": 715,
+        "own_id": 711,
+        "placement_f1": 0.8334297281665702,
+        "typed_f1": 0.814921920185078
+      },
+      "training_origin": {
+        "correct": 1441,
+        "missing": 78,
+        "extras": 498,
+        "correct_id": 1409,
+        "own": 715,
+        "own_id": 711,
+        "placement_f1": 0.8334297281665702,
+        "typed_f1": 0.814921920185078
+      },
+      "versus_independent": {
+        "positions": {
+          "gained": 0,
+          "lost": 0,
+          "preserved": 1441
+        },
+        "extras": {
+          "gained": 0,
+          "lost": 0,
+          "preserved": 498
+        },
+        "own": {
+          "gained": 0,
+          "lost": 0,
+          "preserved": 715
+        },
+        "own_id": {
+          "gained": 0,
+          "lost": 0,
+          "preserved": 711
+        }
+      },
+      "grouping": {}
+    },
+    "labeled_independent": {
+      "ordinary": {
+        "correct": 1441,
+        "missing": 78,
+        "extras": 487,
+        "correct_id": 1410,
+        "own": 717,
+        "own_id": 713,
+        "placement_f1": 0.8360893530606325,
+        "typed_f1": 0.8181026979982594
+      },
+      "training_origin": {
+        "correct": 1441,
+        "missing": 78,
+        "extras": 487,
+        "correct_id": 1410,
+        "own": 717,
+        "own_id": 713,
+        "placement_f1": 0.8360893530606325,
+        "typed_f1": 0.8181026979982594
+      },
+      "versus_independent": {
+        "positions": {
+          "gained": 0,
+          "lost": 0,
+          "preserved": 1441
+        },
+        "extras": {
+          "gained": 0,
+          "lost": 11,
+          "preserved": 487
+        },
+        "own": {
+          "gained": 2,
+          "lost": 0,
+          "preserved": 715
+        },
+        "own_id": {
+          "gained": 2,
+          "lost": 0,
+          "preserved": 711
+        }
+      },
+      "grouping": {}
+    },
+    "voxel_pool": {
+      "ordinary": {
+        "correct": 1441,
+        "missing": 78,
+        "extras": 498,
+        "correct_id": 1422,
+        "own": 727,
+        "own_id": 722,
+        "placement_f1": 0.8334297281665702,
+        "typed_f1": 0.8224407171775593
+      },
+      "training_origin": {
+        "correct": 1441,
+        "missing": 78,
+        "extras": 498,
+        "correct_id": 1422,
+        "own": 727,
+        "own_id": 722,
+        "placement_f1": 0.8334297281665702,
+        "typed_f1": 0.8224407171775593
+      },
+      "versus_independent": {
+        "positions": {
+          "gained": 0,
+          "lost": 0,
+          "preserved": 1441
+        },
+        "extras": {
+          "gained": 0,
+          "lost": 0,
+          "preserved": 498
+        },
+        "own": {
+          "gained": 13,
+          "lost": 1,
+          "preserved": 714
+        },
+        "own_id": {
+          "gained": 12,
+          "lost": 1,
+          "preserved": 710
+        }
+      },
+      "grouping": {
+        "groups": 1939,
+        "false_merges": 1522,
+        "same_material_false_merges": 1464,
+        "groups_with_false_foreground": 83,
+        "foreground_patches": 101138,
+        "known_patches": 101033,
+        "minority_known_patches": 28842,
+        "pure_background_groups": 11,
+        "abstained_groups": 0,
+        "abstained_patches": 0,
+        "selected_label_background": 13,
+        "sampled_owners": 1490,
+        "split_owners": 1417,
+        "excess_owner_groups": 4554
+      }
+    },
+    "affinity": {
+      "ordinary": {
+        "correct": 30,
+        "missing": 1489,
+        "extras": 5,
+        "correct_id": 29,
+        "own": 9,
+        "own_id": 9,
+        "placement_f1": 0.03861003861003861,
+        "typed_f1": 0.03732303732303732
+      },
+      "training_origin": {
+        "correct": 30,
+        "missing": 1489,
+        "extras": 5,
+        "correct_id": 29,
+        "own": 10,
+        "own_id": 10,
+        "placement_f1": 0.03861003861003861,
+        "typed_f1": 0.03732303732303732
+      },
+      "versus_independent": {
+        "positions": {
+          "gained": 0,
+          "lost": 1411,
+          "preserved": 30
+        },
+        "extras": {
+          "gained": 0,
+          "lost": 493,
+          "preserved": 5
+        },
+        "own": {
+          "gained": 1,
+          "lost": 706,
+          "preserved": 9
+        },
+        "own_id": {
+          "gained": 1,
+          "lost": 702,
+          "preserved": 9
+        }
+      },
+      "grouping": {
+        "groups": 45,
+        "false_merges": 10,
+        "same_material_false_merges": 10,
+        "groups_with_false_foreground": 26,
+        "foreground_patches": 101138,
+        "known_patches": 101033,
+        "minority_known_patches": 99584,
+        "pure_background_groups": 20,
+        "abstained_groups": 0,
+        "abstained_patches": 0,
+        "selected_label_background": 20,
+        "sampled_owners": 1490,
+        "split_owners": 7,
+        "excess_owner_groups": 15
+      }
+    },
+    "affinity_xyz": {
+      "ordinary": {
+        "correct": 151,
+        "missing": 1368,
+        "extras": 129,
+        "correct_id": 123,
+        "own": 17,
+        "own_id": 17,
+        "placement_f1": 0.1678710394663702,
+        "typed_f1": 0.13674263479710952
+      },
+      "training_origin": {
+        "correct": 150,
+        "missing": 1369,
+        "extras": 130,
+        "correct_id": 124,
+        "own": 19,
+        "own_id": 19,
+        "placement_f1": 0.16675931072818231,
+        "typed_f1": 0.1378543635352974
+      },
+      "versus_independent": {
+        "positions": {
+          "gained": 0,
+          "lost": 1291,
+          "preserved": 150
+        },
+        "extras": {
+          "gained": 0,
+          "lost": 368,
+          "preserved": 130
+        },
+        "own": {
+          "gained": 5,
+          "lost": 701,
+          "preserved": 14
+        },
+        "own_id": {
+          "gained": 5,
+          "lost": 697,
+          "preserved": 14
+        }
+      },
+      "grouping": {
+        "groups": 383,
+        "false_merges": 81,
+        "same_material_false_merges": 72,
+        "groups_with_false_foreground": 52,
+        "foreground_patches": 101138,
+        "known_patches": 101033,
+        "minority_known_patches": 98443,
+        "pure_background_groups": 37,
+        "abstained_groups": 0,
+        "abstained_patches": 0,
+        "selected_label_background": 38,
+        "sampled_owners": 1490,
+        "split_owners": 285,
+        "excess_owner_groups": 423
+      }
+    },
+    "local_anchor": {
+      "ordinary": {
+        "correct": 1409,
+        "missing": 110,
+        "extras": 383,
+        "correct_id": 1386,
+        "own": 730,
+        "own_id": 724,
+        "placement_f1": 0.8511023859861069,
+        "typed_f1": 0.8372093023255814
+      },
+      "training_origin": {
+        "correct": 1409,
+        "missing": 110,
+        "extras": 383,
+        "correct_id": 1386,
+        "own": 730,
+        "own_id": 724,
+        "placement_f1": 0.8511023859861069,
+        "typed_f1": 0.8372093023255814
+      },
+      "versus_independent": {
+        "positions": {
+          "gained": 0,
+          "lost": 32,
+          "preserved": 1409
+        },
+        "extras": {
+          "gained": 0,
+          "lost": 115,
+          "preserved": 383
+        },
+        "own": {
+          "gained": 32,
+          "lost": 17,
+          "preserved": 698
+        },
+        "own_id": {
+          "gained": 31,
+          "lost": 18,
+          "preserved": 693
+        }
+      },
+      "grouping": {
+        "groups": 2877,
+        "false_merges": 1665,
+        "same_material_false_merges": 1573,
+        "groups_with_false_foreground": 92,
+        "foreground_patches": 101138,
+        "known_patches": 101033,
+        "minority_known_patches": 25081,
+        "pure_background_groups": 21,
+        "abstained_groups": 0,
+        "abstained_patches": 0,
+        "selected_label_background": 22,
+        "sampled_owners": 1490,
+        "split_owners": 1407,
+        "excess_owner_groups": 4885
+      }
+    },
+    "local_anchor_abstain": {
+      "ordinary": {
+        "correct": 1381,
+        "missing": 138,
+        "extras": 230,
+        "correct_id": 1360,
+        "own": 725,
+        "own_id": 719,
+        "placement_f1": 0.8824281150159744,
+        "typed_f1": 0.8690095846645367
+      },
+      "training_origin": {
+        "correct": 1381,
+        "missing": 138,
+        "extras": 230,
+        "correct_id": 1360,
+        "own": 725,
+        "own_id": 719,
+        "placement_f1": 0.8824281150159744,
+        "typed_f1": 0.8690095846645367
+      },
+      "versus_independent": {
+        "positions": {
+          "gained": 0,
+          "lost": 60,
+          "preserved": 1381
+        },
+        "extras": {
+          "gained": 0,
+          "lost": 268,
+          "preserved": 230
+        },
+        "own": {
+          "gained": 41,
+          "lost": 31,
+          "preserved": 684
+        },
+        "own_id": {
+          "gained": 40,
+          "lost": 32,
+          "preserved": 679
+        }
+      },
+      "grouping": {
+        "groups": 2877,
+        "false_merges": 1665,
+        "same_material_false_merges": 1573,
+        "groups_with_false_foreground": 92,
+        "foreground_patches": 101138,
+        "known_patches": 101033,
+        "minority_known_patches": 25081,
+        "pure_background_groups": 21,
+        "abstained_groups": 588,
+        "abstained_patches": 603,
+        "selected_label_background": 3,
+        "sampled_owners": 1490,
+        "split_owners": 1407,
+        "excess_owner_groups": 4885
+      }
+    },
+    "reference_owner": {
+      "ordinary": {
+        "correct": 1192,
+        "missing": 327,
+        "extras": 43,
+        "correct_id": 1181,
+        "own": 1046,
+        "own_id": 1038,
+        "placement_f1": 0.8656499636891793,
+        "typed_f1": 0.8576615831517792
+      },
+      "training_origin": {
+        "correct": 1192,
+        "missing": 327,
+        "extras": 43,
+        "correct_id": 1181,
+        "own": 1046,
+        "own_id": 1038,
+        "placement_f1": 0.8656499636891793,
+        "typed_f1": 0.8576615831517792
+      },
+      "versus_independent": {
+        "positions": {
+          "gained": 0,
+          "lost": 249,
+          "preserved": 1192
+        },
+        "extras": {
+          "gained": 0,
+          "lost": 455,
+          "preserved": 43
+        },
+        "own": {
+          "gained": 450,
+          "lost": 119,
+          "preserved": 596
+        },
+        "own_id": {
+          "gained": 446,
+          "lost": 119,
+          "preserved": 592
+        }
+      },
+      "grouping": {
+        "groups": 1490,
+        "false_merges": 0,
+        "same_material_false_merges": 0,
+        "groups_with_false_foreground": 0,
+        "foreground_patches": 101033,
+        "known_patches": 101033,
+        "minority_known_patches": 0,
+        "pure_background_groups": 0,
+        "abstained_groups": 0,
+        "abstained_patches": 0,
+        "selected_label_background": 0,
+        "sampled_owners": 1490,
+        "split_owners": 0,
+        "excess_owner_groups": 0
+      }
+    }
+  },
+  "families": {
+    "gable-eaves": {
+      "independent": {
+        "ordinary": {
+          "correct": 908,
+          "missing": 51,
+          "extras": 321,
+          "correct_id": 889,
+          "own": 477,
+          "own_id": 473,
+          "placement_f1": 0.829981718464351,
+          "typed_f1": 0.8126142595978062
+        },
+        "training_origin": {
+          "correct": 908,
+          "missing": 51,
+          "extras": 321,
+          "correct_id": 889,
+          "own": 477,
+          "own_id": 473,
+          "placement_f1": 0.829981718464351,
+          "typed_f1": 0.8126142595978062
+        },
+        "versus_independent": {
+          "positions": {
+            "gained": 0,
+            "lost": 0,
+            "preserved": 908
+          },
+          "extras": {
+            "gained": 0,
+            "lost": 0,
+            "preserved": 321
+          },
+          "own": {
+            "gained": 0,
+            "lost": 0,
+            "preserved": 477
+          },
+          "own_id": {
+            "gained": 0,
+            "lost": 0,
+            "preserved": 473
+          }
+        },
+        "grouping": {}
+      },
+      "labeled_independent": {
+        "ordinary": {
+          "correct": 908,
+          "missing": 51,
+          "extras": 310,
+          "correct_id": 889,
+          "own": 478,
+          "own_id": 474,
+          "placement_f1": 0.8341754708314194,
+          "typed_f1": 0.8167202572347267
+        },
+        "training_origin": {
+          "correct": 908,
+          "missing": 51,
+          "extras": 310,
+          "correct_id": 889,
+          "own": 478,
+          "own_id": 474,
+          "placement_f1": 0.8341754708314194,
+          "typed_f1": 0.8167202572347267
+        },
+        "versus_independent": {
+          "positions": {
+            "gained": 0,
+            "lost": 0,
+            "preserved": 908
+          },
+          "extras": {
+            "gained": 0,
+            "lost": 11,
+            "preserved": 310
+          },
+          "own": {
+            "gained": 1,
+            "lost": 0,
+            "preserved": 477
+          },
+          "own_id": {
+            "gained": 1,
+            "lost": 0,
+            "preserved": 473
+          }
+        },
+        "grouping": {}
+      },
+      "voxel_pool": {
+        "ordinary": {
+          "correct": 908,
+          "missing": 51,
+          "extras": 321,
+          "correct_id": 895,
+          "own": 484,
+          "own_id": 480,
+          "placement_f1": 0.829981718464351,
+          "typed_f1": 0.8180987202925045
+        },
+        "training_origin": {
+          "correct": 908,
+          "missing": 51,
+          "extras": 321,
+          "correct_id": 895,
+          "own": 484,
+          "own_id": 480,
+          "placement_f1": 0.829981718464351,
+          "typed_f1": 0.8180987202925045
+        },
+        "versus_independent": {
+          "positions": {
+            "gained": 0,
+            "lost": 0,
+            "preserved": 908
+          },
+          "extras": {
+            "gained": 0,
+            "lost": 0,
+            "preserved": 321
+          },
+          "own": {
+            "gained": 8,
+            "lost": 1,
+            "preserved": 476
+          },
+          "own_id": {
+            "gained": 7,
+            "lost": 0,
+            "preserved": 473
+          }
+        },
+        "grouping": {
+          "groups": 1229,
+          "false_merges": 944,
+          "same_material_false_merges": 919,
+          "groups_with_false_foreground": 55,
+          "foreground_patches": 43098,
+          "known_patches": 43027,
+          "minority_known_patches": 12351,
+          "pure_background_groups": 11,
+          "abstained_groups": 0,
+          "abstained_patches": 0,
+          "selected_label_background": 13,
+          "sampled_owners": 938,
+          "split_owners": 873,
+          "excess_owner_groups": 2516
+        }
+      },
+      "affinity": {
+        "ordinary": {
+          "correct": 23,
+          "missing": 936,
+          "extras": 5,
+          "correct_id": 23,
+          "own": 7,
+          "own_id": 7,
+          "placement_f1": 0.04660587639311044,
+          "typed_f1": 0.04660587639311044
+        },
+        "training_origin": {
+          "correct": 23,
+          "missing": 936,
+          "extras": 5,
+          "correct_id": 23,
+          "own": 7,
+          "own_id": 7,
+          "placement_f1": 0.04660587639311044,
+          "typed_f1": 0.04660587639311044
+        },
+        "versus_independent": {
+          "positions": {
+            "gained": 0,
+            "lost": 885,
+            "preserved": 23
+          },
+          "extras": {
+            "gained": 0,
+            "lost": 316,
+            "preserved": 5
+          },
+          "own": {
+            "gained": 1,
+            "lost": 471,
+            "preserved": 6
+          },
+          "own_id": {
+            "gained": 1,
+            "lost": 467,
+            "preserved": 6
+          }
+        },
+        "grouping": {
+          "groups": 35,
+          "false_merges": 8,
+          "same_material_false_merges": 8,
+          "groups_with_false_foreground": 20,
+          "foreground_patches": 43098,
+          "known_patches": 43027,
+          "minority_known_patches": 42295,
+          "pure_background_groups": 16,
+          "abstained_groups": 0,
+          "abstained_patches": 0,
+          "selected_label_background": 16,
+          "sampled_owners": 938,
+          "split_owners": 5,
+          "excess_owner_groups": 11
+        }
+      },
+      "affinity_xyz": {
+        "ordinary": {
+          "correct": 89,
+          "missing": 870,
+          "extras": 73,
+          "correct_id": 76,
+          "own": 14,
+          "own_id": 14,
+          "placement_f1": 0.15878679750223015,
+          "typed_f1": 0.13559322033898305
+        },
+        "training_origin": {
+          "correct": 89,
+          "missing": 870,
+          "extras": 73,
+          "correct_id": 76,
+          "own": 14,
+          "own_id": 14,
+          "placement_f1": 0.15878679750223015,
+          "typed_f1": 0.13559322033898305
+        },
+        "versus_independent": {
+          "positions": {
+            "gained": 0,
+            "lost": 819,
+            "preserved": 89
+          },
+          "extras": {
+            "gained": 0,
+            "lost": 248,
+            "preserved": 73
+          },
+          "own": {
+            "gained": 4,
+            "lost": 467,
+            "preserved": 10
+          },
+          "own_id": {
+            "gained": 4,
+            "lost": 463,
+            "preserved": 10
+          }
+        },
+        "grouping": {
+          "groups": 226,
+          "false_merges": 53,
+          "same_material_false_merges": 49,
+          "groups_with_false_foreground": 38,
+          "foreground_patches": 43098,
+          "known_patches": 43027,
+          "minority_known_patches": 41534,
+          "pure_background_groups": 27,
+          "abstained_groups": 0,
+          "abstained_patches": 0,
+          "selected_label_background": 27,
+          "sampled_owners": 938,
+          "split_owners": 162,
+          "excess_owner_groups": 246
+        }
+      },
+      "local_anchor": {
+        "ordinary": {
+          "correct": 884,
+          "missing": 75,
+          "extras": 234,
+          "correct_id": 868,
+          "own": 487,
+          "own_id": 482,
+          "placement_f1": 0.8512277323062108,
+          "typed_f1": 0.835820895522388
+        },
+        "training_origin": {
+          "correct": 884,
+          "missing": 75,
+          "extras": 234,
+          "correct_id": 868,
+          "own": 487,
+          "own_id": 482,
+          "placement_f1": 0.8512277323062108,
+          "typed_f1": 0.835820895522388
+        },
+        "versus_independent": {
+          "positions": {
+            "gained": 0,
+            "lost": 24,
+            "preserved": 884
+          },
+          "extras": {
+            "gained": 0,
+            "lost": 87,
+            "preserved": 234
+          },
+          "own": {
+            "gained": 21,
+            "lost": 11,
+            "preserved": 466
+          },
+          "own_id": {
+            "gained": 20,
+            "lost": 11,
+            "preserved": 462
+          }
+        },
+        "grouping": {
+          "groups": 1605,
+          "false_merges": 979,
+          "same_material_false_merges": 938,
+          "groups_with_false_foreground": 61,
+          "foreground_patches": 43098,
+          "known_patches": 43027,
+          "minority_known_patches": 10894,
+          "pure_background_groups": 16,
+          "abstained_groups": 0,
+          "abstained_patches": 0,
+          "selected_label_background": 16,
+          "sampled_owners": 938,
+          "split_owners": 867,
+          "excess_owner_groups": 2631
+        }
+      },
+      "local_anchor_abstain": {
+        "ordinary": {
+          "correct": 863,
+          "missing": 96,
+          "extras": 133,
+          "correct_id": 848,
+          "own": 483,
+          "own_id": 478,
+          "placement_f1": 0.8828644501278773,
+          "typed_f1": 0.8675191815856778
+        },
+        "training_origin": {
+          "correct": 863,
+          "missing": 96,
+          "extras": 133,
+          "correct_id": 848,
+          "own": 483,
+          "own_id": 478,
+          "placement_f1": 0.8828644501278773,
+          "typed_f1": 0.8675191815856778
+        },
+        "versus_independent": {
+          "positions": {
+            "gained": 0,
+            "lost": 45,
+            "preserved": 863
+          },
+          "extras": {
+            "gained": 0,
+            "lost": 188,
+            "preserved": 133
+          },
+          "own": {
+            "gained": 27,
+            "lost": 21,
+            "preserved": 456
+          },
+          "own_id": {
+            "gained": 26,
+            "lost": 21,
+            "preserved": 452
+          }
+        },
+        "grouping": {
+          "groups": 1605,
+          "false_merges": 979,
+          "same_material_false_merges": 938,
+          "groups_with_false_foreground": 61,
+          "foreground_patches": 43098,
+          "known_patches": 43027,
+          "minority_known_patches": 10894,
+          "pure_background_groups": 16,
+          "abstained_groups": 325,
+          "abstained_patches": 332,
+          "selected_label_background": 2,
+          "sampled_owners": 938,
+          "split_owners": 867,
+          "excess_owner_groups": 2631
+        }
+      },
+      "reference_owner": {
+        "ordinary": {
+          "correct": 754,
+          "missing": 205,
+          "extras": 31,
+          "correct_id": 747,
+          "own": 662,
+          "own_id": 656,
+          "placement_f1": 0.8646788990825688,
+          "typed_f1": 0.856651376146789
+        },
+        "training_origin": {
+          "correct": 754,
+          "missing": 205,
+          "extras": 31,
+          "correct_id": 747,
+          "own": 662,
+          "own_id": 656,
+          "placement_f1": 0.8646788990825688,
+          "typed_f1": 0.856651376146789
+        },
+        "versus_independent": {
+          "positions": {
+            "gained": 0,
+            "lost": 154,
+            "preserved": 754
+          },
+          "extras": {
+            "gained": 0,
+            "lost": 290,
+            "preserved": 31
+          },
+          "own": {
+            "gained": 261,
+            "lost": 76,
+            "preserved": 401
+          },
+          "own_id": {
+            "gained": 258,
+            "lost": 75,
+            "preserved": 398
+          }
+        },
+        "grouping": {
+          "groups": 938,
+          "false_merges": 0,
+          "same_material_false_merges": 0,
+          "groups_with_false_foreground": 0,
+          "foreground_patches": 43027,
+          "known_patches": 43027,
+          "minority_known_patches": 0,
+          "pure_background_groups": 0,
+          "abstained_groups": 0,
+          "abstained_patches": 0,
+          "selected_label_background": 0,
+          "sampled_owners": 938,
+          "split_owners": 0,
+          "excess_owner_groups": 0
+        }
+      }
+    },
+    "repeated-arcade": {
+      "independent": {
+        "ordinary": {
+          "correct": 533,
+          "missing": 27,
+          "extras": 177,
+          "correct_id": 520,
+          "own": 238,
+          "own_id": 238,
+          "placement_f1": 0.8393700787401575,
+          "typed_f1": 0.8188976377952756
+        },
+        "training_origin": {
+          "correct": 533,
+          "missing": 27,
+          "extras": 177,
+          "correct_id": 520,
+          "own": 238,
+          "own_id": 238,
+          "placement_f1": 0.8393700787401575,
+          "typed_f1": 0.8188976377952756
+        },
+        "versus_independent": {
+          "positions": {
+            "gained": 0,
+            "lost": 0,
+            "preserved": 533
+          },
+          "extras": {
+            "gained": 0,
+            "lost": 0,
+            "preserved": 177
+          },
+          "own": {
+            "gained": 0,
+            "lost": 0,
+            "preserved": 238
+          },
+          "own_id": {
+            "gained": 0,
+            "lost": 0,
+            "preserved": 238
+          }
+        },
+        "grouping": {}
+      },
+      "labeled_independent": {
+        "ordinary": {
+          "correct": 533,
+          "missing": 27,
+          "extras": 177,
+          "correct_id": 521,
+          "own": 239,
+          "own_id": 239,
+          "placement_f1": 0.8393700787401575,
+          "typed_f1": 0.8204724409448819
+        },
+        "training_origin": {
+          "correct": 533,
+          "missing": 27,
+          "extras": 177,
+          "correct_id": 521,
+          "own": 239,
+          "own_id": 239,
+          "placement_f1": 0.8393700787401575,
+          "typed_f1": 0.8204724409448819
+        },
+        "versus_independent": {
+          "positions": {
+            "gained": 0,
+            "lost": 0,
+            "preserved": 533
+          },
+          "extras": {
+            "gained": 0,
+            "lost": 0,
+            "preserved": 177
+          },
+          "own": {
+            "gained": 1,
+            "lost": 0,
+            "preserved": 238
+          },
+          "own_id": {
+            "gained": 1,
+            "lost": 0,
+            "preserved": 238
+          }
+        },
+        "grouping": {}
+      },
+      "voxel_pool": {
+        "ordinary": {
+          "correct": 533,
+          "missing": 27,
+          "extras": 177,
+          "correct_id": 527,
+          "own": 243,
+          "own_id": 242,
+          "placement_f1": 0.8393700787401575,
+          "typed_f1": 0.8299212598425196
+        },
+        "training_origin": {
+          "correct": 533,
+          "missing": 27,
+          "extras": 177,
+          "correct_id": 527,
+          "own": 243,
+          "own_id": 242,
+          "placement_f1": 0.8393700787401575,
+          "typed_f1": 0.8299212598425196
+        },
+        "versus_independent": {
+          "positions": {
+            "gained": 0,
+            "lost": 0,
+            "preserved": 533
+          },
+          "extras": {
+            "gained": 0,
+            "lost": 0,
+            "preserved": 177
+          },
+          "own": {
+            "gained": 5,
+            "lost": 0,
+            "preserved": 238
+          },
+          "own_id": {
+            "gained": 5,
+            "lost": 1,
+            "preserved": 237
+          }
+        },
+        "grouping": {
+          "groups": 710,
+          "false_merges": 578,
+          "same_material_false_merges": 545,
+          "groups_with_false_foreground": 28,
+          "foreground_patches": 58040,
+          "known_patches": 58006,
+          "minority_known_patches": 16491,
+          "pure_background_groups": 0,
+          "abstained_groups": 0,
+          "abstained_patches": 0,
+          "selected_label_background": 0,
+          "sampled_owners": 552,
+          "split_owners": 544,
+          "excess_owner_groups": 2038
+        }
+      },
+      "affinity": {
+        "ordinary": {
+          "correct": 7,
+          "missing": 553,
+          "extras": 0,
+          "correct_id": 6,
+          "own": 2,
+          "own_id": 2,
+          "placement_f1": 0.024691358024691357,
+          "typed_f1": 0.021164021164021163
+        },
+        "training_origin": {
+          "correct": 7,
+          "missing": 553,
+          "extras": 0,
+          "correct_id": 6,
+          "own": 3,
+          "own_id": 3,
+          "placement_f1": 0.024691358024691357,
+          "typed_f1": 0.021164021164021163
+        },
+        "versus_independent": {
+          "positions": {
+            "gained": 0,
+            "lost": 526,
+            "preserved": 7
+          },
+          "extras": {
+            "gained": 0,
+            "lost": 177,
+            "preserved": 0
+          },
+          "own": {
+            "gained": 0,
+            "lost": 235,
+            "preserved": 3
+          },
+          "own_id": {
+            "gained": 0,
+            "lost": 235,
+            "preserved": 3
+          }
+        },
+        "grouping": {
+          "groups": 10,
+          "false_merges": 2,
+          "same_material_false_merges": 2,
+          "groups_with_false_foreground": 6,
+          "foreground_patches": 58040,
+          "known_patches": 58006,
+          "minority_known_patches": 57289,
+          "pure_background_groups": 4,
+          "abstained_groups": 0,
+          "abstained_patches": 0,
+          "selected_label_background": 4,
+          "sampled_owners": 552,
+          "split_owners": 2,
+          "excess_owner_groups": 4
+        }
+      },
+      "affinity_xyz": {
+        "ordinary": {
+          "correct": 62,
+          "missing": 498,
+          "extras": 56,
+          "correct_id": 47,
+          "own": 3,
+          "own_id": 3,
+          "placement_f1": 0.18289085545722714,
+          "typed_f1": 0.13864306784660768
+        },
+        "training_origin": {
+          "correct": 61,
+          "missing": 499,
+          "extras": 57,
+          "correct_id": 48,
+          "own": 5,
+          "own_id": 5,
+          "placement_f1": 0.17994100294985252,
+          "typed_f1": 0.1415929203539823
+        },
+        "versus_independent": {
+          "positions": {
+            "gained": 0,
+            "lost": 472,
+            "preserved": 61
+          },
+          "extras": {
+            "gained": 0,
+            "lost": 120,
+            "preserved": 57
+          },
+          "own": {
+            "gained": 1,
+            "lost": 234,
+            "preserved": 4
+          },
+          "own_id": {
+            "gained": 1,
+            "lost": 234,
+            "preserved": 4
+          }
+        },
+        "grouping": {
+          "groups": 157,
+          "false_merges": 28,
+          "same_material_false_merges": 23,
+          "groups_with_false_foreground": 14,
+          "foreground_patches": 58040,
+          "known_patches": 58006,
+          "minority_known_patches": 56909,
+          "pure_background_groups": 10,
+          "abstained_groups": 0,
+          "abstained_patches": 0,
+          "selected_label_background": 11,
+          "sampled_owners": 552,
+          "split_owners": 123,
+          "excess_owner_groups": 177
+        }
+      },
+      "local_anchor": {
+        "ordinary": {
+          "correct": 525,
+          "missing": 35,
+          "extras": 149,
+          "correct_id": 518,
+          "own": 243,
+          "own_id": 242,
+          "placement_f1": 0.8508914100486223,
+          "typed_f1": 0.839546191247974
+        },
+        "training_origin": {
+          "correct": 525,
+          "missing": 35,
+          "extras": 149,
+          "correct_id": 518,
+          "own": 243,
+          "own_id": 242,
+          "placement_f1": 0.8508914100486223,
+          "typed_f1": 0.839546191247974
+        },
+        "versus_independent": {
+          "positions": {
+            "gained": 0,
+            "lost": 8,
+            "preserved": 525
+          },
+          "extras": {
+            "gained": 0,
+            "lost": 28,
+            "preserved": 149
+          },
+          "own": {
+            "gained": 11,
+            "lost": 6,
+            "preserved": 232
+          },
+          "own_id": {
+            "gained": 11,
+            "lost": 7,
+            "preserved": 231
+          }
+        },
+        "grouping": {
+          "groups": 1272,
+          "false_merges": 686,
+          "same_material_false_merges": 635,
+          "groups_with_false_foreground": 31,
+          "foreground_patches": 58040,
+          "known_patches": 58006,
+          "minority_known_patches": 14187,
+          "pure_background_groups": 5,
+          "abstained_groups": 0,
+          "abstained_patches": 0,
+          "selected_label_background": 6,
+          "sampled_owners": 552,
+          "split_owners": 540,
+          "excess_owner_groups": 2254
+        }
+      },
+      "local_anchor_abstain": {
+        "ordinary": {
+          "correct": 518,
+          "missing": 42,
+          "extras": 97,
+          "correct_id": 512,
+          "own": 242,
+          "own_id": 241,
+          "placement_f1": 0.8817021276595745,
+          "typed_f1": 0.8714893617021277
+        },
+        "training_origin": {
+          "correct": 518,
+          "missing": 42,
+          "extras": 97,
+          "correct_id": 512,
+          "own": 242,
+          "own_id": 241,
+          "placement_f1": 0.8817021276595745,
+          "typed_f1": 0.8714893617021277
+        },
+        "versus_independent": {
+          "positions": {
+            "gained": 0,
+            "lost": 15,
+            "preserved": 518
+          },
+          "extras": {
+            "gained": 0,
+            "lost": 80,
+            "preserved": 97
+          },
+          "own": {
+            "gained": 14,
+            "lost": 10,
+            "preserved": 228
+          },
+          "own_id": {
+            "gained": 14,
+            "lost": 11,
+            "preserved": 227
+          }
+        },
+        "grouping": {
+          "groups": 1272,
+          "false_merges": 686,
+          "same_material_false_merges": 635,
+          "groups_with_false_foreground": 31,
+          "foreground_patches": 58040,
+          "known_patches": 58006,
+          "minority_known_patches": 14187,
+          "pure_background_groups": 5,
+          "abstained_groups": 263,
+          "abstained_patches": 271,
+          "selected_label_background": 1,
+          "sampled_owners": 552,
+          "split_owners": 540,
+          "excess_owner_groups": 2254
+        }
+      },
+      "reference_owner": {
+        "ordinary": {
+          "correct": 438,
+          "missing": 122,
+          "extras": 12,
+          "correct_id": 434,
+          "own": 384,
+          "own_id": 382,
+          "placement_f1": 0.8673267326732673,
+          "typed_f1": 0.8594059405940594
+        },
+        "training_origin": {
+          "correct": 438,
+          "missing": 122,
+          "extras": 12,
+          "correct_id": 434,
+          "own": 384,
+          "own_id": 382,
+          "placement_f1": 0.8673267326732673,
+          "typed_f1": 0.8594059405940594
+        },
+        "versus_independent": {
+          "positions": {
+            "gained": 0,
+            "lost": 95,
+            "preserved": 438
+          },
+          "extras": {
+            "gained": 0,
+            "lost": 165,
+            "preserved": 12
+          },
+          "own": {
+            "gained": 189,
+            "lost": 43,
+            "preserved": 195
+          },
+          "own_id": {
+            "gained": 188,
+            "lost": 44,
+            "preserved": 194
+          }
+        },
+        "grouping": {
+          "groups": 552,
+          "false_merges": 0,
+          "same_material_false_merges": 0,
+          "groups_with_false_foreground": 0,
+          "foreground_patches": 58006,
+          "known_patches": 58006,
+          "minority_known_patches": 0,
+          "pure_background_groups": 0,
+          "abstained_groups": 0,
+          "abstained_patches": 0,
+          "selected_label_background": 0,
+          "sampled_owners": 552,
+          "split_owners": 0,
+          "excess_owner_groups": 0
+        }
+      }
+    }
+  },
+  "affinity_edges": {
+    "same_owner_edges": 175779,
+    "same_owner_accepted": 175033,
+    "cross_owner_edges": 23951,
+    "cross_owner_accepted": 21587,
+    "same_material_cross_owner_edges": 20182,
+    "same_material_cross_owner_accepted": 18006
+  },
+  "frames": [
+    {
+      "id": "repeated-arcade-03-v0-p0-near-frontal-morning",
+      "family": "repeated-arcade",
+      "frame_sha256": "26766e1133de2ff0f75c2561d72ab8a14ea29352cb4213ee9950c09be81a486d",
+      "rgb_sha256": "98179f347a90f2363cb28026a4e115bdc4a0eec84ba230cafa2ed3a40bf88afe",
+      "arms": {
+        "independent": {
+          "ordinary": {
+            "registration": [
+              384,
+              145,
+              9
+            ],
+            "correct": 251,
+            "missing": 13,
+            "extras": 119,
+            "correct_id": 251,
+            "position_id_f1": 0.7917981072555205,
+            "own": 122,
+            "own_id": 122
+          },
+          "training_origin": {
+            "registration": [
+              384,
+              145,
+              9
+            ],
+            "correct": 251,
+            "correct_id": 251,
+            "own": 122,
+            "own_id": 122,
+            "extras": 119,
+            "missing": 13,
+            "position_id_f1": 0.7917981072555205
+          },
+          "versus_independent": {
+            "positions": {
+              "gained": 0,
+              "lost": 0,
+              "preserved": 251
+            },
+            "extras": {
+              "gained": 0,
+              "lost": 0,
+              "preserved": 119
+            },
+            "own": {
+              "gained": 0,
+              "lost": 0,
+              "preserved": 122
+            },
+            "own_id": {
+              "gained": 0,
+              "lost": 0,
+              "preserved": 122
+            }
+          },
+          "selected_patches": 33645,
+          "final_blocks": 370
+        },
+        "voxel_pool": {
+          "ordinary": {
+            "registration": [
+              384,
+              145,
+              9
+            ],
+            "correct": 251,
+            "missing": 13,
+            "extras": 119,
+            "correct_id": 250,
+            "position_id_f1": 0.7886435331230284,
+            "own": 122,
+            "own_id": 122
+          },
+          "training_origin": {
+            "registration": [
+              384,
+              145,
+              9
+            ],
+            "correct": 251,
+            "correct_id": 250,
+            "own": 122,
+            "own_id": 122,
+            "extras": 119,
+            "missing": 13,
+            "position_id_f1": 0.7886435331230284
+          },
+          "versus_independent": {
+            "positions": {
+              "gained": 0,
+              "lost": 0,
+              "preserved": 251
+            },
+            "extras": {
+              "gained": 0,
+              "lost": 0,
+              "preserved": 119
+            },
+            "own": {
+              "gained": 0,
+              "lost": 0,
+              "preserved": 122
+            },
+            "own_id": {
+              "gained": 0,
+              "lost": 0,
+              "preserved": 122
+            }
+          },
+          "selected_patches": 370,
+          "final_blocks": 370,
+          "grouping": {
+            "groups": 370,
+            "false_merges": 292,
+            "same_material_false_merges": 271,
+            "groups_with_false_foreground": 14,
+            "foreground_patches": 33645,
+            "known_patches": 33631,
+            "minority_known_patches": 11819,
+            "pure_background_groups": 0,
+            "abstained_groups": 0,
+            "abstained_patches": 0,
+            "selected_label_background": 0,
+            "sampled_owners": 264,
+            "split_owners": 260,
+            "excess_owner_groups": 1182
+          }
+        },
+        "affinity": {
+          "ordinary": {
+            "registration": [
+              370,
+              145,
+              2
+            ],
+            "correct": 1,
+            "missing": 263,
+            "extras": 0,
+            "correct_id": 1,
+            "position_id_f1": 0.007547169811320755,
+            "own": 0,
+            "own_id": 0
+          },
+          "training_origin": {
+            "registration": [
+              384,
+              145,
+              9
+            ],
+            "correct": 1,
+            "correct_id": 1,
+            "own": 1,
+            "own_id": 1,
+            "extras": 0,
+            "missing": 263,
+            "position_id_f1": 0.007547169811320755
+          },
+          "versus_independent": {
+            "positions": {
+              "gained": 0,
+              "lost": 250,
+              "preserved": 1
+            },
+            "extras": {
+              "gained": 0,
+              "lost": 119,
+              "preserved": 0
+            },
+            "own": {
+              "gained": 0,
+              "lost": 121,
+              "preserved": 1
+            },
+            "own_id": {
+              "gained": 0,
+              "lost": 121,
+              "preserved": 1
+            }
+          },
+          "selected_patches": 1,
+          "final_blocks": 1,
+          "grouping": {
+            "groups": 1,
+            "false_merges": 1,
+            "same_material_false_merges": 1,
+            "groups_with_false_foreground": 1,
+            "foreground_patches": 33645,
+            "known_patches": 33631,
+            "minority_known_patches": 33327,
+            "pure_background_groups": 0,
+            "abstained_groups": 0,
+            "abstained_patches": 0,
+            "selected_label_background": 0,
+            "sampled_owners": 264,
+            "split_owners": 0,
+            "excess_owner_groups": 0
+          }
+        },
+        "affinity_xyz": {
+          "ordinary": {
+            "registration": [
+              383,
+              145,
+              9
+            ],
+            "correct": 33,
+            "missing": 231,
+            "extras": 33,
+            "correct_id": 29,
+            "position_id_f1": 0.17575757575757575,
+            "own": 0,
+            "own_id": 0
+          },
+          "training_origin": {
+            "registration": [
+              384,
+              145,
+              9
+            ],
+            "correct": 32,
+            "correct_id": 30,
+            "own": 2,
+            "own_id": 2,
+            "extras": 34,
+            "missing": 232,
+            "position_id_f1": 0.18181818181818182
+          },
+          "versus_independent": {
+            "positions": {
+              "gained": 0,
+              "lost": 219,
+              "preserved": 32
+            },
+            "extras": {
+              "gained": 0,
+              "lost": 85,
+              "preserved": 34
+            },
+            "own": {
+              "gained": 1,
+              "lost": 121,
+              "preserved": 1
+            },
+            "own_id": {
+              "gained": 1,
+              "lost": 121,
+              "preserved": 1
+            }
+          },
+          "selected_patches": 90,
+          "final_blocks": 66,
+          "grouping": {
+            "groups": 90,
+            "false_merges": 16,
+            "same_material_false_merges": 14,
+            "groups_with_false_foreground": 3,
+            "foreground_patches": 33645,
+            "known_patches": 33631,
+            "minority_known_patches": 33065,
+            "pure_background_groups": 2,
+            "abstained_groups": 0,
+            "abstained_patches": 0,
+            "selected_label_background": 2,
+            "sampled_owners": 264,
+            "split_owners": 73,
+            "excess_owner_groups": 109
+          }
+        },
+        "local_anchor": {
+          "ordinary": {
+            "registration": [
+              384,
+              145,
+              9
+            ],
+            "correct": 247,
+            "missing": 17,
+            "extras": 98,
+            "correct_id": 247,
+            "position_id_f1": 0.8111658456486043,
+            "own": 125,
+            "own_id": 125
+          },
+          "training_origin": {
+            "registration": [
+              384,
+              145,
+              9
+            ],
+            "correct": 247,
+            "correct_id": 247,
+            "own": 125,
+            "own_id": 125,
+            "extras": 98,
+            "missing": 17,
+            "position_id_f1": 0.8111658456486043
+          },
+          "versus_independent": {
+            "positions": {
+              "gained": 0,
+              "lost": 4,
+              "preserved": 247
+            },
+            "extras": {
+              "gained": 0,
+              "lost": 21,
+              "preserved": 98
+            },
+            "own": {
+              "gained": 6,
+              "lost": 3,
+              "preserved": 119
+            },
+            "own_id": {
+              "gained": 6,
+              "lost": 3,
+              "preserved": 119
+            }
+          },
+          "selected_patches": 790,
+          "final_blocks": 345,
+          "grouping": {
+            "groups": 790,
+            "false_merges": 375,
+            "same_material_false_merges": 344,
+            "groups_with_false_foreground": 14,
+            "foreground_patches": 33645,
+            "known_patches": 33631,
+            "minority_known_patches": 9967,
+            "pure_background_groups": 1,
+            "abstained_groups": 0,
+            "abstained_patches": 0,
+            "selected_label_background": 1,
+            "sampled_owners": 264,
+            "split_owners": 258,
+            "excess_owner_groups": 1360
+          }
+        },
+        "local_anchor_abstain": {
+          "ordinary": {
+            "registration": [
+              384,
+              145,
+              9
+            ],
+            "correct": 243,
+            "missing": 21,
+            "extras": 66,
+            "correct_id": 242,
+            "position_id_f1": 0.8446771378708552,
+            "own": 124,
+            "own_id": 124
+          },
+          "training_origin": {
+            "registration": [
+              384,
+              145,
+              9
+            ],
+            "correct": 243,
+            "correct_id": 242,
+            "own": 124,
+            "own_id": 124,
+            "extras": 66,
+            "missing": 21,
+            "position_id_f1": 0.8446771378708552
+          },
+          "versus_independent": {
+            "positions": {
+              "gained": 0,
+              "lost": 8,
+              "preserved": 243
+            },
+            "extras": {
+              "gained": 0,
+              "lost": 53,
+              "preserved": 66
+            },
+            "own": {
+              "gained": 7,
+              "lost": 5,
+              "preserved": 117
+            },
+            "own_id": {
+              "gained": 7,
+              "lost": 5,
+              "preserved": 117
+            }
+          },
+          "selected_patches": 617,
+          "final_blocks": 309,
+          "grouping": {
+            "groups": 790,
+            "false_merges": 375,
+            "same_material_false_merges": 344,
+            "groups_with_false_foreground": 14,
+            "foreground_patches": 33645,
+            "known_patches": 33631,
+            "minority_known_patches": 9967,
+            "pure_background_groups": 1,
+            "abstained_groups": 173,
+            "abstained_patches": 176,
+            "selected_label_background": 0,
+            "sampled_owners": 264,
+            "split_owners": 258,
+            "excess_owner_groups": 1360
+          }
+        },
+        "labeled_independent": {
+          "ordinary": {
+            "registration": [
+              384,
+              145,
+              9
+            ],
+            "correct": 251,
+            "missing": 13,
+            "extras": 119,
+            "correct_id": 251,
+            "position_id_f1": 0.7917981072555205,
+            "own": 122,
+            "own_id": 122
+          },
+          "training_origin": {
+            "registration": [
+              384,
+              145,
+              9
+            ],
+            "correct": 251,
+            "correct_id": 251,
+            "own": 122,
+            "own_id": 122,
+            "extras": 119,
+            "missing": 13,
+            "position_id_f1": 0.7917981072555205
+          },
+          "versus_independent": {
+            "positions": {
+              "gained": 0,
+              "lost": 0,
+              "preserved": 251
+            },
+            "extras": {
+              "gained": 0,
+              "lost": 0,
+              "preserved": 119
+            },
+            "own": {
+              "gained": 0,
+              "lost": 0,
+              "preserved": 122
+            },
+            "own_id": {
+              "gained": 0,
+              "lost": 0,
+              "preserved": 122
+            }
+          },
+          "selected_patches": 33631,
+          "final_blocks": 370
+        },
+        "reference_owner": {
+          "ordinary": {
+            "registration": [
+              384,
+              145,
+              9
+            ],
+            "correct": 194,
+            "missing": 70,
+            "extras": 8,
+            "correct_id": 192,
+            "position_id_f1": 0.8240343347639485,
+            "own": 157,
+            "own_id": 157
+          },
+          "training_origin": {
+            "registration": [
+              384,
+              145,
+              9
+            ],
+            "correct": 194,
+            "correct_id": 192,
+            "own": 157,
+            "own_id": 157,
+            "extras": 8,
+            "missing": 70,
+            "position_id_f1": 0.8240343347639485
+          },
+          "versus_independent": {
+            "positions": {
+              "gained": 0,
+              "lost": 57,
+              "preserved": 194
+            },
+            "extras": {
+              "gained": 0,
+              "lost": 111,
+              "preserved": 8
+            },
+            "own": {
+              "gained": 63,
+              "lost": 28,
+              "preserved": 94
+            },
+            "own_id": {
+              "gained": 63,
+              "lost": 28,
+              "preserved": 94
+            }
+          },
+          "selected_patches": 264,
+          "final_blocks": 202,
+          "grouping": {
+            "groups": 264,
+            "false_merges": 0,
+            "same_material_false_merges": 0,
+            "groups_with_false_foreground": 0,
+            "foreground_patches": 33631,
+            "known_patches": 33631,
+            "minority_known_patches": 0,
+            "pure_background_groups": 0,
+            "abstained_groups": 0,
+            "abstained_patches": 0,
+            "selected_label_background": 0,
+            "sampled_owners": 264,
+            "split_owners": 0,
+            "excess_owner_groups": 0
+          }
+        }
+      },
+      "affinity_edges": {
+        "same_owner_edges": 61126,
+        "same_owner_accepted": 61056,
+        "cross_owner_edges": 5602,
+        "cross_owner_accepted": 5581,
+        "same_material_cross_owner_edges": 4730,
+        "same_material_cross_owner_accepted": 4709
+      },
+      "affinity_threshold_replay": {
+        "2": {
+          "training_origin": {
+            "registration": [
+              384,
+              145,
+              9
+            ],
+            "correct": 137,
+            "correct_id": 134,
+            "own": 73,
+            "own_id": 72,
+            "extras": 32,
+            "missing": 127,
+            "position_id_f1": 0.6189376443418014
+          },
+          "groups": 2115,
+          "edges": {
+            "same_owner_edges": 61126,
+            "same_owner_accepted": 51521,
+            "cross_owner_edges": 5602,
+            "cross_owner_accepted": 3990,
+            "same_material_cross_owner_edges": 4730,
+            "same_material_cross_owner_accepted": 3474
+          }
+        },
+        "4": {
+          "training_origin": {
+            "registration": [
+              384,
+              145,
+              9
+            ],
+            "correct": 251,
+            "correct_id": 251,
+            "own": 122,
+            "own_id": 122,
+            "extras": 119,
+            "missing": 13,
+            "position_id_f1": 0.7917981072555205
+          },
+          "groups": 33553,
+          "edges": {
+            "same_owner_edges": 61126,
+            "same_owner_accepted": 96,
+            "cross_owner_edges": 5602,
+            "cross_owner_accepted": 7,
+            "same_material_cross_owner_edges": 4730,
+            "same_material_cross_owner_accepted": 7
+          }
+        },
+        "6": {
+          "training_origin": {
+            "registration": [
+              384,
+              145,
+              9
+            ],
+            "correct": 251,
+            "correct_id": 251,
+            "own": 122,
+            "own_id": 122,
+            "extras": 119,
+            "missing": 13,
+            "position_id_f1": 0.7917981072555205
+          },
+          "groups": 33645,
+          "edges": {
+            "same_owner_edges": 61126,
+            "same_owner_accepted": 0,
+            "cross_owner_edges": 5602,
+            "cross_owner_accepted": 0,
+            "same_material_cross_owner_edges": 4730,
+            "same_material_cross_owner_accepted": 0
+          }
+        },
+        "8": {
+          "training_origin": {
+            "registration": [
+              384,
+              145,
+              9
+            ],
+            "correct": 251,
+            "correct_id": 251,
+            "own": 122,
+            "own_id": 122,
+            "extras": 119,
+            "missing": 13,
+            "position_id_f1": 0.7917981072555205
+          },
+          "groups": 33645,
+          "edges": {
+            "same_owner_edges": 61126,
+            "same_owner_accepted": 0,
+            "cross_owner_edges": 5602,
+            "cross_owner_accepted": 0,
+            "same_material_cross_owner_edges": 4730,
+            "same_material_cross_owner_accepted": 0
+          }
+        }
+      }
+    },
+    {
+      "id": "repeated-arcade-12-v1-p1-left-afternoon",
+      "family": "repeated-arcade",
+      "frame_sha256": "9b09a73ecd8795719082e4062b70cb125c2c945fa22df45d111177d233c89f9d",
+      "rgb_sha256": "add0f462ff29d8172da002fb67b99b9344dccc6684e4eb34408d215fa33cd6ff",
+      "arms": {
+        "independent": {
+          "ordinary": {
+            "registration": [
+              1536,
+              145,
+              7
+            ],
+            "correct": 282,
+            "missing": 14,
+            "extras": 58,
+            "correct_id": 269,
+            "position_id_f1": 0.8459119496855346,
+            "own": 116,
+            "own_id": 116
+          },
+          "training_origin": {
+            "registration": [
+              1536,
+              145,
+              7
+            ],
+            "correct": 282,
+            "correct_id": 269,
+            "own": 116,
+            "own_id": 116,
+            "extras": 58,
+            "missing": 14,
+            "position_id_f1": 0.8459119496855346
+          },
+          "versus_independent": {
+            "positions": {
+              "gained": 0,
+              "lost": 0,
+              "preserved": 282
+            },
+            "extras": {
+              "gained": 0,
+              "lost": 0,
+              "preserved": 58
+            },
+            "own": {
+              "gained": 0,
+              "lost": 0,
+              "preserved": 116
+            },
+            "own_id": {
+              "gained": 0,
+              "lost": 0,
+              "preserved": 116
+            }
+          },
+          "selected_patches": 24395,
+          "final_blocks": 340
+        },
+        "voxel_pool": {
+          "ordinary": {
+            "registration": [
+              1536,
+              145,
+              7
+            ],
+            "correct": 282,
+            "missing": 14,
+            "extras": 58,
+            "correct_id": 277,
+            "position_id_f1": 0.8710691823899371,
+            "own": 121,
+            "own_id": 120
+          },
+          "training_origin": {
+            "registration": [
+              1536,
+              145,
+              7
+            ],
+            "correct": 282,
+            "correct_id": 277,
+            "own": 121,
+            "own_id": 120,
+            "extras": 58,
+            "missing": 14,
+            "position_id_f1": 0.8710691823899371
+          },
+          "versus_independent": {
+            "positions": {
+              "gained": 0,
+              "lost": 0,
+              "preserved": 282
+            },
+            "extras": {
+              "gained": 0,
+              "lost": 0,
+              "preserved": 58
+            },
+            "own": {
+              "gained": 5,
+              "lost": 0,
+              "preserved": 116
+            },
+            "own_id": {
+              "gained": 5,
+              "lost": 1,
+              "preserved": 115
+            }
+          },
+          "selected_patches": 340,
+          "final_blocks": 340,
+          "grouping": {
+            "groups": 340,
+            "false_merges": 286,
+            "same_material_false_merges": 274,
+            "groups_with_false_foreground": 14,
+            "foreground_patches": 24395,
+            "known_patches": 24375,
+            "minority_known_patches": 4672,
+            "pure_background_groups": 0,
+            "abstained_groups": 0,
+            "abstained_patches": 0,
+            "selected_label_background": 0,
+            "sampled_owners": 288,
+            "split_owners": 284,
+            "excess_owner_groups": 856
+          }
+        },
+        "affinity": {
+          "ordinary": {
+            "registration": [
+              1536,
+              145,
+              7
+            ],
+            "correct": 6,
+            "missing": 290,
+            "extras": 0,
+            "correct_id": 5,
+            "position_id_f1": 0.033112582781456956,
+            "own": 2,
+            "own_id": 2
+          },
+          "training_origin": {
+            "registration": [
+              1536,
+              145,
+              7
+            ],
+            "correct": 6,
+            "correct_id": 5,
+            "own": 2,
+            "own_id": 2,
+            "extras": 0,
+            "missing": 290,
+            "position_id_f1": 0.033112582781456956
+          },
+          "versus_independent": {
+            "positions": {
+              "gained": 0,
+              "lost": 276,
+              "preserved": 6
+            },
+            "extras": {
+              "gained": 0,
+              "lost": 58,
+              "preserved": 0
+            },
+            "own": {
+              "gained": 0,
+              "lost": 114,
+              "preserved": 2
+            },
+            "own_id": {
+              "gained": 0,
+              "lost": 114,
+              "preserved": 2
+            }
+          },
+          "selected_patches": 9,
+          "final_blocks": 6,
+          "grouping": {
+            "groups": 9,
+            "false_merges": 1,
+            "same_material_false_merges": 1,
+            "groups_with_false_foreground": 5,
+            "foreground_patches": 24395,
+            "known_patches": 24375,
+            "minority_known_patches": 23962,
+            "pure_background_groups": 4,
+            "abstained_groups": 0,
+            "abstained_patches": 0,
+            "selected_label_background": 4,
+            "sampled_owners": 288,
+            "split_owners": 2,
+            "excess_owner_groups": 4
+          }
+        },
+        "affinity_xyz": {
+          "ordinary": {
+            "registration": [
+              1536,
+              145,
+              7
+            ],
+            "correct": 29,
+            "missing": 267,
+            "extras": 23,
+            "correct_id": 18,
+            "position_id_f1": 0.10344827586206896,
+            "own": 3,
+            "own_id": 3
+          },
+          "training_origin": {
+            "registration": [
+              1536,
+              145,
+              7
+            ],
+            "correct": 29,
+            "correct_id": 18,
+            "own": 3,
+            "own_id": 3,
+            "extras": 23,
+            "missing": 267,
+            "position_id_f1": 0.10344827586206896
+          },
+          "versus_independent": {
+            "positions": {
+              "gained": 0,
+              "lost": 253,
+              "preserved": 29
+            },
+            "extras": {
+              "gained": 0,
+              "lost": 35,
+              "preserved": 23
+            },
+            "own": {
+              "gained": 0,
+              "lost": 113,
+              "preserved": 3
+            },
+            "own_id": {
+              "gained": 0,
+              "lost": 113,
+              "preserved": 3
+            }
+          },
+          "selected_patches": 67,
+          "final_blocks": 52,
+          "grouping": {
+            "groups": 67,
+            "false_merges": 12,
+            "same_material_false_merges": 9,
+            "groups_with_false_foreground": 11,
+            "foreground_patches": 24395,
+            "known_patches": 24375,
+            "minority_known_patches": 23844,
+            "pure_background_groups": 8,
+            "abstained_groups": 0,
+            "abstained_patches": 0,
+            "selected_label_background": 9,
+            "sampled_owners": 288,
+            "split_owners": 50,
+            "excess_owner_groups": 68
+          }
+        },
+        "local_anchor": {
+          "ordinary": {
+            "registration": [
+              1536,
+              145,
+              7
+            ],
+            "correct": 278,
+            "missing": 18,
+            "extras": 51,
+            "correct_id": 271,
+            "position_id_f1": 0.8672,
+            "own": 118,
+            "own_id": 117
+          },
+          "training_origin": {
+            "registration": [
+              1536,
+              145,
+              7
+            ],
+            "correct": 278,
+            "correct_id": 271,
+            "own": 118,
+            "own_id": 117,
+            "extras": 51,
+            "missing": 18,
+            "position_id_f1": 0.8672
+          },
+          "versus_independent": {
+            "positions": {
+              "gained": 0,
+              "lost": 4,
+              "preserved": 278
+            },
+            "extras": {
+              "gained": 0,
+              "lost": 7,
+              "preserved": 51
+            },
+            "own": {
+              "gained": 5,
+              "lost": 3,
+              "preserved": 113
+            },
+            "own_id": {
+              "gained": 5,
+              "lost": 4,
+              "preserved": 112
+            }
+          },
+          "selected_patches": 482,
+          "final_blocks": 329,
+          "grouping": {
+            "groups": 482,
+            "false_merges": 311,
+            "same_material_false_merges": 291,
+            "groups_with_false_foreground": 17,
+            "foreground_patches": 24395,
+            "known_patches": 24375,
+            "minority_known_patches": 4220,
+            "pure_background_groups": 4,
+            "abstained_groups": 0,
+            "abstained_patches": 0,
+            "selected_label_background": 5,
+            "sampled_owners": 288,
+            "split_owners": 282,
+            "excess_owner_groups": 894
+          }
+        },
+        "local_anchor_abstain": {
+          "ordinary": {
+            "registration": [
+              1536,
+              145,
+              7
+            ],
+            "correct": 275,
+            "missing": 21,
+            "extras": 31,
+            "correct_id": 270,
+            "position_id_f1": 0.8970099667774086,
+            "own": 118,
+            "own_id": 117
+          },
+          "training_origin": {
+            "registration": [
+              1536,
+              145,
+              7
+            ],
+            "correct": 275,
+            "correct_id": 270,
+            "own": 118,
+            "own_id": 117,
+            "extras": 31,
+            "missing": 21,
+            "position_id_f1": 0.8970099667774086
+          },
+          "versus_independent": {
+            "positions": {
+              "gained": 0,
+              "lost": 7,
+              "preserved": 275
+            },
+            "extras": {
+              "gained": 0,
+              "lost": 27,
+              "preserved": 31
+            },
+            "own": {
+              "gained": 7,
+              "lost": 5,
+              "preserved": 111
+            },
+            "own_id": {
+              "gained": 7,
+              "lost": 6,
+              "preserved": 110
+            }
+          },
+          "selected_patches": 392,
+          "final_blocks": 306,
+          "grouping": {
+            "groups": 482,
+            "false_merges": 311,
+            "same_material_false_merges": 291,
+            "groups_with_false_foreground": 17,
+            "foreground_patches": 24395,
+            "known_patches": 24375,
+            "minority_known_patches": 4220,
+            "pure_background_groups": 4,
+            "abstained_groups": 90,
+            "abstained_patches": 95,
+            "selected_label_background": 1,
+            "sampled_owners": 288,
+            "split_owners": 282,
+            "excess_owner_groups": 894
+          }
+        },
+        "labeled_independent": {
+          "ordinary": {
+            "registration": [
+              1536,
+              145,
+              7
+            ],
+            "correct": 282,
+            "missing": 14,
+            "extras": 58,
+            "correct_id": 270,
+            "position_id_f1": 0.8490566037735849,
+            "own": 117,
+            "own_id": 117
+          },
+          "training_origin": {
+            "registration": [
+              1536,
+              145,
+              7
+            ],
+            "correct": 282,
+            "correct_id": 270,
+            "own": 117,
+            "own_id": 117,
+            "extras": 58,
+            "missing": 14,
+            "position_id_f1": 0.8490566037735849
+          },
+          "versus_independent": {
+            "positions": {
+              "gained": 0,
+              "lost": 0,
+              "preserved": 282
+            },
+            "extras": {
+              "gained": 0,
+              "lost": 0,
+              "preserved": 58
+            },
+            "own": {
+              "gained": 1,
+              "lost": 0,
+              "preserved": 116
+            },
+            "own_id": {
+              "gained": 1,
+              "lost": 0,
+              "preserved": 116
+            }
+          },
+          "selected_patches": 24375,
+          "final_blocks": 340
+        },
+        "reference_owner": {
+          "ordinary": {
+            "registration": [
+              1536,
+              145,
+              7
+            ],
+            "correct": 244,
+            "missing": 52,
+            "extras": 4,
+            "correct_id": 242,
+            "position_id_f1": 0.8897058823529411,
+            "own": 227,
+            "own_id": 225
+          },
+          "training_origin": {
+            "registration": [
+              1536,
+              145,
+              7
+            ],
+            "correct": 244,
+            "correct_id": 242,
+            "own": 227,
+            "own_id": 225,
+            "extras": 4,
+            "missing": 52,
+            "position_id_f1": 0.8897058823529411
+          },
+          "versus_independent": {
+            "positions": {
+              "gained": 0,
+              "lost": 38,
+              "preserved": 244
+            },
+            "extras": {
+              "gained": 0,
+              "lost": 54,
+              "preserved": 4
+            },
+            "own": {
+              "gained": 126,
+              "lost": 15,
+              "preserved": 101
+            },
+            "own_id": {
+              "gained": 125,
+              "lost": 16,
+              "preserved": 100
+            }
+          },
+          "selected_patches": 288,
+          "final_blocks": 248,
+          "grouping": {
+            "groups": 288,
+            "false_merges": 0,
+            "same_material_false_merges": 0,
+            "groups_with_false_foreground": 0,
+            "foreground_patches": 24375,
+            "known_patches": 24375,
+            "minority_known_patches": 0,
+            "pure_background_groups": 0,
+            "abstained_groups": 0,
+            "abstained_patches": 0,
+            "selected_label_background": 0,
+            "sampled_owners": 288,
+            "split_owners": 0,
+            "excess_owner_groups": 0
+          }
+        }
+      },
+      "affinity_edges": {
+        "same_owner_edges": 43075,
+        "same_owner_accepted": 43009,
+        "cross_owner_edges": 5134,
+        "cross_owner_accepted": 5095,
+        "same_material_cross_owner_edges": 4192,
+        "same_material_cross_owner_accepted": 4175
+      },
+      "affinity_threshold_replay": {
+        "2": {
+          "training_origin": {
+            "registration": [
+              1536,
+              145,
+              7
+            ],
+            "correct": 218,
+            "correct_id": 205,
+            "own": 119,
+            "own_id": 118,
+            "extras": 46,
+            "missing": 78,
+            "position_id_f1": 0.7321428571428571
+          },
+          "groups": 6701,
+          "edges": {
+            "same_owner_edges": 43075,
+            "same_owner_accepted": 28369,
+            "cross_owner_edges": 5134,
+            "cross_owner_accepted": 2318,
+            "same_material_cross_owner_edges": 4192,
+            "same_material_cross_owner_accepted": 2112
+          }
+        },
+        "4": {
+          "training_origin": {
+            "registration": [
+              1536,
+              145,
+              7
+            ],
+            "correct": 282,
+            "correct_id": 269,
+            "own": 116,
+            "own_id": 116,
+            "extras": 58,
+            "missing": 14,
+            "position_id_f1": 0.8459119496855346
+          },
+          "groups": 24057,
+          "edges": {
+            "same_owner_edges": 43075,
+            "same_owner_accepted": 361,
+            "cross_owner_edges": 5134,
+            "cross_owner_accepted": 12,
+            "same_material_cross_owner_edges": 4192,
+            "same_material_cross_owner_accepted": 12
+          }
+        },
+        "6": {
+          "training_origin": {
+            "registration": [
+              1536,
+              145,
+              7
+            ],
+            "correct": 282,
+            "correct_id": 269,
+            "own": 116,
+            "own_id": 116,
+            "extras": 58,
+            "missing": 14,
+            "position_id_f1": 0.8459119496855346
+          },
+          "groups": 24395,
+          "edges": {
+            "same_owner_edges": 43075,
+            "same_owner_accepted": 0,
+            "cross_owner_edges": 5134,
+            "cross_owner_accepted": 0,
+            "same_material_cross_owner_edges": 4192,
+            "same_material_cross_owner_accepted": 0
+          }
+        },
+        "8": {
+          "training_origin": {
+            "registration": [
+              1536,
+              145,
+              7
+            ],
+            "correct": 282,
+            "correct_id": 269,
+            "own": 116,
+            "own_id": 116,
+            "extras": 58,
+            "missing": 14,
+            "position_id_f1": 0.8459119496855346
+          },
+          "groups": 24395,
+          "edges": {
+            "same_owner_edges": 43075,
+            "same_owner_accepted": 0,
+            "cross_owner_edges": 5134,
+            "cross_owner_accepted": 0,
+            "same_material_cross_owner_edges": 4192,
+            "same_material_cross_owner_accepted": 0
+          }
+        }
+      }
+    },
+    {
+      "id": "gable-eaves-03-v0-p0-near-frontal-morning",
+      "family": "gable-eaves",
+      "frame_sha256": "152d1efa2ee0ef3d4313dd399962445863dad251e4c791e1d20b60291e42a7de",
+      "rgb_sha256": "2930a1f9e5a542df411e104bef24067c537ae90bc4465853c0980b1967da8822",
+      "arms": {
+        "independent": {
+          "ordinary": {
+            "registration": [
+              6524,
+              145,
+              9
+            ],
+            "correct": 447,
+            "missing": 26,
+            "extras": 133,
+            "correct_id": 447,
+            "position_id_f1": 0.8490028490028491,
+            "own": 249,
+            "own_id": 249
+          },
+          "training_origin": {
+            "registration": [
+              6524,
+              145,
+              9
+            ],
+            "correct": 447,
+            "correct_id": 447,
+            "own": 249,
+            "own_id": 249,
+            "extras": 133,
+            "missing": 26,
+            "position_id_f1": 0.8490028490028491
+          },
+          "versus_independent": {
+            "positions": {
+              "gained": 0,
+              "lost": 0,
+              "preserved": 447
+            },
+            "extras": {
+              "gained": 0,
+              "lost": 0,
+              "preserved": 133
+            },
+            "own": {
+              "gained": 0,
+              "lost": 0,
+              "preserved": 249
+            },
+            "own_id": {
+              "gained": 0,
+              "lost": 0,
+              "preserved": 249
+            }
+          },
+          "selected_patches": 22302,
+          "final_blocks": 580
+        },
+        "voxel_pool": {
+          "ordinary": {
+            "registration": [
+              6524,
+              145,
+              9
+            ],
+            "correct": 447,
+            "missing": 26,
+            "extras": 133,
+            "correct_id": 447,
+            "position_id_f1": 0.8490028490028491,
+            "own": 249,
+            "own_id": 249
+          },
+          "training_origin": {
+            "registration": [
+              6524,
+              145,
+              9
+            ],
+            "correct": 447,
+            "correct_id": 447,
+            "own": 249,
+            "own_id": 249,
+            "extras": 133,
+            "missing": 26,
+            "position_id_f1": 0.8490028490028491
+          },
+          "versus_independent": {
+            "positions": {
+              "gained": 0,
+              "lost": 0,
+              "preserved": 447
+            },
+            "extras": {
+              "gained": 0,
+              "lost": 0,
+              "preserved": 133
+            },
+            "own": {
+              "gained": 0,
+              "lost": 0,
+              "preserved": 249
+            },
+            "own_id": {
+              "gained": 0,
+              "lost": 0,
+              "preserved": 249
+            }
+          },
+          "selected_patches": 580,
+          "final_blocks": 580,
+          "grouping": {
+            "groups": 580,
+            "false_merges": 444,
+            "same_material_false_merges": 442,
+            "groups_with_false_foreground": 18,
+            "foreground_patches": 22302,
+            "known_patches": 22276,
+            "minority_known_patches": 6913,
+            "pure_background_groups": 2,
+            "abstained_groups": 0,
+            "abstained_patches": 0,
+            "selected_label_background": 4,
+            "sampled_owners": 455,
+            "split_owners": 408,
+            "excess_owner_groups": 1132
+          }
+        },
+        "affinity": {
+          "ordinary": {
+            "registration": [
+              6524,
+              145,
+              9
+            ],
+            "correct": 8,
+            "missing": 465,
+            "extras": 1,
+            "correct_id": 8,
+            "position_id_f1": 0.03319502074688797,
+            "own": 3,
+            "own_id": 3
+          },
+          "training_origin": {
+            "registration": [
+              6524,
+              145,
+              9
+            ],
+            "correct": 8,
+            "correct_id": 8,
+            "own": 3,
+            "own_id": 3,
+            "extras": 1,
+            "missing": 465,
+            "position_id_f1": 0.03319502074688797
+          },
+          "versus_independent": {
+            "positions": {
+              "gained": 0,
+              "lost": 439,
+              "preserved": 8
+            },
+            "extras": {
+              "gained": 0,
+              "lost": 132,
+              "preserved": 1
+            },
+            "own": {
+              "gained": 0,
+              "lost": 246,
+              "preserved": 3
+            },
+            "own_id": {
+              "gained": 0,
+              "lost": 246,
+              "preserved": 3
+            }
+          },
+          "selected_patches": 9,
+          "final_blocks": 9,
+          "grouping": {
+            "groups": 9,
+            "false_merges": 7,
+            "same_material_false_merges": 7,
+            "groups_with_false_foreground": 5,
+            "foreground_patches": 22302,
+            "known_patches": 22276,
+            "minority_known_patches": 21811,
+            "pure_background_groups": 2,
+            "abstained_groups": 0,
+            "abstained_patches": 0,
+            "selected_label_background": 2,
+            "sampled_owners": 455,
+            "split_owners": 1,
+            "excess_owner_groups": 1
+          }
+        },
+        "affinity_xyz": {
+          "ordinary": {
+            "registration": [
+              6524,
+              145,
+              9
+            ],
+            "correct": 37,
+            "missing": 436,
+            "extras": 18,
+            "correct_id": 37,
+            "position_id_f1": 0.14015151515151514,
+            "own": 7,
+            "own_id": 7
+          },
+          "training_origin": {
+            "registration": [
+              6524,
+              145,
+              9
+            ],
+            "correct": 37,
+            "correct_id": 37,
+            "own": 7,
+            "own_id": 7,
+            "extras": 18,
+            "missing": 436,
+            "position_id_f1": 0.14015151515151514
+          },
+          "versus_independent": {
+            "positions": {
+              "gained": 0,
+              "lost": 410,
+              "preserved": 37
+            },
+            "extras": {
+              "gained": 0,
+              "lost": 115,
+              "preserved": 18
+            },
+            "own": {
+              "gained": 3,
+              "lost": 245,
+              "preserved": 4
+            },
+            "own_id": {
+              "gained": 3,
+              "lost": 245,
+              "preserved": 4
+            }
+          },
+          "selected_patches": 66,
+          "final_blocks": 55,
+          "grouping": {
+            "groups": 66,
+            "false_merges": 21,
+            "same_material_false_merges": 21,
+            "groups_with_false_foreground": 10,
+            "foreground_patches": 22302,
+            "known_patches": 22276,
+            "minority_known_patches": 21621,
+            "pure_background_groups": 5,
+            "abstained_groups": 0,
+            "abstained_patches": 0,
+            "selected_label_background": 5,
+            "sampled_owners": 455,
+            "split_owners": 51,
+            "excess_owner_groups": 69
+          }
+        },
+        "local_anchor": {
+          "ordinary": {
+            "registration": [
+              6524,
+              145,
+              9
+            ],
+            "correct": 431,
+            "missing": 42,
+            "extras": 88,
+            "correct_id": 431,
+            "position_id_f1": 0.8689516129032258,
+            "own": 246,
+            "own_id": 246
+          },
+          "training_origin": {
+            "registration": [
+              6524,
+              145,
+              9
+            ],
+            "correct": 431,
+            "correct_id": 431,
+            "own": 246,
+            "own_id": 246,
+            "extras": 88,
+            "missing": 42,
+            "position_id_f1": 0.8689516129032258
+          },
+          "versus_independent": {
+            "positions": {
+              "gained": 0,
+              "lost": 16,
+              "preserved": 431
+            },
+            "extras": {
+              "gained": 0,
+              "lost": 45,
+              "preserved": 88
+            },
+            "own": {
+              "gained": 6,
+              "lost": 9,
+              "preserved": 240
+            },
+            "own_id": {
+              "gained": 6,
+              "lost": 9,
+              "preserved": 240
+            }
+          },
+          "selected_patches": 732,
+          "final_blocks": 519,
+          "grouping": {
+            "groups": 732,
+            "false_merges": 463,
+            "same_material_false_merges": 462,
+            "groups_with_false_foreground": 20,
+            "foreground_patches": 22302,
+            "known_patches": 22276,
+            "minority_known_patches": 6130,
+            "pure_background_groups": 6,
+            "abstained_groups": 0,
+            "abstained_patches": 0,
+            "selected_label_background": 6,
+            "sampled_owners": 455,
+            "split_owners": 406,
+            "excess_owner_groups": 1180
+          }
+        },
+        "local_anchor_abstain": {
+          "ordinary": {
+            "registration": [
+              6524,
+              145,
+              9
+            ],
+            "correct": 419,
+            "missing": 54,
+            "extras": 52,
+            "correct_id": 419,
+            "position_id_f1": 0.8877118644067796,
+            "own": 244,
+            "own_id": 244
+          },
+          "training_origin": {
+            "registration": [
+              6524,
+              145,
+              9
+            ],
+            "correct": 419,
+            "correct_id": 419,
+            "own": 244,
+            "own_id": 244,
+            "extras": 52,
+            "missing": 54,
+            "position_id_f1": 0.8877118644067796
+          },
+          "versus_independent": {
+            "positions": {
+              "gained": 0,
+              "lost": 28,
+              "preserved": 419
+            },
+            "extras": {
+              "gained": 0,
+              "lost": 81,
+              "preserved": 52
+            },
+            "own": {
+              "gained": 12,
+              "lost": 17,
+              "preserved": 232
+            },
+            "own_id": {
+              "gained": 12,
+              "lost": 17,
+              "preserved": 232
+            }
+          },
+          "selected_patches": 613,
+          "final_blocks": 471,
+          "grouping": {
+            "groups": 732,
+            "false_merges": 463,
+            "same_material_false_merges": 462,
+            "groups_with_false_foreground": 20,
+            "foreground_patches": 22302,
+            "known_patches": 22276,
+            "minority_known_patches": 6130,
+            "pure_background_groups": 6,
+            "abstained_groups": 119,
+            "abstained_patches": 119,
+            "selected_label_background": 2,
+            "sampled_owners": 455,
+            "split_owners": 406,
+            "excess_owner_groups": 1180
+          }
+        },
+        "labeled_independent": {
+          "ordinary": {
+            "registration": [
+              6524,
+              145,
+              9
+            ],
+            "correct": 447,
+            "missing": 26,
+            "extras": 131,
+            "correct_id": 447,
+            "position_id_f1": 0.8506184586108468,
+            "own": 250,
+            "own_id": 250
+          },
+          "training_origin": {
+            "registration": [
+              6524,
+              145,
+              9
+            ],
+            "correct": 447,
+            "correct_id": 447,
+            "own": 250,
+            "own_id": 250,
+            "extras": 131,
+            "missing": 26,
+            "position_id_f1": 0.8506184586108468
+          },
+          "versus_independent": {
+            "positions": {
+              "gained": 0,
+              "lost": 0,
+              "preserved": 447
+            },
+            "extras": {
+              "gained": 0,
+              "lost": 2,
+              "preserved": 131
+            },
+            "own": {
+              "gained": 1,
+              "lost": 0,
+              "preserved": 249
+            },
+            "own_id": {
+              "gained": 1,
+              "lost": 0,
+              "preserved": 249
+            }
+          },
+          "selected_patches": 22276,
+          "final_blocks": 578
+        },
+        "reference_owner": {
+          "ordinary": {
+            "registration": [
+              6524,
+              145,
+              9
+            ],
+            "correct": 355,
+            "missing": 118,
+            "extras": 10,
+            "correct_id": 355,
+            "position_id_f1": 0.847255369928401,
+            "own": 292,
+            "own_id": 292
+          },
+          "training_origin": {
+            "registration": [
+              6524,
+              145,
+              9
+            ],
+            "correct": 355,
+            "correct_id": 355,
+            "own": 292,
+            "own_id": 292,
+            "extras": 10,
+            "missing": 118,
+            "position_id_f1": 0.847255369928401
+          },
+          "versus_independent": {
+            "positions": {
+              "gained": 0,
+              "lost": 92,
+              "preserved": 355
+            },
+            "extras": {
+              "gained": 0,
+              "lost": 123,
+              "preserved": 10
+            },
+            "own": {
+              "gained": 98,
+              "lost": 55,
+              "preserved": 194
+            },
+            "own_id": {
+              "gained": 98,
+              "lost": 55,
+              "preserved": 194
+            }
+          },
+          "selected_patches": 455,
+          "final_blocks": 365,
+          "grouping": {
+            "groups": 455,
+            "false_merges": 0,
+            "same_material_false_merges": 0,
+            "groups_with_false_foreground": 0,
+            "foreground_patches": 22276,
+            "known_patches": 22276,
+            "minority_known_patches": 0,
+            "pure_background_groups": 0,
+            "abstained_groups": 0,
+            "abstained_patches": 0,
+            "selected_label_background": 0,
+            "sampled_owners": 455,
+            "split_owners": 0,
+            "excess_owner_groups": 0
+          }
+        }
+      },
+      "affinity_edges": {
+        "same_owner_edges": 37568,
+        "same_owner_accepted": 37327,
+        "cross_owner_edges": 6267,
+        "cross_owner_accepted": 4702,
+        "same_material_cross_owner_edges": 5967,
+        "same_material_cross_owner_accepted": 4402
+      },
+      "affinity_threshold_replay": {
+        "2": {
+          "training_origin": {
+            "registration": [
+              6524,
+              145,
+              9
+            ],
+            "correct": 405,
+            "correct_id": 405,
+            "own": 222,
+            "own_id": 222,
+            "extras": 111,
+            "missing": 68,
+            "position_id_f1": 0.8190091001011123
+          },
+          "groups": 7877,
+          "edges": {
+            "same_owner_edges": 37568,
+            "same_owner_accepted": 20981,
+            "cross_owner_edges": 6267,
+            "cross_owner_accepted": 1614,
+            "same_material_cross_owner_edges": 5967,
+            "same_material_cross_owner_accepted": 1602
+          }
+        },
+        "4": {
+          "training_origin": {
+            "registration": [
+              6524,
+              145,
+              9
+            ],
+            "correct": 447,
+            "correct_id": 447,
+            "own": 249,
+            "own_id": 249,
+            "extras": 133,
+            "missing": 26,
+            "position_id_f1": 0.8490028490028491
+          },
+          "groups": 21660,
+          "edges": {
+            "same_owner_edges": 37568,
+            "same_owner_accepted": 641,
+            "cross_owner_edges": 6267,
+            "cross_owner_accepted": 5,
+            "same_material_cross_owner_edges": 5967,
+            "same_material_cross_owner_accepted": 5
+          }
+        },
+        "6": {
+          "training_origin": {
+            "registration": [
+              6524,
+              145,
+              9
+            ],
+            "correct": 447,
+            "correct_id": 447,
+            "own": 249,
+            "own_id": 249,
+            "extras": 133,
+            "missing": 26,
+            "position_id_f1": 0.8490028490028491
+          },
+          "groups": 22302,
+          "edges": {
+            "same_owner_edges": 37568,
+            "same_owner_accepted": 0,
+            "cross_owner_edges": 6267,
+            "cross_owner_accepted": 0,
+            "same_material_cross_owner_edges": 5967,
+            "same_material_cross_owner_accepted": 0
+          }
+        },
+        "8": {
+          "training_origin": {
+            "registration": [
+              6524,
+              145,
+              9
+            ],
+            "correct": 447,
+            "correct_id": 447,
+            "own": 249,
+            "own_id": 249,
+            "extras": 133,
+            "missing": 26,
+            "position_id_f1": 0.8490028490028491
+          },
+          "groups": 22302,
+          "edges": {
+            "same_owner_edges": 37568,
+            "same_owner_accepted": 0,
+            "cross_owner_edges": 6267,
+            "cross_owner_accepted": 0,
+            "same_material_cross_owner_edges": 5967,
+            "same_material_cross_owner_accepted": 0
+          }
+        }
+      }
+    },
+    {
+      "id": "gable-eaves-12-v1-p1-left-afternoon",
+      "family": "gable-eaves",
+      "frame_sha256": "27d908509f2ec49f8be4de273b6af97eb24b48bc2dcb5dd2635209a96ae96b5c",
+      "rgb_sha256": "08b702c3734505a39da498768861f2cfa5376efe573612968f3a21c11a6db0ff",
+      "arms": {
+        "independent": {
+          "ordinary": {
+            "registration": [
+              1534,
+              145,
+              7
+            ],
+            "correct": 461,
+            "missing": 25,
+            "extras": 188,
+            "correct_id": 442,
+            "position_id_f1": 0.7788546255506608,
+            "own": 228,
+            "own_id": 224
+          },
+          "training_origin": {
+            "registration": [
+              1534,
+              145,
+              7
+            ],
+            "correct": 461,
+            "correct_id": 442,
+            "own": 228,
+            "own_id": 224,
+            "extras": 188,
+            "missing": 25,
+            "position_id_f1": 0.7788546255506608
+          },
+          "versus_independent": {
+            "positions": {
+              "gained": 0,
+              "lost": 0,
+              "preserved": 461
+            },
+            "extras": {
+              "gained": 0,
+              "lost": 0,
+              "preserved": 188
+            },
+            "own": {
+              "gained": 0,
+              "lost": 0,
+              "preserved": 228
+            },
+            "own_id": {
+              "gained": 0,
+              "lost": 0,
+              "preserved": 224
+            }
+          },
+          "selected_patches": 20796,
+          "final_blocks": 649
+        },
+        "voxel_pool": {
+          "ordinary": {
+            "registration": [
+              1534,
+              145,
+              7
+            ],
+            "correct": 461,
+            "missing": 25,
+            "extras": 188,
+            "correct_id": 448,
+            "position_id_f1": 0.7894273127753304,
+            "own": 235,
+            "own_id": 231
+          },
+          "training_origin": {
+            "registration": [
+              1534,
+              145,
+              7
+            ],
+            "correct": 461,
+            "correct_id": 448,
+            "own": 235,
+            "own_id": 231,
+            "extras": 188,
+            "missing": 25,
+            "position_id_f1": 0.7894273127753304
+          },
+          "versus_independent": {
+            "positions": {
+              "gained": 0,
+              "lost": 0,
+              "preserved": 461
+            },
+            "extras": {
+              "gained": 0,
+              "lost": 0,
+              "preserved": 188
+            },
+            "own": {
+              "gained": 8,
+              "lost": 1,
+              "preserved": 227
+            },
+            "own_id": {
+              "gained": 7,
+              "lost": 0,
+              "preserved": 224
+            }
+          },
+          "selected_patches": 649,
+          "final_blocks": 649,
+          "grouping": {
+            "groups": 649,
+            "false_merges": 500,
+            "same_material_false_merges": 477,
+            "groups_with_false_foreground": 37,
+            "foreground_patches": 20796,
+            "known_patches": 20751,
+            "minority_known_patches": 5438,
+            "pure_background_groups": 9,
+            "abstained_groups": 0,
+            "abstained_patches": 0,
+            "selected_label_background": 9,
+            "sampled_owners": 483,
+            "split_owners": 465,
+            "excess_owner_groups": 1384
+          }
+        },
+        "affinity": {
+          "ordinary": {
+            "registration": [
+              1534,
+              145,
+              7
+            ],
+            "correct": 15,
+            "missing": 471,
+            "extras": 4,
+            "correct_id": 15,
+            "position_id_f1": 0.0594059405940594,
+            "own": 4,
+            "own_id": 4
+          },
+          "training_origin": {
+            "registration": [
+              1534,
+              145,
+              7
+            ],
+            "correct": 15,
+            "correct_id": 15,
+            "own": 4,
+            "own_id": 4,
+            "extras": 4,
+            "missing": 471,
+            "position_id_f1": 0.0594059405940594
+          },
+          "versus_independent": {
+            "positions": {
+              "gained": 0,
+              "lost": 446,
+              "preserved": 15
+            },
+            "extras": {
+              "gained": 0,
+              "lost": 184,
+              "preserved": 4
+            },
+            "own": {
+              "gained": 1,
+              "lost": 225,
+              "preserved": 3
+            },
+            "own_id": {
+              "gained": 1,
+              "lost": 221,
+              "preserved": 3
+            }
+          },
+          "selected_patches": 26,
+          "final_blocks": 19,
+          "grouping": {
+            "groups": 26,
+            "false_merges": 1,
+            "same_material_false_merges": 1,
+            "groups_with_false_foreground": 15,
+            "foreground_patches": 20796,
+            "known_patches": 20751,
+            "minority_known_patches": 20484,
+            "pure_background_groups": 14,
+            "abstained_groups": 0,
+            "abstained_patches": 0,
+            "selected_label_background": 14,
+            "sampled_owners": 483,
+            "split_owners": 4,
+            "excess_owner_groups": 10
+          }
+        },
+        "affinity_xyz": {
+          "ordinary": {
+            "registration": [
+              1534,
+              145,
+              7
+            ],
+            "correct": 52,
+            "missing": 434,
+            "extras": 55,
+            "correct_id": 39,
+            "position_id_f1": 0.1315345699831366,
+            "own": 7,
+            "own_id": 7
+          },
+          "training_origin": {
+            "registration": [
+              1534,
+              145,
+              7
+            ],
+            "correct": 52,
+            "correct_id": 39,
+            "own": 7,
+            "own_id": 7,
+            "extras": 55,
+            "missing": 434,
+            "position_id_f1": 0.1315345699831366
+          },
+          "versus_independent": {
+            "positions": {
+              "gained": 0,
+              "lost": 409,
+              "preserved": 52
+            },
+            "extras": {
+              "gained": 0,
+              "lost": 133,
+              "preserved": 55
+            },
+            "own": {
+              "gained": 1,
+              "lost": 222,
+              "preserved": 6
+            },
+            "own_id": {
+              "gained": 1,
+              "lost": 218,
+              "preserved": 6
+            }
+          },
+          "selected_patches": 160,
+          "final_blocks": 107,
+          "grouping": {
+            "groups": 160,
+            "false_merges": 32,
+            "same_material_false_merges": 28,
+            "groups_with_false_foreground": 28,
+            "foreground_patches": 20796,
+            "known_patches": 20751,
+            "minority_known_patches": 19913,
+            "pure_background_groups": 22,
+            "abstained_groups": 0,
+            "abstained_patches": 0,
+            "selected_label_background": 22,
+            "sampled_owners": 483,
+            "split_owners": 111,
+            "excess_owner_groups": 177
+          }
+        },
+        "local_anchor": {
+          "ordinary": {
+            "registration": [
+              1534,
+              145,
+              7
+            ],
+            "correct": 453,
+            "missing": 33,
+            "extras": 146,
+            "correct_id": 437,
+            "position_id_f1": 0.8055299539170507,
+            "own": 241,
+            "own_id": 236
+          },
+          "training_origin": {
+            "registration": [
+              1534,
+              145,
+              7
+            ],
+            "correct": 453,
+            "correct_id": 437,
+            "own": 241,
+            "own_id": 236,
+            "extras": 146,
+            "missing": 33,
+            "position_id_f1": 0.8055299539170507
+          },
+          "versus_independent": {
+            "positions": {
+              "gained": 0,
+              "lost": 8,
+              "preserved": 453
+            },
+            "extras": {
+              "gained": 0,
+              "lost": 42,
+              "preserved": 146
+            },
+            "own": {
+              "gained": 15,
+              "lost": 2,
+              "preserved": 226
+            },
+            "own_id": {
+              "gained": 14,
+              "lost": 2,
+              "preserved": 222
+            }
+          },
+          "selected_patches": 873,
+          "final_blocks": 599,
+          "grouping": {
+            "groups": 873,
+            "false_merges": 516,
+            "same_material_false_merges": 476,
+            "groups_with_false_foreground": 41,
+            "foreground_patches": 20796,
+            "known_patches": 20751,
+            "minority_known_patches": 4764,
+            "pure_background_groups": 10,
+            "abstained_groups": 0,
+            "abstained_patches": 0,
+            "selected_label_background": 10,
+            "sampled_owners": 483,
+            "split_owners": 461,
+            "excess_owner_groups": 1451
+          }
+        },
+        "local_anchor_abstain": {
+          "ordinary": {
+            "registration": [
+              1534,
+              145,
+              7
+            ],
+            "correct": 444,
+            "missing": 42,
+            "extras": 81,
+            "correct_id": 429,
+            "position_id_f1": 0.8486646884272997,
+            "own": 239,
+            "own_id": 234
+          },
+          "training_origin": {
+            "registration": [
+              1534,
+              145,
+              7
+            ],
+            "correct": 444,
+            "correct_id": 429,
+            "own": 239,
+            "own_id": 234,
+            "extras": 81,
+            "missing": 42,
+            "position_id_f1": 0.8486646884272997
+          },
+          "versus_independent": {
+            "positions": {
+              "gained": 0,
+              "lost": 17,
+              "preserved": 444
+            },
+            "extras": {
+              "gained": 0,
+              "lost": 107,
+              "preserved": 81
+            },
+            "own": {
+              "gained": 15,
+              "lost": 4,
+              "preserved": 224
+            },
+            "own_id": {
+              "gained": 14,
+              "lost": 4,
+              "preserved": 220
+            }
+          },
+          "selected_patches": 667,
+          "final_blocks": 525,
+          "grouping": {
+            "groups": 873,
+            "false_merges": 516,
+            "same_material_false_merges": 476,
+            "groups_with_false_foreground": 41,
+            "foreground_patches": 20796,
+            "known_patches": 20751,
+            "minority_known_patches": 4764,
+            "pure_background_groups": 10,
+            "abstained_groups": 206,
+            "abstained_patches": 213,
+            "selected_label_background": 0,
+            "sampled_owners": 483,
+            "split_owners": 461,
+            "excess_owner_groups": 1451
+          }
+        },
+        "labeled_independent": {
+          "ordinary": {
+            "registration": [
+              1534,
+              145,
+              7
+            ],
+            "correct": 461,
+            "missing": 25,
+            "extras": 179,
+            "correct_id": 442,
+            "position_id_f1": 0.7850799289520426,
+            "own": 228,
+            "own_id": 224
+          },
+          "training_origin": {
+            "registration": [
+              1534,
+              145,
+              7
+            ],
+            "correct": 461,
+            "correct_id": 442,
+            "own": 228,
+            "own_id": 224,
+            "extras": 179,
+            "missing": 25,
+            "position_id_f1": 0.7850799289520426
+          },
+          "versus_independent": {
+            "positions": {
+              "gained": 0,
+              "lost": 0,
+              "preserved": 461
+            },
+            "extras": {
+              "gained": 0,
+              "lost": 9,
+              "preserved": 179
+            },
+            "own": {
+              "gained": 0,
+              "lost": 0,
+              "preserved": 228
+            },
+            "own_id": {
+              "gained": 0,
+              "lost": 0,
+              "preserved": 224
+            }
+          },
+          "selected_patches": 20751,
+          "final_blocks": 640
+        },
+        "reference_owner": {
+          "ordinary": {
+            "registration": [
+              1534,
+              145,
+              7
+            ],
+            "correct": 399,
+            "missing": 87,
+            "extras": 21,
+            "correct_id": 392,
+            "position_id_f1": 0.8653421633554084,
+            "own": 370,
+            "own_id": 364
+          },
+          "training_origin": {
+            "registration": [
+              1534,
+              145,
+              7
+            ],
+            "correct": 399,
+            "correct_id": 392,
+            "own": 370,
+            "own_id": 364,
+            "extras": 21,
+            "missing": 87,
+            "position_id_f1": 0.8653421633554084
+          },
+          "versus_independent": {
+            "positions": {
+              "gained": 0,
+              "lost": 62,
+              "preserved": 399
+            },
+            "extras": {
+              "gained": 0,
+              "lost": 167,
+              "preserved": 21
+            },
+            "own": {
+              "gained": 163,
+              "lost": 21,
+              "preserved": 207
+            },
+            "own_id": {
+              "gained": 160,
+              "lost": 20,
+              "preserved": 204
+            }
+          },
+          "selected_patches": 483,
+          "final_blocks": 420,
+          "grouping": {
+            "groups": 483,
+            "false_merges": 0,
+            "same_material_false_merges": 0,
+            "groups_with_false_foreground": 0,
+            "foreground_patches": 20751,
+            "known_patches": 20751,
+            "minority_known_patches": 0,
+            "pure_background_groups": 0,
+            "abstained_groups": 0,
+            "abstained_patches": 0,
+            "selected_label_background": 0,
+            "sampled_owners": 483,
+            "split_owners": 0,
+            "excess_owner_groups": 0
+          }
+        }
+      },
+      "affinity_edges": {
+        "same_owner_edges": 34010,
+        "same_owner_accepted": 33641,
+        "cross_owner_edges": 6948,
+        "cross_owner_accepted": 6209,
+        "same_material_cross_owner_edges": 5293,
+        "same_material_cross_owner_accepted": 4720
+      },
+      "affinity_threshold_replay": {
+        "2": {
+          "training_origin": {
+            "registration": [
+              1534,
+              145,
+              7
+            ],
+            "correct": 448,
+            "correct_id": 429,
+            "own": 227,
+            "own_id": 224,
+            "extras": 163,
+            "missing": 38,
+            "position_id_f1": 0.7821330902461258
+          },
+          "groups": 13665,
+          "edges": {
+            "same_owner_edges": 34010,
+            "same_owner_accepted": 9066,
+            "cross_owner_edges": 6948,
+            "cross_owner_accepted": 938,
+            "same_material_cross_owner_edges": 5293,
+            "same_material_cross_owner_accepted": 729
+          }
+        },
+        "4": {
+          "training_origin": {
+            "registration": [
+              1534,
+              145,
+              7
+            ],
+            "correct": 461,
+            "correct_id": 442,
+            "own": 228,
+            "own_id": 224,
+            "extras": 188,
+            "missing": 25,
+            "position_id_f1": 0.7788546255506608
+          },
+          "groups": 20794,
+          "edges": {
+            "same_owner_edges": 34010,
+            "same_owner_accepted": 2,
+            "cross_owner_edges": 6948,
+            "cross_owner_accepted": 0,
+            "same_material_cross_owner_edges": 5293,
+            "same_material_cross_owner_accepted": 0
+          }
+        },
+        "6": {
+          "training_origin": {
+            "registration": [
+              1534,
+              145,
+              7
+            ],
+            "correct": 461,
+            "correct_id": 442,
+            "own": 228,
+            "own_id": 224,
+            "extras": 188,
+            "missing": 25,
+            "position_id_f1": 0.7788546255506608
+          },
+          "groups": 20796,
+          "edges": {
+            "same_owner_edges": 34010,
+            "same_owner_accepted": 0,
+            "cross_owner_edges": 6948,
+            "cross_owner_accepted": 0,
+            "same_material_cross_owner_edges": 5293,
+            "same_material_cross_owner_accepted": 0
+          }
+        },
+        "8": {
+          "training_origin": {
+            "registration": [
+              1534,
+              145,
+              7
+            ],
+            "correct": 461,
+            "correct_id": 442,
+            "own": 228,
+            "own_id": 224,
+            "extras": 188,
+            "missing": 25,
+            "position_id_f1": 0.7788546255506608
+          },
+          "groups": 20796,
+          "edges": {
+            "same_owner_edges": 34010,
+            "same_owner_accepted": 0,
+            "cross_owner_edges": 6948,
+            "cross_owner_accepted": 0,
+            "same_material_cross_owner_edges": 5293,
+            "same_material_cross_owner_accepted": 0
+          }
+        }
+      }
+    }
+  ],
+  "affinity_threshold_replay": {
+    "2": {
+      "training_origin": {
+        "correct": 1208,
+        "missing": 311,
+        "extras": 352,
+        "correct_id": 1173,
+        "own": 641,
+        "own_id": 636,
+        "placement_f1": 0.7846703475154271,
+        "typed_f1": 0.7619356934069503
+      },
+      "groups": 30358,
+      "edges": {
+        "same_owner_edges": 175779,
+        "same_owner_accepted": 109937,
+        "cross_owner_edges": 23951,
+        "cross_owner_accepted": 8860,
+        "same_material_cross_owner_edges": 20182,
+        "same_material_cross_owner_accepted": 7917
+      }
+    },
+    "4": {
+      "training_origin": {
+        "correct": 1441,
+        "missing": 78,
+        "extras": 498,
+        "correct_id": 1409,
+        "own": 715,
+        "own_id": 711,
+        "placement_f1": 0.8334297281665702,
+        "typed_f1": 0.814921920185078
+      },
+      "groups": 100064,
+      "edges": {
+        "same_owner_edges": 175779,
+        "same_owner_accepted": 1100,
+        "cross_owner_edges": 23951,
+        "cross_owner_accepted": 24,
+        "same_material_cross_owner_edges": 20182,
+        "same_material_cross_owner_accepted": 24
+      }
+    },
+    "6": {
+      "training_origin": {
+        "correct": 1441,
+        "missing": 78,
+        "extras": 498,
+        "correct_id": 1409,
+        "own": 715,
+        "own_id": 711,
+        "placement_f1": 0.8334297281665702,
+        "typed_f1": 0.814921920185078
+      },
+      "groups": 101138,
+      "edges": {
+        "same_owner_edges": 175779,
+        "same_owner_accepted": 0,
+        "cross_owner_edges": 23951,
+        "cross_owner_accepted": 0,
+        "same_material_cross_owner_edges": 20182,
+        "same_material_cross_owner_accepted": 0
+      }
+    },
+    "8": {
+      "training_origin": {
+        "correct": 1441,
+        "missing": 78,
+        "extras": 498,
+        "correct_id": 1409,
+        "own": 715,
+        "own_id": 711,
+        "placement_f1": 0.8334297281665702,
+        "typed_f1": 0.814921920185078
+      },
+      "groups": 101138,
+      "edges": {
+        "same_owner_edges": 175779,
+        "same_owner_accepted": 0,
+        "cross_owner_edges": 23951,
+        "cross_owner_accepted": 0,
+        "same_material_cross_owner_edges": 20182,
+        "same_material_cross_owner_accepted": 0
+      }
+    }
+  },
+  "elapsed_seconds": 15.805344099993818
+}
