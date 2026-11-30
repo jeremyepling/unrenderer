@@ -1,0 +1,2105 @@
+{
+  "raw_scores_sha256": "f8203b7ad0135bdb75e382cfc6caac72a2d539eac630c513dad03a306847185c",
+  "scope": "One-shot transfer of the unchanged offset checkpoint to the nonsealed Front 100 ruler panel. The panel has distinct fitting-family IDs and prior exposure in unrelated ruler and pose research.",
+  "scoring": "All three experiment arms use the original V4 RGB pose. The separate archived verification uses legacy-normal affine and compares every build hash and ordinary score. At equal output, the support-ranked prefix uses the minimum natural count among the three experiment arms.",
+  "fitting_families": [
+    "columned-porch",
+    "courtyard-u",
+    "deck-bridge",
+    "deep-l-corner",
+    "gable-eaves",
+    "garden-pavilions",
+    "lean-to",
+    "offset-keep",
+    "paired-colonnades",
+    "paired-spires",
+    "parallel-sheds",
+    "pier-viaduct",
+    "projecting-oriel",
+    "recessed-bays",
+    "repeated-arcade",
+    "sawtooth-roof",
+    "side-veranda",
+    "stacked-balconies",
+    "staggered-windows",
+    "stepped-opening",
+    "stepped-return",
+    "tall-core-low-wings",
+    "tiered-terrace",
+    "yard-and-gateway"
+  ],
+  "scoring_families": [
+    "arcade",
+    "bell-tower",
+    "crane",
+    "gabled-hall",
+    "gatehouse",
+    "observatory",
+    "portico",
+    "sawtooth",
+    "skybridge",
+    "terrace",
+    "viaduct",
+    "water-tower"
+  ],
+  "optimization_updates": 0,
+  "artifacts_sha256": {
+    "checkpoint": "a4a3a8f6dd5aba7245c1b79b06540806c78e72bc43c6eed18639b3e1b9cbb6b0",
+    "fitting_receipt": "54f787478d0614ad06340a8823ebee634c6f301b165b9df3c03a85ff8ed0e195",
+    "train": "e9a61164ddc1024ca535bfb65849b75fe7f6fe95353e6db813e5dfd693986c75",
+    "snapshot": "83b91b130c77d0d22c34562108e367ef18fcf807d81ad8442a9836235251149a",
+    "historical_pose": "b93e669698a2cd2f6a9dbb07733c76c3ec7f9d44d526dc80e2eb12b35a21c897",
+    "archived_cache": "9421307d6b14aa4f038a655a8bdacf362da7830e9fd8405dc2e024c4e0eac2c8",
+    "encoder_cache": "272cf023fac2f02fbaf322d653827d3612f1530fb38c91b4fa09b578c86f522a"
+  },
+  "code_sha256": {
+    "transfer": "e58acb02b1b309727a71668cb81c8dbdcc8fe30f81251fb087a55543faa79bea",
+    "fit": "7bf95dc8a2e1672310c66d2f36efe41acb47eb2e28e023cdc5989840a1912417",
+    "frozen_recipe": "e0bcf61c3ea3b876789b8703f837f4c3de623f7c9746a3599bd0411e7289fa4e"
+  },
+  "frames": [
+    {
+      "id": "front-015-arcade-full-noon",
+      "family": "arcade",
+      "split": "train",
+      "files": {
+        "camera.json": "5e968a57310bb30dee41a73957925b2ff82aee35bdab1761e4555eb7494c0072",
+        "labels.json": "010272ad7197ce98de25cea361c3b88c09364db9949f39644425babe7f662ad4",
+        "labels.npz": "f403c8ad99d78b9c29a599a910b4caf037f37bb38f1b883bb6f42fbb12a6b76d",
+        "rgb.png": "778ba42a3661093d61cc6de1af0c4376d922ae8fd333bd97bd63a9167d3e8aec",
+        "world-readback.json": "85f74184dc19b49aef950185a3aad2f95ccef451edea002e20a191eaee42db19"
+      },
+      "source_foreground": 31666,
+      "rgb_sha256": "778ba42a3661093d61cc6de1af0c4376d922ae8fd333bd97bd63a9167d3e8aec",
+      "feature_sha256": "508b5716ffbde090168cc4fef359e25ae11dc92b8d94da132dfb318cba9d71a7",
+      "scalar_features": [
+        -2.04426713738021,
+        18.64469667229232,
+        2.4293967278018407,
+        0.0,
+        0.5861111111111111,
+        0.6266666666666667
+      ],
+      "requested_offsets_blocks": {
+        "v1_global_affine": 0.0,
+        "train_constant_offset": -0.4084140997617734,
+        "source_ridge_offset": -0.6972082208997956
+      },
+      "applied_offsets_blocks": {
+        "v1_global_affine": 0.0,
+        "train_constant_offset": -0.4084140997617734,
+        "source_ridge_offset": -0.6972082208997956
+      },
+      "equal_output_count": 867,
+      "legacy_affine_sha256": "dafbbeba70d2a99e0336cb8146a20e06cfe28d4ba7c44538ca73f47f6fe8ff33",
+      "build_sha256": {
+        "v1_global_affine": "4a176d924dbee062fc24eb6434bfea1be2d4e5f3fedcc001d218657795648745",
+        "train_constant_offset": "6cab9cf25a37ba9e51cf2abc7ce8e61e63dcaa735d4c8ea8daf63ca181ab240a",
+        "source_ridge_offset": "b7b35f438f1365ff86674ef671802416dd237eaea76e209560c2a13bf564d677"
+      },
+      "reference_owners": 4470,
+      "common_depth_owners": 3996,
+      "historic_legacy_scores_reproduced": true
+    },
+    {
+      "id": "front-085-arcade-full-noon",
+      "family": "arcade",
+      "split": "train",
+      "files": {
+        "camera.json": "dffafbf382761810c07fdbb87f15f8ef50c63b353eadf7c52bc440096c5c06f6",
+        "labels.json": "6c4c10fe602ef37d172323cae840ee6f00414c6402624f0394e2ee524df8ae2d",
+        "labels.npz": "b93665d9283f0f9969a22d9e6ad966180a1082236fa5f4b52dfca017862c445f",
+        "rgb.png": "6a74cc2d2209e90988bc78f676d5146a0a7e80b8a507cee34a878e6ba7b2d6f1",
+        "world-readback.json": "08d71e87a5d1681b5c3aacba963565f24b557a2c85148db677a6189f087cd331"
+      },
+      "source_foreground": 31048,
+      "rgb_sha256": "6a74cc2d2209e90988bc78f676d5146a0a7e80b8a507cee34a878e6ba7b2d6f1",
+      "feature_sha256": "13b6583b6bffc3818424513d3a92e050f41c3ebf45d68c0be19e3a9108bbe86c",
+      "scalar_features": [
+        0.45842727302245123,
+        17.480254329455576,
+        1.4576984768900658,
+        0.0,
+        0.7166666666666667,
+        0.4622222222222222
+      ],
+      "requested_offsets_blocks": {
+        "v1_global_affine": 0.0,
+        "train_constant_offset": -0.4084140997617734,
+        "source_ridge_offset": -1.6726557060120226
+      },
+      "applied_offsets_blocks": {
+        "v1_global_affine": 0.0,
+        "train_constant_offset": -0.4084140997617734,
+        "source_ridge_offset": -1.6726557060120226
+      },
+      "equal_output_count": 539,
+      "legacy_affine_sha256": "9780427d68cb38bdc520621c3aa10a9b863d07c9ca00cdd42996c52f3f91a404",
+      "build_sha256": {
+        "v1_global_affine": "b1b2f4e2cb5ddd21988c27d2639d0200bd5980514e24a86038c5945ebff34cc4",
+        "train_constant_offset": "97387eed4d7ce35a74e948adce7c5bc394f0c4fcaf67e387132f2866b829e3bf",
+        "source_ridge_offset": "d23daada2712ef27a3cf857d6fb13ec69ad516dd5f3ffb03e19a55a227775d0a"
+      },
+      "reference_owners": 182,
+      "common_depth_owners": 171,
+      "historic_legacy_scores_reproduced": true
+    },
+    {
+      "id": "front-006-bell-tower-full-noon",
+      "family": "bell-tower",
+      "split": "train",
+      "files": {
+        "camera.json": "eb41c518a75f66039f5536d401752b5b5f0ccf9b34b93910455a0625fa331fca",
+        "labels.json": "07d5ee2bb0b16fe6719067a01ea57ce5662e8113f2c360ef9f9161d05eae007a",
+        "labels.npz": "47ec16a08855fd0cbd365c7d7b5d1f3db62779aca296e0b76f6a3d80bc221995",
+        "rgb.png": "941e5736bba3cedc3871c4c9ec4d7f7f139224976f72e88351b49c5aacade989",
+        "world-readback.json": "6b7fd8dd0251645ec73b1302322ded4a8088b2c1f93c11823dec08505e5701dd"
+      },
+      "source_foreground": 37494,
+      "rgb_sha256": "941e5736bba3cedc3871c4c9ec4d7f7f139224976f72e88351b49c5aacade989",
+      "feature_sha256": "742c448a278dc330669b28a95c615aa4ea16e686fdf2fc48a7c51a7e9a97a089",
+      "scalar_features": [
+        0.39508412000424187,
+        17.520167611868317,
+        1.0388812860269248,
+        0.0004267349442577479,
+        0.5972222222222222,
+        0.6177777777777778
+      ],
+      "requested_offsets_blocks": {
+        "v1_global_affine": 0.0,
+        "train_constant_offset": -0.4084140997617734,
+        "source_ridge_offset": -1.0676251012412898
+      },
+      "applied_offsets_blocks": {
+        "v1_global_affine": 0.0,
+        "train_constant_offset": -0.4084140997617734,
+        "source_ridge_offset": -1.0676251012412898
+      },
+      "equal_output_count": 520,
+      "legacy_affine_sha256": "2f16daa2f08fd5442d9ca64f311bac516faba111e4ed7e11311e407d8384bfab",
+      "build_sha256": {
+        "v1_global_affine": "5f46e753506e339d3a02e6d72fb50fb77a5c36be042103acaae2a72fc20908be",
+        "train_constant_offset": "f9d9518913bc2d6c1241c8908490ccba772d89ea3c461b225aa1557e4acdc60b",
+        "source_ridge_offset": "3957208d66f7b13a1f2782b245bbeeea226102c616bb9649d119c20aad0a2a70"
+      },
+      "reference_owners": 2505,
+      "common_depth_owners": 2493,
+      "historic_legacy_scores_reproduced": true
+    },
+    {
+      "id": "front-020-bell-tower-full-noon",
+      "family": "bell-tower",
+      "split": "train",
+      "files": {
+        "camera.json": "2808e41e4e85dfdc01e40393b8284c35a97699163a0db535e7a3f3c720ad0ea6",
+        "labels.json": "fce6ce69b1886f7d4faf4c41b4dedd1a1996f12eb1c6f3852146ee4e55cb3c0e",
+        "labels.npz": "70d9841dc31cb4c952c49cf3dcc81d6a35126e07760b2c3fc55c88e7764bf084",
+        "rgb.png": "d3b4fac192764ec730066c8cf52c44c13251eae603f305801057d9f8afb44ae9",
+        "world-readback.json": "3dd812a37d6444383d43580470a82807518853ba1deb34528bab4754f163eab4"
+      },
+      "source_foreground": 32665,
+      "rgb_sha256": "d3b4fac192764ec730066c8cf52c44c13251eae603f305801057d9f8afb44ae9",
+      "feature_sha256": "75c0ac8f3b7a4fe4d03afdfd1a214c51492f4f8dc413da6bbcf6419ec879a19f",
+      "scalar_features": [
+        0.5850307706609286,
+        16.68184163534493,
+        1.6087064104009947,
+        3.061380682687892e-05,
+        0.6055555555555555,
+        0.5422222222222223
+      ],
+      "requested_offsets_blocks": {
+        "v1_global_affine": 0.0,
+        "train_constant_offset": -0.4084140997617734,
+        "source_ridge_offset": -1.35911393149392
+      },
+      "applied_offsets_blocks": {
+        "v1_global_affine": 0.0,
+        "train_constant_offset": -0.4084140997617734,
+        "source_ridge_offset": -1.35911393149392
+      },
+      "equal_output_count": 501,
+      "legacy_affine_sha256": "4a6df14025506d9657bcf5a86fd0e356e998e0e0eba08c8734347f4a0e2e4689",
+      "build_sha256": {
+        "v1_global_affine": "dd20b908e4f8ab4f8dc1c967eb0bf35dc2a34b00febd01addfaab534c1febf82",
+        "train_constant_offset": "92df352d43c8f90f74ca4b2791eaa9f7617f7b9a489753f89bd10b00fc817327",
+        "source_ridge_offset": "ff83cb2d5f77af4aac9d3061185bd4398ec672e7c2cc5c4e4e7676d883233056"
+      },
+      "reference_owners": 649,
+      "common_depth_owners": 630,
+      "historic_legacy_scores_reproduced": true
+    },
+    {
+      "id": "front-024-gabled-hall-full-noon",
+      "family": "gabled-hall",
+      "split": "train",
+      "files": {
+        "camera.json": "e4da56d9b3bdac57e636e39933099eb4b6729e2dbef0016a48e10000f17a22b4",
+        "labels.json": "dcfdf30fdb86940dc0ff7ce0723ae7565a32d8432ecda89b901c35ea4a6f17f7",
+        "labels.npz": "3ea36f0315dfd194ee69f4645689c825bc6316baf4e3cafd2abf6f77487f692f",
+        "rgb.png": "09477964815ce964a2a44e5b414c210d6fcc86b367569d1d646f1bd635681df6",
+        "world-readback.json": "0756f36284973103e53605918f9e1bf54597a40650513c7b86ec9b352ed942ea"
+      },
+      "source_foreground": 32796,
+      "rgb_sha256": "09477964815ce964a2a44e5b414c210d6fcc86b367569d1d646f1bd635681df6",
+      "feature_sha256": "e11d5a82c67fb0ac4a6c769a528a939c26864484d937c54699856a4baa0eb5ea",
+      "scalar_features": [
+        -0.1334837222631151,
+        17.84926588779046,
+        2.0512256657456867,
+        0.0,
+        0.4722222222222222,
+        0.5555555555555556
+      ],
+      "requested_offsets_blocks": {
+        "v1_global_affine": 0.0,
+        "train_constant_offset": -0.4084140997617734,
+        "source_ridge_offset": 0.68200895929835
+      },
+      "applied_offsets_blocks": {
+        "v1_global_affine": 0.0,
+        "train_constant_offset": -0.4084140997617734,
+        "source_ridge_offset": 0.68200895929835
+      },
+      "equal_output_count": 646,
+      "legacy_affine_sha256": "11cf4bddbb57135a2c733229ebd8746bed940adca64ede0d59c02255765df235",
+      "build_sha256": {
+        "v1_global_affine": "c08597eb422bec84d92ca80534e692787a6a9ffb8856253241c01b80f1675100",
+        "train_constant_offset": "d739d81b2851a1c1a13381053d7cfa59e2ea829acdeab1ea3287a1aa33356346",
+        "source_ridge_offset": "1a1b0b3e9f481b5ddee259ca4b095e12a342e8262882f62c8bf926596d3dfd08"
+      },
+      "reference_owners": 3231,
+      "common_depth_owners": 3097,
+      "historic_legacy_scores_reproduced": true
+    },
+    {
+      "id": "front-080-gabled-hall-full-noon",
+      "family": "gabled-hall",
+      "split": "train",
+      "files": {
+        "camera.json": "2334b19d163c590242cf01621e63715b78e1ab5a57c9370db6a2f4b37ccb7b57",
+        "labels.json": "2bc7782a8b1a2729b468cfc136abc2a83b91ed10e501fd80d45a6d9056b8944c",
+        "labels.npz": "996e809bc04e2bfb2be6297aad8700c1fc3ea71c0e5583dabe6fd50affd85407",
+        "rgb.png": "e7a9806ed61cfe0a1a7b5f86654bc1718926742c83b930c8936a515281a8cec3",
+        "world-readback.json": "3741e89c10335cc1fd89af97c64b3d349918e206b2503fb7bc1cc42f95046c4e"
+      },
+      "source_foreground": 37165,
+      "rgb_sha256": "e7a9806ed61cfe0a1a7b5f86654bc1718926742c83b930c8936a515281a8cec3",
+      "feature_sha256": "69ab64db990ba38f6a54ec805cf9b214d21fc1ea88f5e61a76fdd53cd359ab46",
+      "scalar_features": [
+        -0.9072887563542515,
+        17.63423081873218,
+        1.4262228311497545,
+        5.381407237992735e-05,
+        0.6777777777777778,
+        0.47555555555555556
+      ],
+      "requested_offsets_blocks": {
+        "v1_global_affine": 0.0,
+        "train_constant_offset": -0.4084140997617734,
+        "source_ridge_offset": -1.301936731450927
+      },
+      "applied_offsets_blocks": {
+        "v1_global_affine": 0.0,
+        "train_constant_offset": -0.4084140997617734,
+        "source_ridge_offset": -1.301936731450927
+      },
+      "equal_output_count": 647,
+      "legacy_affine_sha256": "e8af15dd2058911efb136b611880d7d159fc75aa5c4ba09c4dfbda17988c4937",
+      "build_sha256": {
+        "v1_global_affine": "737fc968c4a057f3c59aaceae3ce148151f5a077eb8d019db371fe356a4bdce4",
+        "train_constant_offset": "b2decbb40662897f26921bb0dfe63ea9320ad583b78ec3d8241a89a69853991a",
+        "source_ridge_offset": "dce18d003933a25bbb624a969e61ada3daf35a7541089b011e777d4853bd2549"
+      },
+      "reference_owners": 899,
+      "common_depth_owners": 864,
+      "historic_legacy_scores_reproduced": true
+    },
+    {
+      "id": "front-009-gatehouse-full-noon",
+      "family": "gatehouse",
+      "split": "train",
+      "files": {
+        "camera.json": "30faf4abc9571f05b815a40ddd8d5bdd7ee57de68f1a487fd4d96d67d0b8707b",
+        "labels.json": "04a4f5c8d3b2b02976629b825e7e5af09c8cfb0dfdd84893fecd764bc4c33da8",
+        "labels.npz": "72d43cf8b9dc831bade5f715d04b7d099b510b3fef1377dae3299ef4ced23968",
+        "rgb.png": "5d08d3ee0ac705d4c63146eee082819998ef7d8e2c76f2a267731c051094d2a3",
+        "world-readback.json": "9a57718e0e1af2c317bf42c17adfaa31023806b821f27e482a52c987c38e057c"
+      },
+      "source_foreground": 37204,
+      "rgb_sha256": "5d08d3ee0ac705d4c63146eee082819998ef7d8e2c76f2a267731c051094d2a3",
+      "feature_sha256": "a1e0cec998a3a5b73206f35df3d825dc216c85a5b49a4b49e4846340176e93ab",
+      "scalar_features": [
+        -0.40297476252596454,
+        18.276478447523523,
+        2.187208146939991,
+        0.00013439415116654123,
+        0.7444444444444445,
+        0.5155555555555555
+      ],
+      "requested_offsets_blocks": {
+        "v1_global_affine": 0.0,
+        "train_constant_offset": -0.4084140997617734,
+        "source_ridge_offset": -1.402320561568296
+      },
+      "applied_offsets_blocks": {
+        "v1_global_affine": 0.0,
+        "train_constant_offset": -0.4084140997617734,
+        "source_ridge_offset": -1.402320561568296
+      },
+      "equal_output_count": 745,
+      "legacy_affine_sha256": "4a61922db335a18b11bb2190814654c1677ae55d0eb5762c5174801ae5227ede",
+      "build_sha256": {
+        "v1_global_affine": "e1e6470c393d8cebdc23c4b63a7edc4ecd072d4777f8f2869dfeebbf5002c093",
+        "train_constant_offset": "629f9f01c08113dab370f952344e676dbd28b1ca8368e808f093ab5d1134154d",
+        "source_ridge_offset": "70bb55f1e040d28d45c119b76ddd4fb702990a93a73fe6128f7acf93999d3683"
+      },
+      "reference_owners": 4859,
+      "common_depth_owners": 4541,
+      "historic_legacy_scores_reproduced": true
+    },
+    {
+      "id": "front-065-gatehouse-full-noon",
+      "family": "gatehouse",
+      "split": "train",
+      "files": {
+        "camera.json": "c079d3770530c066c07074b6e98d4dd0caabe29fa4e64b1c90e5b9138dbb8750",
+        "labels.json": "585ba10bc442329060ba9270fa5f2fe1527db3a03f56ab8ec647dafb06cbae43",
+        "labels.npz": "6734816d6393d1f923e9b7ce08ec31f70c59283ec62e105a0185989a78269e38",
+        "rgb.png": "bf511371eea97f66d2fa8e73f1b0cb4fa8280fbd4793cd5eedaaf6a399e42006",
+        "world-readback.json": "cf7d9e834b667d52cb61644cdc3bb1bd715a69903743ccb4d29d6a43c0b39cfa"
+      },
+      "source_foreground": 33600,
+      "rgb_sha256": "bf511371eea97f66d2fa8e73f1b0cb4fa8280fbd4793cd5eedaaf6a399e42006",
+      "feature_sha256": "5f8623003b9db07ff2dc8513927cfd2839ed7091adbfac6487344f043518b62b",
+      "scalar_features": [
+        -1.5344220222631861,
+        18.39345942155518,
+        2.6830129241090788,
+        0.0,
+        0.7222222222222222,
+        0.5155555555555555
+      ],
+      "requested_offsets_blocks": {
+        "v1_global_affine": 0.0,
+        "train_constant_offset": -0.4084140997617734,
+        "source_ridge_offset": -2.149205610400747
+      },
+      "applied_offsets_blocks": {
+        "v1_global_affine": 0.0,
+        "train_constant_offset": -0.4084140997617734,
+        "source_ridge_offset": -2.149205610400747
+      },
+      "equal_output_count": 552,
+      "legacy_affine_sha256": "a9513d1dc229f6d4c70aaac17fe81c4f8bf684ddfa000a030a7b77c3ff015438",
+      "build_sha256": {
+        "v1_global_affine": "094db0479dbc1a6693d155768efade0c792c199b98e15ffb906007e10a79b0c6",
+        "train_constant_offset": "f4110cf65417dbda92dadef2631b63d0b88565e4818a7fe57541d321fb2a3647",
+        "source_ridge_offset": "74c5deec00fe510f04aa9fc0ece86b5ff5a0b06c7cb4c7710916c49203a7ee51"
+      },
+      "reference_owners": 1010,
+      "common_depth_owners": 948,
+      "historic_legacy_scores_reproduced": true
+    },
+    {
+      "id": "front-036-observatory-full-noon",
+      "family": "observatory",
+      "split": "train",
+      "files": {
+        "camera.json": "1653d4ed5210dfcb1c834788efc8a2f88789b8364862317c74ae2a389aebcbd5",
+        "labels.json": "d11c3399349ae9d06b7f7d3cdc3e27ba80cf979d9b33be7d89cd344ce2014863",
+        "labels.npz": "df2078e0e558e0faea1d08a85d58bf6ff8e9dfedd5fc6fff49504bc2aa9bedc5",
+        "rgb.png": "b418427bacbb6b123550ab4413f3a9081db538ede75c4b02638d6ba9d9cc05c8",
+        "world-readback.json": "04da66138250a32dd8f04165bcb3a35927b12efdf50464a5dd1a9eea009d6c7d"
+      },
+      "source_foreground": 46526,
+      "rgb_sha256": "b418427bacbb6b123550ab4413f3a9081db538ede75c4b02638d6ba9d9cc05c8",
+      "feature_sha256": "6c96c38944705bde111fc78b53c3675a7dd7d2d67b2dfaf342557900a9dafc3c",
+      "scalar_features": [
+        1.0438972538069997,
+        16.889929192726203,
+        1.854710156598859,
+        0.00015045350986545158,
+        0.5694444444444444,
+        0.6355555555555555
+      ],
+      "requested_offsets_blocks": {
+        "v1_global_affine": 0.0,
+        "train_constant_offset": -0.4084140997617734,
+        "source_ridge_offset": -1.4238418090845324
+      },
+      "applied_offsets_blocks": {
+        "v1_global_affine": 0.0,
+        "train_constant_offset": -0.4084140997617734,
+        "source_ridge_offset": -1.4238418090845324
+      },
+      "equal_output_count": 619,
+      "legacy_affine_sha256": "2c6d4675e88ec767368947c7dda08e6ce6e1fce3d6a960f09914ef5fdccf6f42",
+      "build_sha256": {
+        "v1_global_affine": "3625cf9b8be8ff47d4c6c8d931e35dd5872d3bb0b7de41ce6a9320e5005c03c2",
+        "train_constant_offset": "3992e845a42039531d0fa19f67916c4138e304f550ce9bc83f1442763ce3a8ab",
+        "source_ridge_offset": "1be48b72286a1fb691e0098f06f51c0bbb098be19e3b77ad8805f8c78416c2da"
+      },
+      "reference_owners": 3695,
+      "common_depth_owners": 3595,
+      "historic_legacy_scores_reproduced": true
+    },
+    {
+      "id": "front-078-observatory-full-noon",
+      "family": "observatory",
+      "split": "train",
+      "files": {
+        "camera.json": "026cf9de75019f1670555d8cab2dcb19f337e8e05fb54458fa2b1b9a063112e4",
+        "labels.json": "21f685b9e117af46357d25c3f98d652b4c9cfc2064afd4d4004d35d1c7ee3b80",
+        "labels.npz": "5c3d6451586ce1c87ae4a6bbf1cb3d9569b3325af8b4f7c4ed02b3b2f54ee5e4",
+        "rgb.png": "bc890dfa6f8f88dc311413823d26c2fede0f38bdae42c771e0ce9e743674b796",
+        "world-readback.json": "bc278a23f7256baeabeea3e1a219621cbdb615291514b34bc5152d3640d48a60"
+      },
+      "source_foreground": 36330,
+      "rgb_sha256": "bc890dfa6f8f88dc311413823d26c2fede0f38bdae42c771e0ce9e743674b796",
+      "feature_sha256": "3f147db0ad8ec335c3f81f877fcd18fafde03865980bbed9a7d84c316e4b4069",
+      "scalar_features": [
+        -0.4950460873435141,
+        17.326133199770272,
+        1.5412312571659186,
+        0.0,
+        0.4666666666666667,
+        0.6222222222222222
+      ],
+      "requested_offsets_blocks": {
+        "v1_global_affine": 0.0,
+        "train_constant_offset": -0.4084140997617734,
+        "source_ridge_offset": 0.26485294622433825
+      },
+      "applied_offsets_blocks": {
+        "v1_global_affine": 0.0,
+        "train_constant_offset": -0.4084140997617734,
+        "source_ridge_offset": 0.26485294622433825
+      },
+      "equal_output_count": 487,
+      "legacy_affine_sha256": "75877954e7523bd60e4a0c5297f9cf141bb90bece3ecff7fa8a85230b7fed37f",
+      "build_sha256": {
+        "v1_global_affine": "cc72b252fce0a7a70cf7564e1b66b676257e8709cb0044d135f870183a0dc0f2",
+        "train_constant_offset": "842d4a90f2102ff4421d5defa09cd78556bbeccef67990f772dd517b68550407",
+        "source_ridge_offset": "51b83cec5d7b2acca75743d0dba0d99560aea4ce54e2e1b68204ae7457d90aca"
+      },
+      "reference_owners": 2959,
+      "common_depth_owners": 2780,
+      "historic_legacy_scores_reproduced": true
+    },
+    {
+      "id": "front-005-portico-full-noon",
+      "family": "portico",
+      "split": "train",
+      "files": {
+        "camera.json": "5745ac19d1d49c835477fb5581d30cce929afaf62127ecb9f9d6f3fea3ee307c",
+        "labels.json": "858c2d84aef8f454093bc475cd68fd8e0f40d0793fe8adefe1c3175c7541c28e",
+        "labels.npz": "f5e1d41ec05b08b59665dee512c707c511a686a75db4caf1105b5850ac4cdab8",
+        "rgb.png": "c5a71100a04837538ddee4e0c26031d7f64f3e192ad3b1cf7dd484b08735c7e5",
+        "world-readback.json": "494e4d8284482efea19f8ac97b4b350c7762041950690388db30511e31a2505e"
+      },
+      "source_foreground": 41661,
+      "rgb_sha256": "c5a71100a04837538ddee4e0c26031d7f64f3e192ad3b1cf7dd484b08735c7e5",
+      "feature_sha256": "fe75c90844084b3abaef70ef0df8dc8094d6bbbce6b7423a4fad0b3af5617fec",
+      "scalar_features": [
+        -0.8387909261569853,
+        17.7880802480564,
+        1.5875640418869033,
+        0.0,
+        0.5722222222222222,
+        0.5777777777777777
+      ],
+      "requested_offsets_blocks": {
+        "v1_global_affine": 0.0,
+        "train_constant_offset": -0.4084140997617734,
+        "source_ridge_offset": -0.8772491127119308
+      },
+      "applied_offsets_blocks": {
+        "v1_global_affine": 0.0,
+        "train_constant_offset": -0.4084140997617734,
+        "source_ridge_offset": -0.8772491127119308
+      },
+      "equal_output_count": 615,
+      "legacy_affine_sha256": "3aea79772328ce0377c18c753d4d3d6f6cc28a189b4153a45e60f0b7fb150cdb",
+      "build_sha256": {
+        "v1_global_affine": "d462cf4bef67ff4d9b0c2544ca6a0f76018ecb866816eded5d232f332b6bf0e9",
+        "train_constant_offset": "2a566bac12db11db0b12b1801d5526ae37acb2cb6c998113b688c35864c1729f",
+        "source_ridge_offset": "79759444048f0e26963dc7c196e12650dd16efbd08026135910a0913a430a5d1"
+      },
+      "reference_owners": 423,
+      "common_depth_owners": 413,
+      "historic_legacy_scores_reproduced": true
+    },
+    {
+      "id": "front-061-portico-full-noon",
+      "family": "portico",
+      "split": "train",
+      "files": {
+        "camera.json": "b2dc89730c6b7ae5cd7781014929bd612ef6e491f104c174adb27d0246a3ef59",
+        "labels.json": "9cd01cb2c3d7d9eb9bc4448fdf10e02f8b1c1ce14352a7c68421ab6e868c8173",
+        "labels.npz": "003358b40029fdc3930a594b6045ca0f786f040ce36efcac1fa9ef9712093257",
+        "rgb.png": "6e59ff1b5d3253335c07dac12e8c5aa8dd28e4fd16aa611e5b837356c99d8e0c",
+        "world-readback.json": "038f0f40483972456fe48291af8b62c618bed5f12693f61a6a39653c2322b883"
+      },
+      "source_foreground": 38093,
+      "rgb_sha256": "6e59ff1b5d3253335c07dac12e8c5aa8dd28e4fd16aa611e5b837356c99d8e0c",
+      "feature_sha256": "34c31a853657b783ffbbd7475ff9c347fbc5f3f993b7ec2118ba5f4ba5b1573c",
+      "scalar_features": [
+        -1.099099302399786,
+        17.946076536286505,
+        1.664793061427421,
+        0.0,
+        0.5416666666666666,
+        0.56
+      ],
+      "requested_offsets_blocks": {
+        "v1_global_affine": 0.0,
+        "train_constant_offset": -0.4084140997617734,
+        "source_ridge_offset": -0.10992694407633558
+      },
+      "applied_offsets_blocks": {
+        "v1_global_affine": 0.0,
+        "train_constant_offset": -0.4084140997617734,
+        "source_ridge_offset": -0.10992694407633558
+      },
+      "equal_output_count": 756,
+      "legacy_affine_sha256": "59b5f87ae11bf7dfe51164fa88717dd6ed13624a755a7a119cdb1db64cdbd9b4",
+      "build_sha256": {
+        "v1_global_affine": "650bcfc7b6e3c745142eeeffb514a5f003c1fdc4d34a39347a59e88c2a3dd92e",
+        "train_constant_offset": "65915a34df14317befe569a1852b580726b4b5b11dad1181349cc996cc7a55ee",
+        "source_ridge_offset": "ccd17bb55ca4ae10ad4a3b0295a48193c6cc167ecdebcb14b07005f935bb16f7"
+      },
+      "reference_owners": 189,
+      "common_depth_owners": 172,
+      "historic_legacy_scores_reproduced": true
+    },
+    {
+      "id": "front-072-sawtooth-full-noon",
+      "family": "sawtooth",
+      "split": "train",
+      "files": {
+        "camera.json": "92de4b20a14d9c598c58859d6da4bc3fa8434eba7b9081323f1d2f7e19d9b0f4",
+        "labels.json": "c609aca229ddc16e16ab5e8c1e3a6c387fa4cdcd6585de9859661b025f0b6476",
+        "labels.npz": "f7580aa8a3454d29a8c8a534239f04f7b78c68541caad442f42202b203aa4367",
+        "rgb.png": "2ca3f037dcb406ac1c8d6071798796ac37ede7af24fdf518e9a196e5d9d6a44a",
+        "world-readback.json": "7c62d46bbe36105e7e95fc618c4da74ac4491f87013e04ccd14acd0095b3bb71"
+      },
+      "source_foreground": 48341,
+      "rgb_sha256": "2ca3f037dcb406ac1c8d6071798796ac37ede7af24fdf518e9a196e5d9d6a44a",
+      "feature_sha256": "1af47c1f9a5c6d318aaed50ca1c63ea5becb2aef31a62fc38e4d02be6c7e8082",
+      "scalar_features": [
+        -1.049848767394277,
+        16.837988110655996,
+        1.4004673687148177,
+        0.0,
+        0.7,
+        0.5644444444444444
+      ],
+      "requested_offsets_blocks": {
+        "v1_global_affine": 0.0,
+        "train_constant_offset": -0.4084140997617734,
+        "source_ridge_offset": -2.1047982148822473
+      },
+      "applied_offsets_blocks": {
+        "v1_global_affine": 0.0,
+        "train_constant_offset": -0.4084140997617734,
+        "source_ridge_offset": -2.1047982148822473
+      },
+      "equal_output_count": 568,
+      "legacy_affine_sha256": "c701e3802e4e7738fe097b0cea21135898fc90a869815ecaa308fc4752d7b87a",
+      "build_sha256": {
+        "v1_global_affine": "7d553de08d6e9eb269011a7908c5c0c08faa197d726135c95dd839a5e5007d22",
+        "train_constant_offset": "f41a31bc205ccd9375e95e73f2cc081fe26a0bea14e349e53718157d42f51252",
+        "source_ridge_offset": "c905cfeeae837c827193fdb1313dd88075ef66e580e903e1d8b27e9bd66d9c6b"
+      },
+      "reference_owners": 4038,
+      "common_depth_owners": 3927,
+      "historic_legacy_scores_reproduced": true
+    },
+    {
+      "id": "front-086-sawtooth-full-noon",
+      "family": "sawtooth",
+      "split": "train",
+      "files": {
+        "camera.json": "e34aa5950d5256d132258b67786ec778e03dae05d0d6d0a71d66bfb1a10a8e77",
+        "labels.json": "8cb0c76e3f0b2f9d7dc2b78aca642d787e5a43de3713fc4e4f0a12261ddf327d",
+        "labels.npz": "f08881f67423b128d46d39df20a6cd262d47f99ae5836ef3a37fd3e231cff261",
+        "rgb.png": "149c37c4607e9231f6a84d3e78b792a0ca66bbb9c61c2cf1a4f513a05efdf8cf",
+        "world-readback.json": "78660bf0a11897ed861b1eff14d06bb19e853eeff74a033e2849e3c49ad936e3"
+      },
+      "source_foreground": 40352,
+      "rgb_sha256": "149c37c4607e9231f6a84d3e78b792a0ca66bbb9c61c2cf1a4f513a05efdf8cf",
+      "feature_sha256": "dd922d08d1e290b1bcc0eef6ac7ce9e16bc0ec1507c1a6fce94eea3fab2a573f",
+      "scalar_features": [
+        -0.2038058825259732,
+        16.908848721576266,
+        1.1699433779927624,
+        4.956383822363204e-05,
+        0.6888888888888889,
+        0.5066666666666667
+      ],
+      "requested_offsets_blocks": {
+        "v1_global_affine": 0.0,
+        "train_constant_offset": -0.4084140997617734,
+        "source_ridge_offset": -1.0115225886599477
+      },
+      "applied_offsets_blocks": {
+        "v1_global_affine": 0.0,
+        "train_constant_offset": -0.4084140997617734,
+        "source_ridge_offset": -1.0115225886599477
+      },
+      "equal_output_count": 596,
+      "legacy_affine_sha256": "a9252875dfe094ac94229f5e12bbe712c8bfdcfd112423c68cd9ca5ba87ce28a",
+      "build_sha256": {
+        "v1_global_affine": "4e9be7fe00fad2e1e0bb2a59bc978dc7f1e30706607fea4981130a4f18defa6d",
+        "train_constant_offset": "157ea6f943376abfb4880e2102faf263dbf24e8d7cb71a62b973911ffd6ffa6f",
+        "source_ridge_offset": "6a1304fde3e1259782edc116a3a8fe1bfdb73ef292978c34272d88013838f67e"
+      },
+      "reference_owners": 346,
+      "common_depth_owners": 343,
+      "historic_legacy_scores_reproduced": true
+    },
+    {
+      "id": "front-031-skybridge-full-noon",
+      "family": "skybridge",
+      "split": "train",
+      "files": {
+        "camera.json": "f89a4959ea25103d12cfbe808a514e7beea53f971f7a979b1f27688b6bb51ee7",
+        "labels.json": "5bf7af17f3870cdde74d32157590c3a4601779d78d7991c493d39b55197ac617",
+        "labels.npz": "51f92833a159a7735536b4e751b419837fb38a280c44a065e460ab28c9e8c82a",
+        "rgb.png": "64213a41828c2139e1fdaa7c6e81242baa30b33a7d155eb71a5ce1f2e4475ccf",
+        "world-readback.json": "05270caac12898dc7fb55587299dd09a521a3c7d4c2b9e828acc36a9861d0c87"
+      },
+      "source_foreground": 19847,
+      "rgb_sha256": "64213a41828c2139e1fdaa7c6e81242baa30b33a7d155eb71a5ce1f2e4475ccf",
+      "feature_sha256": "2b43f7194edcd50956c4c1df9dfb489b798bc5bdc7256c4e41d20c028096f87b",
+      "scalar_features": [
+        -0.30153235212608465,
+        17.845952594435655,
+        3.065284126983986,
+        0.0,
+        0.4777777777777778,
+        0.5422222222222223
+      ],
+      "requested_offsets_blocks": {
+        "v1_global_affine": 0.0,
+        "train_constant_offset": -0.4084140997617734,
+        "source_ridge_offset": 0.10939453670836957
+      },
+      "applied_offsets_blocks": {
+        "v1_global_affine": 0.0,
+        "train_constant_offset": -0.4084140997617734,
+        "source_ridge_offset": 0.10939453670836957
+      },
+      "equal_output_count": 420,
+      "legacy_affine_sha256": "2fb4d31b12f8b6d5a81b69a6551e87e7a69e742e3474cde60ca51f73a53850b1",
+      "build_sha256": {
+        "v1_global_affine": "8495acbe68f4df9e6e6cc9770bffbf843b63e39eac43f692f4a659238c4cfc98",
+        "train_constant_offset": "b03fc4ac7fd3e4f4231c0fdcf7610b0a852edb94c1bfdc599cbc154512010ad1",
+        "source_ridge_offset": "50f55c5b14fe0b56dc7479eb23358da717a9882f2091ff1ab5fa7a8562526e95"
+      },
+      "reference_owners": 104,
+      "common_depth_owners": 104,
+      "historic_legacy_scores_reproduced": true
+    },
+    {
+      "id": "front-059-skybridge-full-noon",
+      "family": "skybridge",
+      "split": "train",
+      "files": {
+        "camera.json": "dfbfba11b5a07755710590213849977a6d812fddd20ff7d51d4df4e611bf7b94",
+        "labels.json": "20e96513a2f97fe429b34ab90f51c3b8dfb1040ba3dcd0560446e78dd39c8f95",
+        "labels.npz": "12f753e168ede63fe01059a1b5d711975b3672ae211ccc0b0398c98bcf4c5b6d",
+        "rgb.png": "01c678ab5ca1424b16272ef824ac4b3e61bb29ea872948c3b60712bce3ce9889",
+        "world-readback.json": "c9c14819ec76ad5ac4b09f7435adc69f52f57e8896f4a1625acf47f4982713c7"
+      },
+      "source_foreground": 23408,
+      "rgb_sha256": "01c678ab5ca1424b16272ef824ac4b3e61bb29ea872948c3b60712bce3ce9889",
+      "feature_sha256": "3bb538f19c7623e858fb8ce084069f877ee74a26794b1997319ecff9c1c6215d",
+      "scalar_features": [
+        -0.11476090404509165,
+        16.793043641777025,
+        5.514330916927458,
+        0.0,
+        0.4361111111111111,
+        0.5657777777777766
+      ],
+      "requested_offsets_blocks": {
+        "v1_global_affine": 0.0,
+        "train_constant_offset": -0.4084140997617734,
+        "source_ridge_offset": -2.11171027544712
+      },
+      "applied_offsets_blocks": {
+        "v1_global_affine": 0.0,
+        "train_constant_offset": -0.4084140997617734,
+        "source_ridge_offset": -2.11171027544712
+      },
+      "equal_output_count": 449,
+      "legacy_affine_sha256": "a68f608edee2395c27859230d5c6e6ea390ff157e2bbfd355edfdcf7b585b53c",
+      "build_sha256": {
+        "v1_global_affine": "f8cbfcac74f3c1bd8660b2f0cee2e3cfbd6c58c005ba9f6f051d85bd656829c9",
+        "train_constant_offset": "1bd52ec06a4d4a6334a7b54d8906e8d7db936d38a8ed321486d9f712a2d6c1cc",
+        "source_ridge_offset": "9e259ccf2f5638692ecbbb5dc86d2f8efe9021d686132c270fa7f03719e23767"
+      },
+      "reference_owners": 624,
+      "common_depth_owners": 591,
+      "historic_legacy_scores_reproduced": true
+    },
+    {
+      "id": "front-046-terrace-full-noon",
+      "family": "terrace",
+      "split": "train",
+      "files": {
+        "camera.json": "8ac61db87b23531ac58e65b9343a483fbbf1c48f26884fb6514038f3cc196d76",
+        "labels.json": "c9b090e76f7de07df99413f12b7eb71a2f96c5b94bacb1a368b7f8f02f2ec416",
+        "labels.npz": "588ea4cdf59f933d4e61db5199e93a97c8e13622744ca526a39b1a7cefb0af41",
+        "rgb.png": "c1fedb713f12a547f40177b9aedf5dfc196f2821c850d861f2cd3513f618ae22",
+        "world-readback.json": "9b509190834a8d8066aaf617a38ef07d127ec19440f230b9374978e5cd308ab4"
+      },
+      "source_foreground": 35383,
+      "rgb_sha256": "c1fedb713f12a547f40177b9aedf5dfc196f2821c850d861f2cd3513f618ae22",
+      "feature_sha256": "9b769ee90c7d32b5cffba842c55a3dbb97fd69dc6ecdaf37bd6b1e07d6a47182",
+      "scalar_features": [
+        1.071110885504055,
+        16.922812301751804,
+        2.791497965835207,
+        0.0,
+        0.6666666666666666,
+        0.5688888888888889
+      ],
+      "requested_offsets_blocks": {
+        "v1_global_affine": 0.0,
+        "train_constant_offset": -0.4084140997617734,
+        "source_ridge_offset": -1.3504966664694795
+      },
+      "applied_offsets_blocks": {
+        "v1_global_affine": 0.0,
+        "train_constant_offset": -0.4084140997617734,
+        "source_ridge_offset": -1.3504966664694795
+      },
+      "equal_output_count": 496,
+      "legacy_affine_sha256": "3ab775cf1c310c62bcdad0b273c97691770dc354cff7bc0776631c607b1acd89",
+      "build_sha256": {
+        "v1_global_affine": "bbbcd023642bc66f5ce6ca1471bc6b1fd6cd53d09eaf2ddc084a0fe1012cea2f",
+        "train_constant_offset": "cf2457c813fd47012d8a6d3e1f0595f62751dfad117ff40404e8416bcc791eee",
+        "source_ridge_offset": "147ff2ead343c3b03fe12c611e8da5b8bbb326eaa85bef8614264b487da686f1"
+      },
+      "reference_owners": 181,
+      "common_depth_owners": 164,
+      "historic_legacy_scores_reproduced": true
+    },
+    {
+      "id": "front-088-terrace-full-noon",
+      "family": "terrace",
+      "split": "train",
+      "files": {
+        "camera.json": "c2ebd0a8660e840a3817051f669bbd11892c9a47b929cbbd99ad994b4f9642ab",
+        "labels.json": "dfa75373339dc5442f8bcf149cf9221648136c1d7ecafac917e8c70920cf3274",
+        "labels.npz": "28a94c0cd198ea6e4ce21a9f0a3a23d25cd00cce5490d20d0b7e0b79648d2ea1",
+        "rgb.png": "9772fea4ff387fd431bc27560fa90b38ac48fd9cca16e3c77ae9e9d6119fb1da",
+        "world-readback.json": "4486e1a948e00c06bae68c3e4b213d99de19b3bed1b9d1a5b768b27628b9d337"
+      },
+      "source_foreground": 27255,
+      "rgb_sha256": "9772fea4ff387fd431bc27560fa90b38ac48fd9cca16e3c77ae9e9d6119fb1da",
+      "feature_sha256": "5afec037665f386194049d784e071188f2356db6daf470dd847914ff4b8b60d2",
+      "scalar_features": [
+        -0.09504890144076938,
+        17.88418578803745,
+        1.8492008554562211,
+        0.0,
+        0.65,
+        0.43555555555555553
+      ],
+      "requested_offsets_blocks": {
+        "v1_global_affine": 0.0,
+        "train_constant_offset": -0.4084140997617734,
+        "source_ridge_offset": -0.530423778804304
+      },
+      "applied_offsets_blocks": {
+        "v1_global_affine": 0.0,
+        "train_constant_offset": -0.4084140997617734,
+        "source_ridge_offset": -0.530423778804304
+      },
+      "equal_output_count": 513,
+      "legacy_affine_sha256": "e0d835b587b383664470d46bd3795033b12bab318f08ca4b581c1237612b4122",
+      "build_sha256": {
+        "v1_global_affine": "716c9dca1007d335018aa665927b53e1cf571611476a71e56dadd4f40044dd70",
+        "train_constant_offset": "033f9a2e3ba29934e89be0bb42b1b8d3f3ec8f9f2786f9ceb76e55617fec3087",
+        "source_ridge_offset": "165d823531f73ccb36116c00e82063b00c721539bbaa892d8ea3a4305252e90a"
+      },
+      "reference_owners": 167,
+      "common_depth_owners": 167,
+      "historic_legacy_scores_reproduced": true
+    },
+    {
+      "id": "front-063-viaduct-full-noon",
+      "family": "viaduct",
+      "split": "train",
+      "files": {
+        "camera.json": "a78b57f3237b10098d2dffecf3ad354e397575a7a85b6de86692b6e0d43fe33c",
+        "labels.json": "8054dd40d46e6269bf6975861b42cdd32d1ff684970a62da24872f9e4c664f83",
+        "labels.npz": "90bd7a97678a0f2c2a26a9c98d863548a9841c0288357b3e3a93426642c796fe",
+        "rgb.png": "33187d9bb71f0ff860f1f2f9296a364720081196353c108afa699c2ceac0d0ff",
+        "world-readback.json": "cc39829aa5ef221cebaa9bfde57e94bd2c364f7e6db573ea5759e7e86c30f6b5"
+      },
+      "source_foreground": 39780,
+      "rgb_sha256": "33187d9bb71f0ff860f1f2f9296a364720081196353c108afa699c2ceac0d0ff",
+      "feature_sha256": "030ac74638359991141e534a525de6c78c5e4c63d732d937248985aa3dfe9799",
+      "scalar_features": [
+        -0.6561341770028477,
+        18.736600447449625,
+        1.7075994518127366,
+        0.0,
+        0.7,
+        0.5911111111111111
+      ],
+      "requested_offsets_blocks": {
+        "v1_global_affine": 0.0,
+        "train_constant_offset": -0.4084140997617734,
+        "source_ridge_offset": -0.689007728817747
+      },
+      "applied_offsets_blocks": {
+        "v1_global_affine": 0.0,
+        "train_constant_offset": -0.4084140997617734,
+        "source_ridge_offset": -0.689007728817747
+      },
+      "equal_output_count": 1021,
+      "legacy_affine_sha256": "0c79f00dee3bbad7015cdb22981a26c9e15a75290091baf9c1d83bc8a8294c9e",
+      "build_sha256": {
+        "v1_global_affine": "9a01b7bb8ac4c25ab160b2e86be9de070f8eb6033e3fca1355475a0352e2a230",
+        "train_constant_offset": "af06c51687a4996cfc6bc07e11dfa23b92f5d5160b6c010207b661eabe5d14ae",
+        "source_ridge_offset": "c088be62329859d710ecbd2edcb67a975562d74a9fe68fed1e32022fee343a2e"
+      },
+      "reference_owners": 4567,
+      "common_depth_owners": 4244,
+      "historic_legacy_scores_reproduced": true
+    },
+    {
+      "id": "front-021-viaduct-full-noon",
+      "family": "viaduct",
+      "split": "train",
+      "files": {
+        "camera.json": "ce30563b7b138a5348c77f9d81d2adf04a9b3b9d942ac118ddc324666e907ba7",
+        "labels.json": "45b7031933eb271d4aad059bd3a02caace2b69f18ebe8a9493f8051530790410",
+        "labels.npz": "322fd2747ff0815aba4fefc0bd6f2820eeb3ecf9d8dea85a7b249f0e92e5d425",
+        "rgb.png": "15da52d409ef36dbc6d5bd5dfdb29cd302f083de660c6666e1227cf212dd3b80",
+        "world-readback.json": "b47835a99f05d70dfa144875de3a674b7878a3d3f479b54fe580afef462e9ccd"
+      },
+      "source_foreground": 31285,
+      "rgb_sha256": "15da52d409ef36dbc6d5bd5dfdb29cd302f083de660c6666e1227cf212dd3b80",
+      "feature_sha256": "3bd5374072ef427746916cdfe71657ce9172262bcbbdea918605b250c479fba5",
+      "scalar_features": [
+        -1.116366384551732,
+        18.48631954006931,
+        1.891142777597281,
+        0.0,
+        0.7638888888888888,
+        0.47555555555555556
+      ],
+      "requested_offsets_blocks": {
+        "v1_global_affine": 0.0,
+        "train_constant_offset": -0.4084140997617734,
+        "source_ridge_offset": -1.1033593049807409
+      },
+      "applied_offsets_blocks": {
+        "v1_global_affine": 0.0,
+        "train_constant_offset": -0.4084140997617734,
+        "source_ridge_offset": -1.1033593049807409
+      },
+      "equal_output_count": 674,
+      "legacy_affine_sha256": "b3f5b40fc724fc15545fb6af68536d866cf7edd3e9a2c49f3a97f60eb58ccc34",
+      "build_sha256": {
+        "v1_global_affine": "c618082099eb23b1a3fe105ddd06368f24f4d4df08d4cdb22c6b09bc120745e1",
+        "train_constant_offset": "e142f51bf4ecfdc6bc11d408c6fee68dc4e1c28b09fd740fdd9d0c6287c3f911",
+        "source_ridge_offset": "66bbd38d39333c5ac166b469fd3d6f20fd00e8efea59d257da1204c2bef0567b"
+      },
+      "reference_owners": 5163,
+      "common_depth_owners": 4638,
+      "historic_legacy_scores_reproduced": true
+    },
+    {
+      "id": "front-053-crane-full-noon",
+      "family": "crane",
+      "split": "validation",
+      "files": {
+        "camera.json": "57539c88c3ce97073633eb4fcb2cdcb0bece73d873f75f47a89a1b02dd16b6a4",
+        "labels.json": "b3178fa773069c917b18a6298192fa2613b72b1d66f689f3d18dabe852f2f02f",
+        "labels.npz": "a5c214de69d83cd2f2198f9ac50faf85b5578624fbd0019bd4b2ddd4efb78856",
+        "rgb.png": "bb38d9894300f11f0177166292bcabba907b6ac528cd73e7a6144bee8b50345e",
+        "world-readback.json": "4ba4475d6cedda1deb60dd8b0ad900f5a4c6500ab2d5a8231cd8cd1889a50172"
+      },
+      "source_foreground": 13504,
+      "rgb_sha256": "bb38d9894300f11f0177166292bcabba907b6ac528cd73e7a6144bee8b50345e",
+      "feature_sha256": "70dc7f30261ac9312ed50c40ba330e82e7acbcdcb69800d34ab811ca7643a605",
+      "scalar_features": [
+        -1.87771754597523,
+        19.16995673512318,
+        0.9220106042326606,
+        0.0,
+        0.5936111111111106,
+        0.41333333333333333
+      ],
+      "requested_offsets_blocks": {
+        "v1_global_affine": 0.0,
+        "train_constant_offset": -0.4084140997617734,
+        "source_ridge_offset": 0.5320395074497599
+      },
+      "applied_offsets_blocks": {
+        "v1_global_affine": 0.0,
+        "train_constant_offset": -0.4084140997617734,
+        "source_ridge_offset": 0.5320395074497599
+      },
+      "equal_output_count": 326,
+      "legacy_affine_sha256": "378a34187b79960027939ff2a192a276dc1346569edc39cea1189fb525bc6e66",
+      "build_sha256": {
+        "v1_global_affine": "65e16a2073d8befe53036e609f118c545bf7fd01f8b8f2921f26e556b0991a45",
+        "train_constant_offset": "8056d43c043e6f1e8985f70525970624de418c42502671513445752ecce002b4",
+        "source_ridge_offset": "38d1735b55bb21c89de762c95a7963c98a6af6384959136ffa83b85d4bf4843b"
+      },
+      "reference_owners": 427,
+      "common_depth_owners": 416,
+      "historic_legacy_scores_reproduced": true
+    },
+    {
+      "id": "front-025-crane-full-noon",
+      "family": "crane",
+      "split": "validation",
+      "files": {
+        "camera.json": "99b8cf80ca1795da500d8f50c6dce4e06684cc8966071149054041d3e1feaf38",
+        "labels.json": "8eab0dd989e9646d2e1b211318081d4862a7321dd724791effb1d7f6b654a96d",
+        "labels.npz": "0040a82dc6440a50721d99a08c40df17e3d84ac0736d5ad2c33106bb1be9f8d7",
+        "rgb.png": "370140e6d0cdded17e3537f2ff3cfe7ecfd93b9d5a0eaf49142e7464660c9af2",
+        "world-readback.json": "26a4e88143c3120e1368a57dda86f519ee5b8f4119bef133bf1e990a68823951"
+      },
+      "source_foreground": 19455,
+      "rgb_sha256": "370140e6d0cdded17e3537f2ff3cfe7ecfd93b9d5a0eaf49142e7464660c9af2",
+      "feature_sha256": "f72f69ea445f88998ab93419fb818d7aa06dfbb1a786716bd4a6c1a83e01342f",
+      "scalar_features": [
+        0.9864182495952853,
+        17.15895795584905,
+        2.5189163716347664,
+        0.0010280133641737343,
+        0.5416666666666666,
+        0.37333333333333335
+      ],
+      "requested_offsets_blocks": {
+        "v1_global_affine": 0.0,
+        "train_constant_offset": -0.4084140997617734,
+        "source_ridge_offset": -1.8773611208461385
+      },
+      "applied_offsets_blocks": {
+        "v1_global_affine": 0.0,
+        "train_constant_offset": -0.4084140997617734,
+        "source_ridge_offset": -1.8773611208461385
+      },
+      "equal_output_count": 412,
+      "legacy_affine_sha256": "a15ff3051116668c0c6212a2f819079df72b8020bb7b42ba93ccd5c86b8918aa",
+      "build_sha256": {
+        "v1_global_affine": "9dfabee3c2cbd3b7292dc4f60b2f0987c46a2a250f32f15f94c4f70d49c992b7",
+        "train_constant_offset": "761d91d82d2f48ada914948cc3efeb1a88a56bd76c7a7f3ebe624fb6a170b5dc",
+        "source_ridge_offset": "6974e24749906712a8662d49dbe46a65f0fa078b21a26d2d4e83c3255a88bae6"
+      },
+      "reference_owners": 51,
+      "common_depth_owners": 50,
+      "historic_legacy_scores_reproduced": true
+    },
+    {
+      "id": "front-082-water-tower-full-noon",
+      "family": "water-tower",
+      "split": "validation",
+      "files": {
+        "camera.json": "d824d4333878540fcd862ad81b83ece6e4663d178d422f8bd2ed79cc85dfc8ce",
+        "labels.json": "dea11e6f23a029701b5605d60e9fff6bf71fbf9fea80206969dd238db187057d",
+        "labels.npz": "dcd945afdc9a54407558588d246a72cd847c7146621a7f0e6d83a28d4bad7df9",
+        "rgb.png": "5c3a4a48a9bc6fc1c39d7fd80e42958893968bfc1755c30304dd3a64a87c9d3a",
+        "world-readback.json": "93051d35de6aa77515044236ce3247eb46713eea3b5accf0fded347d17c4cd51"
+      },
+      "source_foreground": 21097,
+      "rgb_sha256": "5c3a4a48a9bc6fc1c39d7fd80e42958893968bfc1755c30304dd3a64a87c9d3a",
+      "feature_sha256": "bcc0a18e3772d7fe87727c5b932d9f7fae9456c3cac6782c5b3b5e9d3dedcee1",
+      "scalar_features": [
+        -0.30057337199765044,
+        17.823696159473236,
+        3.0535654315240066,
+        9.480020856045883e-05,
+        0.5527777777777778,
+        0.40444444444444444
+      ],
+      "requested_offsets_blocks": {
+        "v1_global_affine": 0.0,
+        "train_constant_offset": -0.4084140997617734,
+        "source_ridge_offset": -0.6828484586482975
+      },
+      "applied_offsets_blocks": {
+        "v1_global_affine": 0.0,
+        "train_constant_offset": -0.4084140997617734,
+        "source_ridge_offset": -0.6828484586482975
+      },
+      "equal_output_count": 536,
+      "legacy_affine_sha256": "40c54a6969064139958cbf3b2fd02981901e9adfdefbadf1e1e6b91f2c9f0a31",
+      "build_sha256": {
+        "v1_global_affine": "34263020269f634cbdeea2fafe559c1f57e10b2ef64e85b1e3efd90446b1aac5",
+        "train_constant_offset": "a79342d456a3b03655c0e41a51ef257aae1ad1b534e3906471b99804fc8277d0",
+        "source_ridge_offset": "32fab408a45b8fa9dd0327e94b4c3b60612cc920520e3cb9878ffa3464e2b8e8"
+      },
+      "reference_owners": 87,
+      "common_depth_owners": 84,
+      "historic_legacy_scores_reproduced": true
+    },
+    {
+      "id": "front-012-water-tower-full-noon",
+      "family": "water-tower",
+      "split": "validation",
+      "files": {
+        "camera.json": "7e667e0cfcc1b29269a948a3bec42efe2f848004e05282fa1a0a037f1942b3b9",
+        "labels.json": "4e9a2a33d5ec4110ada6c7e753ac38c9818541c36c2cc17dc71f92804c12a6af",
+        "labels.npz": "b70e81530e81915ce6f239fedb40573498edd6c74939aa3bd27a1d9a9aba3469",
+        "rgb.png": "8e933070eb09fbb7ba31704f8a3b225919da971f3571e20881f20fa5d50ae408",
+        "world-readback.json": "183c89d155d4d6c5d6c0ad7baaac84acae27942fab222a01f408bc9191476663"
+      },
+      "source_foreground": 21648,
+      "rgb_sha256": "8e933070eb09fbb7ba31704f8a3b225919da971f3571e20881f20fa5d50ae408",
+      "feature_sha256": "4a44fa44b2319c282d232c6cf0885aa8ec17cbda38cefe206397fdf135e23ac7",
+      "scalar_features": [
+        -0.8623827302067824,
+        17.603098710736568,
+        2.8564225703549084,
+        0.0,
+        0.39444444444444443,
+        0.5644444444444444
+      ],
+      "requested_offsets_blocks": {
+        "v1_global_affine": 0.0,
+        "train_constant_offset": -0.4084140997617734,
+        "source_ridge_offset": 0.016115876488528413
+      },
+      "applied_offsets_blocks": {
+        "v1_global_affine": 0.0,
+        "train_constant_offset": -0.4084140997617734,
+        "source_ridge_offset": 0.016115876488528413
+      },
+      "equal_output_count": 455,
+      "legacy_affine_sha256": "e35950bbcabbcf82799fbcee190e61c23b6670655a94b953c40170d5b765903c",
+      "build_sha256": {
+        "v1_global_affine": "ba8967b3851b81084551753909ca7ae844b3420a76055e50a51ec8921017b97b",
+        "train_constant_offset": "b3e5fd4b1d5f4c4d30a9bd1a8b9f4e59b9a6bcacbee0c141edc5b4959f33b544",
+        "source_ridge_offset": "429213ac4f76b64e0f0aa14ea9921106661329ca5c7addba2434536137b2e256"
+      },
+      "reference_owners": 2191,
+      "common_depth_owners": 2070,
+      "historic_legacy_scores_reproduced": true
+    }
+  ],
+  "source_seconds": 33.01000260000001,
+  "elapsed_seconds": 172.5125261999783,
+  "torch": "2.11.0+cu128",
+  "cpu_threads": 1,
+  "encoder_metadata": {
+    "snapshot_sha256": "83b91b130c77d0d22c34562108e367ef18fcf807d81ad8442a9836235251149a",
+    "archived_cache_sha256": "9421307d6b14aa4f038a655a8bdacf362da7830e9fd8405dc2e024c4e0eac2c8",
+    "frozen_probe_feature_receipt_sha256": "4c8a11503922734515d4f493931d8691658577035a4d9b0628f9e5071c8b3f1a",
+    "model_sha256": "fcf51f1b230362b28690bb9d1809bf0431f29cad20534e3f589bd7285547f20d",
+    "feature": "/blocks.11/Add_1_output_0",
+    "instrumented_sha256": "f9f8e530b51e26814f673b9055539b53c46f8b1152d464049ca5642ac9c11831",
+    "preprocess_sha256": "9df273d45ac304685fedd416b02fbb41eed01ed9307929b26436265d1ee545eb",
+    "runtime": "1.23.2",
+    "threads": 4,
+    "source_cache_code_sha256": "d0020bcc689905a7b9972a0ebb8536542322d5abe8440dcbbf877fd3b3a6bc47",
+    "elapsed_seconds": 33.64871440001298
+  },
+  "frame_count_fields": [
+    "correct",
+    "missing",
+    "extras",
+    "correct_id",
+    "own",
+    "own_id"
+  ],
+  "arms": {
+    "v1_global_affine": {
+      "owner_depth": {
+        "owner_count": 40498,
+        "within_half_block": 124,
+        "median_absolute_error_blocks": 41.87419234892431,
+        "median_bias_blocks": -41.87419234892431,
+        "near_depth_pair_order": {
+          "pairs": 3816710,
+          "correct": 2684012,
+          "tied": 1011,
+          "accuracy": 0.7032266009206882
+        }
+      },
+      "builds": {
+        "ordinary": {
+          "summary": {
+            "correct": 2461,
+            "missing": 40556,
+            "extras": 12518,
+            "correct_id": 159,
+            "own": 54,
+            "own_id": 13,
+            "placement_f1": 0.08486792192565004,
+            "typed_f1": 0.005483136768052969
+          },
+          "family_counts": {
+            "arcade": [210, 4442, 1284, 30, 10, 6],
+            "bell-tower": [285, 2869, 837, 11, 3, 2],
+            "crane": [86, 392, 693, 13, 2, 2],
+            "gabled-hall": [226, 3904, 1147, 1, 1, 0],
+            "gatehouse": [199, 5670, 1272, 0, 0, 0],
+            "observatory": [282, 6372, 906, 14, 0, 0],
+            "portico": [262, 350, 1126, 23, 5, 2],
+            "sawtooth": [246, 4138, 1074, 37, 25, 0],
+            "skybridge": [135, 593, 810, 8, 7, 1],
+            "terrace": [162, 186, 926, 5, 1, 0],
+            "viaduct": [271, 9459, 1517, 1, 0, 0],
+            "water-tower": [97, 2181, 926, 16, 0, 0]
+          },
+          "frame_counts": [
+            [140, 4330, 751, 6, 0, 0],
+            [70, 112, 533, 24, 10, 6],
+            [105, 2400, 462, 0, 0, 0],
+            [180, 469, 375, 11, 3, 2],
+            [110, 3121, 559, 0, 1, 0],
+            [116, 783, 588, 1, 0, 0],
+            [98, 4761, 740, 0, 0, 0],
+            [101, 909, 532, 0, 0, 0],
+            [197, 3498, 483, 14, 0, 0],
+            [85, 2874, 423, 0, 0, 0],
+            [167, 256, 455, 0, 0, 0],
+            [95, 94, 671, 23, 5, 2],
+            [128, 3910, 538, 36, 0, 0],
+            [118, 228, 536, 1, 25, 0],
+            [47, 57, 383, 3, 6, 1],
+            [88, 536, 427, 5, 1, 0],
+            [68, 113, 495, 0, 0, 0],
+            [94, 73, 431, 5, 1, 0],
+            [159, 4408, 905, 0, 0, 0],
+            [112, 5051, 612, 1, 0, 0],
+            [54, 373, 272, 0, 0, 0],
+            [32, 19, 421, 13, 2, 2],
+            [31, 56, 521, 3, 0, 0],
+            [66, 2125, 405, 13, 0, 0]
+          ],
+          "frame_registrations": [
+            [5808, 192, -1],
+            [32641, 151, -1],
+            [2312, 164, -3],
+            [7685, 150, -4],
+            [9245, 186, 0],
+            [30745, 161, -4],
+            [3470, 176, 5],
+            [24968, 158, -1],
+            [13867, 193, 2],
+            [29975, 167, 2],
+            [1935, 160, 0],
+            [23418, 155, 1],
+            [27720, 182, -10],
+            [33031, 155, -2],
+            [11902, 152, -6],
+            [22664, 157, -9],
+            [17675, 154, -2],
+            [33800, 150, -1],
+            [24252, 188, 0],
+            [8099, 188, -3],
+            [20360, 161, -7],
+            [9602, 151, -1],
+            [31490, 153, -5],
+            [4623, 188, -7]
+          ]
+        },
+        "equal_output": {
+          "summary": {
+            "correct": 2357,
+            "missing": 40660,
+            "extras": 11603,
+            "correct_id": 159,
+            "own": 52,
+            "own_id": 13,
+            "placement_f1": 0.0827351387401934,
+            "typed_f1": 0.005581199431349492
+          },
+          "family_counts": {
+            "arcade": [204, 4448, 1202, 30, 10, 6],
+            "bell-tower": [280, 2874, 741, 11, 3, 2],
+            "crane": [85, 393, 653, 13, 2, 2],
+            "gabled-hall": [219, 3911, 1074, 1, 0, 0],
+            "gatehouse": [185, 5684, 1112, 0, 0, 0],
+            "observatory": [272, 6382, 834, 14, 0, 0],
+            "portico": [261, 351, 1110, 23, 5, 2],
+            "sawtooth": [226, 4158, 938, 37, 25, 0],
+            "skybridge": [127, 601, 742, 8, 7, 1],
+            "terrace": [150, 198, 859, 5, 0, 0],
+            "viaduct": [254, 9476, 1441, 1, 0, 0],
+            "water-tower": [94, 2184, 897, 16, 0, 0]
+          },
+          "frame_counts": [
+            [137, 4333, 730, 6, 0, 0],
+            [67, 115, 472, 24, 10, 6],
+            [103, 2402, 417, 0, 0, 0],
+            [177, 472, 324, 11, 3, 2],
+            [108, 3123, 538, 0, 0, 0],
+            [111, 788, 536, 1, 0, 0],
+            [91, 4768, 654, 0, 0, 0],
+            [94, 916, 458, 0, 0, 0],
+            [190, 3505, 429, 14, 0, 0],
+            [82, 2877, 405, 0, 0, 0],
+            [167, 256, 448, 0, 0, 0],
+            [94, 95, 662, 23, 5, 2],
+            [110, 3928, 458, 36, 0, 0],
+            [116, 230, 480, 1, 25, 0],
+            [46, 58, 374, 3, 6, 1],
+            [81, 543, 368, 5, 1, 0],
+            [61, 120, 435, 0, 0, 0],
+            [89, 78, 424, 5, 0, 0],
+            [150, 4417, 871, 0, 0, 0],
+            [104, 5059, 570, 1, 0, 0],
+            [54, 373, 272, 0, 0, 0],
+            [31, 20, 381, 13, 2, 2],
+            [29, 58, 507, 3, 0, 0],
+            [65, 2126, 390, 13, 0, 0]
+          ],
+          "frame_registrations": [
+            [5808, 192, -1],
+            [32641, 151, -1],
+            [2312, 164, -3],
+            [7685, 150, -4],
+            [9245, 186, 0],
+            [30745, 161, -4],
+            [3470, 176, 5],
+            [24968, 158, -1],
+            [13867, 193, 2],
+            [29975, 167, 2],
+            [1935, 160, 0],
+            [23418, 155, 1],
+            [27720, 182, -10],
+            [33031, 155, -2],
+            [11902, 152, -6],
+            [22664, 157, -9],
+            [17675, 154, -2],
+            [33800, 150, -1],
+            [24252, 188, 0],
+            [8099, 188, -3],
+            [20360, 161, -7],
+            [9602, 151, -1],
+            [31490, 153, -5],
+            [4623, 188, -7]
+          ]
+        },
+        "affine_shift": {
+          "summary": {
+            "correct": 2461,
+            "missing": 40556,
+            "extras": 12518,
+            "correct_id": 159,
+            "own": 54,
+            "own_id": 13,
+            "placement_f1": 0.08486792192565004,
+            "typed_f1": 0.005483136768052969
+          },
+          "family_counts": {
+            "arcade": [210, 4442, 1284, 30, 10, 6],
+            "bell-tower": [285, 2869, 837, 11, 3, 2],
+            "crane": [86, 392, 693, 13, 2, 2],
+            "gabled-hall": [226, 3904, 1147, 1, 1, 0],
+            "gatehouse": [199, 5670, 1272, 0, 0, 0],
+            "observatory": [282, 6372, 906, 14, 0, 0],
+            "portico": [262, 350, 1126, 23, 5, 2],
+            "sawtooth": [246, 4138, 1074, 37, 25, 0],
+            "skybridge": [135, 593, 810, 8, 7, 1],
+            "terrace": [162, 186, 926, 5, 1, 0],
+            "viaduct": [271, 9459, 1517, 1, 0, 0],
+            "water-tower": [97, 2181, 926, 16, 0, 0]
+          },
+          "frame_counts": [
+            [140, 4330, 751, 6, 0, 0],
+            [70, 112, 533, 24, 10, 6],
+            [105, 2400, 462, 0, 0, 0],
+            [180, 469, 375, 11, 3, 2],
+            [110, 3121, 559, 0, 1, 0],
+            [116, 783, 588, 1, 0, 0],
+            [98, 4761, 740, 0, 0, 0],
+            [101, 909, 532, 0, 0, 0],
+            [197, 3498, 483, 14, 0, 0],
+            [85, 2874, 423, 0, 0, 0],
+            [167, 256, 455, 0, 0, 0],
+            [95, 94, 671, 23, 5, 2],
+            [128, 3910, 538, 36, 0, 0],
+            [118, 228, 536, 1, 25, 0],
+            [47, 57, 383, 3, 6, 1],
+            [88, 536, 427, 5, 1, 0],
+            [68, 113, 495, 0, 0, 0],
+            [94, 73, 431, 5, 1, 0],
+            [159, 4408, 905, 0, 0, 0],
+            [112, 5051, 612, 1, 0, 0],
+            [54, 373, 272, 0, 0, 0],
+            [32, 19, 421, 13, 2, 2],
+            [31, 56, 521, 3, 0, 0],
+            [66, 2125, 405, 13, 0, 0]
+          ],
+          "frame_registrations": [
+            [5808, 192, -1],
+            [32641, 151, -1],
+            [2312, 164, -3],
+            [7685, 150, -4],
+            [9245, 186, 0],
+            [30745, 161, -4],
+            [3470, 176, 5],
+            [24968, 158, -1],
+            [13867, 193, 2],
+            [29975, 167, 2],
+            [1935, 160, 0],
+            [23418, 155, 1],
+            [27720, 182, -10],
+            [33031, 155, -2],
+            [11902, 152, -6],
+            [22664, 157, -9],
+            [17675, 154, -2],
+            [33800, 150, -1],
+            [24252, 188, 0],
+            [8099, 188, -3],
+            [20360, 161, -7],
+            [9602, 151, -1],
+            [31490, 153, -5],
+            [4623, 188, -7]
+          ]
+        },
+        "equal_output_affine_shift": {
+          "summary": {
+            "correct": 2357,
+            "missing": 40660,
+            "extras": 11603,
+            "correct_id": 159,
+            "own": 52,
+            "own_id": 13,
+            "placement_f1": 0.0827351387401934,
+            "typed_f1": 0.005581199431349492
+          },
+          "family_counts": {
+            "arcade": [204, 4448, 1202, 30, 10, 6],
+            "bell-tower": [280, 2874, 741, 11, 3, 2],
+            "crane": [85, 393, 653, 13, 2, 2],
+            "gabled-hall": [219, 3911, 1074, 1, 0, 0],
+            "gatehouse": [185, 5684, 1112, 0, 0, 0],
+            "observatory": [272, 6382, 834, 14, 0, 0],
+            "portico": [261, 351, 1110, 23, 5, 2],
+            "sawtooth": [226, 4158, 938, 37, 25, 0],
+            "skybridge": [127, 601, 742, 8, 7, 1],
+            "terrace": [150, 198, 859, 5, 0, 0],
+            "viaduct": [254, 9476, 1441, 1, 0, 0],
+            "water-tower": [94, 2184, 897, 16, 0, 0]
+          },
+          "frame_counts": [
+            [137, 4333, 730, 6, 0, 0],
+            [67, 115, 472, 24, 10, 6],
+            [103, 2402, 417, 0, 0, 0],
+            [177, 472, 324, 11, 3, 2],
+            [108, 3123, 538, 0, 0, 0],
+            [111, 788, 536, 1, 0, 0],
+            [91, 4768, 654, 0, 0, 0],
+            [94, 916, 458, 0, 0, 0],
+            [190, 3505, 429, 14, 0, 0],
+            [82, 2877, 405, 0, 0, 0],
+            [167, 256, 448, 0, 0, 0],
+            [94, 95, 662, 23, 5, 2],
+            [110, 3928, 458, 36, 0, 0],
+            [116, 230, 480, 1, 25, 0],
+            [46, 58, 374, 3, 6, 1],
+            [81, 543, 368, 5, 1, 0],
+            [61, 120, 435, 0, 0, 0],
+            [89, 78, 424, 5, 0, 0],
+            [150, 4417, 871, 0, 0, 0],
+            [104, 5059, 570, 1, 0, 0],
+            [54, 373, 272, 0, 0, 0],
+            [31, 20, 381, 13, 2, 2],
+            [29, 58, 507, 3, 0, 0],
+            [65, 2126, 390, 13, 0, 0]
+          ],
+          "frame_registrations": [
+            [5808, 192, -1],
+            [32641, 151, -1],
+            [2312, 164, -3],
+            [7685, 150, -4],
+            [9245, 186, 0],
+            [30745, 161, -4],
+            [3470, 176, 5],
+            [24968, 158, -1],
+            [13867, 193, 2],
+            [29975, 167, 2],
+            [1935, 160, 0],
+            [23418, 155, 1],
+            [27720, 182, -10],
+            [33031, 155, -2],
+            [11902, 152, -6],
+            [22664, 157, -9],
+            [17675, 154, -2],
+            [33800, 150, -1],
+            [24252, 188, 0],
+            [8099, 188, -3],
+            [20360, 161, -7],
+            [9602, 151, -1],
+            [31490, 153, -5],
+            [4623, 188, -7]
+          ]
+        }
+      }
+    },
+    "train_constant_offset": {
+      "owner_depth": {
+        "owner_count": 40498,
+        "within_half_block": 86,
+        "median_absolute_error_blocks": 42.28260644868609,
+        "median_bias_blocks": -42.28260644868609,
+        "near_depth_pair_order": {
+          "pairs": 3816710,
+          "correct": 2684012,
+          "tied": 1011,
+          "accuracy": 0.7032266009206882
+        }
+      },
+      "builds": {
+        "ordinary": {
+          "summary": {
+            "correct": 2434,
+            "missing": 40583,
+            "extras": 12169,
+            "correct_id": 163,
+            "own": 63,
+            "own_id": 12,
+            "placement_f1": 0.08448455397431448,
+            "typed_f1": 0.0056577577230128425
+          },
+          "family_counts": {
+            "arcade": [218, 4434, 1249, 35, 7, 7],
+            "bell-tower": [282, 2872, 817, 10, 3, 0],
+            "crane": [90, 388, 667, 13, 3, 2],
+            "gabled-hall": [217, 3913, 1114, 1, 0, 0],
+            "gatehouse": [194, 5675, 1244, 5, 0, 0],
+            "observatory": [283, 6371, 868, 11, 2, 0],
+            "portico": [262, 350, 1109, 25, 28, 2],
+            "sawtooth": [237, 4147, 1056, 41, 10, 0],
+            "skybridge": [134, 594, 795, 3, 6, 1],
+            "terrace": [156, 192, 890, 3, 4, 0],
+            "viaduct": [265, 9465, 1465, 1, 0, 0],
+            "water-tower": [96, 2182, 895, 15, 0, 0]
+          },
+          "frame_counts": [
+            [140, 4330, 749, 9, 0, 0],
+            [78, 104, 500, 26, 7, 7],
+            [108, 2397, 458, 0, 0, 0],
+            [174, 475, 359, 10, 3, 0],
+            [100, 3131, 546, 0, 0, 0],
+            [117, 782, 568, 1, 0, 0],
+            [94, 4765, 726, 5, 0, 0],
+            [100, 910, 518, 0, 0, 0],
+            [203, 3492, 461, 11, 0, 0],
+            [80, 2879, 407, 0, 2, 0],
+            [164, 259, 451, 0, 23, 0],
+            [98, 91, 658, 25, 5, 2],
+            [125, 3913, 523, 38, 0, 0],
+            [112, 234, 533, 3, 10, 0],
+            [46, 58, 374, 2, 6, 1],
+            [88, 536, 421, 1, 0, 0],
+            [65, 116, 465, 0, 4, 0],
+            [91, 76, 425, 3, 0, 0],
+            [157, 4410, 876, 0, 0, 0],
+            [108, 5055, 589, 1, 0, 0],
+            [57, 370, 270, 0, 1, 0],
+            [33, 18, 397, 13, 2, 2],
+            [31, 56, 505, 3, 0, 0],
+            [65, 2126, 390, 12, 0, 0]
+          ],
+          "frame_registrations": [
+            [5818, 195, -2],
+            [32641, 152, -1],
+            [2311, 166, -4],
+            [7686, 153, -4],
+            [9245, 186, 0],
+            [30745, 161, -4],
+            [3463, 161, 9],
+            [24968, 158, -1],
+            [13867, 193, 2],
+            [29974, 166, 2],
+            [1933, 160, 0],
+            [23418, 155, 1],
+            [27720, 182, -10],
+            [33033, 156, -1],
+            [11902, 152, -6],
+            [22665, 157, -10],
+            [17676, 154, -2],
+            [33800, 150, -1],
+            [24237, 189, -1],
+            [8101, 188, -3],
+            [20360, 161, -6],
+            [9602, 151, -1],
+            [31490, 153, -5],
+            [4624, 188, -7]
+          ]
+        },
+        "equal_output": {
+          "summary": {
+            "correct": 2364,
+            "missing": 40653,
+            "extras": 11596,
+            "correct_id": 161,
+            "own": 63,
+            "own_id": 12,
+            "placement_f1": 0.08298085192270566,
+            "typed_f1": 0.005651403197781561
+          },
+          "family_counts": {
+            "arcade": [209, 4443, 1197, 35, 7, 7],
+            "bell-tower": [279, 2875, 742, 10, 3, 0],
+            "crane": [87, 391, 651, 13, 3, 2],
+            "gabled-hall": [213, 3917, 1080, 1, 0, 0],
+            "gatehouse": [184, 5685, 1113, 5, 0, 0],
+            "observatory": [279, 6375, 827, 11, 2, 0],
+            "portico": [262, 350, 1109, 25, 28, 2],
+            "sawtooth": [215, 4169, 949, 39, 10, 0],
+            "skybridge": [130, 598, 739, 3, 6, 1],
+            "terrace": [150, 198, 859, 3, 4, 0],
+            "viaduct": [260, 9470, 1435, 1, 0, 0],
+            "water-tower": [96, 2182, 895, 15, 0, 0]
+          },
+          "frame_counts": [
+            [137, 4333, 730, 9, 0, 0],
+            [72, 110, 467, 26, 7, 7],
+            [107, 2398, 413, 0, 0, 0],
+            [172, 477, 329, 10, 3, 0],
+            [100, 3131, 546, 0, 0, 0],
+            [113, 786, 534, 1, 0, 0],
+            [88, 4771, 657, 5, 0, 0],
+            [96, 914, 456, 0, 0, 0],
+            [199, 3496, 420, 11, 0, 0],
+            [80, 2879, 407, 0, 2, 0],
+            [164, 259, 451, 0, 23, 0],
+            [98, 91, 658, 25, 5, 2],
+            [106, 3932, 462, 36, 0, 0],
+            [109, 237, 487, 3, 10, 0],
+            [46, 58, 374, 2, 6, 1],
+            [84, 540, 365, 1, 0, 0],
+            [59, 122, 437, 0, 4, 0],
+            [91, 76, 422, 3, 0, 0],
+            [153, 4414, 868, 0, 0, 0],
+            [107, 5056, 567, 1, 0, 0],
+            [56, 371, 270, 0, 1, 0],
+            [31, 20, 381, 13, 2, 2],
+            [31, 56, 505, 3, 0, 0],
+            [65, 2126, 390, 12, 0, 0]
+          ],
+          "frame_registrations": [
+            [5818, 195, -2],
+            [32641, 152, -1],
+            [2311, 166, -4],
+            [7686, 153, -4],
+            [9245, 186, 0],
+            [30745, 161, -4],
+            [3463, 161, 9],
+            [24968, 158, -1],
+            [13867, 193, 2],
+            [29974, 166, 2],
+            [1933, 160, 0],
+            [23418, 155, 1],
+            [27720, 182, -10],
+            [33033, 156, -1],
+            [11902, 152, -6],
+            [22665, 157, -10],
+            [17676, 154, -2],
+            [33800, 150, -1],
+            [24237, 189, -1],
+            [8101, 188, -3],
+            [20360, 161, -6],
+            [9602, 151, -1],
+            [31490, 153, -5],
+            [4624, 188, -7]
+          ]
+        },
+        "affine_shift": {
+          "summary": {
+            "correct": 2383,
+            "missing": 40634,
+            "extras": 12220,
+            "correct_id": 153,
+            "own": 50,
+            "own_id": 12,
+            "placement_f1": 0.08271433530024297,
+            "typed_f1": 0.005310656022214509
+          },
+          "family_counts": {
+            "arcade": [206, 4446, 1261, 27, 7, 6],
+            "bell-tower": [279, 2875, 820, 10, 3, 1],
+            "crane": [84, 394, 673, 13, 2, 2],
+            "gabled-hall": [217, 3913, 1114, 1, 0, 0],
+            "gatehouse": [192, 5677, 1246, 0, 0, 0],
+            "observatory": [282, 6372, 869, 11, 0, 0],
+            "portico": [261, 351, 1110, 25, 5, 2],
+            "sawtooth": [236, 4148, 1057, 40, 27, 0],
+            "skybridge": [120, 608, 809, 8, 6, 1],
+            "terrace": [154, 194, 892, 3, 0, 0],
+            "viaduct": [258, 9472, 1472, 0, 0, 0],
+            "water-tower": [94, 2184, 897, 15, 0, 0]
+          },
+          "frame_counts": [
+            [133, 4337, 756, 2, 0, 0],
+            [73, 109, 505, 25, 7, 6],
+            [106, 2399, 460, 0, 1, 0],
+            [173, 476, 360, 10, 2, 1],
+            [100, 3131, 546, 0, 0, 0],
+            [117, 782, 568, 1, 0, 0],
+            [92, 4767, 728, 0, 0, 0],
+            [100, 910, 518, 0, 0, 0],
+            [203, 3492, 461, 11, 0, 0],
+            [79, 2880, 408, 0, 0, 0],
+            [163, 260, 452, 0, 0, 0],
+            [98, 91, 658, 25, 5, 2],
+            [125, 3913, 523, 38, 0, 0],
+            [111, 235, 534, 2, 27, 0],
+            [46, 58, 374, 2, 6, 1],
+            [74, 550, 435, 6, 0, 0],
+            [63, 118, 467, 0, 0, 0],
+            [91, 76, 425, 3, 0, 0],
+            [153, 4414, 880, 0, 0, 0],
+            [105, 5058, 592, 0, 0, 0],
+            [51, 376, 276, 0, 0, 0],
+            [33, 18, 397, 13, 2, 2],
+            [31, 56, 505, 3, 0, 0],
+            [63, 2128, 392, 12, 0, 0]
+          ],
+          "frame_registrations": [
+            [5808, 192, -1],
+            [32641, 151, -1],
+            [2312, 164, -3],
+            [7685, 150, -4],
+            [9245, 186, 0],
+            [30745, 161, -4],
+            [3470, 176, 5],
+            [24968, 158, -1],
+            [13867, 193, 2],
+            [29975, 167, 2],
+            [1935, 160, 0],
+            [23418, 155, 1],
+            [27720, 182, -10],
+            [33031, 155, -2],
+            [11902, 152, -6],
+            [22664, 157, -9],
+            [17675, 154, -2],
+            [33800, 150, -1],
+            [24252, 188, 0],
+            [8099, 188, -3],
+            [20360, 161, -7],
+            [9602, 151, -1],
+            [31490, 153, -5],
+            [4623, 188, -7]
+          ]
+        },
+        "equal_output_affine_shift": {
+          "summary": {
+            "correct": 2319,
+            "missing": 40698,
+            "extras": 11641,
+            "correct_id": 151,
+            "own": 48,
+            "own_id": 12,
+            "placement_f1": 0.0814012671779841,
+            "typed_f1": 0.005300384365621216
+          },
+          "family_counts": {
+            "arcade": [199, 4453, 1207, 27, 7, 6],
+            "bell-tower": [275, 2879, 746, 10, 2, 1],
+            "crane": [82, 396, 656, 13, 2, 2],
+            "gabled-hall": [213, 3917, 1080, 1, 0, 0],
+            "gatehouse": [183, 5686, 1114, 0, 0, 0],
+            "observatory": [278, 6376, 828, 11, 0, 0],
+            "portico": [261, 351, 1110, 25, 5, 2],
+            "sawtooth": [214, 4170, 950, 38, 26, 0],
+            "skybridge": [114, 614, 755, 8, 6, 1],
+            "terrace": [149, 199, 860, 3, 0, 0],
+            "viaduct": [257, 9473, 1438, 0, 0, 0],
+            "water-tower": [94, 2184, 897, 15, 0, 0]
+          },
+          "frame_counts": [
+            [129, 4341, 738, 2, 0, 0],
+            [70, 112, 469, 25, 7, 6],
+            [103, 2402, 417, 0, 0, 0],
+            [172, 477, 329, 10, 2, 1],
+            [100, 3131, 546, 0, 0, 0],
+            [113, 786, 534, 1, 0, 0],
+            [87, 4772, 658, 0, 0, 0],
+            [96, 914, 456, 0, 0, 0],
+            [199, 3496, 420, 11, 0, 0],
+            [79, 2880, 408, 0, 0, 0],
+            [163, 260, 452, 0, 0, 0],
+            [98, 91, 658, 25, 5, 2],
+            [106, 3932, 462, 36, 0, 0],
+            [108, 238, 488, 2, 26, 0],
+            [46, 58, 374, 2, 6, 1],
+            [68, 556, 381, 6, 0, 0],
+            [58, 123, 438, 0, 0, 0],
+            [91, 76, 422, 3, 0, 0],
+            [153, 4414, 868, 0, 0, 0],
+            [104, 5059, 570, 0, 0, 0],
+            [51, 376, 275, 0, 0, 0],
+            [31, 20, 381, 13, 2, 2],
+            [31, 56, 505, 3, 0, 0],
+            [63, 2128, 392, 12, 0, 0]
+          ],
+          "frame_registrations": [
+            [5808, 192, -1],
+            [32641, 151, -1],
+            [2312, 164, -3],
+            [7685, 150, -4],
+            [9245, 186, 0],
+            [30745, 161, -4],
+            [3470, 176, 5],
+            [24968, 158, -1],
+            [13867, 193, 2],
+            [29975, 167, 2],
+            [1935, 160, 0],
+            [23418, 155, 1],
+            [27720, 182, -10],
+            [33031, 155, -2],
+            [11902, 152, -6],
+            [22664, 157, -9],
+            [17675, 154, -2],
+            [33800, 150, -1],
+            [24252, 188, 0],
+            [8099, 188, -3],
+            [20360, 161, -7],
+            [9602, 151, -1],
+            [31490, 153, -5],
+            [4623, 188, -7]
+          ]
+        }
+      }
+    },
+    "source_ridge_offset": {
+      "owner_depth": {
+        "owner_count": 40498,
+        "within_half_block": 79,
+        "median_absolute_error_blocks": 42.49203792818852,
+        "median_bias_blocks": -42.49203792818852,
+        "near_depth_pair_order": {
+          "pairs": 3816710,
+          "correct": 2684012,
+          "tied": 1011,
+          "accuracy": 0.7032266009206882
+        }
+      },
+      "builds": {
+        "ordinary": {
+          "summary": {
+            "correct": 2419,
+            "missing": 40598,
+            "extras": 11680,
+            "correct_id": 128,
+            "own": 65,
+            "own_id": 6,
+            "placement_f1": 0.08470481126129281,
+            "typed_f1": 0.004482106590097346
+          },
+          "family_counts": {
+            "arcade": [230, 4422, 1176, 13, 13, 0],
+            "bell-tower": [284, 2870, 737, 7, 2, 0],
+            "crane": [93, 385, 656, 12, 4, 2],
+            "gabled-hall": [216, 3914, 1122, 0, 0, 0],
+            "gatehouse": [179, 5690, 1118, 0, 0, 0],
+            "observatory": [272, 6382, 868, 12, 0, 0],
+            "portico": [270, 342, 1113, 24, 35, 2],
+            "sawtooth": [220, 4164, 944, 32, 0, 0],
+            "skybridge": [131, 597, 756, 8, 9, 2],
+            "terrace": [159, 189, 850, 3, 2, 0],
+            "viaduct": [270, 9460, 1425, 1, 0, 0],
+            "water-tower": [95, 2183, 915, 16, 0, 0]
+          },
+          "frame_counts": [
+            [142, 4328, 725, 5, 0, 0],
+            [88, 94, 451, 8, 13, 0],
+            [113, 2392, 407, 0, 0, 0],
+            [171, 478, 330, 7, 2, 0],
+            [106, 3125, 585, 0, 0, 0],
+            [110, 789, 537, 0, 0, 0],
+            [91, 4768, 654, 0, 0, 0],
+            [88, 922, 464, 0, 0, 0],
+            [193, 3502, 426, 12, 0, 0],
+            [79, 2880, 442, 0, 0, 0],
+            [174, 249, 445, 0, 29, 0],
+            [96, 93, 668, 24, 6, 2],
+            [116, 3922, 452, 30, 0, 0],
+            [104, 242, 492, 2, 0, 0],
+            [47, 57, 391, 4, 7, 2],
+            [84, 540, 365, 4, 2, 0],
+            [69, 112, 427, 0, 2, 0],
+            [90, 77, 423, 3, 0, 0],
+            [159, 4408, 862, 0, 0, 0],
+            [111, 5052, 563, 1, 0, 0],
+            [55, 372, 282, 0, 0, 0],
+            [38, 13, 374, 12, 4, 2],
+            [29, 58, 508, 3, 0, 0],
+            [66, 2125, 407, 13, 0, 0]
+          ],
+          "frame_registrations": [
+            [5807, 191, -1],
+            [32645, 150, 0],
+            [2312, 164, -3],
+            [7686, 153, -4],
+            [9239, 181, -1],
+            [30744, 163, -4],
+            [3469, 176, 7],
+            [24969, 156, -1],
+            [13863, 195, 2],
+            [29975, 167, 2],
+            [1933, 159, 0],
+            [23418, 155, 1],
+            [27720, 182, -9],
+            [33033, 157, -1],
+            [11902, 152, -6],
+            [22666, 156, -9],
+            [17679, 155, -3],
+            [33800, 150, -1],
+            [24252, 188, -1],
+            [8101, 188, -3],
+            [20360, 161, -7],
+            [9602, 151, -1],
+            [31490, 153, -5],
+            [4623, 188, -7]
+          ]
+        },
+        "equal_output": {
+          "summary": {
+            "correct": 2410,
+            "missing": 40607,
+            "extras": 11550,
+            "correct_id": 128,
+            "own": 64,
+            "own_id": 6,
+            "placement_f1": 0.08459553855064324,
+            "typed_f1": 0.004493041051652421
+          },
+          "family_counts": {
+            "arcade": [230, 4422, 1176, 13, 13, 0],
+            "bell-tower": [284, 2870, 737, 7, 2, 0],
+            "crane": [93, 385, 645, 12, 4, 2],
+            "gabled-hall": [214, 3916, 1079, 0, 0, 0],
+            "gatehouse": [179, 5690, 1118, 0, 0, 0],
+            "observatory": [269, 6385, 837, 12, 0, 0],
+            "portico": [267, 345, 1104, 24, 34, 2],
+            "sawtooth": [220, 4164, 944, 32, 0, 0],
+            "skybridge": [131, 597, 738, 8, 9, 2],
+            "terrace": [159, 189, 850, 3, 2, 0],
+            "viaduct": [270, 9460, 1425, 1, 0, 0],
+            "water-tower": [94, 2184, 897, 16, 0, 0]
+          },
+          "frame_counts": [
+            [142, 4328, 725, 5, 0, 0],
+            [88, 94, 451, 8, 13, 0],
+            [113, 2392, 407, 0, 0, 0],
+            [171, 478, 330, 7, 2, 0],
+            [104, 3127, 542, 0, 0, 0],
+            [110, 789, 537, 0, 0, 0],
+            [91, 4768, 654, 0, 0, 0],
+            [88, 922, 464, 0, 0, 0],
+            [193, 3502, 426, 12, 0, 0],
+            [76, 2883, 411, 0, 0, 0],
+            [173, 250, 442, 0, 29, 0],
+            [94, 95, 662, 24, 5, 2],
+            [116, 3922, 452, 30, 0, 0],
+            [104, 242, 492, 2, 0, 0],
+            [47, 57, 373, 4, 7, 2],
+            [84, 540, 365, 4, 2, 0],
+            [69, 112, 427, 0, 2, 0],
+            [90, 77, 423, 3, 0, 0],
+            [159, 4408, 862, 0, 0, 0],
+            [111, 5052, 563, 1, 0, 0],
+            [55, 372, 271, 0, 0, 0],
+            [38, 13, 374, 12, 4, 2],
+            [29, 58, 507, 3, 0, 0],
+            [65, 2126, 390, 13, 0, 0]
+          ],
+          "frame_registrations": [
+            [5807, 191, -1],
+            [32645, 150, 0],
+            [2312, 164, -3],
+            [7686, 153, -4],
+            [9239, 181, -1],
+            [30744, 163, -4],
+            [3469, 176, 7],
+            [24969, 156, -1],
+            [13863, 195, 2],
+            [29975, 167, 2],
+            [1933, 159, 0],
+            [23418, 155, 1],
+            [27720, 182, -9],
+            [33033, 157, -1],
+            [11902, 152, -6],
+            [22666, 156, -9],
+            [17679, 155, -3],
+            [33800, 150, -1],
+            [24252, 188, -1],
+            [8101, 188, -3],
+            [20360, 161, -7],
+            [9602, 151, -1],
+            [31490, 153, -5],
+            [4623, 188, -7]
+          ]
+        },
+        "affine_shift": {
+          "summary": {
+            "correct": 2251,
+            "missing": 40766,
+            "extras": 11848,
+            "correct_id": 116,
+            "own": 42,
+            "own_id": 7,
+            "placement_f1": 0.07882204636179004,
+            "typed_f1": 0.004061909097275719
+          },
+          "family_counts": {
+            "arcade": [182, 4470, 1224, 3, 0, 0],
+            "bell-tower": [278, 2876, 743, 12, 3, 1],
+            "crane": [93, 385, 656, 12, 4, 2],
+            "gabled-hall": [209, 3921, 1129, 0, 0, 0],
+            "gatehouse": [177, 5692, 1120, 0, 0, 0],
+            "observatory": [260, 6394, 880, 9, 0, 0],
+            "portico": [254, 358, 1129, 24, 6, 2],
+            "sawtooth": [212, 4172, 952, 32, 21, 0],
+            "skybridge": [89, 639, 798, 4, 8, 2],
+            "terrace": [138, 210, 871, 3, 0, 0],
+            "viaduct": [264, 9466, 1431, 1, 0, 0],
+            "water-tower": [95, 2183, 915, 16, 0, 0]
+          },
+          "frame_counts": [
+            [136, 4334, 731, 0, 0, 0],
+            [46, 136, 493, 3, 0, 0],
+            [113, 2392, 407, 0, 0, 0],
+            [165, 484, 336, 12, 3, 1],
+            [101, 3130, 590, 0, 0, 0],
+            [108, 791, 539, 0, 0, 0],
+            [90, 4769, 655, 0, 0, 0],
+            [87, 923, 465, 0, 0, 0],
+            [181, 3514, 438, 9, 0, 0],
+            [79, 2880, 442, 0, 0, 0],
+            [158, 265, 461, 0, 0, 0],
+            [96, 93, 668, 24, 6, 2],
+            [112, 3926, 456, 31, 0, 0],
+            [100, 246, 496, 1, 21, 0],
+            [47, 57, 391, 4, 7, 2],
+            [42, 582, 407, 0, 1, 0],
+            [48, 133, 448, 0, 0, 0],
+            [90, 77, 423, 3, 0, 0],
+            [154, 4413, 867, 0, 0, 0],
+            [110, 5053, 564, 1, 0, 0],
+            [55, 372, 282, 0, 0, 0],
+            [38, 13, 374, 12, 4, 2],
+            [29, 58, 508, 3, 0, 0],
+            [66, 2125, 407, 13, 0, 0]
+          ],
+          "frame_registrations": [
+            [5808, 192, -1],
+            [32641, 151, -1],
+            [2312, 164, -3],
+            [7685, 150, -4],
+            [9245, 186, 0],
+            [30745, 161, -4],
+            [3470, 176, 5],
+            [24968, 158, -1],
+            [13867, 193, 2],
+            [29975, 167, 2],
+            [1935, 160, 0],
+            [23418, 155, 1],
+            [27720, 182, -10],
+            [33031, 155, -2],
+            [11902, 152, -6],
+            [22664, 157, -9],
+            [17675, 154, -2],
+            [33800, 150, -1],
+            [24252, 188, 0],
+            [8099, 188, -3],
+            [20360, 161, -7],
+            [9602, 151, -1],
+            [31490, 153, -5],
+            [4623, 188, -7]
+          ]
+        },
+        "equal_output_affine_shift": {
+          "summary": {
+            "correct": 2242,
+            "missing": 40775,
+            "extras": 11718,
+            "correct_id": 116,
+            "own": 41,
+            "own_id": 7,
+            "placement_f1": 0.07869842217034943,
+            "typed_f1": 0.004071818453060007
+          },
+          "family_counts": {
+            "arcade": [182, 4470, 1224, 3, 0, 0],
+            "bell-tower": [278, 2876, 743, 12, 3, 1],
+            "crane": [93, 385, 645, 12, 4, 2],
+            "gabled-hall": [207, 3923, 1086, 0, 0, 0],
+            "gatehouse": [177, 5692, 1120, 0, 0, 0],
+            "observatory": [257, 6397, 849, 9, 0, 0],
+            "portico": [251, 361, 1120, 24, 5, 2],
+            "sawtooth": [212, 4172, 952, 32, 21, 0],
+            "skybridge": [89, 639, 780, 4, 8, 2],
+            "terrace": [138, 210, 871, 3, 0, 0],
+            "viaduct": [264, 9466, 1431, 1, 0, 0],
+            "water-tower": [94, 2184, 897, 16, 0, 0]
+          },
+          "frame_counts": [
+            [136, 4334, 731, 0, 0, 0],
+            [46, 136, 493, 3, 0, 0],
+            [113, 2392, 407, 0, 0, 0],
+            [165, 484, 336, 12, 3, 1],
+            [99, 3132, 547, 0, 0, 0],
+            [108, 791, 539, 0, 0, 0],
+            [90, 4769, 655, 0, 0, 0],
+            [87, 923, 465, 0, 0, 0],
+            [181, 3514, 438, 9, 0, 0],
+            [76, 2883, 411, 0, 0, 0],
+            [157, 266, 458, 0, 0, 0],
+            [94, 95, 662, 24, 5, 2],
+            [112, 3926, 456, 31, 0, 0],
+            [100, 246, 496, 1, 21, 0],
+            [47, 57, 373, 4, 7, 2],
+            [42, 582, 407, 0, 1, 0],
+            [48, 133, 448, 0, 0, 0],
+            [90, 77, 423, 3, 0, 0],
+            [154, 4413, 867, 0, 0, 0],
+            [110, 5053, 564, 1, 0, 0],
+            [55, 372, 271, 0, 0, 0],
+            [38, 13, 374, 12, 4, 2],
+            [29, 58, 507, 3, 0, 0],
+            [65, 2126, 390, 13, 0, 0]
+          ],
+          "frame_registrations": [
+            [5808, 192, -1],
+            [32641, 151, -1],
+            [2312, 164, -3],
+            [7685, 150, -4],
+            [9245, 186, 0],
+            [30745, 161, -4],
+            [3470, 176, 5],
+            [24968, 158, -1],
+            [13867, 193, 2],
+            [29975, 167, 2],
+            [1935, 160, 0],
+            [23418, 155, 1],
+            [27720, 182, -10],
+            [33031, 155, -2],
+            [11902, 152, -6],
+            [22664, 157, -9],
+            [17675, 154, -2],
+            [33800, 150, -1],
+            [24252, 188, 0],
+            [8099, 188, -3],
+            [20360, 161, -7],
+            [9602, 151, -1],
+            [31490, 153, -5],
+            [4623, 188, -7]
+          ]
+        }
+      }
+    }
+  }
+}

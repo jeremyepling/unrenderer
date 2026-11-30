@@ -1,0 +1,391 @@
+{
+  "transfer_scores_sha256": "f8203b7ad0135bdb75e382cfc6caac72a2d539eac630c513dad03a306847185c",
+  "code_sha256": "a652b44e5cba2736756dc8385fc82d11102bb53d0ad830c521d9fec70b01070e",
+  "selected_frames": 5,
+  "full_panel_frames": 24,
+  "modes": {
+    "equal_output": {
+      "retained": 4,
+      "losses": {
+        "coordinate_absent": 5,
+        "different_owner_evidence": 4
+      },
+      "gains": {
+        "different_owner_evidence": 1,
+        "coordinate_absent": 1
+      },
+      "frames": [
+        {
+          "id": "front-085-arcade-full-noon",
+          "family": "arcade",
+          "retained_xyz": [],
+          "lost": [
+            {
+              "xyz": [
+                32656,
+                147,
+                -2
+              ],
+              "truth_id": "minecraft:bricks",
+              "reason_in_other_arm": "coordinate_absent",
+              "other_winning_id": null
+            },
+            {
+              "xyz": [
+                32656,
+                149,
+                -4
+              ],
+              "truth_id": "minecraft:bricks",
+              "reason_in_other_arm": "coordinate_absent",
+              "other_winning_id": null
+            },
+            {
+              "xyz": [
+                32656,
+                149,
+                -3
+              ],
+              "truth_id": "minecraft:bricks",
+              "reason_in_other_arm": "different_owner_evidence",
+              "other_winning_id": "minecraft:waxed_oxidized_cut_copper"
+            },
+            {
+              "xyz": [
+                32656,
+                149,
+                -2
+              ],
+              "truth_id": "minecraft:bricks",
+              "reason_in_other_arm": "different_owner_evidence",
+              "other_winning_id": "minecraft:tuff"
+            },
+            {
+              "xyz": [
+                32656,
+                149,
+                -1
+              ],
+              "truth_id": "minecraft:bricks",
+              "reason_in_other_arm": "different_owner_evidence",
+              "other_winning_id": "minecraft:tuff"
+            },
+            {
+              "xyz": [
+                32656,
+                149,
+                0
+              ],
+              "truth_id": "minecraft:bricks",
+              "reason_in_other_arm": "coordinate_absent",
+              "other_winning_id": null
+            }
+          ],
+          "gained": []
+        },
+        {
+          "id": "front-020-bell-tower-full-noon",
+          "family": "bell-tower",
+          "retained_xyz": [],
+          "lost": [
+            {
+              "xyz": [
+                7680,
+                145,
+                0
+              ],
+              "truth_id": "minecraft:calcite",
+              "reason_in_other_arm": "coordinate_absent",
+              "other_winning_id": null
+            },
+            {
+              "xyz": [
+                7681,
+                145,
+                0
+              ],
+              "truth_id": "minecraft:calcite",
+              "reason_in_other_arm": "coordinate_absent",
+              "other_winning_id": null
+            }
+          ],
+          "gained": []
+        },
+        {
+          "id": "front-061-portico-full-noon",
+          "family": "portico",
+          "retained_xyz": [
+            [
+              23433,
+              146,
+              2
+            ],
+            [
+              23435,
+              146,
+              2
+            ]
+          ],
+          "lost": [],
+          "gained": []
+        },
+        {
+          "id": "front-031-skybridge-full-noon",
+          "family": "skybridge",
+          "retained_xyz": [
+            [
+              11914,
+              148,
+              -1
+            ]
+          ],
+          "lost": [],
+          "gained": [
+            {
+              "xyz": [
+                11914,
+                151,
+                -1
+              ],
+              "truth_id": "minecraft:calcite",
+              "reason_in_other_arm": "different_owner_evidence",
+              "other_winning_id": "minecraft:tuff"
+            }
+          ]
+        },
+        {
+          "id": "front-025-crane-full-noon",
+          "family": "crane",
+          "retained_xyz": [
+            [
+              9601,
+              149,
+              0
+            ]
+          ],
+          "lost": [
+            {
+              "xyz": [
+                9602,
+                150,
+                0
+              ],
+              "truth_id": "minecraft:spruce_planks",
+              "reason_in_other_arm": "different_owner_evidence",
+              "other_winning_id": "minecraft:cherry_planks"
+            }
+          ],
+          "gained": [
+            {
+              "xyz": [
+                9603,
+                151,
+                -3
+              ],
+              "truth_id": "minecraft:spruce_planks",
+              "reason_in_other_arm": "coordinate_absent",
+              "other_winning_id": null
+            }
+          ]
+        }
+      ]
+    },
+    "equal_output_affine_shift": {
+      "retained": 4,
+      "losses": {
+        "coordinate_absent": 8,
+        "different_owner_evidence": 1
+      },
+      "gains": {
+        "different_owner_evidence": 2,
+        "coordinate_absent": 1
+      },
+      "frames": [
+        {
+          "id": "front-085-arcade-full-noon",
+          "family": "arcade",
+          "retained_xyz": [],
+          "lost": [
+            {
+              "xyz": [
+                32656,
+                147,
+                -2
+              ],
+              "truth_id": "minecraft:bricks",
+              "reason_in_other_arm": "coordinate_absent",
+              "other_winning_id": null
+            },
+            {
+              "xyz": [
+                32656,
+                149,
+                -4
+              ],
+              "truth_id": "minecraft:bricks",
+              "reason_in_other_arm": "coordinate_absent",
+              "other_winning_id": null
+            },
+            {
+              "xyz": [
+                32656,
+                149,
+                -3
+              ],
+              "truth_id": "minecraft:bricks",
+              "reason_in_other_arm": "coordinate_absent",
+              "other_winning_id": null
+            },
+            {
+              "xyz": [
+                32656,
+                149,
+                -2
+              ],
+              "truth_id": "minecraft:bricks",
+              "reason_in_other_arm": "coordinate_absent",
+              "other_winning_id": null
+            },
+            {
+              "xyz": [
+                32656,
+                149,
+                -1
+              ],
+              "truth_id": "minecraft:bricks",
+              "reason_in_other_arm": "coordinate_absent",
+              "other_winning_id": null
+            },
+            {
+              "xyz": [
+                32656,
+                149,
+                0
+              ],
+              "truth_id": "minecraft:bricks",
+              "reason_in_other_arm": "coordinate_absent",
+              "other_winning_id": null
+            }
+          ],
+          "gained": []
+        },
+        {
+          "id": "front-020-bell-tower-full-noon",
+          "family": "bell-tower",
+          "retained_xyz": [],
+          "lost": [
+            {
+              "xyz": [
+                7680,
+                145,
+                0
+              ],
+              "truth_id": "minecraft:calcite",
+              "reason_in_other_arm": "coordinate_absent",
+              "other_winning_id": null
+            },
+            {
+              "xyz": [
+                7681,
+                145,
+                0
+              ],
+              "truth_id": "minecraft:calcite",
+              "reason_in_other_arm": "coordinate_absent",
+              "other_winning_id": null
+            }
+          ],
+          "gained": [
+            {
+              "xyz": [
+                7682,
+                145,
+                0
+              ],
+              "truth_id": "minecraft:calcite",
+              "reason_in_other_arm": "different_owner_evidence",
+              "other_winning_id": "minecraft:calcite"
+            }
+          ]
+        },
+        {
+          "id": "front-061-portico-full-noon",
+          "family": "portico",
+          "retained_xyz": [
+            [
+              23433,
+              146,
+              2
+            ],
+            [
+              23435,
+              146,
+              2
+            ]
+          ],
+          "lost": [],
+          "gained": []
+        },
+        {
+          "id": "front-031-skybridge-full-noon",
+          "family": "skybridge",
+          "retained_xyz": [
+            [
+              11914,
+              148,
+              -1
+            ]
+          ],
+          "lost": [],
+          "gained": [
+            {
+              "xyz": [
+                11914,
+                151,
+                -1
+              ],
+              "truth_id": "minecraft:calcite",
+              "reason_in_other_arm": "different_owner_evidence",
+              "other_winning_id": "minecraft:tuff"
+            }
+          ]
+        },
+        {
+          "id": "front-025-crane-full-noon",
+          "family": "crane",
+          "retained_xyz": [
+            [
+              9601,
+              149,
+              0
+            ]
+          ],
+          "lost": [
+            {
+              "xyz": [
+                9602,
+                150,
+                0
+              ],
+              "truth_id": "minecraft:spruce_planks",
+              "reason_in_other_arm": "different_owner_evidence",
+              "other_winning_id": "minecraft:cherry_planks"
+            }
+          ],
+          "gained": [
+            {
+              "xyz": [
+                9603,
+                151,
+                -3
+              ],
+              "truth_id": "minecraft:spruce_planks",
+              "reason_in_other_arm": "coordinate_absent",
+              "other_winning_id": null
+            }
+          ]
+        }
+      ]
+    }
+  }
+}

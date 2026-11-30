@@ -2,6 +2,8 @@
 
 The pooled-feature calibrator improved photographed placement on both camera-relative holdouts when each build could receive one integer translation. It recovered 70 more photographed owners on the primary fold and 139 on the secondary fold at equal output counts. With the original affine translation fixed, it gained seven on primary and lost 82 on secondary. Keep the frozen affine comparator for fixed-coordinate placement.
 
+The unchanged ridge lost exact photographed IDs at equal output counts on the subsequent Front 100 transfer. [Front 100 results](FRONT100_TRANSFER.md)
+
 The calibrator predicts one metric forward-depth offset per image. Its nine inputs are the camera-minus-affine foreground median, affine foreground median and interquartile range, fraction at the far affine limit, inner 10–90% height and width of predicted foreground, and three whitened components of the foreground-area-weighted V2 encoder embedding. The target is the median across photographed owners of truth minus the owner's median affine depth. Fit the scaler, PCA, ridge regression and 5th-to-95th-percentile offset bounds on the 48 camera-relative training images from 24 families. The standardized ridge penalty is 0.25. A constant control uses the same training target mean, −0.408 blocks. Camera pose, rays, material logits, confidence, foreground and decoding are shared.
 
 In six fixed family-grouped training-only folds, all fitted transformations were rebuilt within each fold. Mean absolute error for the median offset target was 2.393 blocks for ridge, 2.658 for no correction, 2.700 for the training constant, and 2.769 for the historical one-feature fit. The choices were frozen before held-out scoring.
