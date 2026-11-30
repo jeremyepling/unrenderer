@@ -34,3 +34,7 @@ python -m evaluation.training_report --root $dataRoot --snapshot datasets/pilot-
 ```
 
 The trainer defaults to CPU, one-epoch reporting and checkpoints at the existing `--track` milestones. Reports default to one CPU worker. Several workers can speed up larger reports, and a single worker avoids process startup on small reports.
+
+## Review local dataset screenshots
+
+Open the [local review desk guide](evaluation/dataset_review/README.md) to rate screenshot plausibility and depth, resume a review, or export judgments for analysis. From this checkout on the dataset PC, run `python -m evaluation.dataset_review` and visit `http://127.0.0.1:8765/`.

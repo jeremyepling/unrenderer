@@ -1,0 +1,585 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Dataset review · Unrenderer</title>
+  <style>
+    :root {
+      color-scheme: dark;
+      --page: #121619;
+      --panel: #1a2024;
+      --surface: #232c32;
+      --border: #364249;
+      --text: #edf2f3;
+      --muted: #a9b9bf;
+      --accent: #9ce5c8;
+      --accent-ink: #112c25;
+      --warning: #ffd292;
+      --danger: #ffaca8;
+      font: 14px/1.4 "Segoe UI", system-ui, sans-serif;
+    }
+    * { box-sizing: border-box; }
+    body { margin: 0; background: var(--page); color: var(--text); }
+    button, select, textarea { font: inherit; }
+    button, select, .button {
+      border: 1px solid var(--border); border-radius: 6px; color: var(--text); background: var(--surface);
+      padding: 6px 10px;
+    }
+    button, select, .button { cursor: pointer; }
+    button:disabled { opacity: .45; cursor: default; }
+    button:hover:not(:disabled), .button:hover { border-color: var(--accent); }
+    :focus-visible { outline: 2px solid var(--accent); outline-offset: 2px; }
+    [hidden] { display: none !important; }
+    h1, p { margin: 0; }
+    main { max-width: 1840px; margin: auto; padding: 12px 22px 16px; }
+    header, .toolbar, .pager, .card-meta, .zoom-head {
+      display: flex; align-items: center; justify-content: space-between; gap: 10px;
+    }
+    header { align-items: end; margin-bottom: 8px; }
+    .title { min-width: 0; }
+    h1 { font-size: clamp(23px, 2vw, 29px); font-weight: 680; line-height: 1.12; letter-spacing: -.04em; }
+    #dataset { margin-top: 2px; color: var(--muted); overflow: hidden; text-overflow: ellipsis; white-space: nowrap; font-size: 12px; }
+    .summary { display: flex; align-items: center; gap: 14px; flex-shrink: 0; }
+    .progress-text { display: block; text-align: right; font-weight: 650; font-variant-numeric: tabular-nums; }
+    progress { display: block; width: 150px; height: 6px; margin-top: 5px; accent-color: var(--accent); }
+    .button { display: inline-flex; align-items: center; text-decoration: none; white-space: nowrap; }
+    .export { background: var(--accent); color: var(--accent-ink); border-color: var(--accent); font-weight: 700; }
+    .export:hover { background: #c6f6e3; }
+    .guidance {
+      display: flex; gap: 7px 16px; flex-wrap: wrap; border-left: 2px solid var(--accent);
+      background: var(--panel); color: var(--muted); padding: 5px 9px; margin-bottom: 7px; font-size: 12px;
+    }
+    .guidance strong { color: var(--text); font-weight: 650; }
+    .toolbar { flex-wrap: wrap; margin-bottom: 7px; }
+    .filters { display: flex; flex-wrap: wrap; align-items: end; gap: 7px; }
+    .filters label { display: grid; gap: 2px; color: var(--muted); font-size: 11px; }
+    select { color: var(--text); max-width: 175px; min-width: 100px; font-size: 13px; padding: 3px 7px; }
+    .pager { color: var(--muted); white-space: nowrap; gap: 7px; }
+    .pager button { padding: 4px 8px; }
+    .range { min-width: 76px; text-align: center; font-variant-numeric: tabular-nums; }
+    .review-tools { display: flex; flex-wrap: wrap; align-items: center; gap: 7px 15px; }
+    #save-status { color: var(--muted); font-size: 12px; }
+    #save-status.failure { color: var(--danger); }
+    #retry { color: var(--danger); padding: 3px 7px; }
+    .grid { display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); gap: 10px; }
+    .card {
+      min-width: 0; border: 1px solid var(--border); border-radius: 9px; overflow: hidden;
+      background: var(--panel);
+    }
+    .card.active { border-color: var(--accent); box-shadow: 0 0 0 1px var(--accent); }
+    .thumbnail {
+      display: grid; position: relative; width: 100%; aspect-ratio: 16 / 9; border: 0;
+      border-radius: 0; padding: 0; background: #0b0e10; overflow: hidden; line-height: 1;
+    }
+    .thumbnail:focus-visible { outline-offset: -3px; }
+    .thumbnail img { width: 100%; height: 100%; object-fit: contain; min-height: 0; }
+    .zoom-badge {
+      position: absolute; top: 6px; right: 6px; padding: 5px 7px; color: #fff;
+      background: #15191de8; border-radius: 4px; font-size: 11px; line-height: 1.15;
+    }
+    .image-error { position: absolute; inset: 0; display: grid; place-items: center; color: var(--danger); }
+    .card-body { padding: 5px 8px 7px; }
+    .card-meta { min-height: 16px; align-items: baseline; }
+    .frame-label { min-width: 0; overflow: hidden; text-overflow: ellipsis; white-space: nowrap; }
+    .frame-id { font-size: 12px; font-weight: 700; }
+    .state { color: var(--muted); font-size: 11px; font-weight: 600; flex-shrink: 0; }
+    .state.complete { color: var(--accent); }
+    .state.revisit { color: var(--warning); }
+    .state.error { color: var(--danger); }
+    .suggestion {
+      display: -webkit-box; -webkit-box-orient: vertical; -webkit-line-clamp: 2; overflow: hidden;
+      min-height: 28px; color: var(--muted); font-size: 11px; line-height: 14px; margin-bottom: 4px;
+    }
+    .suggestion strong { color: var(--text); font-weight: 625; }
+    .questions { display: grid; gap: 3px; }
+    .question { display: grid; grid-template-columns: 63px minmax(0, 1fr); align-items: center; gap: 4px; }
+    .question-label { font-size: 11px; font-weight: 650; color: var(--muted); }
+    .options { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 3px; }
+    .option {
+      display: flex; gap: 3px; align-items: center; justify-content: center;
+      padding: 2px; font-size: clamp(10px, .8vw, 12px); line-height: 1.25; min-height: 23px;
+    }
+    .option[aria-pressed="true"] { color: var(--accent-ink); background: var(--accent); border-color: var(--accent); font-weight: 700; }
+    .option[data-value="revisit"][aria-pressed="true"] { color: #35240d; background: var(--warning); border-color: var(--warning); }
+    .option kbd { display: none; }
+    .card.active .option kbd { display: inline; }
+    kbd { font: inherit; font-size: 10px; color: var(--muted); }
+    .option[aria-pressed="true"] kbd { color: inherit; }
+    textarea {
+      display: block; width: 100%; height: 26px; min-height: 26px; resize: vertical; margin-top: 4px;
+      padding: 4px 6px; border-radius: 5px; border: 1px solid var(--border); background: var(--page);
+      color: var(--text); line-height: 1.3; font-size: 12px;
+    }
+    .footer { display: flex; align-items: center; justify-content: space-between; gap: 8px; margin-top: 10px; }
+    .keys { color: var(--muted); font-size: 12px; }
+    .keys kbd { padding: 1px 3px; border: 1px solid var(--border); background: var(--panel); border-radius: 3px; color: var(--text); }
+    .empty { margin-top: 12px; background: var(--panel); padding: 25px; border: 1px solid var(--border); border-radius: 8px; }
+    .empty button { margin-top: 8px; }
+    dialog {
+      width: min(96vw, 1650px); height: 94dvh; max-width: none; max-height: none; padding: 0;
+      color: var(--text); background: var(--panel); border: 1px solid var(--border); border-radius: 10px;
+    }
+    dialog[open] { display: flex; flex-direction: column; }
+    dialog::backdrop { background: #080b0de6; }
+    .zoom-head { padding: 8px 10px; }
+    .zoom-id { min-width: 0; overflow-wrap: anywhere; }
+    .zoom-details { color: var(--muted); font-size: 12px; }
+    .zoom-buttons { display: flex; gap: 5px; white-space: nowrap; }
+    .zoom-view { display: grid; place-items: center; flex: 1; min-height: 0; overflow: auto; background: #080a0c; }
+    .zoom-view img { display: block; width: 100%; height: 100%; min-height: 0; object-fit: contain; }
+    .zoom-view.original { display: block; }
+    .zoom-view.original img { width: auto; height: auto; max-width: none; margin: auto; }
+    @media (min-width: 1530px) {
+      .card-body { padding-inline: 10px; }
+      .option { font-size: 12px; }
+    }
+    @media (min-width: 1101px) {
+      .thumbnail { max-height: max(95px, calc((100dvh - 520px) / 2)); }
+    }
+    @media (max-width: 1100px) { .grid { grid-template-columns: repeat(3, minmax(0, 1fr)); } }
+    @media (max-width: 835px) { .grid { grid-template-columns: repeat(2, minmax(0, 1fr)); } }
+    @media (max-width: 570px) {
+      main { padding: 12px; }
+      header { align-items: start; flex-wrap: wrap; }
+      .summary { justify-content: space-between; width: 100%; }
+      .progress-text { text-align: left; }
+      .grid { grid-template-columns: 1fr; }
+      .footer, .zoom-head { align-items: start; flex-wrap: wrap; }
+      .option { font-size: 12px; }
+    }
+  </style>
+</head>
+<body>
+  <main>
+    <header>
+      <div class="title">
+        <h1>Dataset review</h1>
+        <p id="dataset"></p>
+      </div>
+      <div class="summary">
+        <div>
+          <label class="progress-text" for="progress" id="progress-text">Loading frames…</label>
+          <progress id="progress" value="0" max="1"></progress>
+        </div>
+        <a class="button export" href="/api/export" id="export" hidden>Export JSONL</a>
+      </div>
+    </header>
+
+    <aside class="guidance" aria-label="Review criteria">
+      <span><strong>Plausibility</strong> Would a player share this screenshot to recreate the build?</span>
+      <span><strong>Depth</strong> Can you count the important setbacks from this view?</span>
+      <span><strong>Use</strong> Product examples can be hard. Use Stress for deliberate challenges.</span>
+    </aside>
+
+    <div class="toolbar" id="toolbar" hidden>
+      <div class="filters">
+        <label>Review
+          <select id="status-filter">
+            <option value="all">All frames</option>
+            <option value="pending" selected>Incomplete</option>
+            <option value="revisit">Marked revisit</option>
+            <option value="complete">Complete</option>
+          </select>
+        </label>
+        <label>Suggested group <select id="group-filter"></select></label>
+        <label>Family <select id="family-filter"></select></label>
+        <label>Split <select id="split-filter"></select></label>
+        <button type="button" id="refresh-filter" hidden>Refresh results</button>
+      </div>
+      <div class="review-tools">
+        <span id="save-status" role="status" aria-live="polite"></span>
+        <button type="button" id="retry" hidden>Retry saves</button>
+        <nav class="pager" aria-label="Review pages">
+          <button type="button" data-page="previous">← Previous</button>
+          <span data-range class="range"></span>
+          <button type="button" data-page="next">Next →</button>
+        </nav>
+      </div>
+    </div>
+
+    <section aria-label="Review frames" class="grid" id="grid"></section>
+    <section class="empty" id="empty" role="status" hidden>
+      <p id="empty-message"></p>
+      <button type="button" id="reload" hidden>Retry loading</button>
+    </section>
+
+    <div class="footer" id="footer" hidden>
+      <div class="keys" aria-label="Keyboard shortcuts">
+        <kbd>←</kbd> <kbd>→</kbd> select frame · <kbd>1</kbd>–<kbd>9</kbd> rate · <kbd>Z</kbd> zoom · <kbd>C</kbd> comment
+      </div>
+      <nav class="pager" aria-label="Review pages at bottom">
+        <button type="button" data-page="previous">← Previous</button>
+        <span data-range class="range"></span>
+        <button type="button" data-page="next">Next →</button>
+      </nav>
+    </div>
+  </main>
+
+  <dialog id="zoom" aria-label="Frame preview">
+    <div class="zoom-head">
+      <div class="zoom-id">
+        <strong id="zoom-title"></strong> <span id="zoom-size" class="state"></span>
+        <p id="zoom-details" class="zoom-details"></p>
+      </div>
+      <div class="zoom-buttons">
+        <button type="button" id="zoom-scale" aria-pressed="false">Original size</button>
+        <form method="dialog"><button type="submit" autofocus>Close</button></form>
+      </div>
+    </div>
+    <div class="zoom-view" id="zoom-view"><img id="zoom-image" alt=""></div>
+  </dialog>
+
+  <script>
+    const pageSize = 8;
+    const questions = [
+      { field: "plausibility", label: "Plausibility", choices: ["likely", "unusual", "unsure"] },
+      { field: "depth", label: "Depth", choices: ["countable", "partial", "ambiguous"] },
+      { field: "use", label: "Use", choices: ["product", "stress", "revisit"] },
+    ];
+    const filters = {
+      status: document.querySelector("#status-filter"),
+      group: document.querySelector("#group-filter"),
+      family: document.querySelector("#family-filter"),
+      split: document.querySelector("#split-filter"),
+    };
+    const grid = document.querySelector("#grid");
+    const zoom = document.querySelector("#zoom");
+    const zoomImage = document.querySelector("#zoom-image");
+    const zoomView = document.querySelector("#zoom-view");
+    const zoomScale = document.querySelector("#zoom-scale");
+    const retry = document.querySelector("#retry");
+    const refreshFilter = document.querySelector("#refresh-filter");
+    const exportLink = document.querySelector("#export");
+    const reviews = new Map();
+    const unsaved = new Set();
+    const cards = new Map();
+    let completedCount = 0;
+    let items = [];
+    let matching = [];
+    let changedMembership = new Set();
+    let visible = [];
+    let page = 0;
+    let active = 0;
+
+    const escapeHTML = (value) => String(value ?? "").replace(/[&<>"']/g, (character) => ({
+      "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;", "'": "&#39;",
+    })[character]);
+    const displayName = (value) => String(value ?? "").replace(/[_-]+/g, " ").replace(/^./, (first) => first.toUpperCase());
+    const imageURL = (id) => `/image?id=${encodeURIComponent(id)}`;
+    const complete = (value) => questions.every(({ field, choices }) => choices.includes(value[field]));
+    const dirty = (review) => review.revision !== review.savedRevision;
+
+    function catalogReview(value) {
+      const normalized = { comment: typeof value?.comment === "string" ? value.comment : "" };
+      for (const { field, choices } of questions) {
+        normalized[field] = choices.includes(value?.[field]) ? value[field] : "";
+      }
+      return { value: normalized, saved: normalized, revision: 0, savedRevision: 0, job: null, timer: null, error: false };
+    }
+
+    function updateSummary() {
+      const failures = [...unsaved].filter((id) => reviews.get(id).error).length;
+      const progress = document.querySelector("#progress");
+      const status = document.querySelector("#save-status");
+      progress.max = Math.max(items.length, 1);
+      progress.value = completedCount;
+      document.querySelector("#progress-text").textContent = `${completedCount.toLocaleString()} of ${items.length.toLocaleString()} complete`;
+      status.textContent = failures ? `${failures} ${failures === 1 ? "frame" : "frames"} unsaved` : unsaved.size ? "Saving…" : "Saved locally";
+      status.classList.toggle("failure", failures > 0);
+      retry.hidden = failures === 0;
+    }
+
+    function updateCard(id) {
+      const card = cards.get(id);
+      if (!card) return;
+      const review = reviews.get(id);
+      for (const button of card.querySelectorAll(".option")) {
+        button.setAttribute("aria-pressed", String(review.value[button.dataset.field] === button.dataset.value));
+      }
+      const status = card.querySelector(".state");
+      const revisit = review.value.use === "revisit";
+      const finished = complete(review.saved);
+      status.className = `state${review.error ? " error" : revisit ? " revisit" : finished ? " complete" : ""}`;
+      status.textContent = review.error ? "Save failed" : dirty(review) ? "Saving…" : revisit ? "Revisit" : finished ? "Complete" :
+        Object.values(review.saved).some(Boolean) ? "Draft" : "Unreviewed";
+    }
+
+    function updateActive() {
+      visible.forEach(({ id }, index) => cards.get(id).classList.toggle("active", index === active));
+    }
+
+    function renderCard(item, index) {
+      const metadata = [item.layout || item.family, item.split].filter(Boolean).map(escapeHTML).join(" · ");
+      const group = displayName(item.group);
+      const reason = escapeHTML(item.reason);
+      return `
+        <article class="card" data-index="${index}">
+          <button class="thumbnail" type="button" aria-label="Zoom frame ${escapeHTML(item.id)}">
+            <img src="${escapeHTML(imageURL(item.id))}" alt="Minecraft screenshot ${escapeHTML(item.id)}">
+            <span class="image-error" hidden>Image unavailable</span>
+            <span class="zoom-badge" aria-hidden="true">Zoom ↗</span>
+          </button>
+          <div class="card-body">
+            <div class="card-meta">
+              <div class="frame-label" title="${escapeHTML(item.id)}"><span class="frame-id">${metadata}</span></div>
+              <span class="state"></span>
+            </div>
+            <p class="suggestion" title="${escapeHTML([group, item.reason].filter(Boolean).join(" · "))}">${group ? `<strong>${escapeHTML(group)}</strong>` : ""}${group && reason ? " · " : ""}${reason}</p>
+            <div class="questions">${questions.map(({ field, label, choices }, row) => `
+              <div class="question" role="group" aria-label="${label}">
+                <span class="question-label" aria-hidden="true">${label}</span>
+                <div class="options">${choices.map((value, column) => `
+                  <button class="option" data-field="${field}" data-value="${value}" type="button" title="${row * 3 + column + 1}">
+                    <kbd aria-hidden="true">${row * 3 + column + 1}</kbd>${displayName(value)}
+                  </button>`).join("")}</div>
+              </div>`).join("")}</div>
+            <textarea rows="1" maxlength="8000" aria-label="Comment (optional)" placeholder="Comment (optional)"></textarea>
+          </div>
+        </article>`;
+    }
+
+    function showPage(nextPage) {
+      // A filter is snapshotted on selection so editing a card never shifts the review batch.
+      page = Math.max(0, Math.min(nextPage, Math.ceil(matching.length / pageSize) - 1));
+      active = 0;
+      const start = page * pageSize;
+      visible = matching.slice(start, start + pageSize);
+      grid.innerHTML = visible.map(renderCard).join("");
+      cards.clear();
+      visible.forEach(({ id }, index) => {
+        const card = grid.children[index];
+        cards.set(id, card);
+        card.querySelector("textarea").value = reviews.get(id).value.comment;
+        updateCard(id);
+      });
+      updateActive();
+      const range = visible.length ? `${(start + 1).toLocaleString()}–${(start + visible.length).toLocaleString()} / ${matching.length.toLocaleString()}` : "0 frames";
+      document.querySelectorAll("[data-range]").forEach((element) => { element.textContent = range; });
+      document.querySelectorAll('[data-page="previous"]').forEach((button) => { button.disabled = page === 0; });
+      document.querySelectorAll('[data-page="next"]').forEach((button) => { button.disabled = start + visible.length >= matching.length; });
+      document.querySelector("#footer").hidden = !visible.length;
+      showEmpty(visible.length ? "" : "No frames match these filters.");
+    }
+
+    function matchesStatus(value) {
+      const status = filters.status.value;
+      if (status === "pending") return !complete(value);
+      if (status === "complete") return complete(value);
+      if (status === "revisit") return value.use === "revisit";
+      return true;
+    }
+
+    function applyFilters() {
+      matching = items.filter((item) => matchesStatus(reviews.get(item.id).value) &&
+        ["group", "family", "split"].every((field) => !filters[field].value || filters[field].value === item[field]));
+      changedMembership.clear();
+      refreshFilter.hidden = true;
+      showPage(0);
+    }
+
+    function showEmpty(message, allowRetry = false) {
+      document.querySelector("#empty").hidden = !message;
+      document.querySelector("#empty-message").textContent = message;
+      document.querySelector("#reload").hidden = !allowRetry;
+    }
+
+    async function loadCatalog() {
+      showEmpty("Loading frame catalog…");
+      try {
+        const response = await fetch("/api/catalog", { cache: "no-store" });
+        if (!response.ok) throw new Error(`HTTP ${response.status}`);
+        const catalog = await response.json();
+        if (!Array.isArray(catalog.items)) throw new Error("Invalid frame catalog");
+        items = catalog.items;
+        completedCount = 0;
+        for (const item of items) {
+          const stored = Object.hasOwn(catalog.reviews ?? {}, item.id) ? catalog.reviews[item.id] : undefined;
+          const review = catalogReview(stored);
+          reviews.set(item.id, review);
+          if (complete(review.saved)) completedCount += 1;
+        }
+        const dataset = document.querySelector("#dataset");
+        dataset.textContent = catalog.dataset ?? "";
+        dataset.title = dataset.textContent;
+        for (const [field, all] of [["group", "All groups"], ["family", "All families"], ["split", "All splits"]]) {
+          const values = [...new Set(items.map((item) => item[field]).filter(Boolean))].sort((a, b) => a.localeCompare(b));
+          filters[field].replaceChildren(new Option(all, ""), ...values.map((value) => new Option(field === "group" ? displayName(value) : value, value)));
+          filters[field].disabled = !values.length;
+        }
+        applyFilters();
+        updateSummary();
+        document.querySelector("#toolbar").hidden = false;
+        exportLink.hidden = false;
+        if (!items.length) showEmpty("The catalog contains no frames.");
+      } catch (error) {
+        document.querySelector("#progress-text").textContent = "Catalog unavailable";
+        showEmpty(`Could not load the frame catalog. ${error.message}`, true);
+      }
+    }
+
+    function editReview(id, field, value, debounce = false) {
+      const review = reviews.get(id);
+      if (review.value[field] === value) return;
+      review.value = { ...review.value, [field]: value };
+      review.revision += 1;
+      review.error = false;
+      unsaved.add(id);
+      if (matchesStatus(review.value)) changedMembership.delete(id);
+      else changedMembership.add(id);
+      refreshFilter.hidden = changedMembership.size === 0;
+      updateCard(id);
+      updateSummary();
+      clearTimeout(review.timer);
+      if (debounce) {
+        review.timer = setTimeout(() => flushReview(id), 350);
+      } else {
+        void flushReview(id);
+      }
+    }
+
+    function flushReview(id) {
+      const review = reviews.get(id);
+      clearTimeout(review.timer);
+      review.timer = null;
+      if (review.job || !dirty(review)) return review.job;
+      review.error = false;
+      updateCard(id);
+      updateSummary();
+      review.job = (async () => {
+        while (dirty(review)) {
+          const revision = review.revision;
+          const snapshot = review.value;
+          try {
+            const response = await fetch("/api/review", {
+              method: "POST",
+              headers: { "Content-Type": "application/json" },
+              body: JSON.stringify({ id, ...snapshot }),
+            });
+            if (!response.ok || !(await response.json()).ok) throw new Error("Save rejected");
+            completedCount += Number(complete(snapshot)) - Number(complete(review.saved));
+            review.saved = snapshot;
+            review.savedRevision = revision;
+          } catch {
+            if (revision !== review.revision) continue;
+            review.error = true;
+            break;
+          }
+        }
+        review.job = null;
+        if (!dirty(review)) unsaved.delete(id);
+        updateCard(id);
+        updateSummary();
+      })();
+      return review.job;
+    }
+
+    function zoomFrame(item) {
+      document.querySelector("#zoom-title").textContent = item.id;
+      document.querySelector("#zoom-size").textContent = "";
+      document.querySelector("#zoom-details").textContent = [item.group, item.reason].filter(Boolean).join(" · ");
+      zoomImage.alt = `Minecraft screenshot ${item.id}`;
+      zoomView.classList.remove("original");
+      zoomView.scrollTo(0, 0);
+      zoomScale.setAttribute("aria-pressed", "false");
+      zoomScale.textContent = "Original size";
+      zoomImage.src = imageURL(item.id);
+      zoom.showModal();
+    }
+
+    grid.addEventListener("error", (event) => {
+      if (event.target.matches(".thumbnail img")) {
+        event.target.hidden = true;
+        event.target.nextElementSibling.hidden = false;
+      }
+    }, true);
+    grid.addEventListener("focusin", (event) => {
+      const card = event.target.closest(".card");
+      if (!card) return;
+      active = Number(card.dataset.index);
+      updateActive();
+    });
+    grid.addEventListener("click", (event) => {
+      const card = event.target.closest(".card");
+      if (!card) return;
+      active = Number(card.dataset.index);
+      updateActive();
+      const item = visible[active];
+      const choice = event.target.closest(".option");
+      if (choice) editReview(item.id, choice.dataset.field, choice.dataset.value);
+      if (event.target.closest(".thumbnail")) zoomFrame(item);
+    });
+    grid.addEventListener("input", (event) => {
+      if (!event.target.matches("textarea")) return;
+      const item = visible[Number(event.target.closest(".card").dataset.index)];
+      editReview(item.id, "comment", event.target.value, true);
+    });
+
+    document.addEventListener("keydown", (event) => {
+      if (zoom.open || event.altKey || event.ctrlKey || event.metaKey || event.shiftKey || event.isComposing) return;
+      if (event.target.matches("input, textarea, select, [contenteditable]")) return;
+      const item = visible[active];
+      if (!item) return;
+      const key = event.key.toLowerCase();
+      if (/^[1-9]$/.test(key)) {
+        event.preventDefault();
+        const option = Number(key) - 1;
+        const { field, choices } = questions[Math.floor(option / 3)];
+        editReview(item.id, field, choices[option % 3]);
+      } else if (key === "arrowleft" || key === "arrowright") {
+        event.preventDefault();
+        active = Math.max(0, Math.min(visible.length - 1, active + (key === "arrowleft" ? -1 : 1)));
+        cards.get(visible[active].id).querySelector(".thumbnail").focus();
+      } else if (key === "z") {
+        event.preventDefault();
+        zoomFrame(item);
+      } else if (key === "c") {
+        event.preventDefault();
+        cards.get(item.id).querySelector("textarea").focus();
+      }
+    });
+
+    zoomScale.addEventListener("click", () => {
+      const original = zoomView.classList.toggle("original");
+      zoomScale.setAttribute("aria-pressed", String(original));
+      zoomScale.textContent = original ? "Fit to window" : "Original size";
+      zoomView.scrollTo(0, 0);
+    });
+    zoomImage.addEventListener("load", () => {
+      document.querySelector("#zoom-size").textContent = `${zoomImage.naturalWidth} × ${zoomImage.naturalHeight}`;
+    });
+    zoomImage.addEventListener("error", () => {
+      document.querySelector("#zoom-size").textContent = "Image unavailable";
+    });
+
+    Object.values(filters).forEach((select) => select.addEventListener("change", applyFilters));
+    refreshFilter.addEventListener("click", applyFilters);
+    document.querySelectorAll("[data-page]").forEach((button) => button.addEventListener("click", () => {
+      const next = button.dataset.page === "next";
+      showPage(page + (next ? 1 : -1));
+      grid.scrollIntoView({ block: "nearest" });
+    }));
+    document.querySelector("#reload").addEventListener("click", loadCatalog);
+    retry.addEventListener("click", () => {
+      for (const id of unsaved) if (reviews.get(id).error) void flushReview(id);
+    });
+    exportLink.addEventListener("click", async (event) => {
+      event.preventDefault();
+      await Promise.all([...unsaved].map(flushReview));
+      if (unsaved.size) {
+        if (!retry.hidden) retry.focus();
+        return;
+      }
+      window.location.assign(exportLink.href);
+    });
+    window.addEventListener("beforeunload", (event) => {
+      if (unsaved.size) {
+        event.preventDefault();
+        event.returnValue = "";
+      }
+    });
+
+    void loadCatalog();
+  </script>
+</body>
+</html>
