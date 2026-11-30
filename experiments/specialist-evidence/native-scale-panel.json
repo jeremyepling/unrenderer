@@ -1,0 +1,615 @@
+{
+  "dataset": "visible-block-training-v1",
+  "plan_sha256": "f0ca35963502b77c8777c6f2264c331d67ca89e70ee560bb2728fcee63d3fb36",
+  "accepted_splits": [
+    "train",
+    "validation"
+  ],
+  "selection": "Hash-ranked distinct layout pair per fit-disjoint prior development family, first near and then relative-far. Use only accepted full-block noon captures.",
+  "near_max_blocks": 18.0,
+  "relative_far_min_blocks": 23.0,
+  "salt": "unrenderer-native-paired-scale-v1",
+  "salt_delimiter_zero": true,
+  "previous_snapshot_sha256": {
+    "datasets/camera-relative/development.json": "9675952400e72361f7d10cf5732316dcf13dc6f60151903f5413aa78844cc69e",
+    "datasets/camera-relative/mixed-coverage.json": "59fb065e305a751667e9e8ef1bcd89051ab6a1bc57f57e0407482269fdc83c34",
+    "datasets/camera-relative/secondary.json": "e413583f535ea2d907784b5e52d40a354c2876486d2cfc51e8f57fc3439e459d",
+    "datasets/camera-relative/train.json": "e9a61164ddc1024ca535bfb65849b75fe7f6fe95353e6db813e5dfd693986c75",
+    "datasets/camera-relative/v1-training-calibration.json": "079705e96043b880270224bbe8979adc2e62cf11d7eaad39a08c7539dd1accff",
+    "datasets/pilot-01/tiny-train.json": "b6c0890d7b046bba166c80f9e0e27b2583d6c867ffd619695adae217fda8aec7",
+    "datasets/pilot-01/train.json": "a880011e361eae06ca5d7e9eccde9324f4d93820238f4045f57c7089dd906f46",
+    "datasets/pilot-01/validation.json": "84340e2333010960571e0a7ed7e9455748eed20b042b78c773e73b19800ac194"
+  },
+  "previous_layouts_excluded": 112,
+  "prior_camera_fit_families": [
+    "columned-porch",
+    "courtyard-u",
+    "deck-bridge",
+    "deep-l-corner",
+    "gable-eaves",
+    "garden-pavilions",
+    "lean-to",
+    "offset-keep",
+    "paired-colonnades",
+    "paired-spires",
+    "parallel-sheds",
+    "pier-viaduct",
+    "projecting-oriel",
+    "recessed-bays",
+    "repeated-arcade",
+    "sawtooth-roof",
+    "side-veranda",
+    "stacked-balconies",
+    "staggered-windows",
+    "stepped-opening",
+    "stepped-return",
+    "tall-core-low-wings",
+    "tiered-terrace",
+    "yard-and-gateway"
+  ],
+  "available_frames": {
+    "nonsealed": 23040,
+    "noon": 11520,
+    "candidate_noon": 3840,
+    "candidate_noon_full_block": 2496
+  },
+  "candidate_midpoint_forward_range_blocks": [
+    10.755273852339915,
+    30.201419427922325
+  ],
+  "candidate_maximum_bounding_extent_forward_blocks": 44.89590969180338,
+  "frames": [
+    {
+      "distance_slice": "near",
+      "id": "corner-pavilion-05-v1-p1-near-frontal-noon",
+      "family": "corner-pavilion",
+      "layout": "corner-pavilion-05",
+      "split": "validation",
+      "previous_family_role": "secondary",
+      "visible_blocks": 310,
+      "frame_sha256": "06f842408d77353974c5aaccab56d0db3d8754624c43f4711a7f6e1b389a1f88",
+      "files": {
+        "rgb.png": "5ade1e322a8d8ef045144d0bbca26d593a741ac7cc79b1459faf6fad7bf743c6",
+        "camera.json": "b5c2c20bcceaed41726cc746955669ca633387585672e1bd916022e109c2a67d",
+        "world-readback.json": "081aa1f21e7301d3735980fc4f51255e2a4c5d39842e6cd17fa036c7b6b3005d",
+        "labels.json": "718b69e2fc573cdfd68a870a1cd680cfcc937de5245c7c1b421d9bfffa60260d",
+        "labels.npz": "60cf57cbde609590a6ce4d55fce7711e3cea3f936e8b771bcadb48eeac2a97b2"
+      },
+      "angle": "near-frontal",
+      "midpoint_forward_blocks": 17.375445392761332,
+      "bounding_extent_forward_blocks": [
+        9.442178786346183,
+        25.30871199917648
+      ]
+    },
+    {
+      "distance_slice": "relative_far",
+      "id": "corner-pavilion-14-v0-p1-left-noon",
+      "family": "corner-pavilion",
+      "layout": "corner-pavilion-14",
+      "split": "validation",
+      "previous_family_role": "secondary",
+      "visible_blocks": 275,
+      "frame_sha256": "d0cfb6739c4b77f0dafdf0d476780955765beb0af99c8ed83ca9ad5f34cb9df8",
+      "files": {
+        "rgb.png": "830a7039a2089523381f92f5f6c593fd96f6124383c817d91618b5e183e59084",
+        "camera.json": "8efc1fe0a28561fb597915dd774efcf964872a2e422fb32975100dffef0bd24b",
+        "world-readback.json": "ad29442349ec81a10d053464e30da93305441fe0b23f529832c97f7b1cb53190",
+        "labels.json": "d2e323182bf05f1b3a6c00dc381902141a625bd6a3809f3d1360e1d0e6de3e71",
+        "labels.npz": "7bde860efacf7fcf0f4537bc46a1db724806a6ac5d8b36e5aa2b648056bede6b"
+      },
+      "angle": "left",
+      "midpoint_forward_blocks": 24.452919572302115,
+      "bounding_extent_forward_blocks": [
+        12.52757762221815,
+        36.37826152238608
+      ]
+    },
+    {
+      "distance_slice": "near",
+      "id": "covered-bridge-10-v1-p0-left-noon",
+      "family": "covered-bridge",
+      "layout": "covered-bridge-10",
+      "split": "train",
+      "previous_family_role": "development",
+      "visible_blocks": 306,
+      "frame_sha256": "7ca57cea3e7c4953590a0a5da7a1c060aabc6184bd05a2b0bf797a54483ee151",
+      "files": {
+        "rgb.png": "e4c49d34f1ab25cc69956456fca4b307aeb4c0291749fa4bc61e2f542801abf0",
+        "camera.json": "049e79dd0281a002adecc8f07b3dc01586167d9c451d8281d98b6775cdd85f4c",
+        "world-readback.json": "eeffd4a170782057095e0c990420ede0d1f836a4cefa1b4b501288b989c1742f",
+        "labels.json": "c0985e7afb5360b325db4a5981b9ed55716dc752e4f2c8136a8ba4ece64a9b75",
+        "labels.npz": "991017077aadb714c0bcd69117e3ebb06acaa79580b412b51eeb795fe4dc6dc3"
+      },
+      "angle": "left",
+      "midpoint_forward_blocks": 17.828279991720954,
+      "bounding_extent_forward_blocks": [
+        6.9063419328435405,
+        28.75021805059837
+      ]
+    },
+    {
+      "distance_slice": "relative_far",
+      "id": "covered-bridge-16-v0-p1-right-noon",
+      "family": "covered-bridge",
+      "layout": "covered-bridge-16",
+      "split": "train",
+      "previous_family_role": "development",
+      "visible_blocks": 338,
+      "frame_sha256": "f44e407c2292dd69095548ab4ab4550c3d70f437eb4ec80e7d58f6706e8ae3fb",
+      "files": {
+        "rgb.png": "88770c408466b2cff2b3b75b769ad7f4b4633d76ff04ffd4ff758d8e4932b77f",
+        "camera.json": "085e52ee1e539c1467f0211f32e0d82f3517c24773a7060fdb26eb608a690265",
+        "world-readback.json": "ac8b02569004b3c01937373d6e5a774184abb940ee32fd74527b250f16179fa3",
+        "labels.json": "d1ec37370cd6807ad9321e1efc09433f0fc93cb8b9aa1d0892a373af6fe1065d",
+        "labels.npz": "370fe5acb23953cf0e8a2abf80eeae12ee0b4c81216115ac911c2fb4e5babfac"
+      },
+      "angle": "right",
+      "midpoint_forward_blocks": 23.252338787419284,
+      "bounding_extent_forward_blocks": [
+        12.527386197033039,
+        33.97729137780553
+      ]
+    },
+    {
+      "distance_slice": "near",
+      "id": "cross-gable-01-v1-p0-near-frontal-noon",
+      "family": "cross-gable",
+      "layout": "cross-gable-01",
+      "split": "validation",
+      "previous_family_role": "secondary",
+      "visible_blocks": 352,
+      "frame_sha256": "6c9ab07f0798f86cf09151d0e47cd554ca9568cd3efd4f62ef8889413d0748ee",
+      "files": {
+        "rgb.png": "b4df63de7a1172fe4897b9e24238aeba07a668253ae147ccbe30334b794ff30f",
+        "camera.json": "52ff6bf7604c2140fb59f5ebabaa8502938e540d08f94eb67c77f3ff6bc4347b",
+        "world-readback.json": "499c39f9058824e03bb18018c84ccb173c0dcaa541f7a5a9e832d8306585fd20",
+        "labels.json": "c3da42cd5bde2d73ea19b053e4247632b8f6301c68519d54718518c17826ec05",
+        "labels.npz": "26139cc43bfa5ac85f65f4d13c68917b1c6b34a2b06fdf308fd1c0ecae6280bc"
+      },
+      "angle": "near-frontal",
+      "midpoint_forward_blocks": 17.79423482015244,
+      "bounding_extent_forward_blocks": [
+        10.114012091560532,
+        25.474457548744347
+      ]
+    },
+    {
+      "distance_slice": "relative_far",
+      "id": "cross-gable-11-v0-p1-right-noon",
+      "family": "cross-gable",
+      "layout": "cross-gable-11",
+      "split": "validation",
+      "previous_family_role": "secondary",
+      "visible_blocks": 722,
+      "frame_sha256": "825299d9024a5fdc09d418f02ae1c0ab76148d526aa333fb29ae239a13be54a3",
+      "files": {
+        "rgb.png": "614ea3bf1dfd64dcdb9e3c66d54adb03d998e2cff692901dd9aab59d8e5d2c9e",
+        "camera.json": "840283615ee7355ab99fced193febcdedf3ea808f40c853d56ddaac84761ee27",
+        "world-readback.json": "722fa819a34470ab28ab93ab7878512a8b189a2f92a866f01bb27182db4ed55d",
+        "labels.json": "4023816b93b41939d8441347a1c8f961005e0f9cc7fb494f103938d95dd3f2b3",
+        "labels.npz": "f897b820353275d878fa1300c00dffe8df36f7f71ab3450facb4022f62b42e36"
+      },
+      "angle": "right",
+      "midpoint_forward_blocks": 24.034808038748913,
+      "bounding_extent_forward_blocks": [
+        10.104568614770754,
+        37.96504746272707
+      ]
+    },
+    {
+      "distance_slice": "near",
+      "id": "hip-roof-01-v0-p0-left-noon",
+      "family": "hip-roof",
+      "layout": "hip-roof-01",
+      "split": "train",
+      "previous_family_role": "development",
+      "visible_blocks": 277,
+      "frame_sha256": "d4888eb0bf94e9516a184ab40fb92a4a554ab3daa931177c811d7512cbc8f6f7",
+      "files": {
+        "rgb.png": "99cac843c4399200995b4fb8a96edda81e3d8e4eb39f23aa6156a6463c2c913a",
+        "camera.json": "54d868c173a1495d9e01fcf648065065a41c938c52e7b161f99b25d136bd8864",
+        "world-readback.json": "74cc9e5f5dca3b9d60976224532bc35e223850b7459273c82e7f2c66ef4281dc",
+        "labels.json": "0d79bad3cf508a9aabe74ab1b671bb8616bcd8eb1b75ee4b752e74a378c630fc",
+        "labels.npz": "0cba0ecefce93cdd45477e64abe3dd17c9a84590f031f73538fef4cb7b5055e7"
+      },
+      "angle": "left",
+      "midpoint_forward_blocks": 17.694501415095566,
+      "bounding_extent_forward_blocks": [
+        7.118362274270627,
+        28.270640555920505
+      ]
+    },
+    {
+      "distance_slice": "relative_far",
+      "id": "hip-roof-11-v1-p0-left-noon",
+      "family": "hip-roof",
+      "layout": "hip-roof-11",
+      "split": "train",
+      "previous_family_role": "development",
+      "visible_blocks": 541,
+      "frame_sha256": "18a58a93b21c8e061ad8398e445b674f8c4cdf767d4cba48ee1b24c77aee0dbd",
+      "files": {
+        "rgb.png": "04c2b0714740b43e0d3e2a46dd0d57a7ff97becd92355261b90bc960ad76bb26",
+        "camera.json": "55bd6dd70588cb9f65711a12b0d6cd5f037213e1651e36a6b128e0e9df475d4f",
+        "world-readback.json": "6472b7c024c641c8d85c19ddf01ce6360f74ab415294b4a2cf72ca39b9327da4",
+        "labels.json": "5d57d153f25bda8231c90a02e86c36806b0dfbb5108718af83708d9f8e050881",
+        "labels.npz": "1bf52579bdeddb4671d93ed729a3d5e5a2162f53a44d6f11ba2e22dafe343742"
+      },
+      "angle": "left",
+      "midpoint_forward_blocks": 23.74782517356618,
+      "bounding_extent_forward_blocks": [
+        8.606363743685282,
+        38.889286603447076
+      ]
+    },
+    {
+      "distance_slice": "near",
+      "id": "log-cabin-stoop-00-v1-p1-near-frontal-noon",
+      "family": "log-cabin-stoop",
+      "layout": "log-cabin-stoop-00",
+      "split": "validation",
+      "previous_family_role": "secondary",
+      "visible_blocks": 282,
+      "frame_sha256": "e1439a61ce5acc7a9d71f610408750f8a317b2f40d654a6e07abe5c4df4de11d",
+      "files": {
+        "rgb.png": "1ac4f0d8b6fbb63bfa52da3c67a5258e51fcba9465cd5bd89a6f3e9cafee21f4",
+        "camera.json": "174285e59aff6cd6e315b2637f1f6c560a0dfeb2633ed5f7d78cbe773dacedb7",
+        "world-readback.json": "f6ae4042ecfbfff51aca8a3c1405228368e0d28cef1772ec6ecc57ce92a8ea13",
+        "labels.json": "1de795a8c491a59a100831df096e873aab3c32804eda90d72a65c70253ca15fb",
+        "labels.npz": "1ac88509c7fc7736d4641b4bcbf334f775d51f4cd38ecac57c1bc6907c37ecdc"
+      },
+      "angle": "near-frontal",
+      "midpoint_forward_blocks": 16.31186366142892,
+      "bounding_extent_forward_blocks": [
+        9.248761727309054,
+        23.374965595548787
+      ]
+    },
+    {
+      "distance_slice": "relative_far",
+      "id": "log-cabin-stoop-13-v0-p1-right-noon",
+      "family": "log-cabin-stoop",
+      "layout": "log-cabin-stoop-13",
+      "split": "validation",
+      "previous_family_role": "secondary",
+      "visible_blocks": 457,
+      "frame_sha256": "f527f9cfdb0cf6090e04eec7e7cfc0a80201ef8447a208fb51c74bd908962188",
+      "files": {
+        "rgb.png": "e713bd32f9fd8c696b6008ddcc7e75f98f37bb281d2b15fe29cbc92ad73ff3d9",
+        "camera.json": "9fdb36925902c65c21ac1c8341518cfd980f6b822ff5c09212cc4b43f9a6cecf",
+        "world-readback.json": "b5cabefecdb7981170187d99572307f921f48cc789f0370856072d70fc4d06a4",
+        "labels.json": "4ef1a6601f7536c58da7762a8192a4e22f75ccf1047f6375004bd297bb5804c5",
+        "labels.npz": "5b07d5c118ab529c88c88893eafd74c22dcc168b70cfa62355083f17c34bae22"
+      },
+      "angle": "right",
+      "midpoint_forward_blocks": 23.07207305056143,
+      "bounding_extent_forward_blocks": [
+        13.01635503291426,
+        33.127791068208595
+      ]
+    },
+    {
+      "distance_slice": "near",
+      "id": "offset-span-11-v0-p0-left-noon",
+      "family": "offset-span",
+      "layout": "offset-span-11",
+      "split": "validation",
+      "previous_family_role": "secondary",
+      "visible_blocks": 174,
+      "frame_sha256": "217ac41261e538150878dcbb9c224768a1f08f7c90571ff73a482ddde72eec29",
+      "files": {
+        "rgb.png": "624aa275d102a432325adf58112f12a8beeadd44e431255a3bd3074cc798c78d",
+        "camera.json": "d100cd853ae3196da4db2b033ebe8159e5d1edb277dd816911f1fa08cc4ad185",
+        "world-readback.json": "e459c7992271032136305fc23816ade253411ee4d6f8db87cf87c7c3919f3d3f",
+        "labels.json": "2d238b23b26e534038dde23f775ac2b333bba215eb1d214be987b3ef3a1a6c13",
+        "labels.npz": "faf50b8c00375513400f6a7a9abb3645e70f54220705334cad94b276813648f9"
+      },
+      "angle": "left",
+      "midpoint_forward_blocks": 17.38241233916119,
+      "bounding_extent_forward_blocks": [
+        5.679891855027449,
+        29.084932823294928
+      ]
+    },
+    {
+      "distance_slice": "relative_far",
+      "id": "offset-span-19-v0-p1-right-noon",
+      "family": "offset-span",
+      "layout": "offset-span-19",
+      "split": "validation",
+      "previous_family_role": "secondary",
+      "visible_blocks": 112,
+      "frame_sha256": "e7659c8dfc50a9ba919cb7821bca46abd0d4cc5cc9aeec7c265b99c87f87715e",
+      "files": {
+        "rgb.png": "cde42376268c8b7523f9cfee36c8dac55d38dda6804876995b581e574377f68c",
+        "camera.json": "a30032df38bfd881f623701bab09703993fb8dbc6f4b14e8e0cc0560660c7b79",
+        "world-readback.json": "1a3367c2a4b1cb9fd164b6de5d64a0e065378b4039f78e7d3da5a00e68a0f68d",
+        "labels.json": "22ec0f121e4dad14d07c99d586ae663793c9a28a251d7f2d6e7fade34807058c",
+        "labels.npz": "f944722a81cc2574070f2474aae745b7cbe62c39d6977812bd62e63b193db2a1"
+      },
+      "angle": "right",
+      "midpoint_forward_blocks": 24.198097068980967,
+      "bounding_extent_forward_blocks": [
+        13.444783358371781,
+        34.951410779590155
+      ]
+    },
+    {
+      "distance_slice": "near",
+      "id": "recessed-loggia-01-v0-p0-near-frontal-noon",
+      "family": "recessed-loggia",
+      "layout": "recessed-loggia-01",
+      "split": "validation",
+      "previous_family_role": "secondary",
+      "visible_blocks": 298,
+      "frame_sha256": "0514f80a968fcf490e213f6264c63d0400c0f60942df4957e59b3465a5160aa3",
+      "files": {
+        "rgb.png": "24a3951773bbd2e0b79fd5f906ad27c00c49f8eb6d4227e04633f6dc75861268",
+        "camera.json": "8c2c3b42883a8fb8d7ca83403b9771465607247bfa858786535c66195cd49d46",
+        "world-readback.json": "793a177bbd11411da8eb51bf7f549bc56c2961a664fc3c4159334d877d493a31",
+        "labels.json": "fa951075b4b377d26ef988c68dedc132ed21e093ebb58fbb3ffb3f1ff102e319",
+        "labels.npz": "2aa0ff7914f36a6a2c7442a446c3f2acba692d84c6176fac83780b129c1e0ae1"
+      },
+      "angle": "near-frontal",
+      "midpoint_forward_blocks": 16.14114917761335,
+      "bounding_extent_forward_blocks": [
+        10.20810928746264,
+        22.07418906776406
+      ]
+    },
+    {
+      "distance_slice": "relative_far",
+      "id": "recessed-loggia-11-v1-p0-near-frontal-noon",
+      "family": "recessed-loggia",
+      "layout": "recessed-loggia-11",
+      "split": "validation",
+      "previous_family_role": "secondary",
+      "visible_blocks": 737,
+      "frame_sha256": "1c439a7929b517162e816d2a99802f4851046cb0ed604283f18faf6f79aab149",
+      "files": {
+        "rgb.png": "5b431118ec781a3e26ff1726730a10c85693d49f1c229c0bac3e8f33aef6d2c6",
+        "camera.json": "335dddf2cc43b9b229dbb23552fda5b46b5d1c2b43801016e56d0f18391a7aff",
+        "world-readback.json": "5fcc4b4673973cd424808f27877debbe908b8e32b29d1750b85ba1ccfb4e7ae0",
+        "labels.json": "a85c7b859cbdd73d94413559ef5d1a9ad703a803fb4c6cde1ce71920e402b6ac",
+        "labels.npz": "b9fa9f1f4e1ed579716832d851912188bad771af10e95b02fde63e336b446511"
+      },
+      "angle": "near-frontal",
+      "midpoint_forward_blocks": 24.071253214588715,
+      "bounding_extent_forward_blocks": [
+        15.90343696398569,
+        32.23906946519174
+      ]
+    },
+    {
+      "distance_slice": "near",
+      "id": "screen-wall-13-v0-p0-near-frontal-noon",
+      "family": "screen-wall",
+      "layout": "screen-wall-13",
+      "split": "train",
+      "previous_family_role": "development",
+      "visible_blocks": 337,
+      "frame_sha256": "c5799003b1563e9a309b446919ecb420fc0caa65412b201ce982a7194332e1ec",
+      "files": {
+        "rgb.png": "7308b7fc49e452ff52ad820ea05095ba25bc8738d60349ce7a82d1cdf4583556",
+        "camera.json": "bb33142243584399b2981a48744e60cded5c22f66d4c85d570034acc30364444",
+        "world-readback.json": "398fafe6ad79bb51ddd410f717d2cbbefc5f71613525b311d1cc70ee6c547333",
+        "labels.json": "22ad106726e5b46a12dff8ee6327e8e02d84f4d80e1e1e2866083225a0349868",
+        "labels.npz": "9c95e9051a4f9387639dd71172c21b7ec5cc9fa4a1361b8f41a6dd71440f90ee"
+      },
+      "angle": "near-frontal",
+      "midpoint_forward_blocks": 17.217825748221426,
+      "bounding_extent_forward_blocks": [
+        10.076834544878132,
+        24.35881695156472
+      ]
+    },
+    {
+      "distance_slice": "relative_far",
+      "id": "screen-wall-16-v0-p1-right-noon",
+      "family": "screen-wall",
+      "layout": "screen-wall-16",
+      "split": "train",
+      "previous_family_role": "development",
+      "visible_blocks": 344,
+      "frame_sha256": "4aa259544cdb10a6d614419aa67768d15c135174029f68447533f1283031f736",
+      "files": {
+        "rgb.png": "0234795aa96b83599cccf804fa9e6a08c22e08b9c3bdf295da71ebb422fac7d4",
+        "camera.json": "b2865fdc333cc7177b2f6602538fcb23b4938b4870ae9166ca8368e2cb761f09",
+        "world-readback.json": "d3e0ff36f729d66a1bd0d8b74d126b80993f1f5be700e780e68dad30f6eb1439",
+        "labels.json": "fc11dc926c48df55bec6743d4f6712cc1efbe83c0e988d96ee1e2b7bc0b32ed7",
+        "labels.npz": "ffed2a389580f0d2217949c94bd21192a9ab87a69d2cffff2bc8f4eff4994667"
+      },
+      "angle": "right",
+      "midpoint_forward_blocks": 23.334628891592647,
+      "bounding_extent_forward_blocks": [
+        11.99774905754487,
+        34.67150872564042
+      ]
+    },
+    {
+      "distance_slice": "near",
+      "id": "split-doorway-02-v1-p1-left-noon",
+      "family": "split-doorway",
+      "layout": "split-doorway-02",
+      "split": "validation",
+      "previous_family_role": "secondary",
+      "visible_blocks": 229,
+      "frame_sha256": "b2a301e51274c71a5e22b35cedfc2d036f44f15f10a31285a819cd3600f09781",
+      "files": {
+        "rgb.png": "f9f30e3373634b4f3856fc524386bb5e4da1c0c65f0f142d6b57bdb48a2f648c",
+        "camera.json": "6b5409b426b4a8ca2583f93e1036e7a04145ac5896595c445aacfb2aed72d54e",
+        "world-readback.json": "4858acb78b8d4058529da929faa472720eb460bdc097a44dda7c876de05d1f9e",
+        "labels.json": "692b30b4ad0875665c85c2b3eea9b52aee85c81236e05ffe343b08f4bbe33988",
+        "labels.npz": "3b7af7e0095995afee40d206bfadbae8d8f10e4d5e4bf7df3b3f1af326ea68fe"
+      },
+      "angle": "left",
+      "midpoint_forward_blocks": 17.102939099804015,
+      "bounding_extent_forward_blocks": [
+        7.717862502880635,
+        26.488015696727395
+      ]
+    },
+    {
+      "distance_slice": "relative_far",
+      "id": "split-doorway-17-v0-p1-right-noon",
+      "family": "split-doorway",
+      "layout": "split-doorway-17",
+      "split": "validation",
+      "previous_family_role": "secondary",
+      "visible_blocks": 439,
+      "frame_sha256": "943398d4d3e4a16b1e8a9be605e0fc185f7165eead593ae89927aa15ce43443e",
+      "files": {
+        "rgb.png": "aefb69047e69c042d46efc3db289b4b3a86bb811a74bc833dd941e5b4b46373a",
+        "camera.json": "62bff64c7e7b593e6aea28dc440fc6390d9475346f86082806b3803aa62be528",
+        "world-readback.json": "7e6cbb690c8b0d1e61e1f138f63348d043bdc8eb8a251a97d6554b7847a26399",
+        "labels.json": "0001ac3b8e128eaa9e0f9a0549eacbe780e5c56c2b864e2ea8b9815fc406a6c6",
+        "labels.npz": "ba2cfe933392258100630b07b000a87805dc9c1fbb317bf4088860c8d44cf6a0"
+      },
+      "angle": "right",
+      "midpoint_forward_blocks": 23.8105463302839,
+      "bounding_extent_forward_blocks": [
+        10.469948442796502,
+        37.1511442177713
+      ]
+    },
+    {
+      "distance_slice": "near",
+      "id": "staggered-monuments-00-v0-p1-left-noon",
+      "family": "staggered-monuments",
+      "layout": "staggered-monuments-00",
+      "split": "train",
+      "previous_family_role": "development",
+      "visible_blocks": 58,
+      "frame_sha256": "71a1c749038ea55805cb0e5b83da150d023fb557521025e72c43262e6b2ec220",
+      "files": {
+        "rgb.png": "7f5124694a5fcb66e43cf93814b10fa6723099145e58e83a35cdf512c686a3fc",
+        "camera.json": "1fc1e7441683e731e006a32084d6cbc3c6e2eae9127f2de23ebca9cfc94f3818",
+        "world-readback.json": "d76ca0bf5369ae6cc08c841366ddc2a901700f91c3b36115d1bcef88704c8235",
+        "labels.json": "b972ba664149f8dc4cc8992bc9e31bad00f3f7756858591afc739fad014888cf",
+        "labels.npz": "22dc4a49b2ccbb3de030b4c7e99e39198b5ac20defa52c6c194e1a1460e5fbda"
+      },
+      "angle": "left",
+      "midpoint_forward_blocks": 16.68952095326436,
+      "bounding_extent_forward_blocks": [
+        7.259576909213319,
+        26.1194649973154
+      ]
+    },
+    {
+      "distance_slice": "relative_far",
+      "id": "staggered-monuments-16-v0-p1-left-noon",
+      "family": "staggered-monuments",
+      "layout": "staggered-monuments-16",
+      "split": "train",
+      "previous_family_role": "development",
+      "visible_blocks": 83,
+      "frame_sha256": "08edfbc5280e75497c75ab0dadea2fe23811464288cdd63f1fba2c81c9fa8f4b",
+      "files": {
+        "rgb.png": "5d2cbb9e2001bc76d80f3264a2ebc8c9ec183cba6eadb89b4095efc1cc75cc68",
+        "camera.json": "628f356700eddbc7ab615253f8a79354cdc00fd6c4dc52e218323de0abe3711b",
+        "world-readback.json": "49f0bd8541ac37e1d1c0263bec5622c6ef674fbc1489a6d19ab634f54140d327",
+        "labels.json": "a9803f396ed5daef08f0fb0ba4aee4ca37bde48d98f6fafc1f22ce60895cdb5f",
+        "labels.npz": "b25d6e5786816a6424d3d9f3a494e246cbf96ec565cb79f39bf05ab39416cb2d"
+      },
+      "angle": "left",
+      "midpoint_forward_blocks": 24.33290610942781,
+      "bounding_extent_forward_blocks": [
+        11.419521584593918,
+        37.246290634261705
+      ]
+    },
+    {
+      "distance_slice": "near",
+      "id": "staggered-pavilions-01-v1-p1-near-frontal-noon",
+      "family": "staggered-pavilions",
+      "layout": "staggered-pavilions-01",
+      "split": "train",
+      "previous_family_role": "development",
+      "visible_blocks": 390,
+      "frame_sha256": "32859ee8021fd6f8a8a220801b1534324e946703053097749afaa5dcfa6edefb",
+      "files": {
+        "rgb.png": "ab4686f6ced03d01ae7e778ba6968b9e1ae0ad7e23770eceb37eb5ae5264d217",
+        "camera.json": "21fd3a906ef93de0c7a40bd0f65687abe32d80d81aeede75b9379b3998627ac7",
+        "world-readback.json": "5ce2224ae13c91e661731c62331a8ae99eb9a1af90d424856d31aaacd7e93701",
+        "labels.json": "42136332f535364ebec53845d61c9e2e9b4c23539e8dbd543fb3697620331ba5",
+        "labels.npz": "0349776b5f4648e5c3d62f1450f051fb19e61b8a23a81c0beead9146075790f2"
+      },
+      "angle": "near-frontal",
+      "midpoint_forward_blocks": 17.798805087794968,
+      "bounding_extent_forward_blocks": [
+        8.693952669613358,
+        26.903657505976575
+      ]
+    },
+    {
+      "distance_slice": "relative_far",
+      "id": "staggered-pavilions-11-v0-p0-right-noon",
+      "family": "staggered-pavilions",
+      "layout": "staggered-pavilions-11",
+      "split": "train",
+      "previous_family_role": "development",
+      "visible_blocks": 616,
+      "frame_sha256": "6f1aaa04a6de02cf4af0a0195f5a66b1e4ec78fa4c568a1761c44a03ee01f76a",
+      "files": {
+        "rgb.png": "59b0a7e76696237fb162ac8f93cfe0987c16835efea268a8fca1912605137617",
+        "camera.json": "2c68e31f566b021e6c0563799a972ff73bb0cb31bd9e0a20950ee02a2ca8fd25",
+        "world-readback.json": "5940b508d909c44875915ccddc320f99746965bc584658f8d632dd7e6235bcb6",
+        "labels.json": "c1f780a52e2bf0341df3be70169d7811c7e311d9c4bce43eeb667797c9b166d2",
+        "labels.npz": "ee55c8eed0fb91022a9720c5d783b1ee04c3726240d99211b4ed63fd0e403d48"
+      },
+      "angle": "right",
+      "midpoint_forward_blocks": 25.705165332266425,
+      "bounding_extent_forward_blocks": [
+        11.076000207667573,
+        40.334330456865274
+      ]
+    },
+    {
+      "distance_slice": "near",
+      "id": "zigzag-wall-14-v0-p1-near-frontal-noon",
+      "family": "zigzag-wall",
+      "layout": "zigzag-wall-14",
+      "split": "train",
+      "previous_family_role": "development",
+      "visible_blocks": 228,
+      "frame_sha256": "f1ef35e030c4986f9283311234b57df974fbe7eb03e843744d96b2d31928a411",
+      "files": {
+        "rgb.png": "ba857e568465fd096c0c721612546662b341be697bc616be3953646867dc0163",
+        "camera.json": "ca63a4b2a752269ce71ccfd02c84307fb1d2d76591d1d32d49bb02a2f71060cb",
+        "world-readback.json": "9e4d45e26aadff6873e41f2a7b570475611842166d35562eb8b6fbf9616b79e3",
+        "labels.json": "960ff3ef8f0df836855763afa6a8d41e1ca499791170764abacae8e746729635",
+        "labels.npz": "61aaa797907d60faa78549848213035477ded3ce767f6e02ffbc2adea7c3e5e8"
+      },
+      "angle": "near-frontal",
+      "midpoint_forward_blocks": 16.367329819401185,
+      "bounding_extent_forward_blocks": [
+        9.719556834826648,
+        23.015102803975722
+      ]
+    },
+    {
+      "distance_slice": "relative_far",
+      "id": "zigzag-wall-17-v0-p1-right-noon",
+      "family": "zigzag-wall",
+      "layout": "zigzag-wall-17",
+      "split": "train",
+      "previous_family_role": "development",
+      "visible_blocks": 145,
+      "frame_sha256": "67fa6ea6bd9752590359ceb9b5c4f1eb24320ad65d11d6cf1020d76a2892fe32",
+      "files": {
+        "rgb.png": "07ff17e9a58dbd533fa64834dd9beac2613366da1c023c04f95cf82fa1d5d163",
+        "camera.json": "38e01bc2529aee2775190b15b8bffa7e2561500c52f39752bf951563e6823a23",
+        "world-readback.json": "03a558cba4f40efb3521293970f22200d2755e482903abcdffd1a44f4a0f6a29",
+        "labels.json": "c5470f1a4bdac0151363d2f9c05f77f861662e18e08182af4d92fb118c90be26",
+        "labels.npz": "7e095d273e63a06f033b500a1498d1bcb491ae31d3142054f72a7ae3bcea1666"
+      },
+      "angle": "right",
+      "midpoint_forward_blocks": 23.138242074219793,
+      "bounding_extent_forward_blocks": [
+        10.574322987273094,
+        35.702161161166494
+      ]
+    }
+  ]
+}

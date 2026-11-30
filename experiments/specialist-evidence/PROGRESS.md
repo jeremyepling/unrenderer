@@ -26,6 +26,18 @@ Each table uses the same 16 previously held-out screenshots from the native data
 
 These comparisons describe performance on the two familiar development folds. At the original affine translation, the normal-refined arm's named counts fall from 55 to 16 and from 70 to 13. The earlier independent transfer also failed to show a named gain. Keep the panel fixed for tracking and use independent families to assess transfer.
 
+## Withheld native scale panel
+
+24 previously unused layouts in 12 families held out from fitting. Earlier studies used other layouts from these families. These scores use equal output counts and one whole-build translation per arm.
+
+| Frozen method | Right place and ID | Right place | Extras |
+| --- | ---: | ---: | ---: |
+| Wide pose and affine depth | 121 | 453 | 9,897 |
+| Texture-derived intercept | 157 | 676 | 9,699 |
+| Texture-derived multiplier | 148 | 734 | 9,432 |
+
+The scale gate accepted 13 views. Eleven abstentions replayed the affine build exactly. At affine's fixed translation, exact photographed IDs were 121, 115 and 109, respectively. The method adds useful scale evidence for reconstruction that can choose a whole-build translation. These results do not establish better fixed placement or transfer to previously unstudied families at longer distances. [Native scale report](NATIVE_SCALE.md)
+
 ## See which step lost the answer
 
 ![Two screenshots and the reference-scored candidate and build overlays](candidate-owner-panels.png)
