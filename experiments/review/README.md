@@ -1,0 +1,19 @@
+# Guided screenshot review
+
+The [review home](https://unrenderer-training-review.vercel.app/review/) is the permanent entry point. A round changes its case data, question controls and evidence through JSON. Older rounds keep their own links and browser drafts.
+
+## Add a round
+
+1. Create `rounds/<round-id>/review.json` and put approved images next to it, usually under `images/`. Use stable development frame IDs for the cases and short IDs for each question and choice. Keep evidence on the Vercel site so the user can open it directly.
+2. Add the round to `rounds/index.json`. Keep prior entries. Set `defaultRound` to the current round when it should be the first one offered. Keep existing case and question IDs stable once people have answered them.
+3. Run `python -m evaluation.guided_review_site` from the repository root. Serve `experiments/` over local HTTP for preview. Check a priority case, its source and comparison images, a saved answer after reload, and the feedback export. Route a case using `/review/?round=<round-id>&case=<case-id>`.
+4. Run `python -m evaluation.guided_review_site --stage <fresh-directory>` to prepare the public site. It includes the existing training reports and restores the two legacy vote reports from their pinned Git revision. Use the authenticated Vercel project `unrenderer-training-review`. Verify the project and deployment target before deploying, then check the production round, its images and the older report links.
+
+## Round format
+
+- A catalogue contains `defaultRound` and a `rounds` array of objects with `id`, `title`, and an optional `description`.
+- The manifest contains `id`, `title`, `goal`, optional `decision`, optional `sourceRevision`, and `cases`.
+- Each case has `id`, `title`, optional `group`, optional `context`, and optional `priority`. Provide `images` with `src`, `alt`, and `label`. `src` is a path relative to the round manifest. Labels distinguish source images, predictions and reference overlays.
+- Each case has `questions`. A question has `id`, `prompt`, `type`, and optional `help`. A `choice` question selects one option from `choices`; `multiple` selects several. Each choice has `id` and `label`. A `comment` displays a free-text field. Use `required: false` for optional follow-ups. Keep the priority set first in the case list.
+
+Answers save to the current browser. **Export feedback** offers text to paste into chat and a JSON file to attach. In the export, the round identifies the manifest, each case has a progress status, and the question record carries selected option IDs and labels or comment text. Keep any shared response out of public review files. Record which decision the response informs and verify the resulting change on an independent round.

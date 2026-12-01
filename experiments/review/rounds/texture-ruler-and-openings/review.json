@@ -1,0 +1,1057 @@
+{
+  "id": "texture-ruler-and-openings",
+  "title": "Texture, rulers, and openings",
+  "goal": "Find the clues that show where a block face begins, which opening should stay empty, and when depth is too ambiguous to count.",
+  "decision": "Start with the four priority screenshots. Your answers will help choose the next geometry test. The remaining texture cases are optional.",
+  "sourceRevision": "b5fd9f1ffa42aa03e9d8e93c6e1f0431c1bb813f",
+  "cases": [
+    {
+      "id": "split-doorway-03-v1-p0-near-frontal-noon",
+      "title": "Split Doorway",
+      "group": "Openings",
+      "context": "The reconstruction added blocks in openings. First look at the source. Use the comparison to locate the left opening and its pillar.",
+      "priority": true,
+      "images": [
+        {
+          "src": "images/split-doorway-03-v1-p0-near-frontal-noon-source.webp",
+          "label": "Source image",
+          "alt": "Original Minecraft screenshot of Split Doorway"
+        },
+        {
+          "src": "images/opening-split-doorway.webp",
+          "label": "Opening comparison",
+          "alt": "Reconstruction before and after opening cleanup, with the opening and pillar marked"
+        }
+      ],
+      "questions": [
+        {
+          "id": "left-opening",
+          "prompt": "What can you tell about the dark green area behind the left opening?",
+          "type": "choice",
+          "choices": [
+            {
+              "id": "recess",
+              "label": "A clear opening with a visible surface farther back"
+            },
+            {
+              "id": "flush",
+              "label": "A dark or shadowed surface flush with the front"
+            },
+            {
+              "id": "mixed",
+              "label": "Part is open and part is filled at the front"
+            },
+            {
+              "id": "unsure",
+              "label": "I cannot tell"
+            }
+          ]
+        },
+        {
+          "id": "pillar-end",
+          "prompt": "What tells you where the pillar ends?",
+          "type": "multiple",
+          "choices": [
+            {
+              "id": "occlusion",
+              "label": "One surface covers another"
+            },
+            {
+              "id": "contour",
+              "label": "A silhouette or corner"
+            },
+            {
+              "id": "texture",
+              "label": "A row of repeated blocks or a scale change"
+            },
+            {
+              "id": "shadow",
+              "label": "A shadow or brightness change"
+            },
+            {
+              "id": "unclear",
+              "label": "I cannot tell from this screenshot"
+            }
+          ],
+          "required": false
+        },
+        {
+          "id": "landmark",
+          "prompt": "What landmark led you to that answer?",
+          "type": "comment",
+          "help": "A short note, rough location, or dictated response is enough.",
+          "required": false
+        }
+      ]
+    },
+    {
+      "id": "parallel-sheds-00-v0-p0-near-frontal-noon",
+      "title": "Parallel Sheds",
+      "group": "Ruler and depth",
+      "context": "Start where you could confidently count a few blocks. Think about what changes between the neighboring surfaces.",
+      "priority": true,
+      "images": [
+        {
+          "src": "images/parallel-sheds-00-v0-p0-near-frontal-noon-source.webp",
+          "label": "Source image",
+          "alt": "Original Minecraft screenshot of Parallel Sheds"
+        },
+        {
+          "src": "images/parallel-sheds-00-v0-p0-near-frontal-noon.webp",
+          "label": "Ruler comparison",
+          "alt": "Parallel sheds with the supported face grid and the alternate scale result"
+        }
+      ],
+      "questions": [
+        {
+          "id": "first-ruler",
+          "prompt": "Where would you start counting?",
+          "type": "choice",
+          "choices": [
+            {
+              "id": "front",
+              "label": "A front facing wall"
+            },
+            {
+              "id": "side",
+              "label": "A side facing wall"
+            },
+            {
+              "id": "roof",
+              "label": "A roof edge or roof face"
+            },
+            {
+              "id": "none",
+              "label": "There is no trustworthy starting surface"
+            }
+          ]
+        },
+        {
+          "id": "transfer",
+          "prompt": "Could you use that spacing on the adjacent surface?",
+          "type": "choice",
+          "choices": [
+            {
+              "id": "same",
+              "label": "Yes, the relevant surfaces share a plane"
+            },
+            {
+              "id": "adjusted",
+              "label": "Only after accounting for their angle or depth"
+            },
+            {
+              "id": "separate",
+              "label": "I would count the neighboring surface separately"
+            },
+            {
+              "id": "unsure",
+              "label": "I cannot tell"
+            }
+          ],
+          "required": false
+        },
+        {
+          "id": "landmark",
+          "prompt": "What landmark led you to that answer?",
+          "type": "comment",
+          "help": "A short note, rough location, or dictated response is enough.",
+          "required": false
+        }
+      ]
+    },
+    {
+      "id": "recessed-bays-01-v1-p0-left-noon",
+      "title": "Recessed Bays, angled view",
+      "group": "Ruler and depth",
+      "context": "Looking at the angled screenshot, separate how confidently you see the front-to-back order from whether you can count the setback.",
+      "priority": true,
+      "images": [
+        {
+          "src": "images/recessed-bays-01-v1-p0-left-noon-source.webp",
+          "label": "Source image",
+          "alt": "Original Minecraft screenshot of Recessed Bays, angled view"
+        },
+        {
+          "src": "images/recessed-bays-01-v1-p0-left-noon.webp",
+          "label": "Ruler comparison",
+          "alt": "Angled recessed bay showing the two candidate scales"
+        }
+      ],
+      "questions": [
+        {
+          "id": "setback",
+          "prompt": "How confidently can you read the front-to-back relationship?",
+          "type": "choice",
+          "choices": [
+            {
+              "id": "count",
+              "label": "I can tell which face is behind and count the setback"
+            },
+            {
+              "id": "order",
+              "label": "I can tell which face is behind, but the setback is uncertain"
+            },
+            {
+              "id": "uncertain",
+              "label": "I cannot reliably tell which face is behind"
+            }
+          ]
+        },
+        {
+          "id": "depth-evidence",
+          "prompt": "Which clues were useful?",
+          "type": "multiple",
+          "choices": [
+            {
+              "id": "occlusion",
+              "label": "One surface covers another"
+            },
+            {
+              "id": "contour",
+              "label": "A silhouette or corner"
+            },
+            {
+              "id": "texture",
+              "label": "A row of repeated blocks or a scale change"
+            },
+            {
+              "id": "shadow",
+              "label": "A shadow or brightness change"
+            },
+            {
+              "id": "unclear",
+              "label": "I cannot tell from this screenshot"
+            }
+          ],
+          "required": false
+        },
+        {
+          "id": "landmark",
+          "prompt": "What landmark led you to that answer?",
+          "type": "comment",
+          "help": "A short note, rough location, or dictated response is enough.",
+          "required": false
+        }
+      ]
+    },
+    {
+      "id": "screen-wall-03-v1-p0-near-frontal-noon",
+      "title": "Screen Wall",
+      "group": "Material and spacing",
+      "context": "Use the source image to choose the clearest face. The crop comparison shows which texture the current methods chose.",
+      "priority": true,
+      "images": [
+        {
+          "src": "images/screen-wall-03-v1-p0-near-frontal-noon-source.webp",
+          "label": "Source image",
+          "alt": "Original Minecraft screenshot of Screen Wall"
+        },
+        {
+          "src": "images/04-screen-wall-03-v1-p0-near-frontal-noon-material.webp",
+          "label": "Spruce crop comparison",
+          "alt": "Straightened source crop beside candidate atlas textures"
+        }
+      ],
+      "questions": [
+        {
+          "id": "face",
+          "prompt": "Which face would you trust for identifying the wood?",
+          "type": "choice",
+          "choices": [
+            {
+              "id": "front",
+              "label": "The broad front face"
+            },
+            {
+              "id": "side",
+              "label": "A side face"
+            },
+            {
+              "id": "top",
+              "label": "A top or horizontal face"
+            },
+            {
+              "id": "none",
+              "label": "The source does not give me a clear enough face"
+            }
+          ]
+        },
+        {
+          "id": "spacing",
+          "prompt": "Can you see individual block spacing on that face?",
+          "type": "choice",
+          "choices": [
+            {
+              "id": "direct",
+              "label": "Yes, I can see the seams or count the repeats"
+            },
+            {
+              "id": "borrow",
+              "label": "I would borrow the spacing from another part of the same surface"
+            },
+            {
+              "id": "unknown",
+              "label": "The spacing is unclear"
+            }
+          ],
+          "required": false
+        },
+        {
+          "id": "landmark",
+          "prompt": "What landmark led you to that answer?",
+          "type": "comment",
+          "help": "A short note, rough location, or dictated response is enough.",
+          "required": false
+        }
+      ]
+    },
+    {
+      "id": "screen-wall-01-v1-p0-near-frontal-noon",
+      "title": "Screen Wall 01, deepslate",
+      "group": "Texture and seams",
+      "context": "Look at the outlined face and the straightened crop. Use the displayed alternatives as reference.",
+      "images": [
+        {
+          "src": "images/01-screen-wall-01-v1-p0-near-frontal-noon-material.webp",
+          "label": "Face and texture evidence",
+          "alt": "Source screenshot, highlighted block face, and atlas alternatives for Screen Wall 01, deepslate"
+        }
+      ],
+      "questions": [
+        {
+          "id": "visible-block",
+          "prompt": "What is the strongest clue that this crop shows one complete block?",
+          "type": "choice",
+          "choices": [
+            {
+              "id": "corner",
+              "label": "A corner or outer edge"
+            },
+            {
+              "id": "border",
+              "label": "A border on the texture"
+            },
+            {
+              "id": "repeat",
+              "label": "A repeated motif"
+            },
+            {
+              "id": "neighbor",
+              "label": "The spacing on a neighboring block"
+            },
+            {
+              "id": "unclear",
+              "label": "I would not trust this crop to set the spacing"
+            }
+          ]
+        },
+        {
+          "id": "landmark",
+          "prompt": "What landmark led you to that answer?",
+          "type": "comment",
+          "help": "A short note, rough location, or dictated response is enough.",
+          "required": false
+        }
+      ]
+    },
+    {
+      "id": "staggered-pavilions-01-v1-p0-near-frontal-noon",
+      "title": "Staggered Pavilions, polished deepslate",
+      "group": "Texture and seams",
+      "context": "Look at the outlined face and the straightened crop. Use the displayed alternatives as reference.",
+      "images": [
+        {
+          "src": "images/03-staggered-pavilions-01-v1-p0-near-frontal-noon-material.webp",
+          "label": "Face and texture evidence",
+          "alt": "Source screenshot, highlighted block face, and atlas alternatives for Staggered Pavilions, polished deepslate"
+        }
+      ],
+      "questions": [
+        {
+          "id": "visible-block",
+          "prompt": "What is the strongest clue that this crop shows one complete block?",
+          "type": "choice",
+          "choices": [
+            {
+              "id": "corner",
+              "label": "A corner or outer edge"
+            },
+            {
+              "id": "border",
+              "label": "A border on the texture"
+            },
+            {
+              "id": "repeat",
+              "label": "A repeated motif"
+            },
+            {
+              "id": "neighbor",
+              "label": "The spacing on a neighboring block"
+            },
+            {
+              "id": "unclear",
+              "label": "I would not trust this crop to set the spacing"
+            }
+          ]
+        },
+        {
+          "id": "landmark",
+          "prompt": "What landmark led you to that answer?",
+          "type": "comment",
+          "help": "A short note, rough location, or dictated response is enough.",
+          "required": false
+        }
+      ]
+    },
+    {
+      "id": "hip-roof-01-v1-p0-near-frontal-noon",
+      "title": "Hip Roof 01, polished deepslate",
+      "group": "Texture and seams",
+      "context": "Look at the outlined face and the straightened crop. Use the displayed alternatives as reference.",
+      "images": [
+        {
+          "src": "images/09-hip-roof-01-v1-p0-near-frontal-noon-material.webp",
+          "label": "Face and texture evidence",
+          "alt": "Source screenshot, highlighted block face, and atlas alternatives for Hip Roof 01, polished deepslate"
+        }
+      ],
+      "questions": [
+        {
+          "id": "visible-block",
+          "prompt": "What is the strongest clue that this crop shows one complete block?",
+          "type": "choice",
+          "choices": [
+            {
+              "id": "corner",
+              "label": "A corner or outer edge"
+            },
+            {
+              "id": "border",
+              "label": "A border on the texture"
+            },
+            {
+              "id": "repeat",
+              "label": "A repeated motif"
+            },
+            {
+              "id": "neighbor",
+              "label": "The spacing on a neighboring block"
+            },
+            {
+              "id": "unclear",
+              "label": "I would not trust this crop to set the spacing"
+            }
+          ]
+        },
+        {
+          "id": "landmark",
+          "prompt": "What landmark led you to that answer?",
+          "type": "comment",
+          "help": "A short note, rough location, or dictated response is enough.",
+          "required": false
+        }
+      ]
+    },
+    {
+      "id": "paired-colonnades-01-v1-p0-near-frontal-noon",
+      "title": "Paired Colonnades, acacia",
+      "group": "Texture and seams",
+      "context": "Look at the outlined face and the straightened crop. Use the displayed alternatives as reference.",
+      "images": [
+        {
+          "src": "images/14-paired-colonnades-01-v1-p0-near-frontal-noon-material.webp",
+          "label": "Face and texture evidence",
+          "alt": "Source screenshot, highlighted block face, and atlas alternatives for Paired Colonnades, acacia"
+        }
+      ],
+      "questions": [
+        {
+          "id": "visible-block",
+          "prompt": "What is the strongest clue that this crop shows one complete block?",
+          "type": "choice",
+          "choices": [
+            {
+              "id": "corner",
+              "label": "A corner or outer edge"
+            },
+            {
+              "id": "border",
+              "label": "A border on the texture"
+            },
+            {
+              "id": "repeat",
+              "label": "A repeated motif"
+            },
+            {
+              "id": "neighbor",
+              "label": "The spacing on a neighboring block"
+            },
+            {
+              "id": "unclear",
+              "label": "I would not trust this crop to set the spacing"
+            }
+          ]
+        },
+        {
+          "id": "landmark",
+          "prompt": "What landmark led you to that answer?",
+          "type": "comment",
+          "help": "A short note, rough location, or dictated response is enough.",
+          "required": false
+        }
+      ]
+    },
+    {
+      "id": "repeated-arcade-01-v1-p0-near-frontal-noon",
+      "title": "Repeated Arcade, sandstone",
+      "group": "Texture and seams",
+      "context": "Look at the outlined face and the straightened crop. Use the displayed alternatives as reference.",
+      "images": [
+        {
+          "src": "images/15-repeated-arcade-01-v1-p0-near-frontal-noon-material.webp",
+          "label": "Face and texture evidence",
+          "alt": "Source screenshot, highlighted block face, and atlas alternatives for Repeated Arcade, sandstone"
+        }
+      ],
+      "questions": [
+        {
+          "id": "visible-block",
+          "prompt": "What is the strongest clue that this crop shows one complete block?",
+          "type": "choice",
+          "choices": [
+            {
+              "id": "corner",
+              "label": "A corner or outer edge"
+            },
+            {
+              "id": "border",
+              "label": "A border on the texture"
+            },
+            {
+              "id": "repeat",
+              "label": "A repeated motif"
+            },
+            {
+              "id": "neighbor",
+              "label": "The spacing on a neighboring block"
+            },
+            {
+              "id": "unclear",
+              "label": "I would not trust this crop to set the spacing"
+            }
+          ]
+        },
+        {
+          "id": "landmark",
+          "prompt": "What landmark led you to that answer?",
+          "type": "comment",
+          "help": "A short note, rough location, or dictated response is enough.",
+          "required": false
+        }
+      ]
+    },
+    {
+      "id": "lean-to-01-v1-p0-near-frontal-noon",
+      "title": "Lean-to, spruce",
+      "group": "Texture and seams",
+      "context": "Look at the outlined face and the straightened crop. Use the displayed alternatives as reference.",
+      "images": [
+        {
+          "src": "images/17-lean-to-01-v1-p0-near-frontal-noon-material.webp",
+          "label": "Face and texture evidence",
+          "alt": "Source screenshot, highlighted block face, and atlas alternatives for Lean-to, spruce"
+        }
+      ],
+      "questions": [
+        {
+          "id": "visible-block",
+          "prompt": "What is the strongest clue that this crop shows one complete block?",
+          "type": "choice",
+          "choices": [
+            {
+              "id": "corner",
+              "label": "A corner or outer edge"
+            },
+            {
+              "id": "border",
+              "label": "A border on the texture"
+            },
+            {
+              "id": "repeat",
+              "label": "A repeated motif"
+            },
+            {
+              "id": "neighbor",
+              "label": "The spacing on a neighboring block"
+            },
+            {
+              "id": "unclear",
+              "label": "I would not trust this crop to set the spacing"
+            }
+          ]
+        },
+        {
+          "id": "landmark",
+          "prompt": "What landmark led you to that answer?",
+          "type": "comment",
+          "help": "A short note, rough location, or dictated response is enough.",
+          "required": false
+        }
+      ]
+    },
+    {
+      "id": "columned-porch-01-v1-p0-near-frontal-noon",
+      "title": "Columned Porch, stone bricks",
+      "group": "Texture and seams",
+      "context": "Look at the outlined face and the straightened crop. Use the displayed alternatives as reference.",
+      "images": [
+        {
+          "src": "images/19-columned-porch-01-v1-p0-near-frontal-noon-material.webp",
+          "label": "Face and texture evidence",
+          "alt": "Source screenshot, highlighted block face, and atlas alternatives for Columned Porch, stone bricks"
+        }
+      ],
+      "questions": [
+        {
+          "id": "visible-block",
+          "prompt": "What is the strongest clue that this crop shows one complete block?",
+          "type": "choice",
+          "choices": [
+            {
+              "id": "corner",
+              "label": "A corner or outer edge"
+            },
+            {
+              "id": "border",
+              "label": "A border on the texture"
+            },
+            {
+              "id": "repeat",
+              "label": "A repeated motif"
+            },
+            {
+              "id": "neighbor",
+              "label": "The spacing on a neighboring block"
+            },
+            {
+              "id": "unclear",
+              "label": "I would not trust this crop to set the spacing"
+            }
+          ]
+        },
+        {
+          "id": "landmark",
+          "prompt": "What landmark led you to that answer?",
+          "type": "comment",
+          "help": "A short note, rough location, or dictated response is enough.",
+          "required": false
+        }
+      ]
+    },
+    {
+      "id": "hip-roof-03-v1-p0-near-frontal-noon",
+      "title": "Hip Roof 03, dark oak",
+      "group": "Color and confusing materials",
+      "context": "Look at the outlined face and the straightened crop. Use the displayed alternatives as reference.",
+      "images": [
+        {
+          "src": "images/08-hip-roof-03-v1-p0-near-frontal-noon-material.webp",
+          "label": "Face and texture evidence",
+          "alt": "Source screenshot, highlighted block face, and atlas alternatives for Hip Roof 03, dark oak"
+        }
+      ],
+      "questions": [
+        {
+          "id": "material-cue",
+          "prompt": "What visual evidence would you trust most here?",
+          "type": "choice",
+          "choices": [
+            {
+              "id": "pattern",
+              "label": "The shape or pattern of the texture"
+            },
+            {
+              "id": "color",
+              "label": "The color, after accounting for lighting"
+            },
+            {
+              "id": "other-side",
+              "label": "A different face of the same block"
+            },
+            {
+              "id": "ambiguous",
+              "label": "These options are indistinguishable in this screenshot"
+            }
+          ]
+        },
+        {
+          "id": "landmark",
+          "prompt": "What landmark led you to that answer?",
+          "type": "comment",
+          "help": "A short note, rough location, or dictated response is enough.",
+          "required": false
+        }
+      ]
+    },
+    {
+      "id": "open-belfry-01-v1-p0-near-frontal-noon",
+      "title": "Open Belfry 01, cyan terracotta",
+      "group": "Color and confusing materials",
+      "context": "Look at the outlined face and the straightened crop. Use the displayed alternatives as reference.",
+      "images": [
+        {
+          "src": "images/12-open-belfry-01-v1-p0-near-frontal-noon-material.webp",
+          "label": "Face and texture evidence",
+          "alt": "Source screenshot, highlighted block face, and atlas alternatives for Open Belfry 01, cyan terracotta"
+        }
+      ],
+      "questions": [
+        {
+          "id": "material-cue",
+          "prompt": "What visual evidence would you trust most here?",
+          "type": "choice",
+          "choices": [
+            {
+              "id": "pattern",
+              "label": "The shape or pattern of the texture"
+            },
+            {
+              "id": "color",
+              "label": "The color, after accounting for lighting"
+            },
+            {
+              "id": "other-side",
+              "label": "A different face of the same block"
+            },
+            {
+              "id": "ambiguous",
+              "label": "These options are indistinguishable in this screenshot"
+            }
+          ]
+        },
+        {
+          "id": "landmark",
+          "prompt": "What landmark led you to that answer?",
+          "type": "comment",
+          "help": "A short note, rough location, or dictated response is enough.",
+          "required": false
+        }
+      ]
+    },
+    {
+      "id": "open-belfry-03-v1-p0-near-frontal-noon",
+      "title": "Open Belfry 03, missed cherry",
+      "group": "Color and confusing materials",
+      "context": "Look at the outlined face and the straightened crop. Use the displayed alternatives as reference.",
+      "images": [
+        {
+          "src": "images/10-open-belfry-03-v1-p0-near-frontal-noon-material.webp",
+          "label": "Face and texture evidence",
+          "alt": "Source screenshot, highlighted block face, and atlas alternatives for Open Belfry 03, missed cherry"
+        }
+      ],
+      "questions": [
+        {
+          "id": "material-cue",
+          "prompt": "What visual evidence would you trust most here?",
+          "type": "choice",
+          "choices": [
+            {
+              "id": "pattern",
+              "label": "The shape or pattern of the texture"
+            },
+            {
+              "id": "color",
+              "label": "The color, after accounting for lighting"
+            },
+            {
+              "id": "other-side",
+              "label": "A different face of the same block"
+            },
+            {
+              "id": "ambiguous",
+              "label": "These options are indistinguishable in this screenshot"
+            }
+          ]
+        },
+        {
+          "id": "landmark",
+          "prompt": "What landmark led you to that answer?",
+          "type": "comment",
+          "help": "A short note, rough location, or dictated response is enough.",
+          "required": false
+        }
+      ]
+    },
+    {
+      "id": "cross-gable-00-v0-p0-near-frontal-noon",
+      "title": "Cross Gable, missed waxed copper",
+      "group": "Color and confusing materials",
+      "context": "Look at the outlined face and the straightened crop. Use the displayed alternatives as reference.",
+      "images": [
+        {
+          "src": "images/13-cross-gable-00-v0-p0-near-frontal-noon-material.webp",
+          "label": "Face and texture evidence",
+          "alt": "Source screenshot, highlighted block face, and atlas alternatives for Cross Gable, missed waxed copper"
+        }
+      ],
+      "questions": [
+        {
+          "id": "material-cue",
+          "prompt": "What visual evidence would you trust most here?",
+          "type": "choice",
+          "choices": [
+            {
+              "id": "pattern",
+              "label": "The shape or pattern of the texture"
+            },
+            {
+              "id": "color",
+              "label": "The color, after accounting for lighting"
+            },
+            {
+              "id": "other-side",
+              "label": "A different face of the same block"
+            },
+            {
+              "id": "ambiguous",
+              "label": "These options are indistinguishable in this screenshot"
+            }
+          ]
+        },
+        {
+          "id": "landmark",
+          "prompt": "What landmark led you to that answer?",
+          "type": "comment",
+          "help": "A short note, rough location, or dictated response is enough.",
+          "required": false
+        }
+      ]
+    },
+    {
+      "id": "pier-viaduct-01-v1-p0-near-frontal-noon",
+      "title": "Pier Viaduct, stone",
+      "group": "Color and confusing materials",
+      "context": "Look at the outlined face and the straightened crop. Use the displayed alternatives as reference.",
+      "images": [
+        {
+          "src": "images/16-pier-viaduct-01-v1-p0-near-frontal-noon-material.webp",
+          "label": "Face and texture evidence",
+          "alt": "Source screenshot, highlighted block face, and atlas alternatives for Pier Viaduct, stone"
+        }
+      ],
+      "questions": [
+        {
+          "id": "material-cue",
+          "prompt": "What visual evidence would you trust most here?",
+          "type": "choice",
+          "choices": [
+            {
+              "id": "pattern",
+              "label": "The shape or pattern of the texture"
+            },
+            {
+              "id": "color",
+              "label": "The color, after accounting for lighting"
+            },
+            {
+              "id": "other-side",
+              "label": "A different face of the same block"
+            },
+            {
+              "id": "ambiguous",
+              "label": "These options are indistinguishable in this screenshot"
+            }
+          ]
+        },
+        {
+          "id": "landmark",
+          "prompt": "What landmark led you to that answer?",
+          "type": "comment",
+          "help": "A short note, rough location, or dictated response is enough.",
+          "required": false
+        }
+      ]
+    },
+    {
+      "id": "staggered-windows-03-v1-p0-near-frontal-noon",
+      "title": "Staggered Windows, waxed copper",
+      "group": "Color and confusing materials",
+      "context": "Look at the outlined face and the straightened crop. Use the displayed alternatives as reference.",
+      "images": [
+        {
+          "src": "images/18-staggered-windows-03-v1-p0-near-frontal-noon-material.webp",
+          "label": "Face and texture evidence",
+          "alt": "Source screenshot, highlighted block face, and atlas alternatives for Staggered Windows, waxed copper"
+        }
+      ],
+      "questions": [
+        {
+          "id": "material-cue",
+          "prompt": "What visual evidence would you trust most here?",
+          "type": "choice",
+          "choices": [
+            {
+              "id": "pattern",
+              "label": "The shape or pattern of the texture"
+            },
+            {
+              "id": "color",
+              "label": "The color, after accounting for lighting"
+            },
+            {
+              "id": "other-side",
+              "label": "A different face of the same block"
+            },
+            {
+              "id": "ambiguous",
+              "label": "These options are indistinguishable in this screenshot"
+            }
+          ]
+        },
+        {
+          "id": "landmark",
+          "prompt": "What landmark led you to that answer?",
+          "type": "comment",
+          "help": "A short note, rough location, or dictated response is enough.",
+          "required": false
+        }
+      ]
+    },
+    {
+      "id": "recessed-loggia-13-v0-p0-near-frontal-noon",
+      "title": "Recessed Loggia, terracotta",
+      "group": "Color and confusing materials",
+      "context": "Look at the outlined face and the straightened crop. Use the displayed alternatives as reference.",
+      "images": [
+        {
+          "src": "images/appearance-gain-recessed-loggia-13-v0-p0-near-frontal-noon.webp",
+          "label": "Face and texture evidence",
+          "alt": "Source screenshot, highlighted block face, and atlas alternatives for Recessed Loggia, terracotta"
+        }
+      ],
+      "questions": [
+        {
+          "id": "material-cue",
+          "prompt": "What visual evidence would you trust most here?",
+          "type": "choice",
+          "choices": [
+            {
+              "id": "pattern",
+              "label": "The shape or pattern of the texture"
+            },
+            {
+              "id": "color",
+              "label": "The color, after accounting for lighting"
+            },
+            {
+              "id": "other-side",
+              "label": "A different face of the same block"
+            },
+            {
+              "id": "ambiguous",
+              "label": "These options are indistinguishable in this screenshot"
+            }
+          ]
+        },
+        {
+          "id": "landmark",
+          "prompt": "What landmark led you to that answer?",
+          "type": "comment",
+          "help": "A short note, rough location, or dictated response is enough.",
+          "required": false
+        }
+      ]
+    },
+    {
+      "id": "log-cabin-stoop-09-v1-p1-near-frontal-noon",
+      "title": "Log Cabin, oak log",
+      "group": "Color and confusing materials",
+      "context": "Look at the outlined face and the straightened crop. Use the displayed alternatives as reference.",
+      "images": [
+        {
+          "src": "images/appearance-loss-log-cabin-stoop-09-v1-p1-near-frontal-noon.webp",
+          "label": "Face and texture evidence",
+          "alt": "Source screenshot, highlighted block face, and atlas alternatives for Log Cabin, oak log"
+        }
+      ],
+      "questions": [
+        {
+          "id": "material-cue",
+          "prompt": "What visual evidence would you trust most here?",
+          "type": "choice",
+          "choices": [
+            {
+              "id": "pattern",
+              "label": "The shape or pattern of the texture"
+            },
+            {
+              "id": "color",
+              "label": "The color, after accounting for lighting"
+            },
+            {
+              "id": "other-side",
+              "label": "A different face of the same block"
+            },
+            {
+              "id": "ambiguous",
+              "label": "These options are indistinguishable in this screenshot"
+            }
+          ]
+        },
+        {
+          "id": "landmark",
+          "prompt": "What landmark led you to that answer?",
+          "type": "comment",
+          "help": "A short note, rough location, or dictated response is enough.",
+          "required": false
+        }
+      ]
+    },
+    {
+      "id": "corner-pavilion-00-v1-p1-near-frontal-noon",
+      "title": "Corner Pavilion, copper lookalikes",
+      "group": "Color and confusing materials",
+      "context": "Look at the outlined face and the straightened crop. Use the displayed alternatives as reference.",
+      "images": [
+        {
+          "src": "images/wax-alias-corner-pavilion-00-v1-p1-near-frontal-noon.webp",
+          "label": "Face and texture evidence",
+          "alt": "Source screenshot, highlighted block face, and atlas alternatives for Corner Pavilion, copper lookalikes"
+        }
+      ],
+      "questions": [
+        {
+          "id": "material-cue",
+          "prompt": "What visual evidence would you trust most here?",
+          "type": "choice",
+          "choices": [
+            {
+              "id": "pattern",
+              "label": "The shape or pattern of the texture"
+            },
+            {
+              "id": "color",
+              "label": "The color, after accounting for lighting"
+            },
+            {
+              "id": "other-side",
+              "label": "A different face of the same block"
+            },
+            {
+              "id": "ambiguous",
+              "label": "These options are indistinguishable in this screenshot"
+            }
+          ]
+        },
+        {
+          "id": "landmark",
+          "prompt": "What landmark led you to that answer?",
+          "type": "comment",
+          "help": "A short note, rough location, or dictated response is enough.",
+          "required": false
+        }
+      ]
+    }
+  ]
+}

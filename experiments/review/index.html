@@ -1,0 +1,113 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="color-scheme" content="dark">
+  <meta name="theme-color" content="#161b17">
+  <title>Screenshot review · unrenderer</title>
+  <link rel="stylesheet" href="./review.css">
+  <script defer src="./review.js"></script>
+</head>
+<body>
+  <header class="top-bar">
+    <div class="shell top-bar-inner">
+      <a class="brand" href="../"><span class="brand-mark" aria-hidden="true"></span>unrenderer</a>
+      <a class="reports-link" href="../">Training reports <span aria-hidden="true">↗</span></a>
+    </div>
+  </header>
+
+  <main class="shell" id="main">
+    <noscript><p class="notice">Enable JavaScript to load the screenshots and save your answers.</p></noscript>
+    <p id="load-status" class="notice" role="status"></p>
+
+    <div id="workspace" hidden>
+      <section class="round" aria-labelledby="round-title">
+        <div class="round-header">
+          <div>
+            <p class="eyebrow">Guided screenshot review</p>
+            <h1 id="round-title"></h1>
+          </div>
+          <div class="round-picker">
+            <label for="round-select">Review round</label>
+            <select id="round-select"></select>
+          </div>
+        </div>
+        <p id="round-goal" class="round-goal"></p>
+        <p id="round-decision" class="round-decision" hidden><strong>Decision this informs</strong> <span id="decision-text"></span></p>
+      </section>
+
+      <div class="layout" id="case-layout">
+        <aside class="queue" aria-labelledby="queue-heading">
+          <div class="queue-header">
+            <h2 id="queue-heading">Cases</h2>
+            <p id="progress-text"></p>
+            <progress id="progress" aria-label="Cases answered" value="0"></progress>
+          </div>
+          <details id="case-menu" open>
+            <summary>Browse cases <span id="mobile-progress"></span></summary>
+            <nav aria-label="Review cases" id="case-list"></nav>
+          </details>
+          <div class="queue-footer">
+            <button id="export-open" class="button subtle" type="button">Export feedback</button>
+            <p id="draft-status">Answers are saved in this browser. Export and share them in chat when ready.</p>
+          </div>
+        </aside>
+
+        <article class="case" aria-labelledby="case-title" id="case">
+          <header class="case-header">
+            <div>
+              <div class="case-meta" id="case-meta"></div>
+              <h2 id="case-title" tabindex="-1"></h2>
+            </div>
+            <button id="copy-link" class="button subtle link-button" type="button">Copy case link</button>
+          </header>
+          <p id="case-context" class="case-context" hidden></p>
+          <div id="case-images" class="images"></div>
+          <form id="questions" class="questions" aria-label="Case questions"></form>
+          <div class="case-footer">
+            <button id="previous" class="button subtle" type="button">← Previous</button>
+            <div class="case-footer-actions">
+              <button id="skip" class="button subtle" type="button">Skip case</button>
+              <button id="next" class="button primary" type="button">Next case →</button>
+            </div>
+          </div>
+        </article>
+      </div>
+    </div>
+  </main>
+
+  <dialog id="image-dialog" class="image-dialog" aria-labelledby="image-title">
+    <div class="dialog-header">
+      <h2 id="image-title"></h2>
+      <div class="dialog-actions">
+        <button id="image-size" class="button subtle" type="button" aria-pressed="false">Actual size</button>
+        <a id="image-original" class="button subtle" target="_blank" rel="noopener">Open original ↗</a>
+        <button id="image-close" class="button subtle" type="button" autofocus>Close</button>
+      </div>
+    </div>
+    <div id="image-scroll" class="image-scroll" role="region" aria-label="Screenshot viewport"><img id="image-detail" alt=""></div>
+  </dialog>
+
+  <dialog id="export-dialog" class="export-dialog" aria-labelledby="export-title" aria-describedby="export-description">
+    <div class="dialog-header">
+      <h2 id="export-title">Export feedback</h2>
+      <button id="export-close" class="button subtle" type="button" autofocus>Close</button>
+    </div>
+    <p id="export-description">Copy your feedback into chat or download it as JSON. Export includes answers from this round, including partially answered cases.</p>
+    <p id="export-progress"></p>
+    <div class="export-actions">
+      <button id="copy-feedback" class="button primary" type="button">Copy for chat</button>
+      <button id="download-feedback" class="button subtle" type="button">Download JSON</button>
+    </div>
+    <details id="export-preview-wrap">
+      <summary>Preview feedback text</summary>
+      <label class="sr-only" for="export-preview">Feedback text</label>
+      <textarea id="export-preview" readonly rows="8"></textarea>
+    </details>
+    <p id="export-status" role="status"></p>
+  </dialog>
+
+  <p id="toast" class="toast" role="status" aria-atomic="true"></p>
+</body>
+</html>

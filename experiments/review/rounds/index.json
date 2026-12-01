@@ -1,0 +1,10 @@
+{
+  "defaultRound": "texture-ruler-and-openings",
+  "rounds": [
+    {
+      "id": "texture-ruler-and-openings",
+      "title": "Texture, rulers, and openings",
+      "description": "Four priority cases and 16 optional examples from the material and geometry round."
+    }
+  ]
+}

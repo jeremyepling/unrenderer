@@ -22,6 +22,8 @@ The build JSON contains integer positions in a common relative frame, predicted 
 
 ## Training reports
 
+Use the [guided screenshot review](https://unrenderer-training-review.vercel.app/review/) when a reconstruction decision needs visual feedback. The review page shows the evidence, offers frame-specific questions, and exports answers for sharing in chat.
+
 See the [live training report](https://unrenderer-training-review.vercel.app/pilot-01/) and [reproduction commands](experiments/pilot-01/RUN.md). The dedicated [dataset producer](https://github.com/jeremyepling/unrenderer-dataset-creation) owns capture and labels. First-hit supervision and visual scoring run offline against frozen training and validation manifests.
 
 For a new native fit, use the full producer data root. With CUDA PyTorch and enough GPU memory for the prepared samples, `--device cuda --device-resident` uploads them once. `--loss-report-interval` batches loss transfers and curve writes, while still recording every epoch and flushing on checkpoint epochs. Repeat `--save-epoch` to retain additional weights from the same optimizer run.
