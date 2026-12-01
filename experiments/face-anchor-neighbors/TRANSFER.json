@@ -1,0 +1,781 @@
+{
+  "run_id": "face-anchor-neighbors/transfer-01",
+  "dataset": "visible-block-training-v1",
+  "dataset_plan_sha256": "f0ca35963502b77c8777c6f2264c331d67ca89e70ee560bb2728fcee63d3fb36",
+  "excluded_panel_sha256": "b4215818351ba4409f8f440ef33215f5a040a6156d3f43a022108f125a45f82e",
+  "inputs": {
+    "material-fresh": {
+      "panel_sha256": "7892dad9da056e8c21afa7290b2c4f3cccd2d925da952c17b0bb465e4138f4cc",
+      "archived_source_receipt_sha256": "38f7abe948198051ea866f06146583e751719bfe5b8390bf9ec1f0d6b9743849",
+      "field_cache_receipt_sha256": "5310a6e81279e9d682e7677c18f56d8568dd0ae420ff89c722c82b23ab31779e"
+    },
+    "flat-confirm-material": {
+      "panel_sha256": "964ab7b1ff581e1dab854fe29885bf1295caaf08fff5e64ea2669c849958e7ef",
+      "archived_source_receipt_sha256": "e528b50a9fb6af0a364921420034771b5491ff339469278d6fca961c12929757",
+      "field_cache_receipt_sha256": "d94e2fbc4a0aaa9be8dde903f181a565b85ec76667dee13277d73dd7a993ef0f"
+    }
+  },
+  "source_scoring_seconds": 4.476910900033545,
+  "exact_rescue_seconds": 1.9459259000141174,
+  "private_summary_sha256": "94128af5c7ad2b6e8d0eeac293c45696dfe80750912d2716a9acfad0d80a326a",
+  "manifest_sha256": "d8980dca68d3158529fca8ba3f4450579354115112533d160648dd3084abec6d",
+  "source_receipt_sha256": "33ee94e2fd6652eec90dea9b2407f04c10d15d9764f6cabc97e8dbd429c1610a",
+  "exact_receipt_sha256": "30480111776eb9296d5cacdd6fd870e22c01ffa761bb8dc2a08025bf8deb002a",
+  "code_sha256": {
+    "transfer.py": "0e0995bed508c0f75ca02d00f8b4055d4ab0c020bc0b21f6bbe76fb77b6db316",
+    "verify_neighbors.py": "f184bac48ddc7b10d50cfbf37cd07877438403adb8b97b12d175d0e3764bab6c",
+    "source.py": "9d5078e1a1ba8e4c745c2fdf8dc080c027a0580b1751432fb356fe1b02ed2e2c",
+    "measure.py": "22e951c70b789b63f10797b382401941f6f569332bba74b8195b684f095d418a",
+    "proposals.py": "d3ea4ce2ad6490c069707c93e43e8105f425ce24d9b430bcccc6b9563ad9f928",
+    "run.py": "96ae99463e525b47b14d7f0bc056236ffcd6cbd611504b9c0b547771f884e11e"
+  },
+  "model_sha256": {
+    "depth": "fcf51f1b230362b28690bb9d1809bf0431f29cad20534e3f589bd7285547f20d",
+    "normal": "24eacb5dc7a2c54c7bc98f7de085ffbed79ad006ea5b664c2c2cdc02ff3a52f0"
+  },
+  "intended_frames": 16,
+  "evaluated_frames": 16,
+  "families": 8,
+  "anchor_availability": {
+    "exact_available": 14,
+    "incomplete_or_short_reference_quad": 1,
+    "no_source_seed": 1
+  },
+  "source_seed": {
+    "seed/measured": 14,
+    "seed/qualified": 13,
+    "seed/not_complete_full_cube": 1
+  },
+  "fixed_budgets": {
+    "all_source": {
+      "rgb_geometry": {
+        "1": {
+          "emitted": 15,
+          "qualified": 6,
+          "novel_qualified": 6,
+          "false": 9,
+          "false/background": 2,
+          "distinct_qualified_owners": 6,
+          "distinct_novel_owners": 6,
+          "correct_slot_qualified": 6,
+          "unused": 1,
+          "ungraded": 0,
+          "false/parallel_other_depth": 5,
+          "false/same_plane_unit": 2
+        },
+        "4": {
+          "emitted": 60,
+          "qualified": 15,
+          "novel_qualified": 15,
+          "false": 45,
+          "false/background": 8,
+          "distinct_qualified_owners": 15,
+          "distinct_novel_owners": 15,
+          "correct_slot_qualified": 15,
+          "unused": 4,
+          "ungraded": 0,
+          "false/parallel_other_depth": 31,
+          "false/same_plane_unit": 4,
+          "false/other_orientation": 2
+        }
+      },
+      "seam_only": {
+        "1": {
+          "emitted": 15,
+          "qualified": 4,
+          "novel_qualified": 4,
+          "false": 11,
+          "false/background": 8,
+          "distinct_qualified_owners": 4,
+          "distinct_novel_owners": 4,
+          "correct_slot_qualified": 4,
+          "unused": 1,
+          "ungraded": 0,
+          "false/parallel_other_depth": 3
+        },
+        "4": {
+          "emitted": 60,
+          "qualified": 14,
+          "novel_qualified": 14,
+          "false": 46,
+          "false/background": 32,
+          "distinct_qualified_owners": 14,
+          "distinct_novel_owners": 14,
+          "correct_slot_qualified": 14,
+          "unused": 4,
+          "ungraded": 0,
+          "false/parallel_other_depth": 12,
+          "false/other_orientation": 2
+        }
+      },
+      "distance_only": {
+        "1": {
+          "emitted": 15,
+          "qualified": 1,
+          "novel_qualified": 1,
+          "false": 14,
+          "false/background": 10,
+          "distinct_qualified_owners": 1,
+          "distinct_novel_owners": 1,
+          "correct_slot_qualified": 1,
+          "unused": 1,
+          "ungraded": 0,
+          "false/other_orientation": 2,
+          "false/parallel_other_depth": 2
+        },
+        "4": {
+          "emitted": 60,
+          "qualified": 4,
+          "novel_qualified": 4,
+          "false": 56,
+          "false/background": 32,
+          "distinct_qualified_owners": 4,
+          "distinct_novel_owners": 4,
+          "correct_slot_qualified": 4,
+          "unused": 4,
+          "ungraded": 0,
+          "false/parallel_other_depth": 14,
+          "false/same_plane_unit": 3,
+          "false/other_orientation": 7
+        }
+      }
+    },
+    "paired_source": {
+      "rgb_geometry": {
+        "1": {
+          "emitted": 14,
+          "qualified": 5,
+          "novel_qualified": 5,
+          "false": 9,
+          "false/background": 2,
+          "distinct_qualified_owners": 5,
+          "distinct_novel_owners": 5,
+          "correct_slot_qualified": 5,
+          "unused": 0,
+          "ungraded": 0,
+          "false/parallel_other_depth": 5,
+          "false/same_plane_unit": 2
+        },
+        "4": {
+          "emitted": 56,
+          "qualified": 11,
+          "novel_qualified": 11,
+          "false": 45,
+          "false/background": 8,
+          "distinct_qualified_owners": 11,
+          "distinct_novel_owners": 11,
+          "correct_slot_qualified": 11,
+          "unused": 0,
+          "ungraded": 0,
+          "false/parallel_other_depth": 31,
+          "false/same_plane_unit": 4,
+          "false/other_orientation": 2
+        }
+      },
+      "seam_only": {
+        "1": {
+          "emitted": 14,
+          "qualified": 3,
+          "novel_qualified": 3,
+          "false": 11,
+          "false/background": 8,
+          "distinct_qualified_owners": 3,
+          "distinct_novel_owners": 3,
+          "correct_slot_qualified": 3,
+          "unused": 0,
+          "ungraded": 0,
+          "false/parallel_other_depth": 3
+        },
+        "4": {
+          "emitted": 56,
+          "qualified": 11,
+          "novel_qualified": 11,
+          "false": 45,
+          "false/background": 31,
+          "distinct_qualified_owners": 11,
+          "distinct_novel_owners": 11,
+          "correct_slot_qualified": 11,
+          "unused": 0,
+          "ungraded": 0,
+          "false/parallel_other_depth": 12,
+          "false/other_orientation": 2
+        }
+      },
+      "distance_only": {
+        "1": {
+          "emitted": 14,
+          "qualified": 1,
+          "novel_qualified": 1,
+          "false": 13,
+          "false/background": 10,
+          "distinct_qualified_owners": 1,
+          "distinct_novel_owners": 1,
+          "correct_slot_qualified": 1,
+          "unused": 0,
+          "ungraded": 0,
+          "false/parallel_other_depth": 2,
+          "false/other_orientation": 1
+        },
+        "4": {
+          "emitted": 56,
+          "qualified": 3,
+          "novel_qualified": 3,
+          "false": 53,
+          "false/background": 31,
+          "distinct_qualified_owners": 3,
+          "distinct_novel_owners": 3,
+          "correct_slot_qualified": 3,
+          "unused": 0,
+          "ungraded": 0,
+          "false/parallel_other_depth": 13,
+          "false/same_plane_unit": 3,
+          "false/other_orientation": 6
+        }
+      }
+    },
+    "paired_exact": {
+      "rgb_geometry": {
+        "1": {
+          "emitted": 14,
+          "qualified": 6,
+          "novel_qualified": 5,
+          "false": 8,
+          "false/background": 2,
+          "distinct_qualified_owners": 6,
+          "distinct_novel_owners": 5,
+          "correct_slot_qualified": 6,
+          "unused": 0,
+          "ungraded": 0,
+          "false/parallel_other_depth": 5,
+          "false/same_plane_unit": 1
+        },
+        "4": {
+          "emitted": 56,
+          "qualified": 12,
+          "novel_qualified": 11,
+          "false": 44,
+          "false/background": 9,
+          "distinct_qualified_owners": 12,
+          "distinct_novel_owners": 11,
+          "correct_slot_qualified": 12,
+          "unused": 0,
+          "ungraded": 0,
+          "false/parallel_other_depth": 31,
+          "false/same_plane_unit": 2,
+          "false/other_orientation": 2
+        }
+      },
+      "seam_only": {
+        "1": {
+          "emitted": 14,
+          "qualified": 4,
+          "novel_qualified": 4,
+          "false": 10,
+          "false/background": 7,
+          "distinct_qualified_owners": 4,
+          "distinct_novel_owners": 4,
+          "correct_slot_qualified": 4,
+          "unused": 0,
+          "ungraded": 0,
+          "false/parallel_other_depth": 3
+        },
+        "4": {
+          "emitted": 56,
+          "qualified": 11,
+          "novel_qualified": 11,
+          "false": 45,
+          "false/background": 33,
+          "distinct_qualified_owners": 11,
+          "distinct_novel_owners": 11,
+          "correct_slot_qualified": 11,
+          "unused": 0,
+          "ungraded": 0,
+          "false/parallel_other_depth": 10,
+          "false/other_orientation": 2
+        }
+      },
+      "distance_only": {
+        "1": {
+          "emitted": 14,
+          "qualified": 1,
+          "novel_qualified": 1,
+          "false": 13,
+          "false/background": 10,
+          "distinct_qualified_owners": 1,
+          "distinct_novel_owners": 1,
+          "correct_slot_qualified": 1,
+          "unused": 0,
+          "ungraded": 0,
+          "false/parallel_other_depth": 2,
+          "false/other_orientation": 1
+        },
+        "4": {
+          "emitted": 56,
+          "qualified": 4,
+          "novel_qualified": 3,
+          "false": 52,
+          "false/background": 32,
+          "distinct_qualified_owners": 4,
+          "distinct_novel_owners": 3,
+          "correct_slot_qualified": 4,
+          "unused": 0,
+          "ungraded": 0,
+          "false/parallel_other_depth": 13,
+          "false/same_plane_unit": 2,
+          "false/other_orientation": 5
+        }
+      }
+    }
+  },
+  "device": "CPU",
+  "seconds": 1.4009078000090085,
+  "label_assisted_fixed_budget_ceilings": {
+    "all_source": {
+      "1": {"emitted": 15, "max_qualified": 7, "max_without_witness": 7, "min_false": 8},
+      "4": {"emitted": 60, "max_qualified": 19, "max_without_witness": 19, "min_false": 41}
+    },
+    "paired_source": {
+      "1": {"emitted": 14, "max_qualified": 6, "max_without_witness": 6, "min_false": 8},
+      "4": {"emitted": 56, "max_qualified": 15, "max_without_witness": 15, "min_false": 41}
+    },
+    "paired_exact": {
+      "1": {"emitted": 14, "max_qualified": 7, "max_without_witness": 6, "min_false": 7},
+      "4": {"emitted": 56, "max_qualified": 18, "max_without_witness": 15, "min_false": 38}
+    }
+  },
+  "full_eligible_inventory": {
+    "all_source": {
+      "frames": 16,
+      "eligible": 534,
+      "distinct_qualified": 28,
+      "distinct_correct_slot": 28,
+      "distinct_novel": 28,
+      "frames_without_positive": 9,
+      "frames_without_novel": 9
+    },
+    "paired_source": {
+      "eligible": 488,
+      "distinct_qualified": 19,
+      "distinct_correct_slot": 19,
+      "distinct_novel": 19,
+      "frames_without_positive": 8,
+      "frames_without_novel": 8,
+      "frames": 14
+    },
+    "paired_exact": {
+      "eligible": 491,
+      "distinct_qualified": 22,
+      "distinct_correct_slot": 22,
+      "distinct_novel": 19,
+      "frames_without_positive": 7,
+      "frames_without_novel": 8,
+      "frames": 14
+    }
+  },
+  "paired_eligible_by_frame": [
+    {
+      "id": "cantilever-balcony-08-v1-p0-near-frontal-noon",
+      "paired_source": {
+        "eligible": 23,
+        "distinct_qualified": 0,
+        "distinct_correct_slot": 0,
+        "distinct_novel": 0
+      },
+      "paired_exact": {
+        "eligible": 24,
+        "distinct_qualified": 0,
+        "distinct_correct_slot": 0,
+        "distinct_novel": 0
+      }
+    },
+    {
+      "id": "corner-pavilion-00-v1-p1-near-frontal-noon",
+      "paired_source": {
+        "eligible": 21,
+        "distinct_qualified": 0,
+        "distinct_correct_slot": 0,
+        "distinct_novel": 0
+      },
+      "paired_exact": {
+        "eligible": 22,
+        "distinct_qualified": 0,
+        "distinct_correct_slot": 0,
+        "distinct_novel": 0
+      }
+    },
+    {
+      "id": "covered-bridge-02-v0-p1-near-frontal-noon",
+      "paired_source": {
+        "eligible": 47,
+        "distinct_qualified": 8,
+        "distinct_correct_slot": 8,
+        "distinct_novel": 8
+      },
+      "paired_exact": {
+        "eligible": 47,
+        "distinct_qualified": 8,
+        "distinct_correct_slot": 8,
+        "distinct_novel": 8
+      }
+    },
+    {
+      "id": "log-cabin-stoop-09-v1-p1-near-frontal-noon",
+      "paired_source": {
+        "eligible": 37,
+        "distinct_qualified": 0,
+        "distinct_correct_slot": 0,
+        "distinct_novel": 0
+      },
+      "paired_exact": {
+        "eligible": 37,
+        "distinct_qualified": 0,
+        "distinct_correct_slot": 0,
+        "distinct_novel": 0
+      }
+    },
+    {
+      "id": "offset-piers-15-v0-p1-near-frontal-noon",
+      "paired_source": {
+        "eligible": 32,
+        "distinct_qualified": 0,
+        "distinct_correct_slot": 0,
+        "distinct_novel": 0
+      },
+      "paired_exact": {
+        "eligible": 32,
+        "distinct_qualified": 0,
+        "distinct_correct_slot": 0,
+        "distinct_novel": 0
+      }
+    },
+    {
+      "id": "staggered-monuments-11-v0-p0-near-frontal-noon",
+      "paired_source": {
+        "eligible": 46,
+        "distinct_qualified": 3,
+        "distinct_correct_slot": 3,
+        "distinct_novel": 3
+      },
+      "paired_exact": {
+        "eligible": 46,
+        "distinct_qualified": 3,
+        "distinct_correct_slot": 3,
+        "distinct_novel": 3
+      }
+    },
+    {
+      "id": "zigzag-wall-10-v1-p0-near-frontal-noon",
+      "paired_source": {
+        "eligible": 34,
+        "distinct_qualified": 0,
+        "distinct_correct_slot": 0,
+        "distinct_novel": 0
+      },
+      "paired_exact": {
+        "eligible": 34,
+        "distinct_qualified": 0,
+        "distinct_correct_slot": 0,
+        "distinct_novel": 0
+      }
+    },
+    {
+      "id": "cantilever-balcony-02-v1-p1-near-frontal-noon",
+      "paired_source": {
+        "eligible": 34,
+        "distinct_qualified": 0,
+        "distinct_correct_slot": 0,
+        "distinct_novel": 0
+      },
+      "paired_exact": {
+        "eligible": 34,
+        "distinct_qualified": 0,
+        "distinct_correct_slot": 0,
+        "distinct_novel": 0
+      }
+    },
+    {
+      "id": "corner-pavilion-19-v0-p0-near-frontal-noon",
+      "paired_source": {
+        "eligible": 30,
+        "distinct_qualified": 0,
+        "distinct_correct_slot": 0,
+        "distinct_novel": 0
+      },
+      "paired_exact": {
+        "eligible": 30,
+        "distinct_qualified": 3,
+        "distinct_correct_slot": 3,
+        "distinct_novel": 0
+      }
+    },
+    {
+      "id": "covered-bridge-00-v0-p1-near-frontal-noon",
+      "paired_source": {
+        "eligible": 27,
+        "distinct_qualified": 1,
+        "distinct_correct_slot": 1,
+        "distinct_novel": 1
+      },
+      "paired_exact": {
+        "eligible": 28,
+        "distinct_qualified": 1,
+        "distinct_correct_slot": 1,
+        "distinct_novel": 1
+      }
+    },
+    {
+      "id": "log-cabin-stoop-04-v1-p0-near-frontal-noon",
+      "paired_source": {
+        "eligible": 37,
+        "distinct_qualified": 0,
+        "distinct_correct_slot": 0,
+        "distinct_novel": 0
+      },
+      "paired_exact": {
+        "eligible": 37,
+        "distinct_qualified": 0,
+        "distinct_correct_slot": 0,
+        "distinct_novel": 0
+      }
+    },
+    {
+      "id": "market-court-11-v1-p0-near-frontal-noon",
+      "paired_source": {
+        "eligible": 41,
+        "distinct_qualified": 4,
+        "distinct_correct_slot": 4,
+        "distinct_novel": 4
+      },
+      "paired_exact": {
+        "eligible": 41,
+        "distinct_qualified": 4,
+        "distinct_correct_slot": 4,
+        "distinct_novel": 4
+      }
+    },
+    {
+      "id": "offset-piers-09-v0-p0-near-frontal-noon",
+      "paired_source": {
+        "eligible": 35,
+        "distinct_qualified": 1,
+        "distinct_correct_slot": 1,
+        "distinct_novel": 1
+      },
+      "paired_exact": {
+        "eligible": 35,
+        "distinct_qualified": 1,
+        "distinct_correct_slot": 1,
+        "distinct_novel": 1
+      }
+    },
+    {
+      "id": "staggered-monuments-14-v0-p0-near-frontal-noon",
+      "paired_source": {
+        "eligible": 44,
+        "distinct_qualified": 2,
+        "distinct_correct_slot": 2,
+        "distinct_novel": 2
+      },
+      "paired_exact": {
+        "eligible": 44,
+        "distinct_qualified": 2,
+        "distinct_correct_slot": 2,
+        "distinct_novel": 2
+      }
+    }
+  ],
+  "frames": [
+    {
+      "id": "cantilever-balcony-08-v1-p0-near-frontal-noon",
+      "family": "cantilever-balcony",
+      "layout": "cantilever-balcony-08",
+      "split": "train",
+      "status": "exact_available",
+      "archived_cells": 106,
+      "source_eligible": 23,
+      "exact_eligible": 24,
+      "common_eligible_offsets": 23,
+      "source_seed_qualified": true
+    },
+    {
+      "id": "corner-pavilion-00-v1-p1-near-frontal-noon",
+      "family": "corner-pavilion",
+      "layout": "corner-pavilion-00",
+      "split": "validation",
+      "status": "exact_available",
+      "archived_cells": 73,
+      "source_eligible": 21,
+      "exact_eligible": 22,
+      "common_eligible_offsets": 21,
+      "source_seed_qualified": true
+    },
+    {
+      "id": "covered-bridge-02-v0-p1-near-frontal-noon",
+      "family": "covered-bridge",
+      "layout": "covered-bridge-02",
+      "split": "train",
+      "status": "exact_available",
+      "archived_cells": 30,
+      "source_eligible": 47,
+      "exact_eligible": 47,
+      "common_eligible_offsets": 47,
+      "source_seed_qualified": true
+    },
+    {
+      "id": "log-cabin-stoop-09-v1-p1-near-frontal-noon",
+      "family": "log-cabin-stoop",
+      "layout": "log-cabin-stoop-09",
+      "split": "validation",
+      "status": "exact_available",
+      "archived_cells": 161,
+      "source_eligible": 37,
+      "exact_eligible": 37,
+      "common_eligible_offsets": 37,
+      "source_seed_qualified": true
+    },
+    {
+      "id": "market-court-08-v1-p0-near-frontal-noon",
+      "family": "market-court",
+      "layout": "market-court-08",
+      "split": "validation",
+      "status": "incomplete_or_short_reference_quad",
+      "archived_cells": 3,
+      "source_eligible": 46,
+      "exact_eligible": 0,
+      "common_eligible_offsets": 0,
+      "source_seed_qualified": false
+    },
+    {
+      "id": "offset-piers-15-v0-p1-near-frontal-noon",
+      "family": "offset-piers",
+      "layout": "offset-piers-15",
+      "split": "train",
+      "status": "exact_available",
+      "archived_cells": 150,
+      "source_eligible": 32,
+      "exact_eligible": 32,
+      "common_eligible_offsets": 32,
+      "source_seed_qualified": true
+    },
+    {
+      "id": "staggered-monuments-11-v0-p0-near-frontal-noon",
+      "family": "staggered-monuments",
+      "layout": "staggered-monuments-11",
+      "split": "train",
+      "status": "exact_available",
+      "archived_cells": 25,
+      "source_eligible": 46,
+      "exact_eligible": 46,
+      "common_eligible_offsets": 46,
+      "source_seed_qualified": true
+    },
+    {
+      "id": "zigzag-wall-10-v1-p0-near-frontal-noon",
+      "family": "zigzag-wall",
+      "layout": "zigzag-wall-10",
+      "split": "train",
+      "status": "exact_available",
+      "archived_cells": 136,
+      "source_eligible": 34,
+      "exact_eligible": 34,
+      "common_eligible_offsets": 34,
+      "source_seed_qualified": true
+    },
+    {
+      "id": "cantilever-balcony-02-v1-p1-near-frontal-noon",
+      "family": "cantilever-balcony",
+      "layout": "cantilever-balcony-02",
+      "split": "train",
+      "status": "exact_available",
+      "archived_cells": 95,
+      "source_eligible": 34,
+      "exact_eligible": 34,
+      "common_eligible_offsets": 34,
+      "source_seed_qualified": true
+    },
+    {
+      "id": "corner-pavilion-19-v0-p0-near-frontal-noon",
+      "family": "corner-pavilion",
+      "layout": "corner-pavilion-19",
+      "split": "validation",
+      "status": "exact_available",
+      "archived_cells": 85,
+      "source_eligible": 30,
+      "exact_eligible": 30,
+      "common_eligible_offsets": 30,
+      "source_seed_qualified": false
+    },
+    {
+      "id": "covered-bridge-00-v0-p1-near-frontal-noon",
+      "family": "covered-bridge",
+      "layout": "covered-bridge-00",
+      "split": "train",
+      "status": "exact_available",
+      "archived_cells": 49,
+      "source_eligible": 27,
+      "exact_eligible": 28,
+      "common_eligible_offsets": 27,
+      "source_seed_qualified": true
+    },
+    {
+      "id": "log-cabin-stoop-04-v1-p0-near-frontal-noon",
+      "family": "log-cabin-stoop",
+      "layout": "log-cabin-stoop-04",
+      "split": "validation",
+      "status": "exact_available",
+      "archived_cells": 135,
+      "source_eligible": 37,
+      "exact_eligible": 37,
+      "common_eligible_offsets": 37,
+      "source_seed_qualified": true
+    },
+    {
+      "id": "market-court-11-v1-p0-near-frontal-noon",
+      "family": "market-court",
+      "layout": "market-court-11",
+      "split": "validation",
+      "status": "exact_available",
+      "archived_cells": 60,
+      "source_eligible": 41,
+      "exact_eligible": 41,
+      "common_eligible_offsets": 41,
+      "source_seed_qualified": true
+    },
+    {
+      "id": "offset-piers-09-v0-p0-near-frontal-noon",
+      "family": "offset-piers",
+      "layout": "offset-piers-09",
+      "split": "train",
+      "status": "exact_available",
+      "archived_cells": 135,
+      "source_eligible": 35,
+      "exact_eligible": 35,
+      "common_eligible_offsets": 35,
+      "source_seed_qualified": true
+    },
+    {
+      "id": "staggered-monuments-14-v0-p0-near-frontal-noon",
+      "family": "staggered-monuments",
+      "layout": "staggered-monuments-14",
+      "split": "train",
+      "status": "exact_available",
+      "archived_cells": 20,
+      "source_eligible": 44,
+      "exact_eligible": 44,
+      "common_eligible_offsets": 44,
+      "source_seed_qualified": true
+    },
+    {
+      "id": "zigzag-wall-01-v1-p0-near-frontal-noon",
+      "family": "zigzag-wall",
+      "layout": "zigzag-wall-01",
+      "split": "train",
+      "status": "no_source_seed",
+      "archived_cells": 0,
+      "source_eligible": 0,
+      "exact_eligible": 0,
+      "common_eligible_offsets": 0,
+      "source_seed_qualified": false
+    }
+  ]
+}

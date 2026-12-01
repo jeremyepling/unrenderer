@@ -1,0 +1,232 @@
+{
+  "run_id": "face-anchor-neighbors/verifier-01",
+  "scope": "Reference-selected exact anchor, RGB-derived ranking of missing UV offsets, then saved first-hit grading.",
+  "dataset": "visible-block-training-v1",
+  "dataset_plan_sha256": "f0ca35963502b77c8777c6f2264c331d67ca89e70ee560bb2728fcee63d3fb36",
+  "families": 26,
+  "splits": {
+    "train": 30,
+    "validation": 6
+  },
+  "parent_source_sha256": "053424cc307db3b86f6d1291c4317c0c8254df8fd102097e90efe82f96ba4e5e",
+  "field_cache_receipt_sha256": "5000cca5489fc603881a89536403105fc8bbefde37f26cf569a722bc7db57bb4",
+  "cached_model_sha256": {
+    "depth": "fcf51f1b230362b28690bb9d1809bf0431f29cad20534e3f589bd7285547f20d",
+    "normal": "24eacb5dc7a2c54c7bc98f7de085ffbed79ad006ea5b664c2c2cdc02ff3a52f0"
+  },
+  "cached_preprocessing": {
+    "provider": "CPUExecutionProvider",
+    "normal_max_side": 720,
+    "normal_tokens": 1200,
+    "depth_size": 518,
+    "threads": 2,
+    "normal_resize": "Lanczos",
+    "depth_resize": "DPT aspect-preserving, bicubic"
+  },
+  "code_sha256": {
+    "verify_neighbors.py": "f184bac48ddc7b10d50cfbf37cd07877438403adb8b97b12d175d0e3764bab6c",
+    "proposals.py": "d3ea4ce2ad6490c069707c93e43e8105f425ce24d9b430bcccc6b9563ad9f928",
+    "run.py": "96ae99463e525b47b14d7f0bc056236ffcd6cbd611504b9c0b547771f884e11e"
+  },
+  "private_summary_sha256": "7a8de9ef154367b029739212fa11212f5abe1610ab0e80c394fb19cbaade96ec",
+  "device": "CPU",
+  "source_scoring_seconds": 1.0378530999878421,
+  "source_receipt_sha256": "0dd8db5f5db710ba792f7632e868e4476607b14b906cbf8cc796fc87d63782f0",
+  "cached_oracle_grades_sha256": "2109ab449c76480864e0d0e28aea0b9d6a9705fc6c57269218c3a9026aed27e7",
+  "panel_sha256": "b4215818351ba4409f8f440ef33215f5a040a6156d3f43a022108f125a45f82e",
+  "intended_frames": 36,
+  "eligibility": {
+    "frames_with_oracle_anchor": 36,
+    "archived_offsets_within_radius": 367,
+    "frames_with_witness_secants": 34,
+    "eligible": 1323
+  },
+  "all_missing_valid": {
+    "emitted": 1323,
+    "qualified": 131,
+    "novel_qualified": 100,
+    "false": 1192,
+    "false/parallel_other_depth": 411,
+    "false/other_orientation": 342,
+    "distinct_qualified_owners": 131,
+    "distinct_owners_absent_from_preserved_proposals": 131,
+    "distinct_novel_owners": 100,
+    "false/background": 419,
+    "false/same_plane_unit": 20
+  },
+  "common_eligible_missing": {
+    "emitted": 1323,
+    "qualified": 131,
+    "novel_qualified": 100,
+    "false": 1192,
+    "false/parallel_other_depth": 411,
+    "false/other_orientation": 342,
+    "distinct_qualified_owners": 131,
+    "distinct_owners_absent_from_preserved_proposals": 131,
+    "distinct_novel_owners": 100,
+    "false/background": 419,
+    "false/same_plane_unit": 20
+  },
+  "preserved_valid_observed": {
+    "emitted": 367,
+    "qualified": 324,
+    "novel_qualified": 7,
+    "false": 43,
+    "false/same_plane_unit": 36,
+    "distinct_qualified_owners": 324,
+    "distinct_owners_absent_from_preserved_proposals": 0,
+    "distinct_novel_owners": 7,
+    "false/parallel_other_depth": 3,
+    "false/supplied_anchor": 4
+  },
+  "fixed_budgets": {
+    "rgb_geometry": {
+      "1": {
+        "emitted": 36,
+        "qualified": 26,
+        "novel_qualified": 20,
+        "false": 10,
+        "distinct_qualified_owners": 26,
+        "distinct_owners_absent_from_preserved_proposals": 26,
+        "distinct_novel_owners": 20,
+        "unused_slots": 0,
+        "frames_with_emissions": 36,
+        "false/parallel_other_depth": 5,
+        "false/other_orientation": 1,
+        "false/same_plane_unit": 2,
+        "false/background": 2
+      },
+      "4": {
+        "emitted": 144,
+        "qualified": 77,
+        "novel_qualified": 59,
+        "false": 67,
+        "false/parallel_other_depth": 35,
+        "distinct_qualified_owners": 77,
+        "distinct_owners_absent_from_preserved_proposals": 77,
+        "distinct_novel_owners": 59,
+        "unused_slots": 0,
+        "frames_with_emissions": 36,
+        "false/background": 12,
+        "false/other_orientation": 6,
+        "false/same_plane_unit": 14
+      }
+    },
+    "seam_only": {
+      "1": {
+        "emitted": 36,
+        "qualified": 18,
+        "novel_qualified": 13,
+        "false": 18,
+        "distinct_qualified_owners": 18,
+        "distinct_owners_absent_from_preserved_proposals": 18,
+        "distinct_novel_owners": 13,
+        "unused_slots": 0,
+        "frames_with_emissions": 36,
+        "false/background": 13,
+        "false/other_orientation": 2,
+        "false/parallel_other_depth": 3
+      },
+      "4": {
+        "emitted": 144,
+        "qualified": 51,
+        "novel_qualified": 35,
+        "false": 93,
+        "false/parallel_other_depth": 21,
+        "false/other_orientation": 11,
+        "distinct_qualified_owners": 51,
+        "distinct_owners_absent_from_preserved_proposals": 51,
+        "distinct_novel_owners": 35,
+        "unused_slots": 0,
+        "frames_with_emissions": 36,
+        "false/background": 57,
+        "false/same_plane_unit": 4
+      }
+    },
+    "distance_only": {
+      "1": {
+        "emitted": 36,
+        "qualified": 13,
+        "novel_qualified": 10,
+        "false": 23,
+        "distinct_qualified_owners": 13,
+        "distinct_owners_absent_from_preserved_proposals": 13,
+        "distinct_novel_owners": 10,
+        "unused_slots": 0,
+        "frames_with_emissions": 36,
+        "false/parallel_other_depth": 8,
+        "false/other_orientation": 7,
+        "false/background": 6,
+        "false/same_plane_unit": 2
+      },
+      "4": {
+        "emitted": 144,
+        "qualified": 35,
+        "novel_qualified": 28,
+        "false": 109,
+        "false/parallel_other_depth": 31,
+        "false/other_orientation": 37,
+        "distinct_qualified_owners": 35,
+        "distinct_owners_absent_from_preserved_proposals": 35,
+        "distinct_novel_owners": 28,
+        "unused_slots": 0,
+        "frames_with_emissions": 36,
+        "false/background": 32,
+        "false/same_plane_unit": 9
+      }
+    }
+  },
+  "matched_eligible_macro_average_precision": {
+    "rgb_geometry": {
+      "qualified": {
+        "value": 0.9133853828050256,
+        "positive_frames": 28
+      },
+      "novel_qualified": {
+        "value": 0.813746509900356,
+        "positive_frames": 26
+      }
+    },
+    "seam_only": {
+      "qualified": {
+        "value": 0.6128794413790958,
+        "positive_frames": 28
+      },
+      "novel_qualified": {
+        "value": 0.5297250870155132,
+        "positive_frames": 26
+      }
+    },
+    "distance_only": {
+      "qualified": {
+        "value": 0.41112750778701557,
+        "positive_frames": 28
+      },
+      "novel_qualified": {
+        "value": 0.39539664619197623,
+        "positive_frames": 26
+      }
+    }
+  },
+  "seconds": 0.1662023999961093,
+  "paired_against_seam": {
+    "1": {
+      "qualified_owner_gains": 23,
+      "qualified_owner_losses": 15,
+      "new_owner_gains": 17,
+      "new_owner_losses": 10,
+      "frames_with_more_qualified_owners": 10,
+      "frames_with_fewer_qualified_owners": 2,
+      "frames_with_equal_qualified_owners": 24
+    },
+    "4": {
+      "qualified_owner_gains": 45,
+      "qualified_owner_losses": 19,
+      "new_owner_gains": 36,
+      "new_owner_losses": 12,
+      "frames_with_more_qualified_owners": 16,
+      "frames_with_fewer_qualified_owners": 4,
+      "frames_with_equal_qualified_owners": 16
+    }
+  }
+}

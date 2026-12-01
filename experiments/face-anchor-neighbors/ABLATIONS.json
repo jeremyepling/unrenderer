@@ -1,0 +1,335 @@
+{
+  "exploratory_posthoc": true,
+  "run_id": "face-anchor-neighbors/ablations-01",
+  "methodology": "Rank existing component scores separately. Use the same eligible roster, fixed budget and grading.",
+  "panels": {
+    "original_exact": {
+      "frames": 36,
+      "fixed_budgets": {
+        "rgb_geometry": {
+          "1": {
+            "emitted": 36,
+            "qualified": 26,
+            "novel_qualified": 20,
+            "false": 10,
+            "distinct_qualified_owners": 26,
+            "distinct_novel_owners": 20,
+            "correct_slot_qualified": 26,
+            "unused": 0,
+            "ungraded": 0,
+            "false/parallel_other_depth": 5,
+            "false/other_orientation": 1,
+            "false/same_plane_unit": 2,
+            "false/background": 2
+          },
+          "4": {
+            "emitted": 144,
+            "qualified": 77,
+            "novel_qualified": 59,
+            "false": 67,
+            "false/parallel_other_depth": 35,
+            "distinct_qualified_owners": 77,
+            "distinct_novel_owners": 59,
+            "correct_slot_qualified": 77,
+            "unused": 0,
+            "ungraded": 0,
+            "false/background": 12,
+            "false/other_orientation": 6,
+            "false/same_plane_unit": 14
+          }
+        },
+        "seam_only": {
+          "1": {
+            "emitted": 36,
+            "qualified": 18,
+            "novel_qualified": 13,
+            "false": 18,
+            "distinct_qualified_owners": 18,
+            "distinct_novel_owners": 13,
+            "correct_slot_qualified": 18,
+            "unused": 0,
+            "ungraded": 0,
+            "false/background": 13,
+            "false/other_orientation": 2,
+            "false/parallel_other_depth": 3
+          },
+          "4": {
+            "emitted": 144,
+            "qualified": 51,
+            "novel_qualified": 35,
+            "false": 93,
+            "false/parallel_other_depth": 21,
+            "false/other_orientation": 11,
+            "distinct_qualified_owners": 51,
+            "distinct_novel_owners": 35,
+            "correct_slot_qualified": 51,
+            "unused": 0,
+            "ungraded": 0,
+            "false/background": 57,
+            "false/same_plane_unit": 4
+          }
+        },
+        "distance_only": {
+          "1": {
+            "emitted": 36,
+            "qualified": 13,
+            "novel_qualified": 10,
+            "false": 23,
+            "distinct_qualified_owners": 13,
+            "distinct_novel_owners": 10,
+            "correct_slot_qualified": 13,
+            "unused": 0,
+            "ungraded": 0,
+            "false/parallel_other_depth": 8,
+            "false/other_orientation": 7,
+            "false/background": 6,
+            "false/same_plane_unit": 2
+          },
+          "4": {
+            "emitted": 144,
+            "qualified": 35,
+            "novel_qualified": 28,
+            "false": 109,
+            "false/parallel_other_depth": 31,
+            "false/other_orientation": 37,
+            "distinct_qualified_owners": 35,
+            "distinct_novel_owners": 28,
+            "correct_slot_qualified": 35,
+            "unused": 0,
+            "ungraded": 0,
+            "false/background": 32,
+            "false/same_plane_unit": 9
+          }
+        },
+        "depth_only": {
+          "1": {
+            "emitted": 36,
+            "qualified": 24,
+            "novel_qualified": 19,
+            "false": 12,
+            "distinct_qualified_owners": 24,
+            "distinct_novel_owners": 19,
+            "correct_slot_qualified": 24,
+            "unused": 0,
+            "ungraded": 0,
+            "false/other_orientation": 4,
+            "false/same_plane_unit": 2,
+            "false/parallel_other_depth": 3,
+            "false/background": 3
+          },
+          "4": {
+            "emitted": 144,
+            "qualified": 72,
+            "novel_qualified": 52,
+            "false": 72,
+            "false/other_orientation": 27,
+            "distinct_qualified_owners": 72,
+            "distinct_novel_owners": 52,
+            "correct_slot_qualified": 72,
+            "unused": 0,
+            "ungraded": 0,
+            "false/parallel_other_depth": 18,
+            "false/background": 15,
+            "false/same_plane_unit": 12
+          }
+        },
+        "normal_only": {
+          "1": {
+            "emitted": 36,
+            "qualified": 20,
+            "novel_qualified": 14,
+            "false": 16,
+            "false/parallel_other_depth": 13,
+            "distinct_qualified_owners": 20,
+            "distinct_novel_owners": 14,
+            "correct_slot_qualified": 20,
+            "unused": 0,
+            "ungraded": 0,
+            "false/other_orientation": 1,
+            "false/same_plane_unit": 1,
+            "false/background": 1
+          },
+          "4": {
+            "emitted": 144,
+            "qualified": 68,
+            "novel_qualified": 54,
+            "false": 76,
+            "false/parallel_other_depth": 53,
+            "distinct_qualified_owners": 68,
+            "distinct_novel_owners": 54,
+            "correct_slot_qualified": 68,
+            "unused": 0,
+            "ungraded": 0,
+            "false/background": 11,
+            "false/other_orientation": 6,
+            "false/same_plane_unit": 6
+          }
+        }
+      }
+    },
+    "transfer_source": {
+      "frames": 16,
+      "fixed_budgets": {
+        "rgb_geometry": {
+          "1": {
+            "emitted": 15,
+            "qualified": 6,
+            "novel_qualified": 6,
+            "false": 9,
+            "false/background": 2,
+            "distinct_qualified_owners": 6,
+            "distinct_novel_owners": 6,
+            "correct_slot_qualified": 6,
+            "unused": 1,
+            "ungraded": 0,
+            "false/parallel_other_depth": 5,
+            "false/same_plane_unit": 2
+          },
+          "4": {
+            "emitted": 60,
+            "qualified": 15,
+            "novel_qualified": 15,
+            "false": 45,
+            "false/background": 8,
+            "distinct_qualified_owners": 15,
+            "distinct_novel_owners": 15,
+            "correct_slot_qualified": 15,
+            "unused": 4,
+            "ungraded": 0,
+            "false/parallel_other_depth": 31,
+            "false/same_plane_unit": 4,
+            "false/other_orientation": 2
+          }
+        },
+        "seam_only": {
+          "1": {
+            "emitted": 15,
+            "qualified": 4,
+            "novel_qualified": 4,
+            "false": 11,
+            "false/background": 8,
+            "distinct_qualified_owners": 4,
+            "distinct_novel_owners": 4,
+            "correct_slot_qualified": 4,
+            "unused": 1,
+            "ungraded": 0,
+            "false/parallel_other_depth": 3
+          },
+          "4": {
+            "emitted": 60,
+            "qualified": 14,
+            "novel_qualified": 14,
+            "false": 46,
+            "false/background": 32,
+            "distinct_qualified_owners": 14,
+            "distinct_novel_owners": 14,
+            "correct_slot_qualified": 14,
+            "unused": 4,
+            "ungraded": 0,
+            "false/parallel_other_depth": 12,
+            "false/other_orientation": 2
+          }
+        },
+        "distance_only": {
+          "1": {
+            "emitted": 15,
+            "qualified": 1,
+            "novel_qualified": 1,
+            "false": 14,
+            "false/background": 10,
+            "distinct_qualified_owners": 1,
+            "distinct_novel_owners": 1,
+            "correct_slot_qualified": 1,
+            "unused": 1,
+            "ungraded": 0,
+            "false/other_orientation": 2,
+            "false/parallel_other_depth": 2
+          },
+          "4": {
+            "emitted": 60,
+            "qualified": 4,
+            "novel_qualified": 4,
+            "false": 56,
+            "false/background": 32,
+            "distinct_qualified_owners": 4,
+            "distinct_novel_owners": 4,
+            "correct_slot_qualified": 4,
+            "unused": 4,
+            "ungraded": 0,
+            "false/parallel_other_depth": 14,
+            "false/same_plane_unit": 3,
+            "false/other_orientation": 7
+          }
+        },
+        "depth_only": {
+          "1": {
+            "emitted": 15,
+            "qualified": 6,
+            "novel_qualified": 6,
+            "false": 9,
+            "false/background": 2,
+            "distinct_qualified_owners": 6,
+            "distinct_novel_owners": 6,
+            "correct_slot_qualified": 6,
+            "unused": 1,
+            "ungraded": 0,
+            "false/parallel_other_depth": 4,
+            "false/other_orientation": 1,
+            "false/same_plane_unit": 2
+          },
+          "4": {
+            "emitted": 60,
+            "qualified": 15,
+            "novel_qualified": 15,
+            "false": 45,
+            "false/background": 8,
+            "distinct_qualified_owners": 15,
+            "distinct_novel_owners": 15,
+            "correct_slot_qualified": 15,
+            "unused": 4,
+            "ungraded": 0,
+            "false/parallel_other_depth": 24,
+            "false/other_orientation": 9,
+            "false/same_plane_unit": 4
+          }
+        },
+        "normal_only": {
+          "1": {
+            "emitted": 15,
+            "qualified": 6,
+            "novel_qualified": 6,
+            "false": 9,
+            "false/parallel_other_depth": 9,
+            "distinct_qualified_owners": 6,
+            "distinct_novel_owners": 6,
+            "correct_slot_qualified": 6,
+            "unused": 1,
+            "ungraded": 0
+          },
+          "4": {
+            "emitted": 60,
+            "qualified": 13,
+            "novel_qualified": 13,
+            "false": 47,
+            "false/parallel_other_depth": 42,
+            "distinct_qualified_owners": 13,
+            "distinct_novel_owners": 13,
+            "correct_slot_qualified": 13,
+            "unused": 4,
+            "ungraded": 0,
+            "false/same_plane_unit": 3,
+            "false/background": 2
+          }
+        }
+      }
+    }
+  },
+  "source_receipt_sha256": "ec04db3a165674c3c27fa8036836ab2b36b32d205cc6bf43ac7946d6f783f5a7",
+  "source_inputs": {
+    "original_exact": "0dd8db5f5db710ba792f7632e868e4476607b14b906cbf8cc796fc87d63782f0",
+    "transfer_source": "33ee94e2fd6652eec90dea9b2407f04c10d15d9764f6cabc97e8dbd429c1610a"
+  },
+  "ranks_sha256": "39991e59e3e0257fc0530f54ccf2b79510c4a613bd6e636f35d9a1b96a44d505",
+  "code_sha256": "db2d4d0f59c7985d180bb24f976fa593e018d267524e67648a9a1dde49049ce8",
+  "seconds": 1.3469498999766074
+}

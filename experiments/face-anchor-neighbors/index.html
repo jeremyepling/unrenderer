@@ -1,0 +1,130 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>A complete face as a local block ruler</title>
+  <style>
+    :root { color-scheme: dark; font-family: system-ui, sans-serif; color: #f1f4f8; background: #111722; }
+    * { box-sizing: border-box; }
+    body { margin: 0; }
+    main { max-width: 1200px; margin: auto; padding: clamp(20px, 5vw, 60px); }
+    header { max-width: 760px; margin-bottom: 40px; }
+    h1 { font-size: clamp(2rem, 5vw, 3.8rem); line-height: 1.05; letter-spacing: -.035em; margin: 0 0 18px; }
+    h2 { font-size: clamp(1.35rem, 3vw, 1.9rem); line-height: 1.2; margin: 0 0 12px; }
+    h3 { font-size: 1.15rem; margin: 0 0 6px; }
+    p { color: #c5d1e0; line-height: 1.55; margin: 0 0 12px; }
+    strong { color: #f1f4f8; }
+    a { color: #9fd4ff; text-underline-offset: .2em; }
+    section { margin-bottom: 38px; }
+    .table, .overlay { overflow: auto; border-radius: 9px; }
+    .table { border: 1px solid #394457; }
+    table { width: 100%; min-width: 560px; border-collapse: collapse; text-align: left; font-variant-numeric: tabular-nums; }
+    th, td { padding: 12px 15px; border-bottom: 1px solid #394457; }
+    thead th { background: #1a2536; font-size: .85rem; color: #d6e1ef; }
+    td { color: #d1deed; }
+    tbody tr:last-child td, tbody tr:last-child th { border-bottom: 0; }
+    .legend { list-style: none; margin: 0 0 18px; padding: 0; display: flex; flex-wrap: wrap; gap: 8px 16px; }
+    .legend li { white-space: normal; color: #cbd9eb; font-size: .86rem; }
+    .legend li::before { content: ''; display: inline-block; width: 1em; border-top: 3px solid var(--line); margin-right: .5em; vertical-align: middle; }
+    figure { margin: 0 0 18px; padding: 12px; border: 1px solid #394457; border-radius: 11px; }
+    .overlay img { width: 100%; min-width: 780px; display: block; }
+    figcaption { padding: 12px 4px 1px; }
+    figcaption p { margin-bottom: 0; }
+    .detail { font-size: .9rem; }
+    :focus-visible { outline: 2px solid #9fd4ff; outline-offset: 3px; }
+  </style>
+</head>
+<body>
+<main>
+  <header>
+    <h1>A complete face as a local block ruler</h1>
+    <p><strong>Decision: keep the current reconstruction baseline.</strong> Exact faces reveal useful local crop geometry, but the tested repairs and neighbor acceptance rules are not ready to replace it. The geometry ranker's earlier gain shrank on a family-disjoint source-only replay.</p>
+    <p><strong>Build outcome:</strong> no new reconstructed builds or trained weights in this round. A qualified face crop is not a correctly placed block. Material IDs and visible states were not rescored.</p>
+    <p class="detail"><a href="README.md">Method and reproduction</a> · <a href="RESULTS.json">Numeric receipt</a> · <a href="OUTSIDE_REVIEW.md">Independent OCR assessment</a></p>
+  </header>
+
+  <section aria-labelledby="summary-title">
+    <h2 id="summary-title">What one exact quad recovered</h2>
+    <p>36 layouts across 26 families. The evaluation excludes the supplied face and scores visible coverage, exact-face ownership and corner alignment.</p>
+    <div class="table" role="region" aria-label="Matched proposal counts" tabindex="0">
+      <table>
+        <thead><tr><th scope="col">Test</th><th scope="col">Archived grid</th><th scope="col">Exact quad grid</th></tr></thead>
+        <tbody>
+          <tr><th scope="row">Undersized sites, 128 ranked proposals per arm</th><td>0 / 46</td><td><strong>39 / 46</strong></td></tr>
+          <tr><th scope="row">Undersized sites, 23 proposals per arm</th><td>0 / 46</td><td><strong>15 / 46</strong></td></tr>
+          <tr><th scope="row">All sites, 323 observed-count proposals per arm</th><td><strong>281 / 538</strong></td><td>209 / 538</td></tr>
+        </tbody>
+      </table>
+    </div>
+  </section>
+
+  <section aria-labelledby="examples-title">
+    <h2 id="examples-title">Where the grid helps and where it crosses surfaces</h2>
+    <p>Each row shows the same crop from one screenshot. The middle panel ranks up to 16 archived observed cells. The right panel extends the supplied exact quad and ranks up to 16 RGB seam candidates. Outline colors come from reference grading.</p>
+    <ul class="legend" aria-label="Overlay colors">
+      <li style="--line:#63bdff">Anchor</li>
+      <li style="--line:#4bff94">Qualified neighboring crop</li>
+      <li style="--line:#ffb24f">Center with no labeled building face</li>
+      <li style="--line:#ec64e2">Center on a parallel plane at another depth</li>
+      <li style="--line:#d6e1f1">Other unqualified crop</li>
+    </ul>
+
+    <figure>
+      <div class="overlay" role="region" aria-label="Recessed Loggia image comparison" tabindex="0">
+        <img src="evidence/undersized.webp" alt="Recessed Loggia. The archived quad spans a small patch of one cherry board. The exact quad extends over three qualified cherry faces and also crosses onto a recessed facade." width="1320" height="338">
+      </div>
+      <figcaption><h3>Recessed Loggia 03</h3><p>The archived crop captures only part of a cherry face. The exact grid qualifies 3 of 16 proposals. Several high-scoring seams sit on a different plane.</p></figcaption>
+    </figure>
+
+    <figure>
+      <div class="overlay" role="region" aria-label="Courtyard U image comparison" tabindex="0">
+        <img src="evidence/good.webp" alt="Courtyard U. The two grids provide equally many qualified projected crop outlines on receding cut copper tiles." width="1320" height="338">
+      </div>
+      <figcaption><h3>Courtyard U 03</h3><p>The observed chart and exact grid both qualify 16 of 16 proposals on the receding copper wall.</p></figcaption>
+    </figure>
+
+    <figure>
+      <div class="overlay" role="region" aria-label="Split Doorway image comparison" tabindex="0">
+        <img src="evidence/depth.webp" alt="Split Doorway. The observed chart stays on the smooth green wall. The exact grid extends into foreground cherry, a stone band, and sky." width="1320" height="338">
+      </div>
+      <figcaption><h3>Split Doorway 03</h3><p>The observed chart qualifies 14 of 14. The exact grid qualifies 2 of 16 and eight centers land on parallel faces at another depth.</p></figcaption>
+    </figure>
+  </section>
+
+  <section aria-labelledby="verifier-title">
+    <h2 id="verifier-title">Depth and surface direction help select additions</h2>
+    <p>All existing observed cells are preserved. Each ranker chooses from the same missing grid slots. The corners and anchor selection are still supplied by reference data; the ranking uses cached screenshot-derived predictions.</p>
+    <div class="table" role="region" aria-label="Valid and invalid additional crops" tabindex="0"><table>
+      <thead><tr><th>Evidence</th><th>Valid / 36 additions</th><th>Invalid / 36</th><th>Valid / 144 additions</th><th>Invalid / 144</th></tr></thead>
+      <tbody>
+        <tr><th>Depth + surface direction</th><td>26</td><td>10</td><td>77</td><td>67</td></tr>
+        <tr><th>Texture edges</th><td>18</td><td>18</td><td>51</td><td>93</td></tr>
+        <tr><th>Distance from anchor</th><td>13</td><td>23</td><td>35</td><td>109</td></tr>
+      </tbody></table></div>
+    <p>At four additions per frame, geometry reduces background errors but increases wrong-depth errors on parallel surfaces. It remains an experimental candidate, not an adopted acceptance rule. <a href="VERIFIER.md">Methods, paired gains/losses and limitations</a> · <a href="VERIFIER.json">Receipt</a></p>
+  </section>
+
+  <section aria-labelledby="transfer-title">
+    <h2 id="transfer-title">The source-only transfer did not establish a reliable improvement</h2>
+    <p>16 previously studied development layouts from eight families absent from the original panel. Source anchors and all scoring rules were frozen before evaluation. One layout had no source seed and remains in the denominator.</p>
+    <div class="table" role="region" aria-label="Source-only transfer results" tabindex="0"><table>
+      <thead><tr><th>Evidence</th><th>Valid / 15 additions</th><th>Invalid / 15</th><th>Valid / 60 additions</th><th>Invalid / 60</th></tr></thead>
+      <tbody>
+        <tr><th>Depth + surface direction</th><td>6</td><td>9</td><td>15</td><td>45</td></tr>
+        <tr><th>Texture edges</th><td>4</td><td>11</td><td>14</td><td>46</td></tr>
+        <tr><th>Distance from anchor</th><td>1</td><td>14</td><td>4</td><td>56</td></tr>
+      </tbody></table></div>
+    <p>At four additions, geometry has 31 wrong-depth errors versus 12 for edges. On the 14 sites eligible for an exact-corner diagnostic, qualified crops rise only 11 to 12 of 56; entirely new face owners stay at 11. Better corners alone do not resolve this failure. <a href="TRANSFER.md">Paired replay and opportunity analysis</a> · <a href="TRANSFER.json">Receipt</a></p>
+    <p><strong>The quota itself forces mistakes:</strong> a perfect within-frame chooser could select only 19 valid crops among these 60 outputs. Nine of the 16 layouts have no qualifying addition at the chosen site; one has no seed and emits nothing. Test when to abstain and where useful missing evidence exists.</p>
+    <p>Separating the two geometry cues did not improve the transfer count: depth alone found 15/60, surface direction alone 13/60, and their sum 15/60. These exploratory ablations move errors between wrong depth and wrong orientation. <a href="ABLATIONS.md">Component comparison</a></p>
+  </section>
+
+  <section aria-labelledby="decision-title">
+    <h2 id="decision-title">Keep archived support checks</h2>
+    <p>Treating photographed sub-unit slab, stair and trapdoor faces as whole units recovered zero of 131 neighboring cube faces. Supplying the nominal unit footprint on the same plane recovered 73 at the same rank budget. The actual smaller pitches still recovered matching partial face pieces.</p>
+    <p>The source-only repeat verifier kept the original crop in every frame. Even a reference chooser over the 29 frozen geometric proposals could repair only 2 of 14 undersized sites. Atlas reranking this bank was skipped. Next: test evidence-based abstention and selection of surfaces with genuinely missing visible faces, preserving existing supported crops. No production rule or new training objective is adopted from this round.</p>
+  </section>
+</main>
+</body>
+</html>

@@ -1,0 +1,29 @@
+{
+  "undersized": {
+    "frame": "recessed-loggia-03-v1-p0-near-frontal-noon",
+    "image": "undersized.webp",
+    "archived_qualified": 0,
+    "archived_proposals": 1,
+    "exact_qualified": 3,
+    "exact_proposals": 16,
+    "targets": 4
+  },
+  "good": {
+    "frame": "courtyard-u-03-v1-p0-near-frontal-noon",
+    "image": "good.webp",
+    "archived_qualified": 16,
+    "archived_proposals": 16,
+    "exact_qualified": 16,
+    "exact_proposals": 16,
+    "targets": 34
+  },
+  "depth": {
+    "frame": "split-doorway-03-v1-p0-near-frontal-noon",
+    "image": "depth.webp",
+    "archived_qualified": 14,
+    "archived_proposals": 14,
+    "exact_qualified": 2,
+    "exact_proposals": 16,
+    "targets": 24
+  }
+}
