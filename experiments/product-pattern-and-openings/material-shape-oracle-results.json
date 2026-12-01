@@ -1,0 +1,87 @@
+{
+  "experiment": "shape-oracle-material-diagnostic",
+  "status": "complete",
+  "scope": {
+    "panels": ["confirmation16", "lighting8"],
+    "fit": false,
+    "sealed_data": false,
+    "placement_policy": "fixed",
+    "diagnostic_only": true,
+    "oracle_assumption": "Each reference block is known to be full-cube geometry.",
+    "catalog_filter": "Exclude mapped atlas IDs known to have nonfull model shapes. Retain mapped mixed and unknown shapes; this is an explicit oracle assumption, not an image-derived detector.",
+    "source_stage_label_access": false,
+    "grade_stage": "CPU score against frozen references",
+    "source_stage": "CUDA material inference",
+    "smoke": "Implementation agent reported one-frame confirmation CUDA source and grade smoke passed before release."
+  },
+  "environment": {
+    "python": "C:/code/minecraft/minecraft-image-reconstruction/runs/front100-pretrained-pilot/depth/venv/Scripts/python.exe",
+    "torch": "2.11.0+cu128",
+    "device": "NVIDIA GeForce RTX 4080",
+    "thread_env": {"PYTHONPATH": ".;src", "OMP_NUM_THREADS": "1", "OPENBLAS_NUM_THREADS": "1"},
+    "timing_note": "Source seconds are whole-command source wall time, not GPU-active time. Grade seconds are CPU scoring wall time."
+  },
+  "commands": {
+    "source_template": "$env:PYTHONPATH='.;src'; $env:OMP_NUM_THREADS='1'; $env:OPENBLAS_NUM_THREADS='1'; & <python> experiments/product-pattern-and-openings/material_cube_oracle.py source --inventory experiments/product-pattern-and-openings/material-shape-inventory.json --run <frozen-material-run> --combined C:/code/minecraft/unrenderer/runs/combined-material-cues/<panel> --client $env:USERPROFILE/.gradle/caches/neoformruntime/artifacts/minecraft_26.3_client.jar --device cuda --out C:/code/minecraft/unrenderer/runs/all-visible-face-material/shape-oracle-<panel>",
+    "grade_template": "& <python> experiments/product-pattern-and-openings/material_cube_oracle.py grade --inventory experiments/product-pattern-and-openings/material-shape-inventory.json --run <same-frozen-material-run> --out C:/code/minecraft/unrenderer/runs/all-visible-face-material/shape-oracle-<panel> --reference <frozen-reference-scores.json>",
+    "successful_exit_status": 0
+  },
+  "code_sha256": {
+    "material_cube_oracle.py": "05a30866b969b03d1dc13dc7cf88a0d1397b56c591eb01646907618b4498e888",
+    "material-shape-inventory.json": "697442eda3908e0a5419d99e5940fd3c5759a4a54f003b19c92b3e91fe8c03ea",
+    "material_all_visible_faces.py": "c149667195290487fd8f7d2ec5493979d0990a20c47d781df015a3ac6f3451bf",
+    "material_face_bank.py": "a8af0f0e78289afd95c4a85db2ba03aba0be06a5edcba6bce04658d678933ad5"
+  },
+  "baseline_reproduction": {
+    "arm": "open_all",
+    "confirmation_rows_checked": 9007,
+    "confirmation_mismatches": 0,
+    "lighting_rows_checked": 4077,
+    "lighting_mismatches": 0,
+    "comparison": "The open_all rank at index 7 in each wrapped prediction JSONL exactly matched the existing all-visible-face output for every XYZ row on both panels."
+  },
+  "panels": {
+    "confirmation": {
+      "frames": 16,
+      "run": "C:/code/minecraft/unrenderer/runs/product-pattern-and-openings-36/flat-confirm-material",
+      "prior_combined": "C:/code/minecraft/unrenderer/runs/combined-material-cues/confirmation",
+      "reference": "C:/code/minecraft/unrenderer/runs/product-pattern-and-openings-36/flat-confirm-panel-retry/scores.json",
+      "output": "C:/code/minecraft/unrenderer/runs/all-visible-face-material/shape-oracle-confirmation",
+      "source_seconds": 13.841,
+      "grade_seconds": 0.688,
+      "visible": 4328,
+      "correct": 2111,
+      "extras": 6896,
+      "photographed_exact_ids": {"open_all": 90, "oracle_exclude_known_partial": 122},
+      "oracle_gain": 32,
+      "oracle_loss": 0,
+      "typed_f1": {"open_all": 0.04079490063742032, "oracle_exclude_known_partial": 0.05114360704911886},
+      "oracle_coordinate_count": 341,
+      "oracle_candidate_ids": 799,
+      "source_receipt_sha256": "8F71EF786872B8E4808E0666B1D80FBA4385B706995052BF7B78AEEDCF7FFEA8",
+      "scores_sha256": "5F898376C3D6330AF8F1DB260C7B914972C0726AAE10D8D88CFEE75A0D6C0F16"
+    },
+    "lighting": {
+      "frames": 8,
+      "run": "C:/code/minecraft/unrenderer/runs/product-pattern-and-openings-36/material-transfer-lighting",
+      "prior_combined": "C:/code/minecraft/unrenderer/runs/combined-material-cues/lighting",
+      "reference": "C:/code/minecraft/unrenderer/runs/product-pattern-and-openings-36/transfer-lighting/scores.json",
+      "output": "C:/code/minecraft/unrenderer/runs/all-visible-face-material/shape-oracle-lighting",
+      "source_seconds": 6.871,
+      "grade_seconds": 0.358,
+      "visible": 2418,
+      "correct": 1296,
+      "extras": 2781,
+      "photographed_exact_ids": {"open_all": 59, "oracle_exclude_known_partial": 77},
+      "oracle_gain": 18,
+      "oracle_loss": 0,
+      "typed_f1": {"open_all": 0.05481139337952271, "oracle_exclude_known_partial": 0.08190916089299462},
+      "oracle_coordinate_count": 266,
+      "oracle_candidate_ids": 799,
+      "source_receipt_sha256": "3B0E71D50F303A7C5BCA1066C9C994B9585DF13BB326BC9FEE7D1AB412DD9FC6",
+      "scores_sha256": "932775D4F22CE90E1262AF38858410F73FD3A90825EB2EAD7E0F52177744E766"
+    }
+  },
+  "aggregate_timing_seconds": {"source_wall": 20.712, "grade_wall": 1.046},
+  "interpretation": "This uses reference knowledge that the panels contain only full-cube geometry, excludes known partial-only IDs from the full catalog, and is not evidence for a production detector."
+}

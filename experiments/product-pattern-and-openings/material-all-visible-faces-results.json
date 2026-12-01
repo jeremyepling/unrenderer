@@ -1,0 +1,114 @@
+{
+  "experiment": "all-visible-face-material",
+  "status": "complete",
+  "scope": {
+    "panels": ["product36", "discovery16", "confirmation16", "angle8", "lighting8"],
+    "fit": false,
+    "sealed_data": false,
+    "placement_policy": "fixed",
+    "source_stage_label_access": false,
+    "grade_stage": "CPU score against frozen references",
+    "source_stage": "CUDA material inference"
+  },
+  "environment": {
+    "python": "C:/code/minecraft/minecraft-image-reconstruction/runs/front100-pretrained-pilot/depth/venv/Scripts/python.exe",
+    "torch": "2.11.0+cu128",
+    "device": "NVIDIA GeForce RTX 4080",
+    "thread_env": {"PYTHONPATH": ".;src", "OMP_NUM_THREADS": "1", "OPENBLAS_NUM_THREADS": "1"},
+    "gpu_occupancy_snapshots": [
+      {"when": "initial", "memory_mib": 4553, "total_mib": 16376, "utilization_percent": 13},
+      {"when": "immediately_before_runs", "memory_mib": 4624, "total_mib": 16376, "utilization_percent": 2},
+      {"when": "after_runs", "memory_mib": 4463, "total_mib": 16376, "utilization_percent": 3}
+    ],
+    "timing_note": "Receipt source seconds are whole-command source wall time, including loading and per-frame work; they are not GPU-active time. Grade seconds are CPU scoring wall time."
+  },
+  "commands": {
+    "source_template": "$env:PYTHONPATH='.;src'; $env:OMP_NUM_THREADS='1'; $env:OPENBLAS_NUM_THREADS='1'; & <python> experiments/product-pattern-and-openings/material_all_visible_faces.py source --run <frozen-material-run> --combined <prior-combined-panel> --client $env:USERPROFILE/.gradle/caches/neoformruntime/artifacts/minecraft_26.3_client.jar --device cuda --out C:/code/minecraft/unrenderer/runs/all-visible-face-material/<panel>",
+    "grade_template": "& <python> experiments/product-pattern-and-openings/material_all_visible_faces.py grade --run <same-frozen-material-run> --out C:/code/minecraft/unrenderer/runs/all-visible-face-material/<panel> --reference <frozen-reference-scores.json>",
+    "successful_exit_status": 0,
+    "failed_attempts": "Two confirmation source invocations used incorrect --run inputs (the prior combined output instead of the original frozen material run); both failed receipt/path validation before writing outputs. Corrected invocations completed successfully."
+  },
+  "code_sha256": {
+    "material_all_visible_faces.py": "c149667195290487fd8f7d2ec5493979d0990a20c47d781df015a3ac6f3451bf",
+    "material_face_bank.py": "a8af0f0e78289afd95c4a85db2ba03aba0be06a5edcba6bce04658d678933ad5"
+  },
+  "panels": {
+    "confirmation": {
+      "frames": 16,
+      "run": "C:/code/minecraft/unrenderer/runs/product-pattern-and-openings-36/flat-confirm-material",
+      "prior_combined": "C:/code/minecraft/unrenderer/runs/combined-material-cues/confirmation",
+      "reference": "C:/code/minecraft/unrenderer/runs/product-pattern-and-openings-36/flat-confirm-panel-retry/scores.json",
+      "output": "C:/code/minecraft/unrenderer/runs/all-visible-face-material/confirmation",
+      "source_seconds": 13.6,
+      "grade_seconds": 1.02,
+      "visible": 4328,
+      "correct": 2111,
+      "extras": 6896,
+      "photographed_exact_ids": {"extra_faces": 172, "combined": 215, "closed_all": 170},
+      "source_receipt_sha256": "7308E6B348A25A01A56434B4E73EBADF81ADE9CB046D11F294D2F304C5A1F21A",
+      "scores_sha256": "50F55F0375D37877B48FE2DC46C80C1FD826FB4D44A881ED146B251C10AE2386"
+    },
+    "lighting": {
+      "frames": 8,
+      "run": "C:/code/minecraft/unrenderer/runs/product-pattern-and-openings-36/material-transfer-lighting",
+      "prior_combined": "C:/code/minecraft/unrenderer/runs/combined-material-cues/lighting",
+      "reference": "C:/code/minecraft/unrenderer/runs/product-pattern-and-openings-36/transfer-lighting/scores.json",
+      "output": "C:/code/minecraft/unrenderer/runs/all-visible-face-material/lighting",
+      "source_seconds": 6.63,
+      "grade_seconds": 0.54,
+      "visible": 2418,
+      "correct": 1296,
+      "extras": 2781,
+      "photographed_exact_ids": {"extra_faces": 152, "combined": 147, "closed_all": 149},
+      "source_receipt_sha256": "C04AB6BE67E9016769CE593B67CA1DE962EAFEE8C02CB253A1D57EE051AA599E",
+      "scores_sha256": "06DC0A5909D3E3863DA22D7DF6C0D0E54D133B9F7A8EAA6BA592BA3F4E9C48A1"
+    },
+    "product": {
+      "frames": 36,
+      "run": "C:/code/minecraft/unrenderer/runs/product-pattern-and-openings-36/material",
+      "prior_combined": "C:/code/minecraft/unrenderer/runs/combined-material-cues/product",
+      "reference": "C:/code/minecraft/unrenderer/runs/product-neighbor-filter-36/scores.json",
+      "output": "C:/code/minecraft/unrenderer/runs/all-visible-face-material/product",
+      "source_seconds": 29.08,
+      "grade_seconds": 2.22,
+      "visible": 10087,
+      "correct": 5847,
+      "extras": 12464,
+      "photographed_exact_ids": {"extra_faces": 800, "combined": 815, "closed_all": 810},
+      "source_receipt_sha256": "DBA77FC27F071960A3BB4ECFAB4587B5A6B985C18EA266DC63D6A602C4420ABE",
+      "scores_sha256": "0FB2374FBA3DC13F3BEFFBE24C47A2214ADB94F5E7032F62D6D4D46B72214A1C"
+    },
+    "discovery": {
+      "frames": 16,
+      "run": "C:/code/minecraft/unrenderer/runs/product-pattern-and-openings-36/material-fresh",
+      "prior_combined": "C:/code/minecraft/unrenderer/runs/combined-material-cues/discovery",
+      "reference": "C:/code/minecraft/unrenderer/runs/product-pattern-and-openings-36/fresh-ruler/scores.json",
+      "output": "C:/code/minecraft/unrenderer/runs/all-visible-face-material/discovery",
+      "source_seconds": 12.69,
+      "grade_seconds": 1.07,
+      "visible": 4340,
+      "correct": 2522,
+      "extras": 6954,
+      "photographed_exact_ids": {"extra_faces": 224, "combined": 280, "closed_all": 248},
+      "source_receipt_sha256": "7898D2D13FBBDA1DF1965368357B13A3D554073E421FEB949578F711C9E0753D",
+      "scores_sha256": "7D9C75B295F7585C83F3663073EC0DB8FCC3E5511644134D1D9E8AE79BF8B931"
+    },
+    "angle": {
+      "frames": 8,
+      "run": "C:/code/minecraft/unrenderer/runs/product-pattern-and-openings-36/material-transfer-angle",
+      "prior_combined": "C:/code/minecraft/unrenderer/runs/combined-material-cues/angle",
+      "reference": "C:/code/minecraft/unrenderer/runs/product-pattern-and-openings-36/transfer/scores.json",
+      "output": "C:/code/minecraft/unrenderer/runs/all-visible-face-material/angle",
+      "source_seconds": 6.4,
+      "grade_seconds": 0.33,
+      "visible": 2419,
+      "correct": 1262,
+      "extras": 2483,
+      "photographed_exact_ids": {"extra_faces": 105, "combined": 105, "closed_all": 113},
+      "source_receipt_sha256": "3CBC18D78C45F46CDF3D690D2DA765BFFC4054321C8BAC252917C83CC330B3BB",
+      "scores_sha256": "E413DB05E0B8B0B71287BE1C7B9A271F23578A84C9099841452ED77C1499530C"
+    }
+  },
+  "aggregate_timing_seconds": {"source_wall": 68.4, "grade_wall": 5.18},
+  "interpretation": "Counts are saved metrics for fixed-placement development comparisons; the independent reviewer owns interpretation."
+}
