@@ -1,0 +1,25 @@
+{
+  "parent_revision": "24b30ba050fc16e625d7ad338077670763c6093e",
+  "panel": "exact original 36 nonsealed product frames in frozen order",
+  "panel_sha256": "b4215818351ba4409f8f440ef33215f5a040a6156d3f43a022108f125a45f82e",
+  "cohort_sha256": "3876be2ee915c9eb4f6a4cab25261be0d8b8aaa80d6b6f2582ed2940ad3b80f5",
+  "baseline_source_receipt_sha256": "6e974f62066bfae18feb1580471cb9f24e32325442e4c4a0ba77080d3e3ae432",
+  "prior_landmarks_sha256": "2a8d9d70af05d7c59a353dc2ddfdd388497fa73d4d36c9dd9cff4e952f6be489",
+  "output_budget": "ceil(4/5 of parent output), per frame",
+  "origin": "negative of the highest-confidence foreground center used as the parent rounding anchor",
+  "geometry": "full unit cube centered at each rounded candidate. Intersect model-intrinsic actual patch-center rays using its source-predicted wide rotation. Never use learned lateral offsets to construct test rays",
+  "rear_surface_proxy": "parent calibrated source center depth minus half of the L1 norm of the source-predicted camera-forward vector. This uses the largest possible center-to-front correction of a unit cube",
+  "witness": "valid foreground ray with a different rounded owner and a rear surface proxy strictly deeper than the candidate's exit depth plus the clearance",
+  "clearance_blocks": 0.5,
+  "min_hit_rays": 4,
+  "min_contradiction_fraction": 0.75,
+  "fraction_denominator": "all sampled patch-center rays that intersect the candidate, including unsupported and own rays",
+  "controls": ["support", "adjacency"],
+  "arms": {
+    "depth_soft": "subtract 1.5 times the contradiction fraction from the adjacency score for eligible candidates",
+    "depth_priority": "rank eligible candidates below all others, then use identical adjacency ranking inside both groups"
+  },
+  "soft_penalty": 1.5,
+  "score": "fixed saved wide-multiplier parent shift on all arms. Keep coordinate, ID and winning evidence patch unchanged. Audit prior fixed world-air, pillar cells and depth-window rays on the scoring side only",
+  "oracle": "label-only best possible position retention at the same output budget and frozen shift. Select all exact coordinates first and preserve adjacency order within the true and false classes. No new coordinates, evidence or material changes"
+}

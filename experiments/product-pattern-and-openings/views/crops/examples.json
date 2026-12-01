@@ -1,0 +1,1303 @@
+{
+  "examples": [
+    {
+      "frame": "screen-wall-01-v1-p0-near-frontal-noon",
+      "relative_xyz": [
+        -6,
+        6,
+        0
+      ],
+      "exact_xyz": [
+        5760,
+        150,
+        17
+      ],
+      "evidence_xy": [
+        51,
+        96
+      ],
+      "chart": "mask-0-wall-0",
+      "chart_uv": [
+        -7,
+        -5
+      ],
+      "source_quad": [
+        [
+          168.67535400390625,
+          352.3390197753906
+        ],
+        [
+          247.08177185058594,
+          351.7192687988281
+        ],
+        [
+          259.4687805175781,
+          424.4253234863281
+        ],
+        [
+          183.1981964111328,
+          425.3929443359375
+        ]
+      ],
+      "crop_index": 59,
+      "visible_block_id": "minecraft:deepslate_bricks",
+      "crop_own_fraction": 1.0,
+      "learned": "minecraft:polished_deepslate",
+      "atlas": {
+        "rgb_common": {
+          "chosen": "minecraft:deepslate_bricks",
+          "sprite": "minecraft:block/deepslate_bricks",
+          "rotation": 6
+        },
+        "pattern": {
+          "chosen": "minecraft:deepslate_bricks",
+          "sprite": "minecraft:block/deepslate_bricks",
+          "rotation": 6
+        },
+        "chroma": {
+          "chosen": "minecraft:deepslate_tiles",
+          "sprite": "minecraft:block/deepslate_tiles",
+          "rotation": 7
+        },
+        "pattern_then_chroma": {
+          "chosen": "minecraft:deepslate_bricks",
+          "sprite": "minecraft:block/deepslate_bricks",
+          "rotation": 6
+        }
+      },
+      "panel": "01-screen-wall-01-v1-p0-near-frontal-noon-material.jpg",
+      "kind": "Pattern recovered the ID that chroma missed"
+    },
+    {
+      "frame": "split-doorway-03-v1-p0-near-frontal-noon",
+      "relative_xyz": [
+        18,
+        5,
+        5
+      ],
+      "exact_xyz": [
+        7314,
+        152,
+        16
+      ],
+      "evidence_xy": [
+        320,
+        62
+      ],
+      "chart": "mask-1",
+      "chart_uv": [
+        4,
+        0
+      ],
+      "source_quad": [
+        [
+          1281.83251953125,
+          245.95443725585938
+        ],
+        [
+          1353.3544921875,
+          246.37266540527344
+        ],
+        [
+          1336.584228515625,
+          315.0847473144531
+        ],
+        [
+          1267.0152587890625,
+          314.4128112792969
+        ]
+      ],
+      "crop_index": 26,
+      "visible_block_id": "minecraft:calcite",
+      "crop_own_fraction": 1.0,
+      "learned": "minecraft:calcite",
+      "atlas": {
+        "rgb_common": {
+          "chosen": "minecraft:calcite",
+          "sprite": "minecraft:block/calcite",
+          "rotation": 6
+        },
+        "pattern": {
+          "chosen": "minecraft:calcite",
+          "sprite": "minecraft:block/calcite",
+          "rotation": 6
+        },
+        "chroma": {
+          "chosen": "minecraft:smooth_stone",
+          "sprite": "minecraft:block/smooth_stone",
+          "rotation": 0
+        },
+        "pattern_then_chroma": {
+          "chosen": "minecraft:calcite",
+          "sprite": "minecraft:block/calcite",
+          "rotation": 6
+        }
+      },
+      "panel": "02-split-doorway-03-v1-p0-near-frontal-noon-material.jpg",
+      "kind": "Pattern recovered the ID that chroma missed"
+    },
+    {
+      "frame": "staggered-pavilions-01-v1-p0-near-frontal-noon",
+      "relative_xyz": [
+        8,
+        -4,
+        4
+      ],
+      "exact_xyz": [
+        2696,
+        152,
+        19
+      ],
+      "evidence_xy": [
+        173,
+        100
+      ],
+      "chart": "mask-0",
+      "chart_uv": [
+        1,
+        -1
+      ],
+      "source_quad": [
+        [
+          652.6705322265625,
+          463.0898742675781
+        ],
+        [
+          719.5734252929688,
+          461.9797668457031
+        ],
+        [
+          719.587158203125,
+          397.20428466796875
+        ],
+        [
+          651.0363159179688,
+          398.098388671875
+        ]
+      ],
+      "crop_index": 239,
+      "visible_block_id": "minecraft:polished_deepslate",
+      "crop_own_fraction": 1.0,
+      "learned": "minecraft:tuff",
+      "atlas": {
+        "rgb_common": {
+          "chosen": "minecraft:polished_deepslate",
+          "sprite": "minecraft:block/polished_deepslate",
+          "rotation": 0
+        },
+        "pattern": {
+          "chosen": "minecraft:polished_deepslate",
+          "sprite": "minecraft:block/polished_deepslate",
+          "rotation": 0
+        },
+        "chroma": {
+          "chosen": "minecraft:deepslate_tiles",
+          "sprite": "minecraft:block/deepslate_tiles",
+          "rotation": 5
+        },
+        "pattern_then_chroma": {
+          "chosen": "minecraft:polished_deepslate",
+          "sprite": "minecraft:block/polished_deepslate",
+          "rotation": 0
+        }
+      },
+      "panel": "03-staggered-pavilions-01-v1-p0-near-frontal-noon-material.jpg",
+      "kind": "Pattern recovered the ID that chroma missed"
+    },
+    {
+      "frame": "screen-wall-03-v1-p0-near-frontal-noon",
+      "relative_xyz": [
+        16,
+        0,
+        -1
+      ],
+      "exact_xyz": [
+        5777,
+        151,
+        16
+      ],
+      "evidence_xy": [
+        291,
+        83
+      ],
+      "chart": "mask-0",
+      "chart_uv": [
+        9,
+        0
+      ],
+      "source_quad": [
+        [
+          1144.43115234375,
+          301.1184997558594
+        ],
+        [
+          1204.6226806640625,
+          301.56640625
+        ],
+        [
+          1193.5997314453125,
+          358.98748779296875
+        ],
+        [
+          1134.810791015625,
+          358.35009765625
+        ]
+      ],
+      "crop_index": 70,
+      "visible_block_id": "minecraft:spruce_planks",
+      "crop_own_fraction": 1.0,
+      "learned": "minecraft:terracotta",
+      "atlas": {
+        "rgb_common": {
+          "chosen": "minecraft:dark_oak_planks",
+          "sprite": "minecraft:block/dark_oak_planks",
+          "rotation": 6
+        },
+        "pattern": {
+          "chosen": "minecraft:acacia_planks",
+          "sprite": "minecraft:block/acacia_planks",
+          "rotation": 6
+        },
+        "chroma": {
+          "chosen": "minecraft:spruce_planks",
+          "sprite": "minecraft:block/spruce_planks",
+          "rotation": 6
+        },
+        "pattern_then_chroma": {
+          "chosen": "minecraft:spruce_planks",
+          "sprite": "minecraft:block/spruce_planks",
+          "rotation": 6
+        }
+      },
+      "panel": "04-screen-wall-03-v1-p0-near-frontal-noon-material.jpg",
+      "kind": "pattern+color gained"
+    },
+    {
+      "frame": "screen-wall-03-v1-p0-near-frontal-noon",
+      "relative_xyz": [
+        15,
+        0,
+        -1
+      ],
+      "exact_xyz": [
+        5776,
+        151,
+        16
+      ],
+      "evidence_xy": [
+        280,
+        79
+      ],
+      "chart": "mask-0",
+      "chart_uv": [
+        8,
+        0
+      ],
+      "source_quad": [
+        [
+          1084.6663818359375,
+          300.67376708984375
+        ],
+        [
+          1144.43115234375,
+          301.1184997558594
+        ],
+        [
+          1134.810791015625,
+          358.35009765625
+        ],
+        [
+          1076.42919921875,
+          357.71710205078125
+        ]
+      ],
+      "crop_index": 69,
+      "visible_block_id": "minecraft:spruce_planks",
+      "crop_own_fraction": 1.0,
+      "learned": "minecraft:terracotta",
+      "atlas": {
+        "rgb_common": {
+          "chosen": "minecraft:spruce_planks",
+          "sprite": "minecraft:block/spruce_planks",
+          "rotation": 6
+        },
+        "pattern": {
+          "chosen": "minecraft:acacia_planks",
+          "sprite": "minecraft:block/acacia_planks",
+          "rotation": 6
+        },
+        "chroma": {
+          "chosen": "minecraft:spruce_planks",
+          "sprite": "minecraft:block/spruce_planks",
+          "rotation": 6
+        },
+        "pattern_then_chroma": {
+          "chosen": "minecraft:spruce_planks",
+          "sprite": "minecraft:block/spruce_planks",
+          "rotation": 6
+        }
+      },
+      "panel": "05-screen-wall-03-v1-p0-near-frontal-noon-material.jpg",
+      "kind": "Chroma recovered the ID that pattern missed"
+    },
+    {
+      "frame": "split-doorway-03-v1-p0-near-frontal-noon",
+      "relative_xyz": [
+        18,
+        -1,
+        5
+      ],
+      "exact_xyz": [
+        7314,
+        146,
+        16
+      ],
+      "evidence_xy": [
+        303,
+        155
+      ],
+      "chart": "mask-1",
+      "chart_uv": [
+        4,
+        6
+      ],
+      "source_quad": [
+        [
+          1203.298095703125,
+          608.7999877929688
+        ],
+        [
+          1264.508056640625,
+          610.3987426757812
+        ],
+        [
+          1252.07080078125,
+          661.3569946289062
+        ],
+        [
+          1192.2974853515625,
+          659.6251831054688
+        ]
+      ],
+      "crop_index": 316,
+      "visible_block_id": "minecraft:calcite",
+      "crop_own_fraction": 1.0,
+      "learned": "minecraft:stone_bricks",
+      "atlas": {
+        "rgb_common": {
+          "chosen": "minecraft:andesite",
+          "sprite": "minecraft:block/andesite",
+          "rotation": 4
+        },
+        "pattern": {
+          "chosen": "minecraft:waxed_oxidized_copper",
+          "sprite": "minecraft:block/oxidized_copper",
+          "rotation": 7
+        },
+        "chroma": {
+          "chosen": "minecraft:smooth_stone",
+          "sprite": "minecraft:block/smooth_stone",
+          "rotation": 1
+        },
+        "pattern_then_chroma": {
+          "chosen": "minecraft:calcite",
+          "sprite": "minecraft:block/calcite",
+          "rotation": 6
+        }
+      },
+      "panel": "06-split-doorway-03-v1-p0-near-frontal-noon-material.jpg",
+      "kind": "pattern+color gained"
+    },
+    {
+      "frame": "split-doorway-03-v1-p0-near-frontal-noon",
+      "relative_xyz": [
+        16,
+        -1,
+        5
+      ],
+      "exact_xyz": [
+        7312,
+        146,
+        16
+      ],
+      "evidence_xy": [
+        276,
+        153
+      ],
+      "chart": "mask-1",
+      "chart_uv": [
+        2,
+        6
+      ],
+      "source_quad": [
+        [
+          1082.1197509765625,
+          605.6349487304688
+        ],
+        [
+          1142.50341796875,
+          607.2120971679688
+        ],
+        [
+          1132.92041015625,
+          657.9048461914062
+        ],
+        [
+          1073.9356689453125,
+          656.1959228515625
+        ]
+      ],
+      "crop_index": 315,
+      "visible_block_id": "minecraft:calcite",
+      "crop_own_fraction": 1.0,
+      "learned": "minecraft:cut_sandstone",
+      "atlas": {
+        "rgb_common": {
+          "chosen": "minecraft:stone",
+          "sprite": "minecraft:block/stone",
+          "rotation": 0
+        },
+        "pattern": {
+          "chosen": "minecraft:polished_tuff",
+          "sprite": "minecraft:block/polished_tuff",
+          "rotation": 1
+        },
+        "chroma": {
+          "chosen": "minecraft:smooth_stone",
+          "sprite": "minecraft:block/smooth_stone",
+          "rotation": 1
+        },
+        "pattern_then_chroma": {
+          "chosen": "minecraft:polished_tuff",
+          "sprite": "minecraft:block/polished_tuff",
+          "rotation": 1
+        }
+      },
+      "panel": "07-split-doorway-03-v1-p0-near-frontal-noon-material.jpg",
+      "kind": "all atlas arms missed"
+    },
+    {
+      "frame": "hip-roof-03-v1-p0-near-frontal-noon",
+      "relative_xyz": [
+        19,
+        9,
+        2
+      ],
+      "exact_xyz": [
+        11923,
+        154,
+        17
+      ],
+      "evidence_xy": [
+        294,
+        101
+      ],
+      "chart": "mask-2",
+      "chart_uv": [
+        6,
+        0
+      ],
+      "source_quad": [
+        [
+          1171.8179931640625,
+          362.8515319824219
+        ],
+        [
+          1225.8668212890625,
+          363.3634338378906
+        ],
+        [
+          1215.5870361328125,
+          413.4989318847656
+        ],
+        [
+          1162.6661376953125,
+          412.8396911621094
+        ]
+      ],
+      "crop_index": 281,
+      "visible_block_id": "minecraft:dark_oak_planks",
+      "crop_own_fraction": 1.0,
+      "learned": "minecraft:bricks",
+      "atlas": {
+        "rgb_common": {
+          "chosen": "minecraft:dark_oak_planks",
+          "sprite": "minecraft:block/dark_oak_planks",
+          "rotation": 6
+        },
+        "pattern": {
+          "chosen": "minecraft:orange_terracotta",
+          "sprite": "minecraft:block/orange_terracotta",
+          "rotation": 3
+        },
+        "chroma": {
+          "chosen": "minecraft:dark_oak_planks",
+          "sprite": "minecraft:block/dark_oak_planks",
+          "rotation": 4
+        },
+        "pattern_then_chroma": {
+          "chosen": "minecraft:dark_oak_planks",
+          "sprite": "minecraft:block/dark_oak_planks",
+          "rotation": 4
+        }
+      },
+      "panel": "08-hip-roof-03-v1-p0-near-frontal-noon-material.jpg",
+      "kind": "Chroma recovered the ID that pattern missed"
+    },
+    {
+      "frame": "hip-roof-01-v1-p0-near-frontal-noon",
+      "relative_xyz": [
+        8,
+        7,
+        2
+      ],
+      "exact_xyz": [
+        11914,
+        151,
+        15
+      ],
+      "evidence_xy": [
+        224,
+        118
+      ],
+      "chart": "mask-0",
+      "chart_uv": [
+        9,
+        -6
+      ],
+      "source_quad": [
+        [
+          860.2409057617188,
+          437.45428466796875
+        ],
+        [
+          911.7955322265625,
+          436.71484375
+        ],
+        [
+          908.2835083007812,
+          485.5507507324219
+        ],
+        [
+          857.6619262695312,
+          486.4194641113281
+        ]
+      ],
+      "crop_index": 225,
+      "visible_block_id": "minecraft:polished_deepslate",
+      "crop_own_fraction": 1.0,
+      "learned": "minecraft:tuff",
+      "atlas": {
+        "rgb_common": {
+          "chosen": "minecraft:deepslate_tiles",
+          "sprite": "minecraft:block/deepslate_tiles",
+          "rotation": 7
+        },
+        "pattern": {
+          "chosen": "minecraft:polished_deepslate",
+          "sprite": "minecraft:block/polished_deepslate",
+          "rotation": 6
+        },
+        "chroma": {
+          "chosen": "minecraft:deepslate_tiles",
+          "sprite": "minecraft:block/deepslate_tiles",
+          "rotation": 3
+        },
+        "pattern_then_chroma": {
+          "chosen": "minecraft:polished_deepslate",
+          "sprite": "minecraft:block/polished_deepslate",
+          "rotation": 6
+        }
+      },
+      "panel": "09-hip-roof-01-v1-p0-near-frontal-noon-material.jpg",
+      "kind": "pattern+color gained"
+    },
+    {
+      "frame": "open-belfry-03-v1-p0-near-frontal-noon",
+      "relative_xyz": [
+        0,
+        2,
+        1
+      ],
+      "exact_xyz": [
+        4230,
+        158,
+        17
+      ],
+      "evidence_xy": [
+        119,
+        57
+      ],
+      "chart": "mask-15",
+      "chart_uv": [
+        1,
+        -2
+      ],
+      "source_quad": [
+        [
+          477.5184631347656,
+          236.0852813720703
+        ],
+        [
+          490.55206298828125,
+          234.87411499023438
+        ],
+        [
+          489.3360900878906,
+          220.31942749023438
+        ],
+        [
+          475.9378662109375,
+          220.95248413085938
+        ]
+      ],
+      "crop_index": 59,
+      "visible_block_id": "minecraft:cherry_planks",
+      "crop_own_fraction": 1.0,
+      "learned": "minecraft:cherry_planks",
+      "atlas": {
+        "rgb_common": {
+          "chosen": "minecraft:cherry_door",
+          "sprite": "minecraft:block/cherry_door_bottom",
+          "rotation": 1
+        },
+        "pattern": {
+          "chosen": "minecraft:terracotta",
+          "sprite": "minecraft:block/terracotta",
+          "rotation": 6
+        },
+        "chroma": {
+          "chosen": "minecraft:cherry_door",
+          "sprite": "minecraft:block/cherry_door_bottom",
+          "rotation": 1
+        },
+        "pattern_then_chroma": {
+          "chosen": "minecraft:light_gray_concrete",
+          "sprite": "minecraft:block/light_gray_concrete",
+          "rotation": 7
+        }
+      },
+      "panel": "10-open-belfry-03-v1-p0-near-frontal-noon-material.jpg",
+      "kind": "all atlas arms missed"
+    },
+    {
+      "frame": "split-doorway-03-v1-p0-near-frontal-noon",
+      "relative_xyz": [
+        5,
+        1,
+        0
+      ],
+      "exact_xyz": [
+        7301,
+        148,
+        11
+      ],
+      "evidence_xy": [
+        129,
+        100
+      ],
+      "chart": "mask-5",
+      "chart_uv": [
+        3,
+        -1
+      ],
+      "source_quad": [
+        [
+          514.3175048828125,
+          397.860107421875
+        ],
+        [
+          558.7960815429688,
+          398.52386474609375
+        ],
+        [
+          561.625732421875,
+          441.1742858886719
+        ],
+        [
+          517.91552734375,
+          440.4142150878906
+        ]
+      ],
+      "crop_index": 107,
+      "visible_block_id": "minecraft:green_terracotta",
+      "crop_own_fraction": 0.9908256880733946,
+      "learned": "minecraft:spruce_planks",
+      "atlas": {
+        "rgb_common": {
+          "chosen": "minecraft:green_terracotta",
+          "sprite": "minecraft:block/green_terracotta",
+          "rotation": 6
+        },
+        "pattern": {
+          "chosen": "minecraft:orange_terracotta",
+          "sprite": "minecraft:block/orange_terracotta",
+          "rotation": 0
+        },
+        "chroma": {
+          "chosen": "minecraft:green_terracotta",
+          "sprite": "minecraft:block/green_terracotta",
+          "rotation": 6
+        },
+        "pattern_then_chroma": {
+          "chosen": "minecraft:green_terracotta",
+          "sprite": "minecraft:block/green_terracotta",
+          "rotation": 6
+        }
+      },
+      "panel": "11-split-doorway-03-v1-p0-near-frontal-noon-material.jpg",
+      "kind": "Chroma recovered the ID that pattern missed"
+    },
+    {
+      "frame": "open-belfry-01-v1-p0-near-frontal-noon",
+      "relative_xyz": [
+        1,
+        -2,
+        1
+      ],
+      "exact_xyz": [
+        4229,
+        152,
+        17
+      ],
+      "evidence_xy": [
+        145,
+        141
+      ],
+      "chart": "mask-7-wall-0",
+      "chart_uv": [
+        2,
+        0
+      ],
+      "source_quad": [
+        [
+          540.8187866210938,
+          530.729736328125
+        ],
+        [
+          595.8942260742188,
+          529.6089477539062
+        ],
+        [
+          598.28857421875,
+          579.3211669921875
+        ],
+        [
+          544.292724609375,
+          580.5703735351562
+        ]
+      ],
+      "crop_index": 303,
+      "visible_block_id": "minecraft:cyan_terracotta",
+      "crop_own_fraction": 0.984251968503937,
+      "learned": "minecraft:tuff",
+      "atlas": {
+        "rgb_common": {
+          "chosen": "minecraft:cyan_terracotta",
+          "sprite": "minecraft:block/cyan_terracotta",
+          "rotation": 6
+        },
+        "pattern": {
+          "chosen": "minecraft:cyan_terracotta",
+          "sprite": "minecraft:block/cyan_terracotta",
+          "rotation": 4
+        },
+        "chroma": {
+          "chosen": "minecraft:polished_deepslate",
+          "sprite": "minecraft:block/polished_deepslate",
+          "rotation": 4
+        },
+        "pattern_then_chroma": {
+          "chosen": "minecraft:polished_deepslate",
+          "sprite": "minecraft:block/polished_deepslate",
+          "rotation": 4
+        }
+      },
+      "panel": "12-open-belfry-01-v1-p0-near-frontal-noon-material.jpg",
+      "kind": "RGB recovered"
+    },
+    {
+      "frame": "cross-gable-00-v0-p0-near-frontal-noon",
+      "relative_xyz": [
+        -2,
+        -8,
+        -6
+      ],
+      "exact_xyz": [
+        393,
+        147,
+        7
+      ],
+      "evidence_xy": [
+        199,
+        119
+      ],
+      "chart": "mask-11",
+      "chart_uv": [
+        1,
+        1
+      ],
+      "source_quad": [
+        [
+          784.364990234375,
+          481.5137939453125
+        ],
+        [
+          800.1807861328125,
+          480.9137878417969
+        ],
+        [
+          800.77490234375,
+          467.9457092285156
+        ],
+        [
+          785.1633911132812,
+          468.4297180175781
+        ]
+      ],
+      "crop_index": 187,
+      "visible_block_id": "minecraft:waxed_weathered_cut_copper",
+      "crop_own_fraction": 0.856,
+      "learned": "minecraft:tuff",
+      "atlas": {
+        "rgb_common": {
+          "chosen": "minecraft:deepslate_tiles",
+          "sprite": "minecraft:block/deepslate_tiles",
+          "rotation": 0
+        },
+        "pattern": {
+          "chosen": "minecraft:cyan_terracotta",
+          "sprite": "minecraft:block/cyan_terracotta",
+          "rotation": 2
+        },
+        "chroma": {
+          "chosen": "minecraft:tuff_bricks",
+          "sprite": "minecraft:block/tuff_bricks",
+          "rotation": 0
+        },
+        "pattern_then_chroma": {
+          "chosen": "minecraft:tuff_bricks",
+          "sprite": "minecraft:block/tuff_bricks",
+          "rotation": 0
+        }
+      },
+      "panel": "13-cross-gable-00-v0-p0-near-frontal-noon-material.jpg",
+      "kind": "all atlas arms missed"
+    },
+    {
+      "frame": "paired-colonnades-01-v1-p0-near-frontal-noon",
+      "relative_xyz": [
+        3,
+        -1,
+        0
+      ],
+      "exact_xyz": [
+        5763,
+        150,
+        16
+      ],
+      "evidence_xy": [
+        111,
+        111
+      ],
+      "chart": "mask-2",
+      "chart_uv": [
+        0,
+        1
+      ],
+      "source_quad": [
+        [
+          411.344482421875,
+          396.4886779785156
+        ],
+        [
+          480.41741943359375,
+          395.58251953125
+        ],
+        [
+          486.4346923828125,
+          464.2940368652344
+        ],
+        [
+          419.14019775390625,
+          465.46099853515625
+        ]
+      ],
+      "crop_index": 356,
+      "visible_block_id": "minecraft:acacia_planks",
+      "crop_own_fraction": 1.0,
+      "learned": "minecraft:orange_terracotta",
+      "atlas": {
+        "rgb_common": {
+          "chosen": "minecraft:mangrove_planks",
+          "sprite": "minecraft:block/mangrove_planks",
+          "rotation": 6
+        },
+        "pattern": {
+          "chosen": "minecraft:mangrove_planks",
+          "sprite": "minecraft:block/mangrove_planks",
+          "rotation": 6
+        },
+        "chroma": {
+          "chosen": "minecraft:acacia_planks",
+          "sprite": "minecraft:block/acacia_planks",
+          "rotation": 6
+        },
+        "pattern_then_chroma": {
+          "chosen": "minecraft:acacia_planks",
+          "sprite": "minecraft:block/acacia_planks",
+          "rotation": 6
+        }
+      },
+      "panel": "14-paired-colonnades-01-v1-p0-near-frontal-noon-material.jpg",
+      "kind": "pattern+color gained"
+    },
+    {
+      "frame": "repeated-arcade-01-v1-p0-near-frontal-noon",
+      "relative_xyz": [
+        1,
+        2,
+        -1
+      ],
+      "exact_xyz": [
+        1162,
+        146,
+        16
+      ],
+      "evidence_xy": [
+        226,
+        136
+      ],
+      "chart": "mask-0",
+      "chart_uv": [
+        10,
+        -6
+      ],
+      "source_quad": [
+        [
+          874.8004760742188,
+          607.4722900390625
+        ],
+        [
+          941.0291748046875,
+          605.6983032226562
+        ],
+        [
+          946.4451904296875,
+          544.10595703125
+        ],
+        [
+          878.6204223632812,
+          545.6572265625
+        ]
+      ],
+      "crop_index": 200,
+      "visible_block_id": "minecraft:sandstone",
+      "crop_own_fraction": 1.0,
+      "learned": "minecraft:sandstone",
+      "atlas": {
+        "rgb_common": {
+          "chosen": "minecraft:light_gray_concrete",
+          "sprite": "minecraft:block/light_gray_concrete",
+          "rotation": 0
+        },
+        "pattern": {
+          "chosen": "minecraft:polished_tuff",
+          "sprite": "minecraft:block/polished_tuff",
+          "rotation": 5
+        },
+        "chroma": {
+          "chosen": "minecraft:sandstone",
+          "sprite": "minecraft:block/sandstone",
+          "rotation": 0
+        },
+        "pattern_then_chroma": {
+          "chosen": "minecraft:sandstone",
+          "sprite": "minecraft:block/sandstone",
+          "rotation": 0
+        }
+      },
+      "panel": "15-repeated-arcade-01-v1-p0-near-frontal-noon-material.jpg",
+      "kind": "pattern+color gained"
+    },
+    {
+      "frame": "pier-viaduct-01-v1-p0-near-frontal-noon",
+      "relative_xyz": [
+        8,
+        -1,
+        0
+      ],
+      "exact_xyz": [
+        4231,
+        150,
+        16
+      ],
+      "evidence_xy": [
+        172,
+        92
+      ],
+      "chart": "mask-0",
+      "chart_uv": [
+        7,
+        -1
+      ],
+      "source_quad": [
+        [
+          676.4310913085938,
+          425.6410217285156
+        ],
+        [
+          737.549560546875,
+          424.76251220703125
+        ],
+        [
+          738.0933837890625,
+          364.4938049316406
+        ],
+        [
+          675.573974609375,
+          365.16143798828125
+        ]
+      ],
+      "crop_index": 135,
+      "visible_block_id": "minecraft:stone",
+      "crop_own_fraction": 1.0,
+      "learned": "minecraft:tuff",
+      "atlas": {
+        "rgb_common": {
+          "chosen": "minecraft:stone",
+          "sprite": "minecraft:block/stone",
+          "rotation": 4
+        },
+        "pattern": {
+          "chosen": "minecraft:stone",
+          "sprite": "minecraft:block/stone",
+          "rotation": 4
+        },
+        "chroma": {
+          "chosen": "minecraft:stone_bricks",
+          "sprite": "minecraft:block/stone_bricks",
+          "rotation": 6
+        },
+        "pattern_then_chroma": {
+          "chosen": "minecraft:stone_bricks",
+          "sprite": "minecraft:block/stone_bricks",
+          "rotation": 6
+        }
+      },
+      "panel": "16-pier-viaduct-01-v1-p0-near-frontal-noon-material.jpg",
+      "kind": "RGB recovered"
+    },
+    {
+      "frame": "lean-to-01-v1-p0-near-frontal-noon",
+      "relative_xyz": [
+        12,
+        0,
+        -1
+      ],
+      "exact_xyz": [
+        8845,
+        150,
+        15
+      ],
+      "evidence_xy": [
+        256,
+        112
+      ],
+      "chart": "mask-0",
+      "chart_uv": [
+        12,
+        -1
+      ],
+      "source_quad": [
+        [
+          1013.0523681640625,
+          460.0646057128906
+        ],
+        [
+          1068.9139404296875,
+          459.0811767578125
+        ],
+        [
+          1075.92138671875,
+          404.22393798828125
+        ],
+        [
+          1018.9503784179688,
+          405.0367736816406
+        ]
+      ],
+      "crop_index": 357,
+      "visible_block_id": "minecraft:spruce_planks",
+      "crop_own_fraction": 1.0,
+      "learned": "minecraft:terracotta",
+      "atlas": {
+        "rgb_common": {
+          "chosen": "minecraft:dark_oak_planks",
+          "sprite": "minecraft:block/dark_oak_planks",
+          "rotation": 0
+        },
+        "pattern": {
+          "chosen": "minecraft:dark_oak_planks",
+          "sprite": "minecraft:block/dark_oak_planks",
+          "rotation": 0
+        },
+        "chroma": {
+          "chosen": "minecraft:spruce_door",
+          "sprite": "minecraft:block/spruce_door_bottom",
+          "rotation": 4
+        },
+        "pattern_then_chroma": {
+          "chosen": "minecraft:spruce_planks",
+          "sprite": "minecraft:block/spruce_planks",
+          "rotation": 0
+        }
+      },
+      "panel": "17-lean-to-01-v1-p0-near-frontal-noon-material.jpg",
+      "kind": "pattern+color gained"
+    },
+    {
+      "frame": "staggered-windows-03-v1-p0-near-frontal-noon",
+      "relative_xyz": [
+        -13,
+        -1,
+        0
+      ],
+      "exact_xyz": [
+        2692,
+        152,
+        16
+      ],
+      "evidence_xy": [
+        97,
+        69
+      ],
+      "chart": "mask-0",
+      "chart_uv": [
+        4,
+        -1
+      ],
+      "source_quad": [
+        [
+          369.3848876953125,
+          324.9625549316406
+        ],
+        [
+          423.9595031738281,
+          325.5561218261719
+        ],
+        [
+          417.2013244628906,
+          269.1312255859375
+        ],
+        [
+          361.41656494140625,
+          268.7099914550781
+        ]
+      ],
+      "crop_index": 88,
+      "visible_block_id": "minecraft:waxed_weathered_cut_copper",
+      "crop_own_fraction": 1.0,
+      "learned": "minecraft:cyan_terracotta",
+      "atlas": {
+        "rgb_common": {
+          "chosen": "minecraft:cyan_terracotta",
+          "sprite": "minecraft:block/cyan_terracotta",
+          "rotation": 5
+        },
+        "pattern": {
+          "chosen": "minecraft:waxed_weathered_cut_copper",
+          "sprite": "minecraft:block/weathered_cut_copper",
+          "rotation": 5
+        },
+        "chroma": {
+          "chosen": "minecraft:waxed_weathered_cut_copper",
+          "sprite": "minecraft:block/weathered_cut_copper",
+          "rotation": 0
+        },
+        "pattern_then_chroma": {
+          "chosen": "minecraft:waxed_weathered_cut_copper",
+          "sprite": "minecraft:block/weathered_cut_copper",
+          "rotation": 5
+        }
+      },
+      "panel": "18-staggered-windows-03-v1-p0-near-frontal-noon-material.jpg",
+      "kind": "pattern+color gained"
+    },
+    {
+      "frame": "columned-porch-01-v1-p0-near-frontal-noon",
+      "relative_xyz": [
+        4,
+        2,
+        -1
+      ],
+      "exact_xyz": [
+        11913,
+        146,
+        19
+      ],
+      "evidence_xy": [
+        198,
+        137
+      ],
+      "chart": "mask-8",
+      "chart_uv": [
+        0,
+        2
+      ],
+      "source_quad": [
+        [
+          793.5767211914062,
+          538.5227661132812
+        ],
+        [
+          853.2131958007812,
+          537.3387451171875
+        ],
+        [
+          850.42724609375,
+          589.8810424804688
+        ],
+        [
+          791.9987182617188,
+          591.2146606445312
+        ]
+      ],
+      "crop_index": 481,
+      "visible_block_id": "minecraft:stone_bricks",
+      "crop_own_fraction": 1.0,
+      "learned": "minecraft:tuff",
+      "atlas": {
+        "rgb_common": {
+          "chosen": "minecraft:deepslate_bricks",
+          "sprite": "minecraft:block/deepslate_bricks",
+          "rotation": 6
+        },
+        "pattern": {
+          "chosen": "minecraft:stone_bricks",
+          "sprite": "minecraft:block/stone_bricks",
+          "rotation": 6
+        },
+        "chroma": {
+          "chosen": "minecraft:polished_deepslate",
+          "sprite": "minecraft:block/polished_deepslate",
+          "rotation": 1
+        },
+        "pattern_then_chroma": {
+          "chosen": "minecraft:stone_bricks",
+          "sprite": "minecraft:block/stone_bricks",
+          "rotation": 6
+        }
+      },
+      "panel": "19-columned-porch-01-v1-p0-near-frontal-noon-material.jpg",
+      "kind": "pattern+color gained"
+    }
+  ],
+  "dispositions": {
+    "Pattern recovered the ID that chroma missed": 3,
+    "pattern+color gained": 8,
+    "Chroma recovered the ID that pattern missed": 3,
+    "all atlas arms missed": 3,
+    "RGB recovered": 2
+  }
+}

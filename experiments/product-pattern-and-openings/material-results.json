@@ -1,0 +1,2919 @@
+{
+  "schema": 1,
+  "source_revision": "24b30ba050fc16e625d7ad338077670763c6093e",
+  "run_root": "C:\\code\\minecraft\\unrenderer\\runs\\product-pattern-and-openings-36",
+  "material_controls_artifacts_sha256": {
+    "material/source-receipt.json": "053424cc307db3b86f6d1291c4317c0c8254df8fd102097e90efe82f96ba4e5e",
+    "material/scores.json": "339308d50dac140e438c67d7613a76f218e1e8e35b224fec93c4f8938b21ffad",
+    "material/exact-crop-reference-diagnostic.json": "80defdfc699ac3caab4258f70ae561a995c07a28cf33f1c1dc757c1b7ba9ea7f",
+    "material/material-panels/examples.json": "5c6c61ee86ca5d1c2673deba9992be34fc680fd8b758ea9af30e82c8a5672d12",
+    "material/typed-builds/verified-fixed-placements.json": "4a291d23f2221ee40c7e2787bb12429bd1bbb3b04b668e99cc90680557672bf2",
+    "material-transfer-angle/source-receipt.json": "15b68ea2205372a2e3f2ce11ed9bfedd6d7791cabf30b9db49d58548f2104e89",
+    "material-transfer-angle/scores.json": "83e0b08cb5b72050c9091909f0dde4edce281897bfcae920ac5a60e27b2167e0",
+    "material-transfer-lighting/source-receipt.json": "49b17028c7f937de325c3a3073a686e88bce2723532e0a277ef58c9eeb127659",
+    "material-transfer-lighting/scores.json": "947e4fe03b36fdb8fdd1e050f76bacac613be6fec0975c315e0376a47e1202e0",
+    "material-expanded/source-receipt.json": "6a587e853d80144d1072c038de307446e805a186daa1a0c18995864f50870716",
+    "material-expanded/scores.json": "667480841e2a8031bd388f08aae03013f2471508d58d37f231fd0ed2b7c0b847",
+    "material-archived-chart-control/scores.json": "9ae9f30ee53910b3ab7b85835f53c9160e1d3300869b4c097d89a898fcb254d5",
+    "material-open-cubes/source-receipt.json": "a97d37a5f6be992237500d3f896b5ea485edd750365c20320b37879060feb418",
+    "material-open-cubes/scores.json": "5701d5c84c281d51b54aa6066321e248bf3b2608bb6615f902b7ede5065b839c",
+    "material-phase/source-receipt.json": "8beb29484ad149eaf3fc76b22e3eb615a5887d93671b19e34062e5d0880f4843",
+    "material-phase/scores.json": "6d2bd5097e64933e792166d4a06a7c84a38c425f613082dbfe9daba329df43e3",
+    "material-chooser/model.json": "48f2c92143e1900662714ce7595671ae87f426af605b2c27bd62f7660bd2e7d2",
+    "material-chooser/product/scores.json": "77125daff90873aff9c432bca664d59ae3b522956e81b830b28a6fa62e01ad19",
+    "material-chooser/angle/scores.json": "6ccae30d96af0c52ec2a390eeac5a9c1238ca422f80cfaff581cb6dffbe46744",
+    "material-chooser/lighting/scores.json": "e1d4b9d6f368dffbee1bdcce44111cbf1042f926d09632ab56b6b262ff359299",
+    "fresh-ruler/panel.json": "7892dad9da056e8c21afa7290b2c4f3cccd2d925da952c17b0bb465e4138f4cc",
+    "fresh-ruler/charts/receipt.json": "5310a6e81279e9d682e7677c18f56d8568dd0ae420ff89c722c82b23ab31779e",
+    "fresh-ruler/scores.json": "96425c3c40861464de589dcbaad5a9c9ce22871e74a2269054c3cb2d55157438",
+    "material-fresh-selector.json": "da433ded7d3a0147ce08e26692a3508a1ee45df0ce1578a637e412a52ca6a6af",
+    "material-fresh/source-receipt.json": "38f7abe948198051ea866f06146583e751719bfe5b8390bf9ec1f0d6b9743849",
+    "material-fresh/scores.json": "50e339c50754dc637024982001be776a57a6de40adc1c4fee00274eea0cd75a7",
+    "material-fresh/visible-vocabulary.json": "b724e1aa0229ab6820eba1f5c5e12d0a2cfc7adc91f9812893d407957e61b724",
+    "material-fresh/exact-crop-reference-diagnostic.json": "632f24f721848716165703af302877a55506db61dd10c659c7132ab023d306e2",
+    "material-fresh/typed-builds/verified-fixed-placements.json": "dec1cfdab2e681bc5d4c5d5447ad3058a7af2aa43a42e43b90910216839e87c8",
+    "material-fresh/material-panels/examples.json": "0c34a9d1971232363b20a37d42700dc3e021c22ddce24e7f6ac9938061547ca0",
+    "material-fresh/chooser-panels/examples.json": "7603d43d669734d66e6065ea8aa3485d0fa6ccc41f020e4f0b6bc544c12d8cc7",
+    "material-archived-chart-control-fresh/receipt.json": "f2faf6fa67ec8136a538c1fc0bf55c238c0bc486e7a0fee4b7ff90d39c8b6965",
+    "material-archived-chart-control-fresh/scores.json": "e1bd5632a4565821dd34e8a41faf6ff9d2d67708ee535d7596a4245cd35c7269",
+    "material-open-cubes-fresh/source-receipt.json": "0323448f63cccc7715780979404a8e7ad4f72b6a6e7a6eb3511d20545e040c2c",
+    "material-open-cubes-fresh/scores.json": "2e3201f7820cd4ffc9718be96676edda4e1b967b059c61ca8dc5687795adafbc",
+    "material-chooser/fresh/source-receipt.json": "a65b7d6fe270e92c8225705b2f9eaa2b845e9d332e0cbfaaa35987d2ea66211b",
+    "material-chooser/fresh/scores.json": "eb9aa231829623b068d5afffffd55b8f539b837f15c98d262a2ad760dddc9163",
+    "material/visible-vocabulary.json": "579e3303d8296719fa504ee5b1a2aa8fbd11593cebb91230e01e7fb067f55ee3"
+  },
+  "fixed_builds": {
+    "material/all": {
+      "frames": 36,
+      "placement": {
+        "visible": 10087,
+        "outputs": 18311,
+        "correct": 5847,
+        "extras": 12464,
+        "missing": 4240,
+        "own": 1408,
+        "correct_id": 1337,
+        "own_id": 395,
+        "chart_covered": 6935,
+        "fixed_chart_correct_position": 2059
+      },
+      "coordinate_id": {
+        "learned_winner": 1337,
+        "legacy_learned": 1361,
+        "legacy_rgb_closed": 1618,
+        "legacy_rgb_open": 57,
+        "full_learned": 1095,
+        "full_closed_rgb_pinned": 1949,
+        "full_closed_rgb_common": 1949,
+        "full_closed_pattern": 2104,
+        "full_closed_chroma": 1793,
+        "full_closed_pattern_then_chroma": 2137,
+        "full_open_rgb_pinned": 1005,
+        "full_open_rgb_common": 1050,
+        "full_open_pattern": 1210,
+        "full_open_chroma": 966,
+        "full_open_pattern_then_chroma": 1205,
+        "full_rgb_common_else_legacy": 2576,
+        "full_pattern_else_legacy": 2731,
+        "full_pattern_then_chroma_else_legacy": 2764,
+        "local_learned": 1075,
+        "local_closed_rgb_pinned": 1750,
+        "local_closed_rgb_common": 1750,
+        "local_closed_pattern": 2028,
+        "local_closed_chroma": 1586,
+        "local_closed_pattern_then_chroma": 2006,
+        "local_open_rgb_pinned": 962,
+        "local_open_rgb_common": 986,
+        "local_open_pattern": 1135,
+        "local_open_chroma": 963,
+        "local_open_pattern_then_chroma": 1137,
+        "local_rgb_common_else_legacy": 2377,
+        "local_pattern_else_legacy": 2655,
+        "local_pattern_then_chroma_else_legacy": 2633
+      },
+      "photographed_exact_id": {
+        "learned_winner": 395,
+        "legacy_learned": 401,
+        "legacy_rgb_closed": 375,
+        "legacy_rgb_open": 32,
+        "full_learned": 298,
+        "full_closed_rgb_pinned": 613,
+        "full_closed_rgb_common": 613,
+        "full_closed_pattern": 657,
+        "full_closed_chroma": 549,
+        "full_closed_pattern_then_chroma": 666,
+        "full_open_rgb_pinned": 343,
+        "full_open_rgb_common": 362,
+        "full_open_pattern": 406,
+        "full_open_chroma": 328,
+        "full_open_pattern_then_chroma": 408,
+        "full_rgb_common_else_legacy": 714,
+        "full_pattern_else_legacy": 758,
+        "full_pattern_then_chroma_else_legacy": 767,
+        "local_learned": 299,
+        "local_closed_rgb_pinned": 552,
+        "local_closed_rgb_common": 552,
+        "local_closed_pattern": 626,
+        "local_closed_chroma": 489,
+        "local_closed_pattern_then_chroma": 632,
+        "local_open_rgb_pinned": 341,
+        "local_open_rgb_common": 345,
+        "local_open_pattern": 373,
+        "local_open_chroma": 328,
+        "local_open_pattern_then_chroma": 385,
+        "local_rgb_common_else_legacy": 653,
+        "local_pattern_else_legacy": 727,
+        "local_pattern_then_chroma_else_legacy": 733
+      },
+      "typed_f1": {
+        "learned_winner": 0.09416156067328685,
+        "legacy_learned": 0.09585182055074301,
+        "legacy_rgb_closed": 0.11395168673850271,
+        "legacy_rgb_open": 0.004014367208958377,
+        "full_learned": 0.07711810690893725,
+        "full_closed_rgb_pinned": 0.1372631875484189,
+        "full_closed_rgb_common": 0.1372631875484189,
+        "full_closed_pattern": 0.14817944925698992,
+        "full_closed_chroma": 0.12627649834495386,
+        "full_closed_pattern_then_chroma": 0.15050355658849215,
+        "full_open_rgb_pinned": 0.07077963236847665,
+        "full_open_rgb_common": 0.07394886963870695,
+        "full_open_pattern": 0.08521726882174802,
+        "full_open_chroma": 0.06803296006761039,
+        "full_open_pattern_then_chroma": 0.08486513134727798,
+        "full_rgb_common_else_legacy": 0.18142122684696105,
+        "full_pattern_else_legacy": 0.1923374885555321,
+        "full_pattern_then_chroma_else_legacy": 0.1946615958870343,
+        "local_learned": 0.07570955701105711,
+        "local_closed_rgb_pinned": 0.12324811606451158,
+        "local_closed_rgb_common": 0.12324811606451158,
+        "local_closed_pattern": 0.14282695964504544,
+        "local_closed_chroma": 0.1116980069018945,
+        "local_closed_pattern_then_chroma": 0.14127755475737727,
+        "local_open_rgb_pinned": 0.06775125008803437,
+        "local_open_rgb_common": 0.06944150996549053,
+        "local_open_pattern": 0.07993520670469752,
+        "local_open_chroma": 0.06782167758292837,
+        "local_open_pattern_then_chroma": 0.08007606169448553,
+        "local_rgb_common_else_legacy": 0.16740615536305373,
+        "local_pattern_else_legacy": 0.18698499894358758,
+        "local_pattern_then_chroma_else_legacy": 0.18543559405591942
+      }
+    },
+    "material/fit_disjoint": {
+      "frames": 11,
+      "placement": {
+        "visible": 3393,
+        "outputs": 5354,
+        "correct": 1841,
+        "extras": 3513,
+        "missing": 1552,
+        "own": 487,
+        "correct_id": 358,
+        "own_id": 88,
+        "chart_covered": 1712,
+        "fixed_chart_correct_position": 505
+      },
+      "coordinate_id": {
+        "learned_winner": 358,
+        "legacy_learned": 360,
+        "legacy_rgb_closed": 736,
+        "legacy_rgb_open": 50,
+        "full_learned": 299,
+        "full_closed_rgb_pinned": 591,
+        "full_closed_rgb_common": 591,
+        "full_closed_pattern": 569,
+        "full_closed_chroma": 461,
+        "full_closed_pattern_then_chroma": 616,
+        "full_open_rgb_pinned": 353,
+        "full_open_rgb_common": 368,
+        "full_open_pattern": 432,
+        "full_open_chroma": 279,
+        "full_open_pattern_then_chroma": 448,
+        "full_rgb_common_else_legacy": 928,
+        "full_pattern_else_legacy": 906,
+        "full_pattern_then_chroma_else_legacy": 953,
+        "local_learned": 298,
+        "local_closed_rgb_pinned": 520,
+        "local_closed_rgb_common": 520,
+        "local_closed_pattern": 543,
+        "local_closed_chroma": 429,
+        "local_closed_pattern_then_chroma": 573,
+        "local_open_rgb_pinned": 320,
+        "local_open_rgb_common": 320,
+        "local_open_pattern": 386,
+        "local_open_chroma": 279,
+        "local_open_pattern_then_chroma": 387,
+        "local_rgb_common_else_legacy": 857,
+        "local_pattern_else_legacy": 880,
+        "local_pattern_then_chroma_else_legacy": 910
+      },
+      "photographed_exact_id": {
+        "learned_winner": 88,
+        "legacy_learned": 89,
+        "legacy_rgb_closed": 198,
+        "legacy_rgb_open": 27,
+        "full_learned": 75,
+        "full_closed_rgb_pinned": 187,
+        "full_closed_rgb_common": 187,
+        "full_closed_pattern": 184,
+        "full_closed_chroma": 129,
+        "full_closed_pattern_then_chroma": 201,
+        "full_open_rgb_pinned": 108,
+        "full_open_rgb_common": 113,
+        "full_open_pattern": 139,
+        "full_open_chroma": 80,
+        "full_open_pattern_then_chroma": 147,
+        "full_rgb_common_else_legacy": 278,
+        "full_pattern_else_legacy": 275,
+        "full_pattern_then_chroma_else_legacy": 292,
+        "local_learned": 75,
+        "local_closed_rgb_pinned": 159,
+        "local_closed_rgb_common": 159,
+        "local_closed_pattern": 174,
+        "local_closed_chroma": 111,
+        "local_closed_pattern_then_chroma": 173,
+        "local_open_rgb_pinned": 99,
+        "local_open_rgb_common": 99,
+        "local_open_pattern": 115,
+        "local_open_chroma": 80,
+        "local_open_pattern_then_chroma": 121,
+        "local_rgb_common_else_legacy": 250,
+        "local_pattern_else_legacy": 265,
+        "local_pattern_then_chroma_else_legacy": 264
+      },
+      "typed_f1": {
+        "learned_winner": 0.08185663656110667,
+        "legacy_learned": 0.08231393620669944,
+        "legacy_rgb_closed": 0.16828626957814108,
+        "legacy_rgb_open": 0.011432491139819367,
+        "full_learned": 0.0683662970161198,
+        "full_closed_rgb_pinned": 0.13513204527266492,
+        "full_closed_rgb_common": 0.13513204527266492,
+        "full_closed_pattern": 0.1301017491711444,
+        "full_closed_chroma": 0.10540756830913456,
+        "full_closed_pattern_then_chroma": 0.1408482908425746,
+        "full_open_rgb_pinned": 0.08071338744712472,
+        "full_open_rgb_common": 0.08414313478907054,
+        "full_open_pattern": 0.09877672344803932,
+        "full_open_chroma": 0.06379330056019207,
+        "full_open_pattern_then_chroma": 0.10243512061278152,
+        "full_rgb_common_else_legacy": 0.21218703555504745,
+        "full_pattern_else_legacy": 0.20715673945352692,
+        "full_pattern_then_chroma_else_legacy": 0.21790328112495713,
+        "local_learned": 0.06813764719332342,
+        "local_closed_rgb_pinned": 0.11889790785412141,
+        "local_closed_rgb_common": 0.11889790785412141,
+        "local_closed_pattern": 0.12415685377843833,
+        "local_closed_chroma": 0.09809077397965017,
+        "local_closed_pattern_then_chroma": 0.13101634846232993,
+        "local_open_rgb_pinned": 0.07316794329484394,
+        "local_open_rgb_common": 0.07316794329484394,
+        "local_open_pattern": 0.08825883159940551,
+        "local_open_chroma": 0.06379330056019207,
+        "local_open_pattern_then_chroma": 0.08848748142220189,
+        "local_rgb_common_else_legacy": 0.19595289813650393,
+        "local_pattern_else_legacy": 0.20121184406082085,
+        "local_pattern_then_chroma_else_legacy": 0.20807133874471248
+      }
+    },
+    "material-transfer-angle/all": {
+      "frames": 8,
+      "placement": {
+        "visible": 2419,
+        "outputs": 3745,
+        "correct": 1262,
+        "extras": 2483,
+        "missing": 1157,
+        "own": 198,
+        "correct_id": 451,
+        "own_id": 59,
+        "chart_covered": 1088,
+        "fixed_chart_correct_position": 223
+      },
+      "coordinate_id": {
+        "learned_winner": 451,
+        "legacy_learned": 462,
+        "legacy_rgb_closed": 411,
+        "legacy_rgb_open": 16,
+        "full_learned": 439,
+        "full_closed_rgb_pinned": 504,
+        "full_closed_rgb_common": 504,
+        "full_closed_pattern": 567,
+        "full_closed_chroma": 496,
+        "full_closed_pattern_then_chroma": 564,
+        "full_open_rgb_pinned": 401,
+        "full_open_rgb_common": 401,
+        "full_open_pattern": 481,
+        "full_open_chroma": 403,
+        "full_open_pattern_then_chroma": 477,
+        "full_rgb_common_else_legacy": 486,
+        "full_pattern_else_legacy": 549,
+        "full_pattern_then_chroma_else_legacy": 546,
+        "local_learned": 441,
+        "local_closed_rgb_pinned": 472,
+        "local_closed_rgb_common": 472,
+        "local_closed_pattern": 533,
+        "local_closed_chroma": 480,
+        "local_closed_pattern_then_chroma": 530,
+        "local_open_rgb_pinned": 397,
+        "local_open_rgb_common": 397,
+        "local_open_pattern": 467,
+        "local_open_chroma": 403,
+        "local_open_pattern_then_chroma": 446,
+        "local_rgb_common_else_legacy": 454,
+        "local_pattern_else_legacy": 515,
+        "local_pattern_then_chroma_else_legacy": 512
+      },
+      "photographed_exact_id": {
+        "learned_winner": 59,
+        "legacy_learned": 59,
+        "legacy_rgb_closed": 55,
+        "legacy_rgb_open": 4,
+        "full_learned": 61,
+        "full_closed_rgb_pinned": 75,
+        "full_closed_rgb_common": 75,
+        "full_closed_pattern": 90,
+        "full_closed_chroma": 81,
+        "full_closed_pattern_then_chroma": 91,
+        "full_open_rgb_pinned": 60,
+        "full_open_rgb_common": 60,
+        "full_open_pattern": 73,
+        "full_open_chroma": 56,
+        "full_open_pattern_then_chroma": 75,
+        "full_rgb_common_else_legacy": 70,
+        "full_pattern_else_legacy": 85,
+        "full_pattern_then_chroma_else_legacy": 86,
+        "local_learned": 61,
+        "local_closed_rgb_pinned": 74,
+        "local_closed_rgb_common": 74,
+        "local_closed_pattern": 80,
+        "local_closed_chroma": 76,
+        "local_closed_pattern_then_chroma": 87,
+        "local_open_rgb_pinned": 58,
+        "local_open_rgb_common": 58,
+        "local_open_pattern": 66,
+        "local_open_chroma": 56,
+        "local_open_pattern_then_chroma": 71,
+        "local_rgb_common_else_legacy": 69,
+        "local_pattern_else_legacy": 75,
+        "local_pattern_then_chroma_else_legacy": 82
+      },
+      "typed_f1": {
+        "learned_winner": 0.1463335496430889,
+        "legacy_learned": 0.14990266060999352,
+        "legacy_rgb_closed": 0.13335496430889032,
+        "legacy_rgb_open": 0.005191434133679429,
+        "full_learned": 0.14243997404282932,
+        "full_closed_rgb_pinned": 0.16353017521090202,
+        "full_closed_rgb_common": 0.16353017521090202,
+        "full_closed_pattern": 0.18397144711226476,
+        "full_closed_chroma": 0.1609344581440623,
+        "full_closed_pattern_then_chroma": 0.18299805321219986,
+        "full_open_rgb_pinned": 0.1301103179753407,
+        "full_open_rgb_common": 0.1301103179753407,
+        "full_open_pattern": 0.15606748864373785,
+        "full_open_chroma": 0.13075924724205062,
+        "full_open_pattern_then_chroma": 0.15476963011031797,
+        "full_rgb_common_else_legacy": 0.15768981181051264,
+        "full_pattern_else_legacy": 0.17813108371187542,
+        "full_pattern_then_chroma_else_legacy": 0.17715768981181051,
+        "local_learned": 0.14308890330953927,
+        "local_closed_rgb_pinned": 0.15314730694354314,
+        "local_closed_rgb_common": 0.15314730694354314,
+        "local_closed_pattern": 0.17293964957819596,
+        "local_closed_chroma": 0.15574302401038287,
+        "local_closed_pattern_then_chroma": 0.1719662556781311,
+        "local_open_rgb_pinned": 0.12881245944192082,
+        "local_open_rgb_common": 0.12881245944192082,
+        "local_open_pattern": 0.15152498377676835,
+        "local_open_chroma": 0.13075924724205062,
+        "local_open_pattern_then_chroma": 0.14471122647631407,
+        "local_rgb_common_else_legacy": 0.1473069435431538,
+        "local_pattern_else_legacy": 0.16709928617780662,
+        "local_pattern_then_chroma_else_legacy": 0.16612589227774172
+      }
+    },
+    "material-transfer-lighting/all": {
+      "frames": 8,
+      "placement": {
+        "visible": 2418,
+        "outputs": 4077,
+        "correct": 1296,
+        "extras": 2781,
+        "missing": 1122,
+        "own": 354,
+        "correct_id": 280,
+        "own_id": 81,
+        "chart_covered": 1312,
+        "fixed_chart_correct_position": 379
+      },
+      "coordinate_id": {
+        "learned_winner": 280,
+        "legacy_learned": 286,
+        "legacy_rgb_closed": 425,
+        "legacy_rgb_open": 35,
+        "full_learned": 265,
+        "full_closed_rgb_pinned": 424,
+        "full_closed_rgb_common": 424,
+        "full_closed_pattern": 417,
+        "full_closed_chroma": 338,
+        "full_closed_pattern_then_chroma": 442,
+        "full_open_rgb_pinned": 288,
+        "full_open_rgb_common": 288,
+        "full_open_pattern": 356,
+        "full_open_chroma": 258,
+        "full_open_pattern_then_chroma": 376,
+        "full_rgb_common_else_legacy": 537,
+        "full_pattern_else_legacy": 530,
+        "full_pattern_then_chroma_else_legacy": 555,
+        "local_learned": 260,
+        "local_closed_rgb_pinned": 348,
+        "local_closed_rgb_common": 348,
+        "local_closed_pattern": 404,
+        "local_closed_chroma": 337,
+        "local_closed_pattern_then_chroma": 401,
+        "local_open_rgb_pinned": 249,
+        "local_open_rgb_common": 249,
+        "local_open_pattern": 309,
+        "local_open_chroma": 261,
+        "local_open_pattern_then_chroma": 309,
+        "local_rgb_common_else_legacy": 461,
+        "local_pattern_else_legacy": 517,
+        "local_pattern_then_chroma_else_legacy": 514
+      },
+      "photographed_exact_id": {
+        "learned_winner": 81,
+        "legacy_learned": 82,
+        "legacy_rgb_closed": 110,
+        "legacy_rgb_open": 11,
+        "full_learned": 74,
+        "full_closed_rgb_pinned": 111,
+        "full_closed_rgb_common": 111,
+        "full_closed_pattern": 114,
+        "full_closed_chroma": 88,
+        "full_closed_pattern_then_chroma": 123,
+        "full_open_rgb_pinned": 88,
+        "full_open_rgb_common": 88,
+        "full_open_pattern": 103,
+        "full_open_chroma": 77,
+        "full_open_pattern_then_chroma": 114,
+        "full_rgb_common_else_legacy": 135,
+        "full_pattern_else_legacy": 138,
+        "full_pattern_then_chroma_else_legacy": 147,
+        "local_learned": 72,
+        "local_closed_rgb_pinned": 89,
+        "local_closed_rgb_common": 89,
+        "local_closed_pattern": 113,
+        "local_closed_chroma": 87,
+        "local_closed_pattern_then_chroma": 106,
+        "local_open_rgb_pinned": 72,
+        "local_open_rgb_common": 72,
+        "local_open_pattern": 90,
+        "local_open_chroma": 79,
+        "local_open_pattern_then_chroma": 97,
+        "local_rgb_common_else_legacy": 113,
+        "local_pattern_else_legacy": 137,
+        "local_pattern_then_chroma_else_legacy": 130
+      },
+      "typed_f1": {
+        "learned_winner": 0.08622016936104696,
+        "legacy_learned": 0.08806774441878368,
+        "legacy_rgb_closed": 0.1308698999230177,
+        "legacy_rgb_open": 0.01077752117013087,
+        "full_learned": 0.08160123171670516,
+        "full_closed_rgb_pinned": 0.13056197074672826,
+        "full_closed_rgb_common": 0.13056197074672826,
+        "full_closed_pattern": 0.12840646651270207,
+        "full_closed_chroma": 0.10408006158583526,
+        "full_closed_pattern_then_chroma": 0.1361046959199384,
+        "full_open_rgb_pinned": 0.08868360277136259,
+        "full_open_rgb_common": 0.08868360277136259,
+        "full_open_pattern": 0.10962278675904542,
+        "full_open_chroma": 0.07944572748267899,
+        "full_open_pattern_then_chroma": 0.11578137028483448,
+        "full_rgb_common_else_legacy": 0.1653579676674365,
+        "full_pattern_else_legacy": 0.16320246343341033,
+        "full_pattern_then_chroma_else_legacy": 0.17090069284064666,
+        "local_learned": 0.0800615858352579,
+        "local_closed_rgb_pinned": 0.1071593533487298,
+        "local_closed_rgb_common": 0.1071593533487298,
+        "local_closed_pattern": 0.12440338722093919,
+        "local_closed_chroma": 0.1037721324095458,
+        "local_closed_pattern_then_chroma": 0.12347959969207083,
+        "local_open_rgb_pinned": 0.0766743648960739,
+        "local_open_rgb_common": 0.0766743648960739,
+        "local_open_pattern": 0.09515011547344111,
+        "local_open_chroma": 0.08036951501154735,
+        "local_open_pattern_then_chroma": 0.09515011547344111,
+        "local_rgb_common_else_legacy": 0.14195535026943804,
+        "local_pattern_else_legacy": 0.15919938414164742,
+        "local_pattern_then_chroma_else_legacy": 0.15827559661277907
+      }
+    },
+    "material-expanded/all": {
+      "frames": 36,
+      "placement": {
+        "visible": 10087,
+        "outputs": 18311,
+        "correct": 5847,
+        "extras": 12464,
+        "missing": 4240,
+        "own": 1408,
+        "correct_id": 1337,
+        "own_id": 395,
+        "chart_covered": 7378,
+        "fixed_chart_correct_position": 2208
+      },
+      "coordinate_id": {
+        "learned_winner": 1337,
+        "legacy_learned": 1361,
+        "legacy_rgb_closed": 1618,
+        "legacy_rgb_open": 57,
+        "full_learned": 1104,
+        "full_closed_rgb_pinned": 1956,
+        "full_closed_rgb_common": 1956,
+        "full_closed_pattern": 2118,
+        "full_closed_chroma": 1814,
+        "full_closed_pattern_then_chroma": 2157,
+        "full_open_rgb_pinned": 978,
+        "full_open_rgb_common": 1023,
+        "full_open_pattern": 1183,
+        "full_open_chroma": 941,
+        "full_open_pattern_then_chroma": 1180,
+        "full_rgb_common_else_legacy": 2597,
+        "full_pattern_else_legacy": 2759,
+        "full_pattern_then_chroma_else_legacy": 2798,
+        "local_learned": 1083,
+        "local_closed_rgb_pinned": 1744,
+        "local_closed_rgb_common": 1744,
+        "local_closed_pattern": 2042,
+        "local_closed_chroma": 1602,
+        "local_closed_pattern_then_chroma": 2029,
+        "local_open_rgb_pinned": 935,
+        "local_open_rgb_common": 959,
+        "local_open_pattern": 1104,
+        "local_open_chroma": 940,
+        "local_open_pattern_then_chroma": 1128,
+        "local_rgb_common_else_legacy": 2385,
+        "local_pattern_else_legacy": 2683,
+        "local_pattern_then_chroma_else_legacy": 2670
+      },
+      "photographed_exact_id": {
+        "learned_winner": 395,
+        "legacy_learned": 401,
+        "legacy_rgb_closed": 375,
+        "legacy_rgb_open": 32,
+        "full_learned": 301,
+        "full_closed_rgb_pinned": 619,
+        "full_closed_rgb_common": 619,
+        "full_closed_pattern": 656,
+        "full_closed_chroma": 558,
+        "full_closed_pattern_then_chroma": 671,
+        "full_open_rgb_pinned": 333,
+        "full_open_rgb_common": 352,
+        "full_open_pattern": 395,
+        "full_open_chroma": 318,
+        "full_open_pattern_then_chroma": 397,
+        "full_rgb_common_else_legacy": 723,
+        "full_pattern_else_legacy": 760,
+        "full_pattern_then_chroma_else_legacy": 775,
+        "local_learned": 302,
+        "local_closed_rgb_pinned": 551,
+        "local_closed_rgb_common": 551,
+        "local_closed_pattern": 627,
+        "local_closed_chroma": 495,
+        "local_closed_pattern_then_chroma": 637,
+        "local_open_rgb_pinned": 331,
+        "local_open_rgb_common": 335,
+        "local_open_pattern": 359,
+        "local_open_chroma": 318,
+        "local_open_pattern_then_chroma": 376,
+        "local_rgb_common_else_legacy": 655,
+        "local_pattern_else_legacy": 731,
+        "local_pattern_then_chroma_else_legacy": 741
+      },
+      "typed_f1": {
+        "learned_winner": 0.09416156067328685,
+        "legacy_learned": 0.09585182055074301,
+        "legacy_rgb_closed": 0.11395168673850271,
+        "legacy_rgb_open": 0.004014367208958377,
+        "full_learned": 0.07775195436298331,
+        "full_closed_rgb_pinned": 0.13775618001267695,
+        "full_closed_rgb_common": 0.13775618001267695,
+        "full_closed_pattern": 0.149165434185506,
+        "full_closed_chroma": 0.127755475737728,
+        "full_closed_pattern_then_chroma": 0.15191210648637227,
+        "full_open_rgb_pinned": 0.06887809000633847,
+        "full_open_rgb_common": 0.07204732727656878,
+        "full_open_pattern": 0.08331572645960983,
+        "full_open_chroma": 0.06627227269526023,
+        "full_open_pattern_then_chroma": 0.0831044439749278,
+        "full_rgb_common_else_legacy": 0.1829002042397352,
+        "full_pattern_else_legacy": 0.19430945841256428,
+        "full_pattern_then_chroma_else_legacy": 0.19705613071343053,
+        "local_learned": 0.07627297697020917,
+        "local_closed_rgb_pinned": 0.12282555109514755,
+        "local_closed_rgb_common": 0.12282555109514755,
+        "local_closed_pattern": 0.14381294457356153,
+        "local_closed_chroma": 0.11282484682019861,
+        "local_closed_pattern_then_chroma": 0.14289738713993944,
+        "local_open_rgb_pinned": 0.06584970772589618,
+        "local_open_rgb_common": 0.06753996760335235,
+        "local_open_pattern": 0.07775195436298331,
+        "local_open_chroma": 0.06620184520036622,
+        "local_open_pattern_then_chroma": 0.07944221424043947,
+        "local_rgb_common_else_legacy": 0.1679695753222058,
+        "local_pattern_else_legacy": 0.18895696880061977,
+        "local_pattern_then_chroma_else_legacy": 0.18804141136699767
+      }
+    },
+    "material-expanded/fit_disjoint": {
+      "frames": 11,
+      "placement": {
+        "visible": 3393,
+        "outputs": 5354,
+        "correct": 1841,
+        "extras": 3513,
+        "missing": 1552,
+        "own": 487,
+        "correct_id": 358,
+        "own_id": 88,
+        "chart_covered": 1870,
+        "fixed_chart_correct_position": 544
+      },
+      "coordinate_id": {
+        "learned_winner": 358,
+        "legacy_learned": 360,
+        "legacy_rgb_closed": 736,
+        "legacy_rgb_open": 50,
+        "full_learned": 304,
+        "full_closed_rgb_pinned": 602,
+        "full_closed_rgb_common": 602,
+        "full_closed_pattern": 572,
+        "full_closed_chroma": 474,
+        "full_closed_pattern_then_chroma": 621,
+        "full_open_rgb_pinned": 352,
+        "full_open_rgb_common": 367,
+        "full_open_pattern": 429,
+        "full_open_chroma": 280,
+        "full_open_pattern_then_chroma": 449,
+        "full_rgb_common_else_legacy": 929,
+        "full_pattern_else_legacy": 899,
+        "full_pattern_then_chroma_else_legacy": 948,
+        "local_learned": 303,
+        "local_closed_rgb_pinned": 532,
+        "local_closed_rgb_common": 532,
+        "local_closed_pattern": 548,
+        "local_closed_chroma": 445,
+        "local_closed_pattern_then_chroma": 587,
+        "local_open_rgb_pinned": 319,
+        "local_open_rgb_common": 319,
+        "local_open_pattern": 379,
+        "local_open_chroma": 280,
+        "local_open_pattern_then_chroma": 390,
+        "local_rgb_common_else_legacy": 859,
+        "local_pattern_else_legacy": 875,
+        "local_pattern_then_chroma_else_legacy": 914
+      },
+      "photographed_exact_id": {
+        "learned_winner": 88,
+        "legacy_learned": 89,
+        "legacy_rgb_closed": 198,
+        "legacy_rgb_open": 27,
+        "full_learned": 76,
+        "full_closed_rgb_pinned": 193,
+        "full_closed_rgb_common": 193,
+        "full_closed_pattern": 183,
+        "full_closed_chroma": 135,
+        "full_closed_pattern_then_chroma": 201,
+        "full_open_rgb_pinned": 107,
+        "full_open_rgb_common": 112,
+        "full_open_pattern": 137,
+        "full_open_chroma": 79,
+        "full_open_pattern_then_chroma": 145,
+        "full_rgb_common_else_legacy": 278,
+        "full_pattern_else_legacy": 268,
+        "full_pattern_then_chroma_else_legacy": 286,
+        "local_learned": 76,
+        "local_closed_rgb_pinned": 166,
+        "local_closed_rgb_common": 166,
+        "local_closed_pattern": 174,
+        "local_closed_chroma": 117,
+        "local_closed_pattern_then_chroma": 177,
+        "local_open_rgb_pinned": 98,
+        "local_open_rgb_common": 98,
+        "local_open_pattern": 110,
+        "local_open_chroma": 79,
+        "local_open_pattern_then_chroma": 120,
+        "local_rgb_common_else_legacy": 251,
+        "local_pattern_else_legacy": 259,
+        "local_pattern_then_chroma_else_legacy": 262
+      },
+      "typed_f1": {
+        "learned_winner": 0.08185663656110667,
+        "legacy_learned": 0.08231393620669944,
+        "legacy_rgb_closed": 0.16828626957814108,
+        "legacy_rgb_open": 0.011432491139819367,
+        "full_learned": 0.06950954613010175,
+        "full_closed_rgb_pinned": 0.13764719332342518,
+        "full_closed_rgb_common": 0.13764719332342518,
+        "full_closed_pattern": 0.13078769863953355,
+        "full_closed_chroma": 0.10838001600548759,
+        "full_closed_pattern_then_chroma": 0.14199153995655653,
+        "full_open_rgb_pinned": 0.08048473762432834,
+        "full_open_rgb_common": 0.08391448496627416,
+        "full_open_pattern": 0.09809077397965017,
+        "full_open_chroma": 0.06402195038298845,
+        "full_open_pattern_then_chroma": 0.10266377043557791,
+        "full_rgb_common_else_legacy": 0.21241568537784383,
+        "full_pattern_else_legacy": 0.2055561906939522,
+        "full_pattern_then_chroma_else_legacy": 0.21676003201097518,
+        "local_learned": 0.06928089630730536,
+        "local_closed_rgb_pinned": 0.12164170572767806,
+        "local_closed_rgb_common": 0.12164170572767806,
+        "local_closed_pattern": 0.12530010289242025,
+        "local_closed_chroma": 0.10174917114439236,
+        "local_closed_pattern_then_chroma": 0.13421744598147936,
+        "local_open_rgb_pinned": 0.07293929347204756,
+        "local_open_rgb_common": 0.07293929347204756,
+        "local_open_pattern": 0.0866582828398308,
+        "local_open_chroma": 0.06402195038298845,
+        "local_open_pattern_then_chroma": 0.08917343089059106,
+        "local_rgb_common_else_legacy": 0.19641019778209673,
+        "local_pattern_else_legacy": 0.20006859494683893,
+        "local_pattern_then_chroma_else_legacy": 0.20898593803589802
+      }
+    }
+  },
+  "matched_crops": {
+    "material/all": {
+      "full/owned": {
+        "sample": 601,
+        "top1": {
+          "learned_winner": 203,
+          "learned": 106,
+          "closed_rgb_pinned": 421,
+          "closed_rgb_common": 421,
+          "closed_pattern": 465,
+          "closed_chroma": 357,
+          "closed_pattern_then_chroma": 474,
+          "open_rgb_pinned": 151,
+          "open_rgb_common": 170,
+          "open_pattern": 214,
+          "open_chroma": 136,
+          "open_pattern_then_chroma": 216
+        },
+        "top5": {
+          "learned_winner": 460,
+          "learned": 306,
+          "closed_rgb_pinned": 510,
+          "closed_rgb_common": 510,
+          "closed_pattern": 551,
+          "closed_chroma": 552,
+          "closed_pattern_then_chroma": 564,
+          "open_rgb_pinned": 291,
+          "open_rgb_common": 358,
+          "open_pattern": 454,
+          "open_chroma": 255,
+          "open_pattern_then_chroma": 454
+        }
+      },
+      "local/owned": {
+        "sample": 601,
+        "top1": {
+          "learned_winner": 203,
+          "learned": 107,
+          "closed_rgb_pinned": 360,
+          "closed_rgb_common": 360,
+          "closed_pattern": 434,
+          "closed_chroma": 297,
+          "closed_pattern_then_chroma": 440,
+          "open_rgb_pinned": 149,
+          "open_rgb_common": 153,
+          "open_pattern": 181,
+          "open_chroma": 136,
+          "open_pattern_then_chroma": 193
+        },
+        "top5": {
+          "learned_winner": 460,
+          "learned": 285,
+          "closed_rgb_pinned": 487,
+          "closed_rgb_common": 487,
+          "closed_pattern": 536,
+          "closed_chroma": 575,
+          "closed_pattern_then_chroma": 565,
+          "open_rgb_pinned": 273,
+          "open_rgb_common": 285,
+          "open_pattern": 399,
+          "open_chroma": 230,
+          "open_pattern_then_chroma": 417
+        }
+      },
+      "full/owned_and_80pct_own_samples": {
+        "sample": 554,
+        "top1": {
+          "learned_winner": 200,
+          "learned": 101,
+          "closed_rgb_pinned": 409,
+          "closed_rgb_common": 409,
+          "closed_pattern": 449,
+          "closed_chroma": 343,
+          "closed_pattern_then_chroma": 457,
+          "open_rgb_pinned": 149,
+          "open_rgb_common": 168,
+          "open_pattern": 210,
+          "open_chroma": 134,
+          "open_pattern_then_chroma": 211
+        },
+        "top5": {
+          "learned_winner": 426,
+          "learned": 277,
+          "closed_rgb_pinned": 481,
+          "closed_rgb_common": 481,
+          "closed_pattern": 518,
+          "closed_chroma": 510,
+          "closed_pattern_then_chroma": 526,
+          "open_rgb_pinned": 287,
+          "open_rgb_common": 353,
+          "open_pattern": 441,
+          "open_chroma": 245,
+          "open_pattern_then_chroma": 440
+        }
+      },
+      "full/owned/textured": {
+        "sample": 513,
+        "top1": {
+          "learned_winner": 186,
+          "learned": 96,
+          "closed_rgb_pinned": 379,
+          "closed_rgb_common": 379,
+          "closed_pattern": 408,
+          "closed_chroma": 317,
+          "closed_pattern_then_chroma": 434,
+          "open_rgb_pinned": 130,
+          "open_rgb_common": 149,
+          "open_pattern": 185,
+          "open_chroma": 109,
+          "open_pattern_then_chroma": 189
+        },
+        "top5": {
+          "learned_winner": 423,
+          "learned": 269,
+          "closed_rgb_pinned": 457,
+          "closed_rgb_common": 457,
+          "closed_pattern": 478,
+          "closed_chroma": 478,
+          "closed_pattern_then_chroma": 490,
+          "open_rgb_pinned": 266,
+          "open_rgb_common": 333,
+          "open_pattern": 405,
+          "open_chroma": 228,
+          "open_pattern_then_chroma": 427
+        }
+      },
+      "full/owned/flat": {
+        "sample": 88,
+        "top1": {
+          "learned_winner": 17,
+          "learned": 10,
+          "closed_rgb_pinned": 42,
+          "closed_rgb_common": 42,
+          "closed_pattern": 57,
+          "closed_chroma": 40,
+          "closed_pattern_then_chroma": 40,
+          "open_rgb_pinned": 21,
+          "open_rgb_common": 21,
+          "open_pattern": 29,
+          "open_chroma": 27,
+          "open_pattern_then_chroma": 27
+        },
+        "top5": {
+          "learned_winner": 37,
+          "learned": 37,
+          "closed_rgb_pinned": 53,
+          "closed_rgb_common": 53,
+          "closed_pattern": 73,
+          "closed_chroma": 74,
+          "closed_pattern_then_chroma": 74,
+          "open_rgb_pinned": 25,
+          "open_rgb_common": 25,
+          "open_pattern": 49,
+          "open_chroma": 27,
+          "open_pattern_then_chroma": 27
+        }
+      }
+    },
+    "material/fit_disjoint": {
+      "full/owned": {
+        "sample": 162,
+        "top1": {
+          "learned_winner": 36,
+          "learned": 23,
+          "closed_rgb_pinned": 135,
+          "closed_rgb_common": 135,
+          "closed_pattern": 132,
+          "closed_chroma": 77,
+          "closed_pattern_then_chroma": 149,
+          "open_rgb_pinned": 56,
+          "open_rgb_common": 61,
+          "open_pattern": 87,
+          "open_chroma": 28,
+          "open_pattern_then_chroma": 95
+        },
+        "top5": {
+          "learned_winner": 93,
+          "learned": 90,
+          "closed_rgb_pinned": 155,
+          "closed_rgb_common": 155,
+          "closed_pattern": 144,
+          "closed_chroma": 139,
+          "closed_pattern_then_chroma": 157,
+          "open_rgb_pinned": 89,
+          "open_rgb_common": 109,
+          "open_pattern": 126,
+          "open_chroma": 49,
+          "open_pattern_then_chroma": 138
+        }
+      },
+      "local/owned": {
+        "sample": 162,
+        "top1": {
+          "learned_winner": 36,
+          "learned": 23,
+          "closed_rgb_pinned": 107,
+          "closed_rgb_common": 107,
+          "closed_pattern": 122,
+          "closed_chroma": 59,
+          "closed_pattern_then_chroma": 121,
+          "open_rgb_pinned": 47,
+          "open_rgb_common": 47,
+          "open_pattern": 63,
+          "open_chroma": 28,
+          "open_pattern_then_chroma": 69
+        },
+        "top5": {
+          "learned_winner": 93,
+          "learned": 86,
+          "closed_rgb_pinned": 154,
+          "closed_rgb_common": 154,
+          "closed_pattern": 140,
+          "closed_chroma": 150,
+          "closed_pattern_then_chroma": 155,
+          "open_rgb_pinned": 80,
+          "open_rgb_common": 80,
+          "open_pattern": 110,
+          "open_chroma": 44,
+          "open_pattern_then_chroma": 106
+        }
+      },
+      "full/owned_and_80pct_own_samples": {
+        "sample": 151,
+        "top1": {
+          "learned_winner": 35,
+          "learned": 19,
+          "closed_rgb_pinned": 131,
+          "closed_rgb_common": 131,
+          "closed_pattern": 129,
+          "closed_chroma": 73,
+          "closed_pattern_then_chroma": 143,
+          "open_rgb_pinned": 56,
+          "open_rgb_common": 61,
+          "open_pattern": 85,
+          "open_chroma": 28,
+          "open_pattern_then_chroma": 92
+        },
+        "top5": {
+          "learned_winner": 88,
+          "learned": 85,
+          "closed_rgb_pinned": 146,
+          "closed_rgb_common": 146,
+          "closed_pattern": 140,
+          "closed_chroma": 130,
+          "closed_pattern_then_chroma": 149,
+          "open_rgb_pinned": 88,
+          "open_rgb_common": 108,
+          "open_pattern": 123,
+          "open_chroma": 46,
+          "open_pattern_then_chroma": 132
+        }
+      },
+      "full/owned/textured": {
+        "sample": 123,
+        "top1": {
+          "learned_winner": 36,
+          "learned": 23,
+          "closed_rgb_pinned": 99,
+          "closed_rgb_common": 99,
+          "closed_pattern": 102,
+          "closed_chroma": 41,
+          "closed_pattern_then_chroma": 113,
+          "open_rgb_pinned": 35,
+          "open_rgb_common": 40,
+          "open_pattern": 67,
+          "open_chroma": 1,
+          "open_pattern_then_chroma": 68
+        },
+        "top5": {
+          "learned_winner": 90,
+          "learned": 82,
+          "closed_rgb_pinned": 118,
+          "closed_rgb_common": 118,
+          "closed_pattern": 111,
+          "closed_chroma": 100,
+          "closed_pattern_then_chroma": 118,
+          "open_rgb_pinned": 68,
+          "open_rgb_common": 88,
+          "open_pattern": 101,
+          "open_chroma": 22,
+          "open_pattern_then_chroma": 111
+        }
+      },
+      "full/owned/flat": {
+        "sample": 39,
+        "top1": {
+          "learned_winner": 0,
+          "learned": 0,
+          "closed_rgb_pinned": 36,
+          "closed_rgb_common": 36,
+          "closed_pattern": 30,
+          "closed_chroma": 36,
+          "closed_pattern_then_chroma": 36,
+          "open_rgb_pinned": 21,
+          "open_rgb_common": 21,
+          "open_pattern": 20,
+          "open_chroma": 27,
+          "open_pattern_then_chroma": 27
+        },
+        "top5": {
+          "learned_winner": 3,
+          "learned": 8,
+          "closed_rgb_pinned": 37,
+          "closed_rgb_common": 37,
+          "closed_pattern": 33,
+          "closed_chroma": 39,
+          "closed_pattern_then_chroma": 39,
+          "open_rgb_pinned": 21,
+          "open_rgb_common": 21,
+          "open_pattern": 25,
+          "open_chroma": 27,
+          "open_pattern_then_chroma": 27
+        }
+      }
+    },
+    "material-transfer-angle/all": {
+      "full/owned": {
+        "sample": 40,
+        "top1": {
+          "learned_winner": 6,
+          "learned": 8,
+          "closed_rgb_pinned": 22,
+          "closed_rgb_common": 22,
+          "closed_pattern": 37,
+          "closed_chroma": 28,
+          "closed_pattern_then_chroma": 38,
+          "open_rgb_pinned": 7,
+          "open_rgb_common": 7,
+          "open_pattern": 20,
+          "open_chroma": 3,
+          "open_pattern_then_chroma": 22
+        },
+        "top5": {
+          "learned_winner": 29,
+          "learned": 25,
+          "closed_rgb_pinned": 28,
+          "closed_rgb_common": 28,
+          "closed_pattern": 38,
+          "closed_chroma": 40,
+          "closed_pattern_then_chroma": 39,
+          "open_rgb_pinned": 17,
+          "open_rgb_common": 17,
+          "open_pattern": 37,
+          "open_chroma": 22,
+          "open_pattern_then_chroma": 38
+        }
+      },
+      "local/owned": {
+        "sample": 40,
+        "top1": {
+          "learned_winner": 6,
+          "learned": 8,
+          "closed_rgb_pinned": 21,
+          "closed_rgb_common": 21,
+          "closed_pattern": 27,
+          "closed_chroma": 23,
+          "closed_pattern_then_chroma": 34,
+          "open_rgb_pinned": 5,
+          "open_rgb_common": 5,
+          "open_pattern": 13,
+          "open_chroma": 3,
+          "open_pattern_then_chroma": 18
+        },
+        "top5": {
+          "learned_winner": 29,
+          "learned": 25,
+          "closed_rgb_pinned": 28,
+          "closed_rgb_common": 28,
+          "closed_pattern": 36,
+          "closed_chroma": 40,
+          "closed_pattern_then_chroma": 40,
+          "open_rgb_pinned": 16,
+          "open_rgb_common": 16,
+          "open_pattern": 25,
+          "open_chroma": 22,
+          "open_pattern_then_chroma": 34
+        }
+      },
+      "full/owned_and_80pct_own_samples": {
+        "sample": 28,
+        "top1": {
+          "learned_winner": 6,
+          "learned": 8,
+          "closed_rgb_pinned": 22,
+          "closed_rgb_common": 22,
+          "closed_pattern": 28,
+          "closed_chroma": 18,
+          "closed_pattern_then_chroma": 28,
+          "open_rgb_pinned": 7,
+          "open_rgb_common": 7,
+          "open_pattern": 11,
+          "open_chroma": 3,
+          "open_pattern_then_chroma": 12
+        },
+        "top5": {
+          "learned_winner": 17,
+          "learned": 18,
+          "closed_rgb_pinned": 26,
+          "closed_rgb_common": 26,
+          "closed_pattern": 28,
+          "closed_chroma": 28,
+          "closed_pattern_then_chroma": 28,
+          "open_rgb_pinned": 17,
+          "open_rgb_common": 17,
+          "open_pattern": 28,
+          "open_chroma": 13,
+          "open_pattern_then_chroma": 28
+        }
+      },
+      "full/owned/textured": {
+        "sample": 39,
+        "top1": {
+          "learned_winner": 6,
+          "learned": 8,
+          "closed_rgb_pinned": 21,
+          "closed_rgb_common": 21,
+          "closed_pattern": 36,
+          "closed_chroma": 27,
+          "closed_pattern_then_chroma": 37,
+          "open_rgb_pinned": 6,
+          "open_rgb_common": 6,
+          "open_pattern": 20,
+          "open_chroma": 2,
+          "open_pattern_then_chroma": 21
+        },
+        "top5": {
+          "learned_winner": 29,
+          "learned": 25,
+          "closed_rgb_pinned": 27,
+          "closed_rgb_common": 27,
+          "closed_pattern": 37,
+          "closed_chroma": 39,
+          "closed_pattern_then_chroma": 38,
+          "open_rgb_pinned": 16,
+          "open_rgb_common": 16,
+          "open_pattern": 36,
+          "open_chroma": 21,
+          "open_pattern_then_chroma": 37
+        }
+      },
+      "full/owned/flat": {
+        "sample": 1,
+        "top1": {
+          "learned_winner": 0,
+          "learned": 0,
+          "closed_rgb_pinned": 1,
+          "closed_rgb_common": 1,
+          "closed_pattern": 1,
+          "closed_chroma": 1,
+          "closed_pattern_then_chroma": 1,
+          "open_rgb_pinned": 1,
+          "open_rgb_common": 1,
+          "open_pattern": 0,
+          "open_chroma": 1,
+          "open_pattern_then_chroma": 1
+        },
+        "top5": {
+          "learned_winner": 0,
+          "learned": 0,
+          "closed_rgb_pinned": 1,
+          "closed_rgb_common": 1,
+          "closed_pattern": 1,
+          "closed_chroma": 1,
+          "closed_pattern_then_chroma": 1,
+          "open_rgb_pinned": 1,
+          "open_rgb_common": 1,
+          "open_pattern": 1,
+          "open_chroma": 1,
+          "open_pattern_then_chroma": 1
+        }
+      }
+    },
+    "material-transfer-lighting/all": {
+      "full/owned": {
+        "sample": 87,
+        "top1": {
+          "learned_winner": 20,
+          "learned": 13,
+          "closed_rgb_pinned": 50,
+          "closed_rgb_common": 50,
+          "closed_pattern": 53,
+          "closed_chroma": 27,
+          "closed_pattern_then_chroma": 62,
+          "open_rgb_pinned": 27,
+          "open_rgb_common": 27,
+          "open_pattern": 42,
+          "open_chroma": 16,
+          "open_pattern_then_chroma": 53
+        },
+        "top5": {
+          "learned_winner": 65,
+          "learned": 54,
+          "closed_rgb_pinned": 69,
+          "closed_rgb_common": 69,
+          "closed_pattern": 61,
+          "closed_chroma": 62,
+          "closed_pattern_then_chroma": 64,
+          "open_rgb_pinned": 30,
+          "open_rgb_common": 31,
+          "open_pattern": 53,
+          "open_chroma": 26,
+          "open_pattern_then_chroma": 60
+        }
+      },
+      "local/owned": {
+        "sample": 87,
+        "top1": {
+          "learned_winner": 20,
+          "learned": 11,
+          "closed_rgb_pinned": 28,
+          "closed_rgb_common": 28,
+          "closed_pattern": 52,
+          "closed_chroma": 26,
+          "closed_pattern_then_chroma": 45,
+          "open_rgb_pinned": 11,
+          "open_rgb_common": 11,
+          "open_pattern": 29,
+          "open_chroma": 18,
+          "open_pattern_then_chroma": 36
+        },
+        "top5": {
+          "learned_winner": 65,
+          "learned": 47,
+          "closed_rgb_pinned": 71,
+          "closed_rgb_common": 71,
+          "closed_pattern": 64,
+          "closed_chroma": 63,
+          "closed_pattern_then_chroma": 66,
+          "open_rgb_pinned": 21,
+          "open_rgb_common": 21,
+          "open_pattern": 43,
+          "open_chroma": 24,
+          "open_pattern_then_chroma": 42
+        }
+      },
+      "full/owned_and_80pct_own_samples": {
+        "sample": 75,
+        "top1": {
+          "learned_winner": 18,
+          "learned": 10,
+          "closed_rgb_pinned": 49,
+          "closed_rgb_common": 49,
+          "closed_pattern": 50,
+          "closed_chroma": 26,
+          "closed_pattern_then_chroma": 58,
+          "open_rgb_pinned": 27,
+          "open_rgb_common": 27,
+          "open_pattern": 39,
+          "open_chroma": 16,
+          "open_pattern_then_chroma": 49
+        },
+        "top5": {
+          "learned_winner": 55,
+          "learned": 45,
+          "closed_rgb_pinned": 62,
+          "closed_rgb_common": 62,
+          "closed_pattern": 57,
+          "closed_chroma": 55,
+          "closed_pattern_then_chroma": 59,
+          "open_rgb_pinned": 30,
+          "open_rgb_common": 31,
+          "open_pattern": 50,
+          "open_chroma": 26,
+          "open_pattern_then_chroma": 56
+        }
+      },
+      "full/owned/textured": {
+        "sample": 62,
+        "top1": {
+          "learned_winner": 13,
+          "learned": 11,
+          "closed_rgb_pinned": 35,
+          "closed_rgb_common": 35,
+          "closed_pattern": 42,
+          "closed_chroma": 11,
+          "closed_pattern_then_chroma": 46,
+          "open_rgb_pinned": 19,
+          "open_rgb_common": 19,
+          "open_pattern": 37,
+          "open_chroma": 2,
+          "open_pattern_then_chroma": 39
+        },
+        "top5": {
+          "learned_winner": 54,
+          "learned": 47,
+          "closed_rgb_pinned": 52,
+          "closed_rgb_common": 52,
+          "closed_pattern": 46,
+          "closed_chroma": 46,
+          "closed_pattern_then_chroma": 48,
+          "open_rgb_pinned": 21,
+          "open_rgb_common": 22,
+          "open_pattern": 43,
+          "open_chroma": 10,
+          "open_pattern_then_chroma": 44
+        }
+      },
+      "full/owned/flat": {
+        "sample": 25,
+        "top1": {
+          "learned_winner": 7,
+          "learned": 2,
+          "closed_rgb_pinned": 15,
+          "closed_rgb_common": 15,
+          "closed_pattern": 11,
+          "closed_chroma": 16,
+          "closed_pattern_then_chroma": 16,
+          "open_rgb_pinned": 8,
+          "open_rgb_common": 8,
+          "open_pattern": 5,
+          "open_chroma": 14,
+          "open_pattern_then_chroma": 14
+        },
+        "top5": {
+          "learned_winner": 11,
+          "learned": 7,
+          "closed_rgb_pinned": 17,
+          "closed_rgb_common": 17,
+          "closed_pattern": 15,
+          "closed_chroma": 16,
+          "closed_pattern_then_chroma": 16,
+          "open_rgb_pinned": 9,
+          "open_rgb_common": 9,
+          "open_pattern": 10,
+          "open_chroma": 16,
+          "open_pattern_then_chroma": 16
+        }
+      }
+    },
+    "material-expanded/all": {
+      "full/owned": {
+        "sample": 637,
+        "top1": {
+          "learned_winner": 217,
+          "learned": 123,
+          "closed_rgb_pinned": 441,
+          "closed_rgb_common": 441,
+          "closed_pattern": 478,
+          "closed_chroma": 380,
+          "closed_pattern_then_chroma": 493,
+          "open_rgb_pinned": 155,
+          "open_rgb_common": 174,
+          "open_pattern": 217,
+          "open_chroma": 140,
+          "open_pattern_then_chroma": 219
+        },
+        "top5": {
+          "learned_winner": 483,
+          "learned": 330,
+          "closed_rgb_pinned": 538,
+          "closed_rgb_common": 538,
+          "closed_pattern": 572,
+          "closed_chroma": 580,
+          "closed_pattern_then_chroma": 587,
+          "open_rgb_pinned": 296,
+          "open_rgb_common": 369,
+          "open_pattern": 464,
+          "open_chroma": 267,
+          "open_pattern_then_chroma": 469
+        }
+      },
+      "local/owned": {
+        "sample": 637,
+        "top1": {
+          "learned_winner": 217,
+          "learned": 124,
+          "closed_rgb_pinned": 373,
+          "closed_rgb_common": 373,
+          "closed_pattern": 449,
+          "closed_chroma": 317,
+          "closed_pattern_then_chroma": 459,
+          "open_rgb_pinned": 153,
+          "open_rgb_common": 157,
+          "open_pattern": 181,
+          "open_chroma": 140,
+          "open_pattern_then_chroma": 198
+        },
+        "top5": {
+          "learned_winner": 483,
+          "learned": 310,
+          "closed_rgb_pinned": 513,
+          "closed_rgb_common": 513,
+          "closed_pattern": 558,
+          "closed_chroma": 602,
+          "closed_pattern_then_chroma": 588,
+          "open_rgb_pinned": 280,
+          "open_rgb_common": 292,
+          "open_pattern": 410,
+          "open_chroma": 240,
+          "open_pattern_then_chroma": 431
+        }
+      },
+      "full/owned_and_80pct_own_samples": {
+        "sample": 578,
+        "top1": {
+          "learned_winner": 206,
+          "learned": 109,
+          "closed_rgb_pinned": 422,
+          "closed_rgb_common": 422,
+          "closed_pattern": 462,
+          "closed_chroma": 357,
+          "closed_pattern_then_chroma": 475,
+          "open_rgb_pinned": 153,
+          "open_rgb_common": 172,
+          "open_pattern": 213,
+          "open_chroma": 138,
+          "open_pattern_then_chroma": 214
+        },
+        "top5": {
+          "learned_winner": 440,
+          "learned": 291,
+          "closed_rgb_pinned": 499,
+          "closed_rgb_common": 499,
+          "closed_pattern": 539,
+          "closed_chroma": 528,
+          "closed_pattern_then_chroma": 548,
+          "open_rgb_pinned": 292,
+          "open_rgb_common": 364,
+          "open_pattern": 451,
+          "open_chroma": 256,
+          "open_pattern_then_chroma": 455
+        }
+      },
+      "full/owned/textured": {
+        "sample": 544,
+        "top1": {
+          "learned_winner": 199,
+          "learned": 112,
+          "closed_rgb_pinned": 395,
+          "closed_rgb_common": 395,
+          "closed_pattern": 418,
+          "closed_chroma": 336,
+          "closed_pattern_then_chroma": 449,
+          "open_rgb_pinned": 131,
+          "open_rgb_common": 150,
+          "open_pattern": 185,
+          "open_chroma": 110,
+          "open_pattern_then_chroma": 189
+        },
+        "top5": {
+          "learned_winner": 445,
+          "learned": 291,
+          "closed_rgb_pinned": 481,
+          "closed_rgb_common": 481,
+          "closed_pattern": 495,
+          "closed_chroma": 502,
+          "closed_pattern_then_chroma": 509,
+          "open_rgb_pinned": 268,
+          "open_rgb_common": 341,
+          "open_pattern": 412,
+          "open_chroma": 237,
+          "open_pattern_then_chroma": 439
+        }
+      },
+      "full/owned/flat": {
+        "sample": 93,
+        "top1": {
+          "learned_winner": 18,
+          "learned": 11,
+          "closed_rgb_pinned": 46,
+          "closed_rgb_common": 46,
+          "closed_pattern": 60,
+          "closed_chroma": 44,
+          "closed_pattern_then_chroma": 44,
+          "open_rgb_pinned": 24,
+          "open_rgb_common": 24,
+          "open_pattern": 32,
+          "open_chroma": 30,
+          "open_pattern_then_chroma": 30
+        },
+        "top5": {
+          "learned_winner": 38,
+          "learned": 39,
+          "closed_rgb_pinned": 57,
+          "closed_rgb_common": 57,
+          "closed_pattern": 77,
+          "closed_chroma": 78,
+          "closed_pattern_then_chroma": 78,
+          "open_rgb_pinned": 28,
+          "open_rgb_common": 28,
+          "open_pattern": 52,
+          "open_chroma": 30,
+          "open_pattern_then_chroma": 30
+        }
+      }
+    },
+    "material-expanded/fit_disjoint": {
+      "full/owned": {
+        "sample": 175,
+        "top1": {
+          "learned_winner": 41,
+          "learned": 29,
+          "closed_rgb_pinned": 146,
+          "closed_rgb_common": 146,
+          "closed_pattern": 136,
+          "closed_chroma": 88,
+          "closed_pattern_then_chroma": 154,
+          "open_rgb_pinned": 60,
+          "open_rgb_common": 65,
+          "open_pattern": 90,
+          "open_chroma": 32,
+          "open_pattern_then_chroma": 98
+        },
+        "top5": {
+          "learned_winner": 98,
+          "learned": 97,
+          "closed_rgb_pinned": 167,
+          "closed_rgb_common": 167,
+          "closed_pattern": 148,
+          "closed_chroma": 151,
+          "closed_pattern_then_chroma": 162,
+          "open_rgb_pinned": 93,
+          "open_rgb_common": 113,
+          "open_pattern": 129,
+          "open_chroma": 53,
+          "open_pattern_then_chroma": 141
+        }
+      },
+      "local/owned": {
+        "sample": 175,
+        "top1": {
+          "learned_winner": 41,
+          "learned": 29,
+          "closed_rgb_pinned": 119,
+          "closed_rgb_common": 119,
+          "closed_pattern": 127,
+          "closed_chroma": 70,
+          "closed_pattern_then_chroma": 130,
+          "open_rgb_pinned": 51,
+          "open_rgb_common": 51,
+          "open_pattern": 63,
+          "open_chroma": 32,
+          "open_pattern_then_chroma": 73
+        },
+        "top5": {
+          "learned_winner": 98,
+          "learned": 94,
+          "closed_rgb_pinned": 166,
+          "closed_rgb_common": 166,
+          "closed_pattern": 145,
+          "closed_chroma": 162,
+          "closed_pattern_then_chroma": 164,
+          "open_rgb_pinned": 86,
+          "open_rgb_common": 86,
+          "open_pattern": 113,
+          "open_chroma": 48,
+          "open_pattern_then_chroma": 111
+        }
+      },
+      "full/owned_and_80pct_own_samples": {
+        "sample": 157,
+        "top1": {
+          "learned_winner": 36,
+          "learned": 20,
+          "closed_rgb_pinned": 137,
+          "closed_rgb_common": 137,
+          "closed_pattern": 133,
+          "closed_chroma": 79,
+          "closed_pattern_then_chroma": 148,
+          "open_rgb_pinned": 60,
+          "open_rgb_common": 65,
+          "open_pattern": 88,
+          "open_chroma": 32,
+          "open_pattern_then_chroma": 95
+        },
+        "top5": {
+          "learned_winner": 89,
+          "learned": 87,
+          "closed_rgb_pinned": 152,
+          "closed_rgb_common": 152,
+          "closed_pattern": 144,
+          "closed_chroma": 136,
+          "closed_pattern_then_chroma": 154,
+          "open_rgb_pinned": 92,
+          "open_rgb_common": 112,
+          "open_pattern": 126,
+          "open_chroma": 50,
+          "open_pattern_then_chroma": 135
+        }
+      },
+      "full/owned/textured": {
+        "sample": 132,
+        "top1": {
+          "learned_winner": 41,
+          "learned": 29,
+          "closed_rgb_pinned": 106,
+          "closed_rgb_common": 106,
+          "closed_pattern": 103,
+          "closed_chroma": 48,
+          "closed_pattern_then_chroma": 114,
+          "open_rgb_pinned": 36,
+          "open_rgb_common": 41,
+          "open_pattern": 67,
+          "open_chroma": 2,
+          "open_pattern_then_chroma": 68
+        },
+        "top5": {
+          "learned_winner": 95,
+          "learned": 88,
+          "closed_rgb_pinned": 126,
+          "closed_rgb_common": 126,
+          "closed_pattern": 112,
+          "closed_chroma": 108,
+          "closed_pattern_then_chroma": 119,
+          "open_rgb_pinned": 69,
+          "open_rgb_common": 89,
+          "open_pattern": 101,
+          "open_chroma": 23,
+          "open_pattern_then_chroma": 111
+        }
+      },
+      "full/owned/flat": {
+        "sample": 43,
+        "top1": {
+          "learned_winner": 0,
+          "learned": 0,
+          "closed_rgb_pinned": 40,
+          "closed_rgb_common": 40,
+          "closed_pattern": 33,
+          "closed_chroma": 40,
+          "closed_pattern_then_chroma": 40,
+          "open_rgb_pinned": 24,
+          "open_rgb_common": 24,
+          "open_pattern": 23,
+          "open_chroma": 30,
+          "open_pattern_then_chroma": 30
+        },
+        "top5": {
+          "learned_winner": 3,
+          "learned": 9,
+          "closed_rgb_pinned": 41,
+          "closed_rgb_common": 41,
+          "closed_pattern": 36,
+          "closed_chroma": 43,
+          "closed_pattern_then_chroma": 43,
+          "open_rgb_pinned": 24,
+          "open_rgb_common": 24,
+          "open_pattern": 28,
+          "open_chroma": 30,
+          "open_pattern_then_chroma": 30
+        }
+      }
+    }
+  },
+  "chooser": {
+    "product/all": {
+      "learned/coordinate": {
+        "sample": 5847,
+        "top1": {
+          "archive": 2068,
+          "combo": 2137,
+          "by_method": 2110,
+          "logistic": 2383
+        },
+        "gains_vs_archive": {
+          "combo": 343,
+          "by_method": 147,
+          "logistic": 322
+        },
+        "losses_vs_archive": {
+          "combo": 274,
+          "by_method": 105,
+          "logistic": 7
+        },
+        "archive_combo_pair_oracle": 2411
+      },
+      "legacy/coordinate": {
+        "sample": 5847,
+        "top1": {
+          "archive": 2695,
+          "combo": 2764,
+          "by_method": 2737,
+          "logistic": 3010
+        },
+        "gains_vs_archive": {
+          "combo": 343,
+          "by_method": 147,
+          "logistic": 322
+        },
+        "losses_vs_archive": {
+          "combo": 274,
+          "by_method": 105,
+          "logistic": 7
+        },
+        "archive_combo_pair_oracle": 3038
+      },
+      "chart_coordinate": {
+        "sample": 2059,
+        "top1": {
+          "combo": 1467,
+          "archive": 1398,
+          "by_method": 1440,
+          "logistic": 1713
+        },
+        "gains_vs_archive": {
+          "combo": 343,
+          "by_method": 147,
+          "logistic": 322
+        },
+        "losses_vs_archive": {
+          "combo": 274,
+          "by_method": 105,
+          "logistic": 7
+        },
+        "archive_combo_pair_oracle": 1741
+      },
+      "learned/owned": {
+        "sample": 1408,
+        "top1": {
+          "archive": 680,
+          "combo": 666,
+          "by_method": 690,
+          "logistic": 749
+        },
+        "gains_vs_archive": {
+          "combo": 76,
+          "by_method": 45,
+          "logistic": 72
+        },
+        "losses_vs_archive": {
+          "combo": 90,
+          "by_method": 35,
+          "logistic": 3
+        },
+        "archive_combo_pair_oracle": 756
+      },
+      "legacy/owned": {
+        "sample": 1408,
+        "top1": {
+          "archive": 781,
+          "combo": 767,
+          "by_method": 791,
+          "logistic": 850
+        },
+        "gains_vs_archive": {
+          "combo": 76,
+          "by_method": 45,
+          "logistic": 72
+        },
+        "losses_vs_archive": {
+          "combo": 90,
+          "by_method": 35,
+          "logistic": 3
+        },
+        "archive_combo_pair_oracle": 857
+      },
+      "chart_owned": {
+        "sample": 601,
+        "top1": {
+          "combo": 474,
+          "archive": 488,
+          "by_method": 498,
+          "logistic": 557
+        },
+        "gains_vs_archive": {
+          "combo": 76,
+          "by_method": 45,
+          "logistic": 72
+        },
+        "losses_vs_archive": {
+          "combo": 90,
+          "by_method": 35,
+          "logistic": 3
+        },
+        "archive_combo_pair_oracle": 564
+      }
+    },
+    "product/fit_disjoint": {
+      "chart_coordinate": {
+        "sample": 505,
+        "top1": {
+          "combo": 388,
+          "archive": 373,
+          "by_method": 380,
+          "logistic": 384
+        },
+        "gains_vs_archive": {
+          "combo": 22,
+          "by_method": 14,
+          "logistic": 11
+        },
+        "losses_vs_archive": {
+          "combo": 7,
+          "by_method": 7,
+          "logistic": 0
+        },
+        "archive_combo_pair_oracle": 395
+      },
+      "learned/coordinate": {
+        "sample": 1841,
+        "top1": {
+          "combo": 616,
+          "archive": 601,
+          "by_method": 608,
+          "logistic": 612
+        },
+        "gains_vs_archive": {
+          "combo": 22,
+          "by_method": 14,
+          "logistic": 11
+        },
+        "losses_vs_archive": {
+          "combo": 7,
+          "by_method": 7,
+          "logistic": 0
+        },
+        "archive_combo_pair_oracle": 623
+      },
+      "legacy/coordinate": {
+        "sample": 1841,
+        "top1": {
+          "combo": 953,
+          "archive": 938,
+          "by_method": 945,
+          "logistic": 949
+        },
+        "gains_vs_archive": {
+          "combo": 22,
+          "by_method": 14,
+          "logistic": 11
+        },
+        "losses_vs_archive": {
+          "combo": 7,
+          "by_method": 7,
+          "logistic": 0
+        },
+        "archive_combo_pair_oracle": 960
+      },
+      "chart_owned": {
+        "sample": 162,
+        "top1": {
+          "combo": 149,
+          "archive": 146,
+          "by_method": 147,
+          "logistic": 152
+        },
+        "gains_vs_archive": {
+          "combo": 7,
+          "by_method": 5,
+          "logistic": 6
+        },
+        "losses_vs_archive": {
+          "combo": 4,
+          "by_method": 4,
+          "logistic": 0
+        },
+        "archive_combo_pair_oracle": 153
+      },
+      "learned/owned": {
+        "sample": 487,
+        "top1": {
+          "combo": 201,
+          "archive": 198,
+          "by_method": 199,
+          "logistic": 204
+        },
+        "gains_vs_archive": {
+          "combo": 7,
+          "by_method": 5,
+          "logistic": 6
+        },
+        "losses_vs_archive": {
+          "combo": 4,
+          "by_method": 4,
+          "logistic": 0
+        },
+        "archive_combo_pair_oracle": 205
+      },
+      "legacy/owned": {
+        "sample": 487,
+        "top1": {
+          "combo": 292,
+          "archive": 289,
+          "by_method": 290,
+          "logistic": 295
+        },
+        "gains_vs_archive": {
+          "combo": 7,
+          "by_method": 5,
+          "logistic": 6
+        },
+        "losses_vs_archive": {
+          "combo": 4,
+          "by_method": 4,
+          "logistic": 0
+        },
+        "archive_combo_pair_oracle": 296
+      }
+    },
+    "angle/all": {
+      "chart_coordinate": {
+        "sample": 223,
+        "top1": {
+          "combo": 175,
+          "archive": 157,
+          "by_method": 156,
+          "logistic": 182
+        },
+        "gains_vs_archive": {
+          "combo": 31,
+          "by_method": 12,
+          "logistic": 25
+        },
+        "losses_vs_archive": {
+          "combo": 13,
+          "by_method": 13,
+          "logistic": 0
+        },
+        "archive_combo_pair_oracle": 188
+      },
+      "learned/coordinate": {
+        "sample": 1262,
+        "top1": {
+          "combo": 564,
+          "archive": 546,
+          "by_method": 545,
+          "logistic": 571
+        },
+        "gains_vs_archive": {
+          "combo": 31,
+          "by_method": 12,
+          "logistic": 25
+        },
+        "losses_vs_archive": {
+          "combo": 13,
+          "by_method": 13,
+          "logistic": 0
+        },
+        "archive_combo_pair_oracle": 577
+      },
+      "legacy/coordinate": {
+        "sample": 1262,
+        "top1": {
+          "combo": 546,
+          "archive": 528,
+          "by_method": 527,
+          "logistic": 553
+        },
+        "gains_vs_archive": {
+          "combo": 31,
+          "by_method": 12,
+          "logistic": 25
+        },
+        "losses_vs_archive": {
+          "combo": 13,
+          "by_method": 13,
+          "logistic": 0
+        },
+        "archive_combo_pair_oracle": 559
+      },
+      "learned/owned": {
+        "sample": 198,
+        "top1": {
+          "archive": 81,
+          "combo": 91,
+          "by_method": 81,
+          "logistic": 91
+        },
+        "gains_vs_archive": {
+          "combo": 10,
+          "by_method": 0,
+          "logistic": 10
+        },
+        "losses_vs_archive": {
+          "combo": 0,
+          "by_method": 0,
+          "logistic": 0
+        },
+        "archive_combo_pair_oracle": 91
+      },
+      "legacy/owned": {
+        "sample": 198,
+        "top1": {
+          "archive": 76,
+          "combo": 86,
+          "by_method": 76,
+          "logistic": 86
+        },
+        "gains_vs_archive": {
+          "combo": 10,
+          "by_method": 0,
+          "logistic": 10
+        },
+        "losses_vs_archive": {
+          "combo": 0,
+          "by_method": 0,
+          "logistic": 0
+        },
+        "archive_combo_pair_oracle": 86
+      },
+      "chart_owned": {
+        "sample": 40,
+        "top1": {
+          "combo": 38,
+          "archive": 28,
+          "by_method": 28,
+          "logistic": 38
+        },
+        "gains_vs_archive": {
+          "combo": 10,
+          "by_method": 0,
+          "logistic": 10
+        },
+        "losses_vs_archive": {
+          "combo": 0,
+          "by_method": 0,
+          "logistic": 0
+        },
+        "archive_combo_pair_oracle": 38
+      }
+    },
+    "lighting/all": {
+      "chart_coordinate": {
+        "sample": 379,
+        "top1": {
+          "combo": 231,
+          "archive": 205,
+          "by_method": 223,
+          "logistic": 219
+        },
+        "gains_vs_archive": {
+          "combo": 38,
+          "by_method": 27,
+          "logistic": 14
+        },
+        "losses_vs_archive": {
+          "combo": 12,
+          "by_method": 9,
+          "logistic": 0
+        },
+        "archive_combo_pair_oracle": 243
+      },
+      "learned/coordinate": {
+        "sample": 1296,
+        "top1": {
+          "combo": 442,
+          "archive": 416,
+          "by_method": 434,
+          "logistic": 430
+        },
+        "gains_vs_archive": {
+          "combo": 38,
+          "by_method": 27,
+          "logistic": 14
+        },
+        "losses_vs_archive": {
+          "combo": 12,
+          "by_method": 9,
+          "logistic": 0
+        },
+        "archive_combo_pair_oracle": 454
+      },
+      "legacy/coordinate": {
+        "sample": 1296,
+        "top1": {
+          "combo": 555,
+          "archive": 529,
+          "by_method": 547,
+          "logistic": 543
+        },
+        "gains_vs_archive": {
+          "combo": 38,
+          "by_method": 27,
+          "logistic": 14
+        },
+        "losses_vs_archive": {
+          "combo": 12,
+          "by_method": 9,
+          "logistic": 0
+        },
+        "archive_combo_pair_oracle": 567
+      },
+      "chart_owned": {
+        "sample": 87,
+        "top1": {
+          "combo": 62,
+          "archive": 59,
+          "by_method": 61,
+          "logistic": 62
+        },
+        "gains_vs_archive": {
+          "combo": 5,
+          "by_method": 2,
+          "logistic": 3
+        },
+        "losses_vs_archive": {
+          "combo": 2,
+          "by_method": 0,
+          "logistic": 0
+        },
+        "archive_combo_pair_oracle": 64
+      },
+      "learned/owned": {
+        "sample": 354,
+        "top1": {
+          "combo": 123,
+          "archive": 120,
+          "by_method": 122,
+          "logistic": 123
+        },
+        "gains_vs_archive": {
+          "combo": 5,
+          "by_method": 2,
+          "logistic": 3
+        },
+        "losses_vs_archive": {
+          "combo": 2,
+          "by_method": 0,
+          "logistic": 0
+        },
+        "archive_combo_pair_oracle": 125
+      },
+      "legacy/owned": {
+        "sample": 354,
+        "top1": {
+          "combo": 147,
+          "archive": 144,
+          "by_method": 146,
+          "logistic": 147
+        },
+        "gains_vs_archive": {
+          "combo": 5,
+          "by_method": 2,
+          "logistic": 3
+        },
+        "losses_vs_archive": {
+          "combo": 2,
+          "by_method": 0,
+          "logistic": 0
+        },
+        "archive_combo_pair_oracle": 149
+      }
+    }
+  },
+  "controls": {
+    "open_full_cube": {
+      "all": {
+        "sample": 601,
+        "top1": {
+          "learned": 203,
+          "legacy_rgb_closed": 82,
+          "closed_rgb": 421,
+          "closed_pattern": 465,
+          "closed_chroma": 357,
+          "closed_pattern_then_chroma": 474,
+          "open_rgb": 170,
+          "open_pattern": 214,
+          "open_chroma": 136,
+          "open_pattern_then_chroma": 216,
+          "all_rgb": 312,
+          "all_pattern": 424,
+          "all_chroma": 213,
+          "all_pattern_then_chroma": 440,
+          "directional_rgb": 312,
+          "directional_pattern": 424,
+          "directional_chroma": 216,
+          "directional_pattern_then_chroma": 440
+        },
+        "winning_sprite_truth_alias": 497
+      },
+      "fit_disjoint": {
+        "sample": 162,
+        "top1": {
+          "learned": 36,
+          "legacy_rgb_closed": 55,
+          "closed_rgb": 135,
+          "closed_pattern": 132,
+          "closed_chroma": 77,
+          "closed_pattern_then_chroma": 149,
+          "open_rgb": 61,
+          "open_pattern": 87,
+          "open_chroma": 28,
+          "open_pattern_then_chroma": 95,
+          "all_rgb": 90,
+          "all_pattern": 124,
+          "all_chroma": 45,
+          "all_pattern_then_chroma": 137,
+          "directional_rgb": 90,
+          "directional_pattern": 124,
+          "directional_chroma": 45,
+          "directional_pattern_then_chroma": 137
+        },
+        "winning_sprite_truth_alias": 137
+      }
+    },
+    "bounded_phase": {
+      "all": {
+        "sample": 601,
+        "top1": {
+          "learned_winner": 203,
+          "rgb_fixed": 421,
+          "pattern_chroma_fixed": 474,
+          "rgb_per_crop": 422,
+          "pattern_chroma_per_crop": 473,
+          "rgb_crossfit": 421,
+          "pattern_chroma_crossfit": 474
+        },
+        "nonzero_phase": {
+          "rgb_fixed/shifted": 0,
+          "pattern_chroma_fixed/shifted": 0,
+          "rgb_per_crop/shifted": 36,
+          "pattern_chroma_per_crop/shifted": 50,
+          "rgb_crossfit/shifted": 23,
+          "pattern_chroma_crossfit/shifted": 29
+        }
+      },
+      "fit_disjoint": {
+        "sample": 162,
+        "top1": {
+          "learned_winner": 36,
+          "rgb_fixed": 135,
+          "pattern_chroma_fixed": 149,
+          "rgb_per_crop": 135,
+          "pattern_chroma_per_crop": 146,
+          "rgb_crossfit": 135,
+          "pattern_chroma_crossfit": 149
+        },
+        "nonzero_phase": {
+          "rgb_fixed/shifted": 0,
+          "pattern_chroma_fixed/shifted": 0,
+          "rgb_per_crop/shifted": 12,
+          "pattern_chroma_per_crop/shifted": 9,
+          "rgb_crossfit/shifted": 0,
+          "pattern_chroma_crossfit/shifted": 1
+        }
+      }
+    },
+    "exact_corner": {
+      "all/full/all_exact_crops": {
+        "sample": 1221,
+        "top1": {
+          "learned_winner": 361,
+          "legacy_rgb_closed": 330,
+          "oracle_rgb_common": 864,
+          "oracle_pattern": 960,
+          "oracle_chroma": 819,
+          "oracle_pattern_then_chroma": 948,
+          "source_rgb_common": 417,
+          "source_pattern": 458,
+          "source_chroma": 349,
+          "source_pattern_then_chroma": 464
+        }
+      },
+      "all/full/same_winners_with_source_chart": {
+        "sample": 582,
+        "top1": {
+          "learned_winner": 203,
+          "legacy_rgb_closed": 80,
+          "oracle_rgb_common": 427,
+          "oracle_pattern": 491,
+          "oracle_chroma": 355,
+          "oracle_pattern_then_chroma": 475,
+          "source_rgb_common": 417,
+          "source_pattern": 458,
+          "source_chroma": 349,
+          "source_pattern_then_chroma": 464
+        }
+      },
+      "all/full/same_winners_without_source_chart": {
+        "sample": 639,
+        "top1": {
+          "learned_winner": 158,
+          "legacy_rgb_closed": 250,
+          "oracle_rgb_common": 437,
+          "oracle_pattern": 469,
+          "oracle_chroma": 464,
+          "oracle_pattern_then_chroma": 473
+        }
+      },
+      "all/full/same_winners_with_80pct_own_samples": {
+        "sample": 550,
+        "top1": {
+          "learned_winner": 200,
+          "legacy_rgb_closed": 75,
+          "oracle_rgb_common": 417,
+          "oracle_pattern": 478,
+          "oracle_chroma": 345,
+          "oracle_pattern_then_chroma": 465,
+          "source_rgb_common": 408,
+          "source_pattern": 448,
+          "source_chroma": 342,
+          "source_pattern_then_chroma": 456
+        }
+      },
+      "fit_disjoint/full/same_winners_without_source_chart": {
+        "sample": 258,
+        "top1": {
+          "learned_winner": 43,
+          "legacy_rgb_closed": 119,
+          "oracle_rgb_common": 174,
+          "oracle_pattern": 195,
+          "oracle_chroma": 196,
+          "oracle_pattern_then_chroma": 194
+        }
+      }
+    },
+    "verified_wax_alias_original": {
+      "chart_correct_coordinates": {
+        "sample": 2059,
+        "combo/exact": 1467,
+        "combo/same_sprite_family": 1467,
+        "combo/gained_vs_archive": 54,
+        "combo/lost_vs_archive": 291,
+        "archive/exact": 1398,
+        "archive/same_sprite_family": 1704,
+        "by_method/exact": 1440,
+        "by_method/same_sprite_family": 1635,
+        "by_method/gained_vs_archive": 36,
+        "by_method/lost_vs_archive": 105,
+        "logistic/exact": 1713,
+        "logistic/same_sprite_family": 1734,
+        "logistic/gained_vs_archive": 38,
+        "logistic/lost_vs_archive": 8,
+        "archive_combo_pair_oracle": 1758
+      },
+      "chart_photographed": {
+        "sample": 601,
+        "combo/exact": 474,
+        "combo/same_sprite_family": 474,
+        "combo/gained_vs_archive": 19,
+        "combo/lost_vs_archive": 91,
+        "archive/exact": 488,
+        "archive/same_sprite_family": 546,
+        "by_method/exact": 498,
+        "by_method/same_sprite_family": 523,
+        "by_method/gained_vs_archive": 12,
+        "by_method/lost_vs_archive": 35,
+        "logistic/exact": 557,
+        "logistic/same_sprite_family": 559,
+        "logistic/gained_vs_archive": 16,
+        "logistic/lost_vs_archive": 3,
+        "archive_combo_pair_oracle": 565
+      }
+    }
+  },
+  "atlas": {
+    "metadata_sha256": "f33529ac90984827e82bf8720d8bd122e11f1386fb6c49a70379437a3c4c54a2",
+    "png_sha256": "49b477fbfe5f2171c2529e3ffe1722f09fee5a094de2b6b99831512b8601c950",
+    "client_sha256": "4508d006323f24fa02876310c192d739af56516eb259000ac50f0909a68c9a2d"
+  },
+  "source_inputs": {
+    "panel_sha256": "b4215818351ba4409f8f440ef33215f5a040a6156d3f43a022108f125a45f82e",
+    "selector_sha256": "6e974f62066bfae18feb1580471cb9f24e32325442e4c4a0ba77080d3e3ae432",
+    "checkpoint_sha256": "be56fc5b7698c44c0f3e5329cb382dc513f45aa1ae8be92c106bfdb1a9709810",
+    "code_sha256": {
+      "material_rank.py": "67453e4aadcca0fd04f4884593ab6ec154d98455bfc19bfc90e9344986b46217",
+      "material_track.py": "54e2c1744bf7b1339fe4a2796ad167d6285c183cc2e6d8c147a38d92f69da103"
+    },
+    "settings": {
+      "grid": 12,
+      "local": "central 6x6 of matched 12x12 texel grid",
+      "legacy_crop_native": 16,
+      "min_chart_sample_coverage": 0.75,
+      "minimum_projected_side": 12.0,
+      "minimum_normal_agreement": 0.65,
+      "source_selection": "Sampled winning patch point, stored chart cell, source contour, predicted normal. Tie by better normal agreement, contour coverage, then minimum projected side.",
+      "search_policy": "All closed sprites. Open shared beam is closed sprites plus 64 each by pinned RGB rough, grayscale contrast/edge rough, and flat chroma rough. Pinned RGB original shortlist is unchanged."
+    }
+  },
+  "fresh_layout_transfer": {
+    "scope": "One hashed near-frontal noon view per fit-disjoint family. Exclude all layouts in the product, native-scale and camera-relative benchmark manifests. Only accepted full-cube frames.",
+    "source_manifest_exclusions": {
+      "panel.json": "b4215818351ba4409f8f440ef33215f5a040a6156d3f43a022108f125a45f82e",
+      "native-scale-panel.json": "65ccd49fef29cfcb4c540f7e91e3febda6fa3ac25673e5bbce12bf1e4fd113b0",
+      "development.json": "9675952400e72361f7d10cf5732316dcf13dc6f60151903f5413aa78844cc69e",
+      "mixed-coverage.json": "59fb065e305a751667e9e8ef1bcd89051ab6a1bc57f57e0407482269fdc83c34",
+      "secondary.json": "e413583f535ea2d907784b5e52d40a354c2876486d2cfc51e8f57fc3439e459d",
+      "train.json": "e9a61164ddc1024ca535bfb65849b75fe7f6fe95353e6db813e5dfd693986c75",
+      "v1-training-calibration.json": "079705e96043b880270224bbe8979adc2e62cf11d7eaad39a08c7539dd1accff"
+    },
+    "frame_count": 16,
+    "presentations": [
+      "cantilever-balcony-08-v1-p0-near-frontal-noon",
+      "corner-pavilion-00-v1-p1-near-frontal-noon",
+      "covered-bridge-02-v0-p1-near-frontal-noon",
+      "cross-gable-19-v0-p1-near-frontal-noon",
+      "hip-roof-06-v0-p0-near-frontal-noon",
+      "log-cabin-stoop-09-v1-p1-near-frontal-noon",
+      "market-court-08-v1-p0-near-frontal-noon",
+      "offset-piers-15-v0-p1-near-frontal-noon",
+      "offset-span-01-v1-p0-near-frontal-noon",
+      "open-belfry-09-v1-p0-near-frontal-noon",
+      "recessed-loggia-13-v0-p0-near-frontal-noon",
+      "screen-wall-15-v0-p1-near-frontal-noon",
+      "split-doorway-19-v0-p0-near-frontal-noon",
+      "staggered-monuments-11-v0-p0-near-frontal-noon",
+      "staggered-pavilions-06-v1-p1-near-frontal-noon",
+      "zigzag-wall-10-v1-p0-near-frontal-noon"
+    ],
+    "placement": {
+      "visible": 4340,
+      "outputs": 9476,
+      "correct": 2522,
+      "extras": 6954,
+      "missing": 1818,
+      "own": 816,
+      "correct_id": 224,
+      "own_id": 119,
+      "chart_covered": 2742,
+      "fixed_chart_correct_position": 676
+    },
+    "typed_f1_fixed_baseline": {
+      "learned_winner": 0.03242617255356109,
+      "legacy_learned": 0.033005211349160395,
+      "legacy_rgb_closed": 0.03561088592935727,
+      "legacy_rgb_open": 0.004632310364794441,
+      "full_learned": 0.027793862188766647,
+      "full_closed_rgb_pinned": 0.06644470179502027,
+      "full_closed_rgb_common": 0.06644470179502027,
+      "full_closed_pattern": 0.07469600463231037,
+      "full_closed_chroma": 0.05660104226983208,
+      "full_closed_pattern_then_chroma": 0.06601042269832079,
+      "full_open_rgb_pinned": 0.021424435437174292,
+      "full_open_rgb_common": 0.0280833815865663,
+      "full_open_pattern": 0.03922987840185292,
+      "full_open_chroma": 0.03184713375796178,
+      "full_open_pattern_then_chroma": 0.03618992472495657,
+      "full_rgb_common_else_legacy": 0.07643312101910828,
+      "full_pattern_else_legacy": 0.08468442385639838,
+      "full_pattern_then_chroma_else_legacy": 0.0759988419224088,
+      "local_learned": 0.028228141285466125,
+      "local_closed_rgb_pinned": 0.06210191082802548,
+      "local_closed_rgb_common": 0.06210191082802548,
+      "local_closed_pattern": 0.06948465547191662,
+      "local_closed_chroma": 0.0561667631731326,
+      "local_closed_pattern_then_chroma": 0.06152287203242617,
+      "local_open_rgb_pinned": 0.023306311522872034,
+      "local_open_rgb_common": 0.02692530399536769,
+      "local_open_pattern": 0.03546612623045744,
+      "local_open_chroma": 0.028228141285466125,
+      "local_open_pattern_then_chroma": 0.033005211349160395,
+      "local_rgb_common_else_legacy": 0.07209033005211349,
+      "local_pattern_else_legacy": 0.07947307469600463,
+      "local_pattern_then_chroma_else_legacy": 0.07151129125651419
+    },
+    "raw_crop_top1": {
+      "full/owned": {
+        "sample": 283,
+        "top1": {
+          "learned_winner": 62,
+          "learned": 44,
+          "closed_rgb_pinned": 189,
+          "closed_rgb_common": 189,
+          "closed_pattern": 208,
+          "closed_chroma": 137,
+          "closed_pattern_then_chroma": 168,
+          "open_rgb_pinned": 16,
+          "open_rgb_common": 37,
+          "open_pattern": 65,
+          "open_chroma": 44,
+          "open_pattern_then_chroma": 59
+        }
+      },
+      "full/owned/textured": {
+        "sample": 194,
+        "top1": {
+          "learned_winner": 51,
+          "learned": 35,
+          "closed_rgb_pinned": 130,
+          "closed_rgb_common": 130,
+          "closed_pattern": 143,
+          "closed_chroma": 116,
+          "closed_pattern_then_chroma": 147,
+          "open_rgb_pinned": 16,
+          "open_rgb_common": 37,
+          "open_pattern": 43,
+          "open_chroma": 28,
+          "open_pattern_then_chroma": 43
+        }
+      },
+      "full/owned/flat": {
+        "sample": 89,
+        "top1": {
+          "learned_winner": 11,
+          "learned": 9,
+          "closed_rgb_pinned": 59,
+          "closed_rgb_common": 59,
+          "closed_pattern": 65,
+          "closed_chroma": 21,
+          "closed_pattern_then_chroma": 21,
+          "open_rgb_pinned": 0,
+          "open_rgb_common": 0,
+          "open_pattern": 22,
+          "open_chroma": 16,
+          "open_pattern_then_chroma": 16
+        }
+      },
+      "full/owned_and_80pct_own_samples": {
+        "sample": 274,
+        "top1": {
+          "learned_winner": 62,
+          "learned": 44,
+          "closed_rgb_pinned": 189,
+          "closed_rgb_common": 189,
+          "closed_pattern": 206,
+          "closed_chroma": 137,
+          "closed_pattern_then_chroma": 166,
+          "open_rgb_pinned": 16,
+          "open_rgb_common": 37,
+          "open_pattern": 65,
+          "open_chroma": 44,
+          "open_pattern_then_chroma": 59
+        }
+      },
+      "local/owned": {
+        "sample": 283,
+        "top1": {
+          "learned_winner": 62,
+          "learned": 42,
+          "closed_rgb_pinned": 171,
+          "closed_rgb_common": 171,
+          "closed_pattern": 196,
+          "closed_chroma": 136,
+          "closed_pattern_then_chroma": 163,
+          "open_rgb_pinned": 21,
+          "open_rgb_common": 32,
+          "open_pattern": 48,
+          "open_chroma": 33,
+          "open_pattern_then_chroma": 50
+        }
+      }
+    },
+    "archive_crop_comparison": {
+      "sample": 283,
+      "top1": {
+        "learned": 62,
+        "legacy_rgb": 33,
+        "archived": 167,
+        "rgb": 189,
+        "pattern": 208,
+        "combo": 168
+      },
+      "gained": {
+        "learned": 28,
+        "legacy_rgb": 2,
+        "rgb": 82,
+        "pattern": 89,
+        "combo": 93
+      },
+      "lost": {
+        "learned": 133,
+        "legacy_rgb": 136,
+        "rgb": 60,
+        "pattern": 48,
+        "combo": 92
+      }
+    },
+    "chooser": {
+      "chart_owned": {
+        "sample": 283,
+        "top1": {
+          "combo": 168,
+          "archive": 167,
+          "by_method": 191,
+          "logistic": 259
+        },
+        "gained": {
+          "combo": 93,
+          "by_method": 48,
+          "logistic": 93
+        },
+        "lost": {
+          "combo": 92,
+          "by_method": 24,
+          "logistic": 1
+        }
+      },
+      "chart_coordinate": {
+        "sample": 676,
+        "top1": {
+          "combo": 334,
+          "archive": 385,
+          "by_method": 403,
+          "logistic": 535
+        },
+        "gained": {
+          "combo": 154,
+          "by_method": 68,
+          "logistic": 154
+        },
+        "lost": {
+          "combo": 205,
+          "by_method": 50,
+          "logistic": 4
+        }
+      },
+      "legacy/owned": {
+        "sample": 816,
+        "top1": {
+          "archive": 211,
+          "combo": 212,
+          "by_method": 235,
+          "logistic": 303
+        },
+        "gained": {
+          "combo": 93,
+          "by_method": 48,
+          "logistic": 93
+        },
+        "lost": {
+          "combo": 92,
+          "by_method": 24,
+          "logistic": 1
+        }
+      },
+      "legacy/coordinate": {
+        "sample": 2522,
+        "top1": {
+          "archive": 576,
+          "combo": 525,
+          "by_method": 594,
+          "logistic": 726
+        },
+        "gained": {
+          "combo": 154,
+          "by_method": 68,
+          "logistic": 154
+        },
+        "lost": {
+          "combo": 205,
+          "by_method": 50,
+          "logistic": 4
+        }
+      },
+      "learned/owned": {
+        "sample": 816,
+        "top1": {
+          "archive": 224,
+          "combo": 225,
+          "by_method": 248,
+          "logistic": 316
+        },
+        "gained": {
+          "combo": 93,
+          "by_method": 48,
+          "logistic": 93
+        },
+        "lost": {
+          "combo": 92,
+          "by_method": 24,
+          "logistic": 1
+        }
+      },
+      "learned/coordinate": {
+        "sample": 2522,
+        "top1": {
+          "archive": 507,
+          "combo": 456,
+          "by_method": 525,
+          "logistic": 657
+        },
+        "gained": {
+          "combo": 154,
+          "by_method": 68,
+          "logistic": 154
+        },
+        "lost": {
+          "combo": 205,
+          "by_method": 50,
+          "logistic": 4
+        }
+      }
+    },
+    "choice_oracle_exact": {
+      "chart_owned": 260,
+      "chart_coordinate": 539
+    },
+    "chooser_paired_by_frame": {
+      "corner-pavilion-00-v1-p1-near-frontal-noon": {
+        "gained": 3,
+        "lost": 0
+      },
+      "log-cabin-stoop-09-v1-p1-near-frontal-noon": {
+        "gained": 0,
+        "lost": 1
+      },
+      "recessed-loggia-13-v0-p0-near-frontal-noon": {
+        "gained": 5,
+        "lost": 0
+      },
+      "staggered-monuments-11-v0-p0-near-frontal-noon": {
+        "gained": 1,
+        "lost": 0
+      },
+      "zigzag-wall-10-v1-p0-near-frontal-noon": {
+        "gained": 84,
+        "lost": 0
+      }
+    },
+    "catalog_scope": {
+      "unique_visible_ids": 20,
+      "visible_blocks": 4340,
+      "catalogs": {
+        "learned": {
+          "catalog_ids": 57,
+          "unseen_ids": 1,
+          "unseen_blocks": 166,
+          "unseen": {
+            "minecraft:oak_log": 166
+          }
+        },
+        "open_atlas": {
+          "catalog_ids": 1191,
+          "unseen_ids": 0,
+          "unseen_blocks": 0,
+          "unseen": {}
+        },
+        "closed_atlas": {
+          "catalog_ids": 57,
+          "unseen_ids": 1,
+          "unseen_blocks": 166,
+          "unseen": {
+            "minecraft:oak_log": 166
+          }
+        },
+        "opaque_full_cube": {
+          "catalog_ids": 384,
+          "unseen_ids": 0,
+          "unseen_blocks": 0,
+          "unseen": {}
+        }
+      },
+      "glazed_ids": {},
+      "oov_placement": {
+        "minecraft:oak_log": {
+          "correct_coordinate": 82,
+          "photographed": 30,
+          "chart_correct_coordinate": 53,
+          "chart_photographed": 14,
+          "learned/chart_coordinate_top1": 0,
+          "archive/chart_coordinate_top1": 40,
+          "chooser/chart_coordinate_top1": 39,
+          "open_rgb/chart_coordinate_top1": 0,
+          "open_combo/chart_coordinate_top1": 7,
+          "full_cube_combo/chart_coordinate_top1": 7,
+          "full_cube_rgb/chart_coordinate_top1": 0,
+          "learned/chart_photographed_top1": 0,
+          "learned/chart_photographed_top5": 0,
+          "archive/chart_photographed_top1": 8,
+          "archive/chart_photographed_top5": 8,
+          "chooser/chart_photographed_top1": 7,
+          "chooser/chart_photographed_top5": 7,
+          "open_rgb/chart_photographed_top1": 0,
+          "open_rgb/chart_photographed_top5": 0,
+          "open_combo/chart_photographed_top1": 2,
+          "open_combo/chart_photographed_top5": 2,
+          "full_cube_combo/chart_photographed_top1": 2,
+          "full_cube_combo/chart_photographed_top5": 2,
+          "full_cube_rgb/chart_photographed_top1": 0,
+          "full_cube_rgb/chart_photographed_top5": 0,
+          "full_cube_combo/chart_photographed_top_sprite_alias": 2
+        }
+      },
+      "wax_alias_handled": {
+        "chart_correct_coordinates": {
+          "sample": 676,
+          "combo/exact": 334,
+          "combo/same_sprite_family": 334,
+          "combo/gained_vs_archive": 9,
+          "combo/lost_vs_archive": 206,
+          "archive/exact": 385,
+          "archive/same_sprite_family": 531,
+          "by_method/exact": 403,
+          "by_method/same_sprite_family": 486,
+          "by_method/gained_vs_archive": 6,
+          "by_method/lost_vs_archive": 51,
+          "logistic/exact": 535,
+          "logistic/same_sprite_family": 536,
+          "logistic/gained_vs_archive": 9,
+          "logistic/lost_vs_archive": 4,
+          "archive_combo_pair_oracle": 540
+        },
+        "chart_photographed": {
+          "sample": 283,
+          "combo/exact": 168,
+          "combo/same_sprite_family": 168,
+          "combo/gained_vs_archive": 5,
+          "combo/lost_vs_archive": 93,
+          "archive/exact": 167,
+          "archive/same_sprite_family": 256,
+          "by_method/exact": 191,
+          "by_method/same_sprite_family": 236,
+          "by_method/gained_vs_archive": 5,
+          "by_method/lost_vs_archive": 25,
+          "logistic/exact": 259,
+          "logistic/same_sprite_family": 260,
+          "logistic/gained_vs_archive": 5,
+          "logistic/lost_vs_archive": 1,
+          "archive_combo_pair_oracle": 261
+        }
+      }
+    },
+    "measured_open_catalog_crop": {
+      "sample": 283,
+      "top1": {
+        "learned": 62,
+        "legacy_rgb_closed": 33,
+        "closed_rgb": 189,
+        "closed_pattern": 208,
+        "closed_chroma": 137,
+        "closed_pattern_then_chroma": 168,
+        "open_rgb": 37,
+        "open_pattern": 65,
+        "open_chroma": 44,
+        "open_pattern_then_chroma": 59,
+        "all_rgb": 76,
+        "all_pattern": 134,
+        "all_chroma": 46,
+        "all_pattern_then_chroma": 100,
+        "directional_rgb": 76,
+        "directional_pattern": 134,
+        "directional_chroma": 47,
+        "directional_pattern_then_chroma": 100
+      },
+      "candidate_sprite_compatible": {
+        "all_rgb": 156,
+        "all_pattern": 223,
+        "all_chroma": 124,
+        "all_pattern_then_chroma": 189,
+        "directional_rgb": 156,
+        "directional_pattern": 223,
+        "directional_chroma": 125,
+        "directional_pattern_then_chroma": 189
+      }
+    },
+    "exact_corner_diagnostic": {
+      "all/full/all_exact_crops": {
+        "sample": 721,
+        "top1": {
+          "learned_winner": 115,
+          "legacy_rgb_closed": 71,
+          "oracle_rgb_common": 394,
+          "oracle_pattern": 524,
+          "oracle_chroma": 368,
+          "oracle_pattern_then_chroma": 475,
+          "source_rgb_common": 189,
+          "source_pattern": 208,
+          "source_chroma": 137,
+          "source_pattern_then_chroma": 168
+        }
+      },
+      "all/full/same_winners_without_source_chart": {
+        "sample": 439,
+        "top1": {
+          "learned_winner": 53,
+          "legacy_rgb_closed": 38,
+          "oracle_rgb_common": 200,
+          "oracle_pattern": 308,
+          "oracle_chroma": 231,
+          "oracle_pattern_then_chroma": 297
+        }
+      },
+      "all/full/same_winners_with_source_chart": {
+        "sample": 282,
+        "top1": {
+          "learned_winner": 62,
+          "legacy_rgb_closed": 33,
+          "oracle_rgb_common": 194,
+          "oracle_pattern": 216,
+          "oracle_chroma": 137,
+          "oracle_pattern_then_chroma": 178,
+          "source_rgb_common": 189,
+          "source_pattern": 208,
+          "source_chroma": 137,
+          "source_pattern_then_chroma": 168
+        }
+      }
+    },
+    "supplied_model_sha256": "48f2c92143e1900662714ce7595671ae87f426af605b2c27bd62f7660bd2e7d2"
+  }
+}

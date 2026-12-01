@@ -1,0 +1,2459 @@
+{
+  "run_id": "product-pattern-and-openings-36",
+  "round_started_utc": "2026-12-01T03:43:54Z",
+  "launch_cutoff_utc": "2026-12-01T04:43:54Z",
+  "code_base": "24b30ba050fc16e625d7ad338077670763c6093e",
+  "controls": "Nonsealed development frames. Frozen RGB-derived source rankings precede label comparison.",
+  "cuda": {
+    "path": "cuda-probe/full.json",
+    "sha256": "5ea64202b884cde0b8162cbca47bf00b2cfad1406117a6302265bf5c0460d4fe",
+    "gpu": "NVIDIA GeForce RTX 4080",
+    "torch": "2.11.0+cu128",
+    "cpu_threads": 1,
+    "tf32": false,
+    "timing": {
+      "cpu": {
+        "replay_seconds": 21.48216250014957,
+        "material_forward": 6.358319899940398,
+        "camera_forward": 6.4183935999753885,
+        "network_and_transfers": 12.78213090042118,
+        "filter_seconds": 2.88129239983391
+      },
+      "cuda": {
+        "replay_seconds": 8.618539599934593,
+        "material_forward": 0.29862489993683994,
+        "camera_forward": 0.30277579999528825,
+        "network_and_transfers": 1.599480600154493,
+        "filter_seconds": 2.722537600027863
+      }
+    },
+    "scope": "Only the two small PyTorch readers run on CUDA. Cached maps, image decoding, NumPy chart gate and placement remain on CPU. This checks runtime and placement parity without labels.",
+    "input_hashes": {
+      "panel": {
+        "path": "C:\\code\\minecraft\\unrenderer\\runs\\product-camera-texture-36\\panel.json",
+        "sha256": "b4215818351ba4409f8f440ef33215f5a040a6156d3f43a022108f125a45f82e"
+      },
+      "cohort": {
+        "path": "C:\\code\\minecraft\\unrenderer\\runs\\product-panel-36\\cohort.json",
+        "sha256": "3876be2ee915c9eb4f6a4cab25261be0d8b8aaa80d6b6f2582ed2940ad3b80f5"
+      },
+      "chart_cache": {
+        "path": "C:\\code\\minecraft\\unrenderer\\runs\\product-camera-texture-36\\charts\\receipt.json",
+        "sha256": "5000cca5489fc603881a89536403105fc8bbefde37f26cf569a722bc7db57bb4"
+      },
+      "chart_verification": {
+        "path": "C:\\code\\minecraft\\unrenderer\\runs\\product-camera-texture-36\\chart-verification.json",
+        "sha256": "ebc398997f1c788c9345964f467a3dc573413df64033ca2703dd2c8fb323301d"
+      },
+      "material_checkpoint": {
+        "path": "C:\\code\\minecraft\\unrenderer-worktrees\\camera-relative\\runs\\camera-pilot\\baseline.pt",
+        "sha256": "be56fc5b7698c44c0f3e5329cb382dc513f45aa1ae8be92c106bfdb1a9709810"
+      },
+      "camera_checkpoint": {
+        "path": "C:\\code\\minecraft\\unrenderer-worktrees\\camera-relative\\runs\\camera-pilot\\camera.pt",
+        "sha256": "64794783a96493ebab27b5a8f170bc9615778e5cdd2b9c92ac099f6da2578c54"
+      },
+      "affine_calibration": {
+        "path": "C:\\code\\minecraft\\unrenderer-worktrees\\camera-relative\\runs\\camera-pilot\\calibrated-depth.json",
+        "sha256": "83df5b031a6940fbada27cf967ee63170b94f710977cdb665e1ca99d71981c33"
+      }
+    },
+    "frames": 36,
+    "changed_coordinates": 0,
+    "changed_ids": 0,
+    "changed_evidence": 0,
+    "unchanged_adjacency": 36,
+    "byte_equal_builds": 0,
+    "max_confidence_difference": 3.4570693969726562e-06
+  },
+  "multiface": {
+    "frontal": {
+      "predictions": {
+        "path": "multiface-chooser-frontal/source.json",
+        "sha256": "3c8f82addb443be372dd22ad71e1c6545b9470118768b3caba50391f3ed036fa",
+        "panel_sha256": "b4215818351ba4409f8f440ef33215f5a040a6156d3f43a022108f125a45f82e",
+        "material_receipt_sha256": "053424cc307db3b86f6d1291c4317c0c8254df8fd102097e90efe82f96ba4e5e",
+        "chooser_receipt_sha256": "5e7f4cb78ed76f6e17566c57dfb1b421ceb154376dd1aa7f083c727f15af871a",
+        "stage_seconds": 124.92670349997934,
+        "code_sha256": "a41456997d9e513d1e6f856b5a2ffc63527adb92f7f68df4a5f73309e3915353"
+      },
+      "scores": {
+        "path": "multiface-chooser-frontal/scores.json",
+        "sha256": "f0d7beb5fa81118099845a36690e3d52449219c1b14bf9e64c09a7de28c522d0",
+        "summary": {
+          "all": {
+            "positions": 5847,
+            "owned": 1408,
+            "fixed_pattern_legacy/exact": 2764,
+            "fixed_pattern_legacy/own_id": 767,
+            "source_face_expansion/exact": 2876,
+            "source_face_expansion/own_id": 800,
+            "source_face_consensus/exact": 2876,
+            "source_face_consensus/own_id": 800,
+            "chooser_legacy/exact": 3010,
+            "chooser_legacy/own_id": 850,
+            "chooser_learned/exact": 2383,
+            "chooser_learned/own_id": 749,
+            "chooser_faces_legacy/exact": 3122,
+            "chooser_faces_legacy/own_id": 883,
+            "chooser_faces_learned/exact": 2519,
+            "chooser_faces_learned/own_id": 789,
+            "alternate_on_exact_coordinate": 276,
+            "alternate_on_same_photographed_block": 110,
+            "alternate_named_right": 97
+          },
+          "fit_disjoint": {
+            "positions": 1841,
+            "owned": 487,
+            "fixed_pattern_legacy/exact": 953,
+            "source_face_expansion/exact": 969,
+            "source_face_consensus/exact": 969,
+            "chooser_legacy/exact": 949,
+            "chooser_learned/exact": 612,
+            "chooser_faces_legacy/exact": 965,
+            "chooser_faces_learned/exact": 667,
+            "alternate_on_exact_coordinate": 93,
+            "alternate_on_same_photographed_block": 41,
+            "fixed_pattern_legacy/own_id": 292,
+            "source_face_expansion/own_id": 302,
+            "source_face_consensus/own_id": 302,
+            "chooser_legacy/own_id": 295,
+            "chooser_learned/own_id": 204,
+            "chooser_faces_legacy/own_id": 305,
+            "chooser_faces_learned/own_id": 226,
+            "alternate_named_right": 39
+          }
+        }
+      }
+    },
+    "angle": {
+      "predictions": {
+        "path": "multiface-chooser-angle/source.json",
+        "sha256": "96c8973c3c0a6c2b12edb5457a03420f6d5c28b0b46ff572bfdb380fed40f5f9",
+        "panel_sha256": "b0c1e9b498faccc54db4ddc6846efdf3ea3c8e5a0013818f505c221b1ecfc128",
+        "material_receipt_sha256": "15b68ea2205372a2e3f2ce11ed9bfedd6d7791cabf30b9db49d58548f2104e89",
+        "chooser_receipt_sha256": "a255b8c7de9c9f599d68e192eeeb8e0f95674dbe9a2898c351a8770a5b43c4d7",
+        "stage_seconds": 29.094404999981634,
+        "code_sha256": "a41456997d9e513d1e6f856b5a2ffc63527adb92f7f68df4a5f73309e3915353"
+      },
+      "scores": {
+        "path": "multiface-chooser-angle/scores.json",
+        "sha256": "2fc39cf93f9585daf36d86385bed987b5f1b35a7477cb52a7b7bd07bd19c1071",
+        "summary": {
+          "all": {
+            "positions": 1262,
+            "owned": 198,
+            "fixed_pattern_legacy/exact": 546,
+            "fixed_pattern_legacy/own_id": 86,
+            "source_face_expansion/exact": 595,
+            "source_face_expansion/own_id": 105,
+            "source_face_consensus/exact": 595,
+            "source_face_consensus/own_id": 105,
+            "chooser_legacy/exact": 553,
+            "chooser_legacy/own_id": 86,
+            "chooser_learned/exact": 571,
+            "chooser_learned/own_id": 91,
+            "chooser_faces_legacy/exact": 602,
+            "chooser_faces_legacy/own_id": 105,
+            "chooser_faces_learned/exact": 612,
+            "chooser_faces_learned/own_id": 105,
+            "alternate_on_exact_coordinate": 70,
+            "alternate_on_same_photographed_block": 28,
+            "alternate_named_right": 28
+          },
+          "fit_disjoint": {
+            "positions": 1262,
+            "owned": 198,
+            "fixed_pattern_legacy/exact": 546,
+            "fixed_pattern_legacy/own_id": 86,
+            "source_face_expansion/exact": 595,
+            "source_face_expansion/own_id": 105,
+            "source_face_consensus/exact": 595,
+            "source_face_consensus/own_id": 105,
+            "chooser_legacy/exact": 553,
+            "chooser_legacy/own_id": 86,
+            "chooser_learned/exact": 571,
+            "chooser_learned/own_id": 91,
+            "chooser_faces_legacy/exact": 602,
+            "chooser_faces_legacy/own_id": 105,
+            "chooser_faces_learned/exact": 612,
+            "chooser_faces_learned/own_id": 105,
+            "alternate_on_exact_coordinate": 70,
+            "alternate_on_same_photographed_block": 28,
+            "alternate_named_right": 28
+          }
+        }
+      }
+    },
+    "lighting": {
+      "predictions": {
+        "path": "multiface-chooser-lighting/source.json",
+        "sha256": "f6f9d3ec64a10b14080dada40a8e19c065a457dd6bd75bde83f8817b96e11197",
+        "panel_sha256": "1d1f6a25d944d2d6231688d90f61fd9a9ee182a0102821a044ada958af8d3967",
+        "material_receipt_sha256": "49b17028c7f937de325c3a3073a686e88bce2723532e0a277ef58c9eeb127659",
+        "chooser_receipt_sha256": "460985bb3d87aca268304a7712c74a021f148fde811a26153949f3368d10d8ec",
+        "stage_seconds": 33.43394439999247,
+        "code_sha256": "a41456997d9e513d1e6f856b5a2ffc63527adb92f7f68df4a5f73309e3915353"
+      },
+      "scores": {
+        "path": "multiface-chooser-lighting/scores.json",
+        "sha256": "775a36be9687ca571507565a23fa65ab573418565aca8e55a16818f16558f072",
+        "summary": {
+          "all": {
+            "positions": 1296,
+            "chooser_learned/exact": 430,
+            "chooser_faces_learned/exact": 451,
+            "alternate_on_exact_coordinate": 63,
+            "alternate_on_same_photographed_block": 22,
+            "owned": 354,
+            "fixed_pattern_legacy/exact": 555,
+            "fixed_pattern_legacy/own_id": 147,
+            "source_face_expansion/exact": 574,
+            "source_face_expansion/own_id": 152,
+            "source_face_consensus/exact": 574,
+            "source_face_consensus/own_id": 152,
+            "chooser_legacy/exact": 543,
+            "chooser_legacy/own_id": 147,
+            "chooser_learned/own_id": 123,
+            "chooser_faces_legacy/exact": 562,
+            "chooser_faces_legacy/own_id": 152,
+            "chooser_faces_learned/own_id": 129,
+            "alternate_named_right": 16
+          },
+          "fit_disjoint": {
+            "positions": 1296,
+            "chooser_learned/exact": 430,
+            "chooser_faces_learned/exact": 451,
+            "alternate_on_exact_coordinate": 63,
+            "alternate_on_same_photographed_block": 22,
+            "owned": 354,
+            "fixed_pattern_legacy/exact": 555,
+            "fixed_pattern_legacy/own_id": 147,
+            "source_face_expansion/exact": 574,
+            "source_face_expansion/own_id": 152,
+            "source_face_consensus/exact": 574,
+            "source_face_consensus/own_id": 152,
+            "chooser_legacy/exact": 543,
+            "chooser_legacy/own_id": 147,
+            "chooser_learned/own_id": 123,
+            "chooser_faces_legacy/exact": 562,
+            "chooser_faces_legacy/own_id": 152,
+            "chooser_faces_learned/own_id": 129,
+            "alternate_named_right": 16
+          }
+        }
+      }
+    },
+    "fresh": {
+      "predictions": {
+        "path": "multiface-chooser-fresh/source.json",
+        "sha256": "435b067bbc7533ac6f14c170d6137551762b28aedbeb80728902cb937fb8dae2",
+        "panel_sha256": "7892dad9da056e8c21afa7290b2c4f3cccd2d925da952c17b0bb465e4138f4cc",
+        "material_receipt_sha256": "38f7abe948198051ea866f06146583e751719bfe5b8390bf9ec1f0d6b9743849",
+        "chooser_receipt_sha256": "a65b7d6fe270e92c8225705b2f9eaa2b845e9d332e0cbfaaa35987d2ea66211b",
+        "stage_seconds": 54.46619649999775,
+        "code_sha256": "a41456997d9e513d1e6f856b5a2ffc63527adb92f7f68df4a5f73309e3915353"
+      },
+      "scores": {
+        "path": "multiface-chooser-fresh/scores.json",
+        "sha256": "9e7ec4ec44f325d2959e256639ec645cdf8292c2ce0efebd11817110a835ab10",
+        "summary": {
+          "all": {
+            "positions": 2522,
+            "owned": 816,
+            "fixed_pattern_legacy/exact": 525,
+            "fixed_pattern_legacy/own_id": 212,
+            "source_face_expansion/exact": 556,
+            "source_face_expansion/own_id": 224,
+            "source_face_consensus/exact": 556,
+            "source_face_consensus/own_id": 224,
+            "chooser_legacy/exact": 726,
+            "chooser_legacy/own_id": 303,
+            "chooser_learned/exact": 657,
+            "chooser_learned/own_id": 316,
+            "chooser_faces_legacy/exact": 757,
+            "chooser_faces_legacy/own_id": 315,
+            "chooser_faces_learned/exact": 680,
+            "chooser_faces_learned/own_id": 323,
+            "alternate_on_exact_coordinate": 112,
+            "alternate_on_same_photographed_block": 46,
+            "alternate_named_right": 16
+          },
+          "fit_disjoint": {
+            "positions": 2522,
+            "owned": 816,
+            "fixed_pattern_legacy/exact": 525,
+            "fixed_pattern_legacy/own_id": 212,
+            "source_face_expansion/exact": 556,
+            "source_face_expansion/own_id": 224,
+            "source_face_consensus/exact": 556,
+            "source_face_consensus/own_id": 224,
+            "chooser_legacy/exact": 726,
+            "chooser_legacy/own_id": 303,
+            "chooser_learned/exact": 657,
+            "chooser_learned/own_id": 316,
+            "chooser_faces_legacy/exact": 757,
+            "chooser_faces_legacy/own_id": 315,
+            "chooser_faces_learned/exact": 680,
+            "chooser_faces_learned/own_id": 323,
+            "alternate_on_exact_coordinate": 112,
+            "alternate_on_same_photographed_block": 46,
+            "alternate_named_right": 16
+          }
+        }
+      }
+    }
+  },
+  "geometry": {
+    "extra_breakdown": {
+      "path": "extra-breakdown.json",
+      "sha256": "9035ac443640e9938b1ddf4acbbd6cb352af7102575915c09df5cff66218de19",
+      "groups": {
+        "all": {
+          "parent": {
+            "hidden_world_block": 1399,
+            "empty_world": 15235,
+            "empty_center_outside": 1268,
+            "empty_center_on_background": 4098,
+            "empty_center_ray_entirely_in_front": 2498,
+            "empty_center_ray_intersecting_or_behind_surface": 7371,
+            "extras": 16634
+          },
+          "adjacency": {
+            "hidden_world_block": 1203,
+            "empty_world": 11261,
+            "empty_center_outside": 953,
+            "empty_center_on_background": 2983,
+            "empty_center_ray_entirely_in_front": 2029,
+            "empty_center_ray_intersecting_or_behind_surface": 5296,
+            "extras": 12464
+          },
+          "depth_soft": {
+            "hidden_world_block": 1205,
+            "empty_world": 11245,
+            "empty_center_outside": 957,
+            "empty_center_on_background": 2996,
+            "empty_center_ray_entirely_in_front": 1985,
+            "empty_center_ray_intersecting_or_behind_surface": 5307,
+            "extras": 12450
+          }
+        },
+        "fit_disjoint": {
+          "parent": {
+            "hidden_world_block": 489,
+            "empty_world": 4224,
+            "empty_center_on_background": 1053,
+            "empty_center_ray_entirely_in_front": 994,
+            "empty_center_ray_intersecting_or_behind_surface": 2117,
+            "extras": 4713,
+            "empty_center_outside": 60
+          },
+          "adjacency": {
+            "hidden_world_block": 436,
+            "empty_world": 3077,
+            "empty_center_on_background": 718,
+            "empty_center_ray_entirely_in_front": 774,
+            "empty_center_ray_intersecting_or_behind_surface": 1539,
+            "extras": 3513,
+            "empty_center_outside": 46
+          },
+          "depth_soft": {
+            "hidden_world_block": 436,
+            "empty_world": 3072,
+            "empty_center_on_background": 718,
+            "empty_center_ray_entirely_in_front": 767,
+            "empty_center_ray_intersecting_or_behind_surface": 1541,
+            "extras": 3508,
+            "empty_center_outside": 46
+          }
+        }
+      }
+    },
+    "anchored_chart": {
+      "path": "chart-snap-material/scores.json",
+      "sha256": "0c6d60aecc0bcb5637dfd621fc3aceb266febebfeb70a9ebd21ed9a602068e84",
+      "summary": {
+        "all": {
+          "frames": 36,
+          "visible": 10087,
+          "totals": {
+            "parent/learned": {
+              "own": 1408,
+              "own_id": 395,
+              "correct": 5847,
+              "correct_id": 1337,
+              "extras": 12464
+            },
+            "parent/pattern_legacy": {
+              "own": 1408,
+              "own_id": 767,
+              "correct": 5847,
+              "correct_id": 2764,
+              "extras": 12464
+            },
+            "parent/pattern_learned": {
+              "own": 1408,
+              "own_id": 666,
+              "correct": 5847,
+              "correct_id": 2137,
+              "extras": 12464
+            },
+            "absolute_chart/learned": {
+              "own": 1417,
+              "own_id": 397,
+              "correct": 5819,
+              "correct_id": 1343,
+              "extras": 12492
+            },
+            "absolute_chart/pattern_legacy": {
+              "own": 1417,
+              "own_id": 766,
+              "correct": 5819,
+              "correct_id": 2726,
+              "extras": 12492
+            },
+            "absolute_chart/pattern_learned": {
+              "own": 1417,
+              "own_id": 665,
+              "correct": 5819,
+              "correct_id": 2099,
+              "extras": 12492
+            },
+            "anchored_chart/learned": {
+              "own": 1438,
+              "own_id": 401,
+              "correct": 5863,
+              "correct_id": 1327,
+              "extras": 12448
+            },
+            "anchored_chart/pattern_legacy": {
+              "own": 1438,
+              "own_id": 787,
+              "correct": 5863,
+              "correct_id": 2775,
+              "extras": 12448
+            },
+            "anchored_chart/pattern_learned": {
+              "own": 1438,
+              "own_id": 686,
+              "correct": 5863,
+              "correct_id": 2148,
+              "extras": 12448
+            },
+            "normal_only/learned": {
+              "own": 1400,
+              "own_id": 392,
+              "correct": 5809,
+              "correct_id": 1311,
+              "extras": 12502
+            },
+            "normal_only/pattern_legacy": {
+              "own": 1400,
+              "own_id": 753,
+              "correct": 5809,
+              "correct_id": 2725,
+              "extras": 12502
+            },
+            "normal_only/pattern_learned": {
+              "own": 1400,
+              "own_id": 652,
+              "correct": 5809,
+              "correct_id": 2098,
+              "extras": 12502
+            }
+          }
+        },
+        "fit_disjoint": {
+          "frames": 11,
+          "visible": 3393,
+          "totals": {
+            "parent/learned": {
+              "own": 487,
+              "correct": 1841,
+              "correct_id": 358,
+              "extras": 3513,
+              "own_id": 88
+            },
+            "parent/pattern_legacy": {
+              "own": 487,
+              "correct": 1841,
+              "correct_id": 953,
+              "extras": 3513,
+              "own_id": 292
+            },
+            "parent/pattern_learned": {
+              "own": 487,
+              "correct": 1841,
+              "correct_id": 616,
+              "extras": 3513,
+              "own_id": 201
+            },
+            "absolute_chart/learned": {
+              "own": 490,
+              "correct": 1836,
+              "correct_id": 359,
+              "extras": 3518,
+              "own_id": 98
+            },
+            "absolute_chart/pattern_legacy": {
+              "own": 490,
+              "correct": 1836,
+              "correct_id": 950,
+              "extras": 3518,
+              "own_id": 296
+            },
+            "absolute_chart/pattern_learned": {
+              "own": 490,
+              "correct": 1836,
+              "correct_id": 613,
+              "extras": 3518,
+              "own_id": 205
+            },
+            "anchored_chart/learned": {
+              "own": 510,
+              "correct": 1865,
+              "correct_id": 365,
+              "extras": 3489,
+              "own_id": 98
+            },
+            "anchored_chart/pattern_legacy": {
+              "own": 510,
+              "correct": 1865,
+              "correct_id": 978,
+              "extras": 3489,
+              "own_id": 315
+            },
+            "anchored_chart/pattern_learned": {
+              "own": 510,
+              "correct": 1865,
+              "correct_id": 641,
+              "extras": 3489,
+              "own_id": 224
+            },
+            "normal_only/learned": {
+              "own": 489,
+              "correct": 1848,
+              "correct_id": 361,
+              "extras": 3506,
+              "own_id": 93
+            },
+            "normal_only/pattern_legacy": {
+              "own": 489,
+              "correct": 1848,
+              "correct_id": 961,
+              "extras": 3506,
+              "own_id": 294
+            },
+            "normal_only/pattern_learned": {
+              "own": 489,
+              "correct": 1848,
+              "correct_id": 624,
+              "extras": 3506,
+              "own_id": 203
+            }
+          }
+        }
+      }
+    },
+    "fresh_ruler": {
+      "path": "ruler/fresh-16/summary.json",
+      "sha256": "fe12e8fb260e4baeb35344e21fe4a844935ec103810997d246026913c26e4a68",
+      "provenance": {
+        "panel_sha256": "7892dad9da056e8c21afa7290b2c4f3cccd2d925da952c17b0bb465e4138f4cc",
+        "cache_sha256": "5310a6e81279e9d682e7677c18f56d8568dd0ae420ff89c722c82b23ab31779e",
+        "atlas_sha256": "49b477fbfe5f2171c2529e3ffe1722f09fee5a094de2b6b99831512b8601c950",
+        "atlas_index_sha256": "f33529ac90984827e82bf8720d8bd122e11f1386fb6c49a70379437a3c4c54a2",
+        "camera_sha256": "64794783a96493ebab27b5a8f170bc9615778e5cdd2b9c92ac099f6da2578c54",
+        "baseline_sha256": "be56fc5b7698c44c0f3e5329cb382dc513f45aa1ae8be92c106bfdb1a9709810",
+        "calibration_sha256": "83df5b031a6940fbada27cf967ee63170b94f710977cdb665e1ca99d71981c33",
+        "experiment_sha256": "8b48ad5b0026480a8a299df53446ec2cca6cecab629552ed841c7e9a76dda3a3",
+        "pattern_sha256": "78b77841ba14751b3e9ac376ade6864a81200dbe6e7d74a0bcae1df41c8e5189",
+        "local_sha256": "aad004309f7f4d5760cc2a2c56b685140ff41704c3ade859f84bf2f97b497532",
+        "fit_sha256": "e9a61164ddc1024ca535bfb65849b75fe7f6fe95353e6db813e5dfd693986c75",
+        "scoring_code_sha256": "e92137dde86c536fedb096fea05bc02f9f6d2b091be1c1530aca86bc922071f8",
+        "device": "cpu",
+        "python": "3.13.5",
+        "numpy": "2.2.6",
+        "torch": "2.11.0+cu128",
+        "source_receipt_sha256": "1705dbafec9f16e1f78d0b7e87d519fd917ce671b278bd00900baa5255904728",
+        "prior_scores_sha256": "96425c3c40861464de589dcbaad5a9c9ce22871e74a2269054c3cb2d55157438"
+      },
+      "groups": {
+        "all": {
+          "frames": 16,
+          "charts": 72,
+          "fit_reasons": {
+            "verified": 29,
+            "ambiguous phase on the same sprite": 1,
+            "no single textured sprite supports both spatial folds": 38,
+            "ambiguous whole-sprite pitch": 3,
+            "weak grayscale and edge agreement": 1
+          },
+          "pitch": {
+            "incumbent": {
+              "charts": 72,
+              "harmonics": {
+                "1.0": 38,
+                "None": 34
+              },
+              "pitch_good": 37,
+              "phase_evaluable": 40,
+              "pitch_phase_good": 37
+            },
+            "pattern_top": {
+              "charts": 34,
+              "harmonics": {
+                "1.0": 29,
+                "None": 5
+              },
+              "pitch_good": 29,
+              "phase_evaluable": 31,
+              "pitch_phase_good": 29
+            },
+            "effective": {
+              "charts": 72,
+              "harmonics": {
+                "1.0": 38,
+                "None": 34
+              },
+              "pitch_good": 37,
+              "phase_evaluable": 40,
+              "pitch_phase_good": 37
+            }
+          },
+          "source_used": {
+            "incumbent_used": {
+              "charts": 13,
+              "pitch_good": 13,
+              "pitch_phase_good": 13,
+              "frames": 7
+            },
+            "pattern_used": {
+              "charts": 13,
+              "pitch_good": 13,
+              "pitch_phase_good": 13,
+              "frames": 7
+            },
+            "ranking_used": {
+              "charts": 13,
+              "pitch_good": 13,
+              "pitch_phase_good": 13,
+              "frames": 7
+            }
+          },
+          "available": {
+            "incumbent_good_chart_frames": 13,
+            "incumbent_good_chart_frames_after_gate": 7,
+            "oracle_pitch_good": 39,
+            "oracle_pitch_phase_good": 37
+          },
+          "placement": {
+            "ordinary": {
+              "wide_affine": {
+                "correct": 2598,
+                "correct_id": 235,
+                "own": 623,
+                "own_id": 64,
+                "missing": 1742,
+                "extras": 9803,
+                "placement_f1": 0.3103757242697569,
+                "typed_f1": 0.028074786452422198
+              },
+              "wide_ruler": {
+                "correct": 2731,
+                "correct_id": 273,
+                "own": 807,
+                "own_id": 134,
+                "missing": 1609,
+                "extras": 8832,
+                "placement_f1": 0.34345720933157264,
+                "typed_f1": 0.03433314468968119
+              },
+              "wide_multiplier": {
+                "correct": 2717,
+                "correct_id": 243,
+                "own": 855,
+                "own_id": 122,
+                "missing": 1623,
+                "extras": 9122,
+                "placement_f1": 0.3358674825390939,
+                "typed_f1": 0.030038939365844612
+              },
+              "verified_pattern_multiplier": {
+                "correct": 2717,
+                "correct_id": 243,
+                "own": 855,
+                "own_id": 122,
+                "missing": 1623,
+                "extras": 9121,
+                "placement_f1": 0.33588824329336137,
+                "typed_f1": 0.030040796142910126
+              },
+              "verified_ruler_selection": {
+                "correct": 2717,
+                "correct_id": 243,
+                "own": 855,
+                "own_id": 122,
+                "missing": 1623,
+                "extras": 9122,
+                "placement_f1": 0.3358674825390939,
+                "typed_f1": 0.030038939365844612
+              },
+              "abstention_local_multiplier": {
+                "correct": 2717,
+                "correct_id": 243,
+                "own": 855,
+                "own_id": 122,
+                "missing": 1623,
+                "extras": 9122,
+                "placement_f1": 0.3358674825390939,
+                "typed_f1": 0.030038939365844612
+              },
+              "abstention_global_multiplier": {
+                "correct": 2717,
+                "correct_id": 243,
+                "own": 855,
+                "own_id": 122,
+                "missing": 1623,
+                "extras": 9122,
+                "placement_f1": 0.3358674825390939,
+                "typed_f1": 0.030038939365844612
+              }
+            },
+            "common_count": {
+              "wide_affine": {
+                "correct": 2514,
+                "correct_id": 231,
+                "own": 605,
+                "own_id": 64,
+                "missing": 1826,
+                "extras": 8833,
+                "placement_f1": 0.32052017594186266,
+                "typed_f1": 0.029451137884872823
+              },
+              "wide_ruler": {
+                "correct": 2714,
+                "correct_id": 273,
+                "own": 803,
+                "own_id": 134,
+                "missing": 1626,
+                "extras": 8633,
+                "placement_f1": 0.3460189966214063,
+                "typed_f1": 0.03480589022757698
+              },
+              "wide_multiplier": {
+                "correct": 2682,
+                "correct_id": 242,
+                "own": 844,
+                "own_id": 122,
+                "missing": 1658,
+                "extras": 8665,
+                "placement_f1": 0.3419391853126793,
+                "typed_f1": 0.03085357302224772
+              },
+              "verified_pattern_multiplier": {
+                "correct": 2682,
+                "correct_id": 242,
+                "own": 844,
+                "own_id": 122,
+                "missing": 1658,
+                "extras": 8665,
+                "placement_f1": 0.3419391853126793,
+                "typed_f1": 0.03085357302224772
+              },
+              "verified_ruler_selection": {
+                "correct": 2682,
+                "correct_id": 242,
+                "own": 844,
+                "own_id": 122,
+                "missing": 1658,
+                "extras": 8665,
+                "placement_f1": 0.3419391853126793,
+                "typed_f1": 0.03085357302224772
+              },
+              "abstention_local_multiplier": {
+                "correct": 2682,
+                "correct_id": 242,
+                "own": 844,
+                "own_id": 122,
+                "missing": 1658,
+                "extras": 8665,
+                "placement_f1": 0.3419391853126793,
+                "typed_f1": 0.03085357302224772
+              },
+              "abstention_global_multiplier": {
+                "correct": 2682,
+                "correct_id": 242,
+                "own": 844,
+                "own_id": 122,
+                "missing": 1658,
+                "extras": 8665,
+                "placement_f1": 0.3419391853126793,
+                "typed_f1": 0.03085357302224772
+              }
+            },
+            "affine_shift": {
+              "wide_affine": {
+                "correct": 2598,
+                "correct_id": 235,
+                "own": 623,
+                "own_id": 64,
+                "missing": 1742,
+                "extras": 9803,
+                "placement_f1": 0.3103757242697569,
+                "typed_f1": 0.028074786452422198
+              },
+              "wide_ruler": {
+                "correct": 1955,
+                "correct_id": 183,
+                "own": 293,
+                "own_id": 32,
+                "missing": 2385,
+                "extras": 9608,
+                "placement_f1": 0.24586555995724077,
+                "typed_f1": 0.023014525561214864
+              },
+              "wide_multiplier": {
+                "correct": 2305,
+                "correct_id": 211,
+                "own": 383,
+                "own_id": 56,
+                "missing": 2035,
+                "extras": 9534,
+                "placement_f1": 0.28493726435502814,
+                "typed_f1": 0.026083194264169603
+              },
+              "verified_pattern_multiplier": {
+                "correct": 2305,
+                "correct_id": 211,
+                "own": 383,
+                "own_id": 56,
+                "missing": 2035,
+                "extras": 9533,
+                "placement_f1": 0.2849548769934479,
+                "typed_f1": 0.026084806527382865
+              },
+              "verified_ruler_selection": {
+                "correct": 2305,
+                "correct_id": 211,
+                "own": 383,
+                "own_id": 56,
+                "missing": 2035,
+                "extras": 9534,
+                "placement_f1": 0.28493726435502814,
+                "typed_f1": 0.026083194264169603
+              },
+              "abstention_local_multiplier": {
+                "correct": 2305,
+                "correct_id": 211,
+                "own": 383,
+                "own_id": 56,
+                "missing": 2035,
+                "extras": 9534,
+                "placement_f1": 0.28493726435502814,
+                "typed_f1": 0.026083194264169603
+              },
+              "abstention_global_multiplier": {
+                "correct": 2305,
+                "correct_id": 211,
+                "own": 383,
+                "own_id": 56,
+                "missing": 2035,
+                "extras": 9534,
+                "placement_f1": 0.28493726435502814,
+                "typed_f1": 0.026083194264169603
+              }
+            }
+          },
+          "local": {
+            "applied": 0,
+            "reasons": {
+              "incumbent did not hit the global shift bound": 16
+            },
+            "applied_only": {},
+            "depth_on_applied": {},
+            "reference_best_alternative": {
+              "frames": {
+                "wide_multiplier": 16
+              },
+              "scores": {
+                "correct": 2717,
+                "correct_id": 243,
+                "own": 855,
+                "own_id": 122,
+                "missing": 1623,
+                "extras": 9122,
+                "placement_f1": 0.3358674825390939,
+                "typed_f1": 0.030038939365844612
+              },
+              "choices": {}
+            }
+          }
+        },
+        "fit_family_disjoint": {
+          "frames": 16,
+          "charts": 72,
+          "fit_reasons": {
+            "verified": 29,
+            "ambiguous phase on the same sprite": 1,
+            "no single textured sprite supports both spatial folds": 38,
+            "ambiguous whole-sprite pitch": 3,
+            "weak grayscale and edge agreement": 1
+          },
+          "pitch": {
+            "incumbent": {
+              "charts": 72,
+              "harmonics": {
+                "1.0": 38,
+                "None": 34
+              },
+              "pitch_good": 37,
+              "phase_evaluable": 40,
+              "pitch_phase_good": 37
+            },
+            "pattern_top": {
+              "charts": 34,
+              "harmonics": {
+                "1.0": 29,
+                "None": 5
+              },
+              "pitch_good": 29,
+              "phase_evaluable": 31,
+              "pitch_phase_good": 29
+            },
+            "effective": {
+              "charts": 72,
+              "harmonics": {
+                "1.0": 38,
+                "None": 34
+              },
+              "pitch_good": 37,
+              "phase_evaluable": 40,
+              "pitch_phase_good": 37
+            }
+          },
+          "source_used": {
+            "incumbent_used": {
+              "charts": 13,
+              "pitch_good": 13,
+              "pitch_phase_good": 13,
+              "frames": 7
+            },
+            "pattern_used": {
+              "charts": 13,
+              "pitch_good": 13,
+              "pitch_phase_good": 13,
+              "frames": 7
+            },
+            "ranking_used": {
+              "charts": 13,
+              "pitch_good": 13,
+              "pitch_phase_good": 13,
+              "frames": 7
+            }
+          },
+          "available": {
+            "incumbent_good_chart_frames": 13,
+            "incumbent_good_chart_frames_after_gate": 7,
+            "oracle_pitch_good": 39,
+            "oracle_pitch_phase_good": 37
+          },
+          "placement": {
+            "ordinary": {
+              "wide_affine": {
+                "correct": 2598,
+                "correct_id": 235,
+                "own": 623,
+                "own_id": 64,
+                "missing": 1742,
+                "extras": 9803,
+                "placement_f1": 0.3103757242697569,
+                "typed_f1": 0.028074786452422198
+              },
+              "wide_ruler": {
+                "correct": 2731,
+                "correct_id": 273,
+                "own": 807,
+                "own_id": 134,
+                "missing": 1609,
+                "extras": 8832,
+                "placement_f1": 0.34345720933157264,
+                "typed_f1": 0.03433314468968119
+              },
+              "wide_multiplier": {
+                "correct": 2717,
+                "correct_id": 243,
+                "own": 855,
+                "own_id": 122,
+                "missing": 1623,
+                "extras": 9122,
+                "placement_f1": 0.3358674825390939,
+                "typed_f1": 0.030038939365844612
+              },
+              "verified_pattern_multiplier": {
+                "correct": 2717,
+                "correct_id": 243,
+                "own": 855,
+                "own_id": 122,
+                "missing": 1623,
+                "extras": 9121,
+                "placement_f1": 0.33588824329336137,
+                "typed_f1": 0.030040796142910126
+              },
+              "verified_ruler_selection": {
+                "correct": 2717,
+                "correct_id": 243,
+                "own": 855,
+                "own_id": 122,
+                "missing": 1623,
+                "extras": 9122,
+                "placement_f1": 0.3358674825390939,
+                "typed_f1": 0.030038939365844612
+              },
+              "abstention_local_multiplier": {
+                "correct": 2717,
+                "correct_id": 243,
+                "own": 855,
+                "own_id": 122,
+                "missing": 1623,
+                "extras": 9122,
+                "placement_f1": 0.3358674825390939,
+                "typed_f1": 0.030038939365844612
+              },
+              "abstention_global_multiplier": {
+                "correct": 2717,
+                "correct_id": 243,
+                "own": 855,
+                "own_id": 122,
+                "missing": 1623,
+                "extras": 9122,
+                "placement_f1": 0.3358674825390939,
+                "typed_f1": 0.030038939365844612
+              }
+            },
+            "common_count": {
+              "wide_affine": {
+                "correct": 2514,
+                "correct_id": 231,
+                "own": 605,
+                "own_id": 64,
+                "missing": 1826,
+                "extras": 8833,
+                "placement_f1": 0.32052017594186266,
+                "typed_f1": 0.029451137884872823
+              },
+              "wide_ruler": {
+                "correct": 2714,
+                "correct_id": 273,
+                "own": 803,
+                "own_id": 134,
+                "missing": 1626,
+                "extras": 8633,
+                "placement_f1": 0.3460189966214063,
+                "typed_f1": 0.03480589022757698
+              },
+              "wide_multiplier": {
+                "correct": 2682,
+                "correct_id": 242,
+                "own": 844,
+                "own_id": 122,
+                "missing": 1658,
+                "extras": 8665,
+                "placement_f1": 0.3419391853126793,
+                "typed_f1": 0.03085357302224772
+              },
+              "verified_pattern_multiplier": {
+                "correct": 2682,
+                "correct_id": 242,
+                "own": 844,
+                "own_id": 122,
+                "missing": 1658,
+                "extras": 8665,
+                "placement_f1": 0.3419391853126793,
+                "typed_f1": 0.03085357302224772
+              },
+              "verified_ruler_selection": {
+                "correct": 2682,
+                "correct_id": 242,
+                "own": 844,
+                "own_id": 122,
+                "missing": 1658,
+                "extras": 8665,
+                "placement_f1": 0.3419391853126793,
+                "typed_f1": 0.03085357302224772
+              },
+              "abstention_local_multiplier": {
+                "correct": 2682,
+                "correct_id": 242,
+                "own": 844,
+                "own_id": 122,
+                "missing": 1658,
+                "extras": 8665,
+                "placement_f1": 0.3419391853126793,
+                "typed_f1": 0.03085357302224772
+              },
+              "abstention_global_multiplier": {
+                "correct": 2682,
+                "correct_id": 242,
+                "own": 844,
+                "own_id": 122,
+                "missing": 1658,
+                "extras": 8665,
+                "placement_f1": 0.3419391853126793,
+                "typed_f1": 0.03085357302224772
+              }
+            },
+            "affine_shift": {
+              "wide_affine": {
+                "correct": 2598,
+                "correct_id": 235,
+                "own": 623,
+                "own_id": 64,
+                "missing": 1742,
+                "extras": 9803,
+                "placement_f1": 0.3103757242697569,
+                "typed_f1": 0.028074786452422198
+              },
+              "wide_ruler": {
+                "correct": 1955,
+                "correct_id": 183,
+                "own": 293,
+                "own_id": 32,
+                "missing": 2385,
+                "extras": 9608,
+                "placement_f1": 0.24586555995724077,
+                "typed_f1": 0.023014525561214864
+              },
+              "wide_multiplier": {
+                "correct": 2305,
+                "correct_id": 211,
+                "own": 383,
+                "own_id": 56,
+                "missing": 2035,
+                "extras": 9534,
+                "placement_f1": 0.28493726435502814,
+                "typed_f1": 0.026083194264169603
+              },
+              "verified_pattern_multiplier": {
+                "correct": 2305,
+                "correct_id": 211,
+                "own": 383,
+                "own_id": 56,
+                "missing": 2035,
+                "extras": 9533,
+                "placement_f1": 0.2849548769934479,
+                "typed_f1": 0.026084806527382865
+              },
+              "verified_ruler_selection": {
+                "correct": 2305,
+                "correct_id": 211,
+                "own": 383,
+                "own_id": 56,
+                "missing": 2035,
+                "extras": 9534,
+                "placement_f1": 0.28493726435502814,
+                "typed_f1": 0.026083194264169603
+              },
+              "abstention_local_multiplier": {
+                "correct": 2305,
+                "correct_id": 211,
+                "own": 383,
+                "own_id": 56,
+                "missing": 2035,
+                "extras": 9534,
+                "placement_f1": 0.28493726435502814,
+                "typed_f1": 0.026083194264169603
+              },
+              "abstention_global_multiplier": {
+                "correct": 2305,
+                "correct_id": 211,
+                "own": 383,
+                "own_id": 56,
+                "missing": 2035,
+                "extras": 9534,
+                "placement_f1": 0.28493726435502814,
+                "typed_f1": 0.026083194264169603
+              }
+            }
+          },
+          "local": {
+            "applied": 0,
+            "reasons": {
+              "incumbent did not hit the global shift bound": 16
+            },
+            "applied_only": {},
+            "depth_on_applied": {},
+            "reference_best_alternative": {
+              "frames": {
+                "wide_multiplier": 16
+              },
+              "scores": {
+                "correct": 2717,
+                "correct_id": 243,
+                "own": 855,
+                "own_id": 122,
+                "missing": 1623,
+                "extras": 9122,
+                "placement_f1": 0.3358674825390939,
+                "typed_f1": 0.030038939365844612
+              },
+              "choices": {}
+            }
+          }
+        }
+      }
+    },
+    "active_frontal_scale": {
+      "path": "scale-combined/scores.json",
+      "sha256": "7cbb8d0636a54598354f83d7ac3529410718332b740aaa0841436a59fd492e02",
+      "totals": {
+        "standalone/incumbent/learned": {
+          "correct": 168,
+          "correct_id": 12,
+          "own": 12,
+          "own_id": 1,
+          "extras": 859
+        },
+        "old_shift/incumbent/learned": {
+          "correct": 168,
+          "correct_id": 12,
+          "own": 12,
+          "own_id": 1,
+          "extras": 859
+        },
+        "standalone/incumbent/chart_pattern_legacy": {
+          "correct": 168,
+          "correct_id": 80,
+          "own": 12,
+          "own_id": 6,
+          "extras": 859
+        },
+        "old_shift/incumbent/chart_pattern_legacy": {
+          "correct": 168,
+          "correct_id": 80,
+          "own": 12,
+          "own_id": 6,
+          "extras": 859
+        },
+        "standalone/incumbent/chart_pattern_learned": {
+          "correct": 168,
+          "correct_id": 66,
+          "own": 12,
+          "own_id": 3,
+          "extras": 859
+        },
+        "old_shift/incumbent/chart_pattern_learned": {
+          "correct": 168,
+          "correct_id": 66,
+          "own": 12,
+          "own_id": 3,
+          "extras": 859
+        },
+        "standalone/global_fallback/learned": {
+          "correct": 438,
+          "correct_id": 91,
+          "own": 183,
+          "own_id": 30,
+          "extras": 589
+        },
+        "old_shift/global_fallback/learned": {
+          "correct": 160,
+          "extras": 867,
+          "correct_id": 6
+        },
+        "standalone/global_fallback/chart_pattern_legacy": {
+          "correct": 438,
+          "correct_id": 187,
+          "own": 183,
+          "own_id": 89,
+          "extras": 589
+        },
+        "old_shift/global_fallback/chart_pattern_legacy": {
+          "correct": 160,
+          "extras": 867,
+          "correct_id": 35
+        },
+        "standalone/global_fallback/chart_pattern_learned": {
+          "correct": 438,
+          "correct_id": 162,
+          "own": 183,
+          "own_id": 71,
+          "extras": 589
+        },
+        "old_shift/global_fallback/chart_pattern_learned": {
+          "correct": 160,
+          "extras": 867,
+          "correct_id": 14
+        }
+      },
+      "visible": 687,
+      "budget": 1027
+    },
+    "active_angle_scale": {
+      "path": "scale-combined-trigger-angle/scores.json",
+      "sha256": "8f3c5f4510c051708e3e86f7c3ca8fddc99cce748a748d6f66cb83dc227f3eed",
+      "totals": {
+        "standalone/incumbent/learned": {
+          "correct": 137,
+          "correct_id": 32,
+          "extras": 659,
+          "own": 3,
+          "own_id": 1
+        },
+        "old_shift/incumbent/learned": {
+          "correct": 137,
+          "correct_id": 32,
+          "extras": 659,
+          "own": 3,
+          "own_id": 1
+        },
+        "standalone/incumbent/chart_pattern_legacy": {
+          "correct": 137,
+          "correct_id": 36,
+          "extras": 659,
+          "own": 3,
+          "own_id": 1
+        },
+        "old_shift/incumbent/chart_pattern_legacy": {
+          "correct": 137,
+          "correct_id": 36,
+          "extras": 659,
+          "own": 3,
+          "own_id": 1
+        },
+        "standalone/incumbent/chart_pattern_learned": {
+          "correct": 137,
+          "correct_id": 45,
+          "extras": 659,
+          "own": 3,
+          "own_id": 1
+        },
+        "old_shift/incumbent/chart_pattern_learned": {
+          "correct": 137,
+          "correct_id": 45,
+          "extras": 659,
+          "own": 3,
+          "own_id": 1
+        },
+        "standalone/global_fallback/learned": {
+          "correct": 339,
+          "correct_id": 42,
+          "own": 123,
+          "own_id": 14,
+          "extras": 457
+        },
+        "old_shift/global_fallback/learned": {
+          "correct": 83,
+          "correct_id": 23,
+          "extras": 713
+        },
+        "standalone/global_fallback/chart_pattern_legacy": {
+          "correct": 339,
+          "correct_id": 128,
+          "own": 123,
+          "own_id": 49,
+          "extras": 457
+        },
+        "old_shift/global_fallback/chart_pattern_legacy": {
+          "correct": 83,
+          "correct_id": 39,
+          "extras": 713
+        },
+        "standalone/global_fallback/chart_pattern_learned": {
+          "correct": 339,
+          "correct_id": 112,
+          "own": 123,
+          "own_id": 45,
+          "extras": 457
+        },
+        "old_shift/global_fallback/chart_pattern_learned": {
+          "correct": 83,
+          "correct_id": 42,
+          "extras": 713
+        }
+      },
+      "visible": 650,
+      "budget": 796
+    }
+  },
+  "flat_pattern_retrospective": {
+    "path": "flat-guard-retrospective/scores.json",
+    "sha256": "4d39393eee73b1b0dbc302d8a688c1905a1147845796949c647e250ae2160e07",
+    "policy": "Prespecified source rule: on the existing chart's full crop of luma standard deviation below 0.035, use the same closed grayscale/edge rank instead of the current chroma fallback. Otherwise leave the combined scorer unchanged. All atlas arms share the legacy local RGB fallback outside charts.",
+    "panel_sha256": "7892dad9da056e8c21afa7290b2c4f3cccd2d925da952c17b0bb465e4138f4cc",
+    "groups": {
+      "positions": {
+        "sample": 2522,
+        "learned": 224,
+        "rgb": 528,
+        "pattern": 585,
+        "pattern_then_chroma": 525,
+        "flat_pattern": 601,
+        "guard_gain": 85,
+        "guard_loss": 9
+      },
+      "photographed": {
+        "sample": 816,
+        "learned": 119,
+        "rgb": 233,
+        "pattern": 252,
+        "pattern_then_chroma": 212,
+        "flat_pattern": 256,
+        "guard_gain": 49,
+        "guard_loss": 5
+      },
+      "photographed/no_chart": {
+        "sample": 533,
+        "learned": 57,
+        "rgb": 44,
+        "pattern": 44,
+        "pattern_then_chroma": 44,
+        "flat_pattern": 44,
+        "guard_gain": 0,
+        "guard_loss": 0
+      },
+      "photographed/textured": {
+        "sample": 194,
+        "learned": 51,
+        "rgb": 130,
+        "pattern": 143,
+        "pattern_then_chroma": 147,
+        "flat_pattern": 147,
+        "guard_gain": 0,
+        "guard_loss": 0
+      },
+      "photographed/chart": {
+        "sample": 283,
+        "learned": 62,
+        "rgb": 189,
+        "pattern": 208,
+        "pattern_then_chroma": 168,
+        "flat_pattern": 212,
+        "guard_gain": 49,
+        "guard_loss": 5
+      },
+      "photographed/flat": {
+        "sample": 89,
+        "learned": 11,
+        "rgb": 59,
+        "pattern": 65,
+        "pattern_then_chroma": 21,
+        "flat_pattern": 65,
+        "guard_gain": 49,
+        "guard_loss": 5
+      }
+    }
+  },
+  "flat_pattern_confirmation": {
+    "path": "flat-guard-confirmation/scores.json",
+    "sha256": "01c876057982290c3483a179b779b0610f1f1116c126ea103ef07a321183fee3",
+    "policy": "Prespecified source rule: on the existing chart's full crop of luma standard deviation below 0.035, use the same closed grayscale/edge rank instead of the current chroma fallback. Otherwise leave the combined scorer unchanged. All atlas arms share the legacy local RGB fallback outside charts.",
+    "panel_sha256": "964ab7b1ff581e1dab854fe29885bf1295caaf08fff5e64ea2669c849958e7ef",
+    "source_sha256": "0ecc83f88d9a03e14036246e132fd53ca85c6d5d77443c30636757f9f4ec7c6c",
+    "reference_sha256": "03f172da46612f5b075d1be311f31f8bce9ce3fcea1578f92460b4e08c0f0d7e",
+    "groups": {
+      "positions": {
+        "sample": 2111,
+        "learned": 533,
+        "rgb": 620,
+        "pattern": 800,
+        "pattern_then_chroma": 700,
+        "flat_pattern": 810,
+        "guard_gain": 122,
+        "guard_loss": 12
+      },
+      "photographed": {
+        "sample": 513,
+        "learned": 161,
+        "rgb": 125,
+        "pattern": 207,
+        "pattern_then_chroma": 167,
+        "flat_pattern": 210,
+        "guard_gain": 43,
+        "guard_loss": 0
+      },
+      "photographed/textured": {
+        "sample": 108,
+        "learned": 44,
+        "rgb": 51,
+        "pattern": 81,
+        "pattern_then_chroma": 84,
+        "flat_pattern": 84,
+        "guard_gain": 0,
+        "guard_loss": 0
+      },
+      "photographed/chart": {
+        "sample": 192,
+        "learned": 75,
+        "rgb": 55,
+        "pattern": 137,
+        "pattern_then_chroma": 97,
+        "flat_pattern": 140,
+        "guard_gain": 43,
+        "guard_loss": 0
+      },
+      "photographed/no_chart": {
+        "sample": 321,
+        "learned": 86,
+        "rgb": 70,
+        "pattern": 70,
+        "pattern_then_chroma": 70,
+        "flat_pattern": 70,
+        "guard_gain": 0,
+        "guard_loss": 0
+      },
+      "photographed/flat": {
+        "sample": 84,
+        "learned": 31,
+        "rgb": 4,
+        "pattern": 56,
+        "pattern_then_chroma": 13,
+        "flat_pattern": 56,
+        "guard_gain": 43,
+        "guard_loss": 0
+      }
+    },
+    "frames": [
+      {
+        "id": "cantilever-balcony-02-v1-p1-near-frontal-noon",
+        "family": "cantilever-balcony",
+        "visible": 226,
+        "outputs": 656,
+        "counts": {
+          "positions": {
+            "sample": 149,
+            "learned": 2,
+            "rgb": 2,
+            "pattern": 2,
+            "pattern_then_chroma": 4,
+            "flat_pattern": 4,
+            "guard_gain": 0,
+            "guard_loss": 0
+          },
+          "photographed": {
+            "sample": 18,
+            "learned": 0,
+            "rgb": 0,
+            "pattern": 0,
+            "pattern_then_chroma": 1,
+            "flat_pattern": 1,
+            "guard_gain": 0,
+            "guard_loss": 0
+          },
+          "photographed/textured": {
+            "sample": 2,
+            "learned": 0,
+            "rgb": 0,
+            "pattern": 0,
+            "pattern_then_chroma": 1,
+            "flat_pattern": 1,
+            "guard_gain": 0,
+            "guard_loss": 0
+          },
+          "photographed/chart": {
+            "sample": 2,
+            "learned": 0,
+            "rgb": 0,
+            "pattern": 0,
+            "pattern_then_chroma": 1,
+            "flat_pattern": 1,
+            "guard_gain": 0,
+            "guard_loss": 0
+          },
+          "photographed/no_chart": {
+            "sample": 16,
+            "learned": 0,
+            "rgb": 0,
+            "pattern": 0,
+            "pattern_then_chroma": 0,
+            "flat_pattern": 0,
+            "guard_gain": 0,
+            "guard_loss": 0
+          }
+        },
+        "changed_photographed_ids": {}
+      },
+      {
+        "id": "corner-pavilion-19-v0-p0-near-frontal-noon",
+        "family": "corner-pavilion",
+        "visible": 261,
+        "outputs": 575,
+        "counts": {
+          "positions": {
+            "sample": 87,
+            "learned": 21,
+            "rgb": 26,
+            "pattern": 26,
+            "pattern_then_chroma": 26,
+            "flat_pattern": 26,
+            "guard_gain": 0,
+            "guard_loss": 0
+          },
+          "photographed": {
+            "sample": 21,
+            "learned": 1,
+            "rgb": 4,
+            "pattern": 4,
+            "pattern_then_chroma": 4,
+            "flat_pattern": 4,
+            "guard_gain": 0,
+            "guard_loss": 0
+          },
+          "photographed/no_chart": {
+            "sample": 17,
+            "learned": 0,
+            "rgb": 0,
+            "pattern": 0,
+            "pattern_then_chroma": 0,
+            "flat_pattern": 0,
+            "guard_gain": 0,
+            "guard_loss": 0
+          },
+          "photographed/flat": {
+            "sample": 4,
+            "learned": 1,
+            "rgb": 4,
+            "pattern": 4,
+            "pattern_then_chroma": 4,
+            "flat_pattern": 4,
+            "guard_gain": 0,
+            "guard_loss": 0
+          },
+          "photographed/chart": {
+            "sample": 4,
+            "learned": 1,
+            "rgb": 4,
+            "pattern": 4,
+            "pattern_then_chroma": 4,
+            "flat_pattern": 4,
+            "guard_gain": 0,
+            "guard_loss": 0
+          }
+        },
+        "changed_photographed_ids": {}
+      },
+      {
+        "id": "covered-bridge-00-v0-p1-near-frontal-noon",
+        "family": "covered-bridge",
+        "visible": 107,
+        "outputs": 374,
+        "counts": {
+          "positions": {
+            "sample": 66,
+            "learned": 0,
+            "rgb": 0,
+            "pattern": 4,
+            "pattern_then_chroma": 4,
+            "flat_pattern": 4,
+            "guard_gain": 0,
+            "guard_loss": 0
+          },
+          "photographed": {
+            "sample": 12,
+            "learned": 0,
+            "rgb": 0,
+            "pattern": 1,
+            "pattern_then_chroma": 1,
+            "flat_pattern": 1,
+            "guard_gain": 0,
+            "guard_loss": 0
+          },
+          "photographed/no_chart": {
+            "sample": 11,
+            "learned": 0,
+            "rgb": 0,
+            "pattern": 0,
+            "pattern_then_chroma": 0,
+            "flat_pattern": 0,
+            "guard_gain": 0,
+            "guard_loss": 0
+          },
+          "photographed/textured": {
+            "sample": 1,
+            "learned": 0,
+            "rgb": 0,
+            "pattern": 1,
+            "pattern_then_chroma": 1,
+            "flat_pattern": 1,
+            "guard_gain": 0,
+            "guard_loss": 0
+          },
+          "photographed/chart": {
+            "sample": 1,
+            "learned": 0,
+            "rgb": 0,
+            "pattern": 1,
+            "pattern_then_chroma": 1,
+            "flat_pattern": 1,
+            "guard_gain": 0,
+            "guard_loss": 0
+          }
+        },
+        "changed_photographed_ids": {}
+      },
+      {
+        "id": "cross-gable-02-v1-p1-near-frontal-noon",
+        "family": "cross-gable",
+        "visible": 364,
+        "outputs": 727,
+        "counts": {
+          "positions": {
+            "sample": 158,
+            "learned": 42,
+            "rgb": 52,
+            "pattern": 84,
+            "pattern_then_chroma": 72,
+            "flat_pattern": 84,
+            "guard_gain": 22,
+            "guard_loss": 10
+          },
+          "photographed": {
+            "sample": 28,
+            "learned": 9,
+            "rgb": 0,
+            "pattern": 12,
+            "pattern_then_chroma": 10,
+            "flat_pattern": 12,
+            "guard_gain": 2,
+            "guard_loss": 0
+          },
+          "photographed/no_chart": {
+            "sample": 15,
+            "learned": 6,
+            "rgb": 0,
+            "pattern": 0,
+            "pattern_then_chroma": 0,
+            "flat_pattern": 0,
+            "guard_gain": 0,
+            "guard_loss": 0
+          },
+          "photographed/textured": {
+            "sample": 10,
+            "learned": 1,
+            "rgb": 0,
+            "pattern": 10,
+            "pattern_then_chroma": 10,
+            "flat_pattern": 10,
+            "guard_gain": 0,
+            "guard_loss": 0
+          },
+          "photographed/chart": {
+            "sample": 13,
+            "learned": 3,
+            "rgb": 0,
+            "pattern": 12,
+            "pattern_then_chroma": 10,
+            "flat_pattern": 12,
+            "guard_gain": 2,
+            "guard_loss": 0
+          },
+          "photographed/flat": {
+            "sample": 3,
+            "learned": 2,
+            "rgb": 0,
+            "pattern": 2,
+            "pattern_then_chroma": 0,
+            "flat_pattern": 2,
+            "guard_gain": 2,
+            "guard_loss": 0
+          }
+        },
+        "changed_photographed_ids": {
+          "gained": {
+            "minecraft:polished_deepslate": 2
+          }
+        }
+      },
+      {
+        "id": "hip-roof-13-v0-p0-near-frontal-noon",
+        "family": "hip-roof",
+        "visible": 293,
+        "outputs": 536,
+        "counts": {
+          "positions": {
+            "sample": 151,
+            "learned": 27,
+            "rgb": 40,
+            "pattern": 101,
+            "pattern_then_chroma": 52,
+            "flat_pattern": 101,
+            "guard_gain": 49,
+            "guard_loss": 0
+          },
+          "photographed": {
+            "sample": 46,
+            "learned": 11,
+            "rgb": 1,
+            "pattern": 35,
+            "pattern_then_chroma": 6,
+            "flat_pattern": 35,
+            "guard_gain": 29,
+            "guard_loss": 0
+          },
+          "photographed/textured": {
+            "sample": 5,
+            "learned": 0,
+            "rgb": 0,
+            "pattern": 5,
+            "pattern_then_chroma": 5,
+            "flat_pattern": 5,
+            "guard_gain": 0,
+            "guard_loss": 0
+          },
+          "photographed/chart": {
+            "sample": 38,
+            "learned": 10,
+            "rgb": 0,
+            "pattern": 34,
+            "pattern_then_chroma": 5,
+            "flat_pattern": 34,
+            "guard_gain": 29,
+            "guard_loss": 0
+          },
+          "photographed/no_chart": {
+            "sample": 8,
+            "learned": 1,
+            "rgb": 1,
+            "pattern": 1,
+            "pattern_then_chroma": 1,
+            "flat_pattern": 1,
+            "guard_gain": 0,
+            "guard_loss": 0
+          },
+          "photographed/flat": {
+            "sample": 33,
+            "learned": 10,
+            "rgb": 0,
+            "pattern": 29,
+            "pattern_then_chroma": 0,
+            "flat_pattern": 29,
+            "guard_gain": 29,
+            "guard_loss": 0
+          }
+        },
+        "changed_photographed_ids": {
+          "gained": {
+            "minecraft:polished_deepslate": 29
+          }
+        }
+      },
+      {
+        "id": "log-cabin-stoop-04-v1-p0-near-frontal-noon",
+        "family": "log-cabin-stoop",
+        "visible": 367,
+        "outputs": 711,
+        "counts": {
+          "positions": {
+            "sample": 244,
+            "learned": 40,
+            "rgb": 102,
+            "pattern": 120,
+            "pattern_then_chroma": 119,
+            "flat_pattern": 120,
+            "guard_gain": 3,
+            "guard_loss": 2
+          },
+          "photographed": {
+            "sample": 67,
+            "learned": 14,
+            "rgb": 17,
+            "pattern": 30,
+            "pattern_then_chroma": 30,
+            "flat_pattern": 30,
+            "guard_gain": 0,
+            "guard_loss": 0
+          },
+          "photographed/no_chart": {
+            "sample": 36,
+            "learned": 4,
+            "rgb": 17,
+            "pattern": 17,
+            "pattern_then_chroma": 17,
+            "flat_pattern": 17,
+            "guard_gain": 0,
+            "guard_loss": 0
+          },
+          "photographed/textured": {
+            "sample": 13,
+            "learned": 10,
+            "rgb": 0,
+            "pattern": 13,
+            "pattern_then_chroma": 13,
+            "flat_pattern": 13,
+            "guard_gain": 0,
+            "guard_loss": 0
+          },
+          "photographed/chart": {
+            "sample": 31,
+            "learned": 10,
+            "rgb": 0,
+            "pattern": 13,
+            "pattern_then_chroma": 13,
+            "flat_pattern": 13,
+            "guard_gain": 0,
+            "guard_loss": 0
+          },
+          "photographed/flat": {
+            "sample": 18,
+            "learned": 0,
+            "rgb": 0,
+            "pattern": 0,
+            "pattern_then_chroma": 0,
+            "flat_pattern": 0,
+            "guard_gain": 0,
+            "guard_loss": 0
+          }
+        },
+        "changed_photographed_ids": {}
+      },
+      {
+        "id": "market-court-11-v1-p0-near-frontal-noon",
+        "family": "market-court",
+        "visible": 135,
+        "outputs": 496,
+        "counts": {
+          "positions": {
+            "sample": 57,
+            "learned": 12,
+            "rgb": 10,
+            "pattern": 10,
+            "pattern_then_chroma": 10,
+            "flat_pattern": 10,
+            "guard_gain": 0,
+            "guard_loss": 0
+          },
+          "photographed": {
+            "sample": 16,
+            "learned": 8,
+            "rgb": 4,
+            "pattern": 4,
+            "pattern_then_chroma": 4,
+            "flat_pattern": 4,
+            "guard_gain": 0,
+            "guard_loss": 0
+          },
+          "photographed/no_chart": {
+            "sample": 13,
+            "learned": 8,
+            "rgb": 4,
+            "pattern": 4,
+            "pattern_then_chroma": 4,
+            "flat_pattern": 4,
+            "guard_gain": 0,
+            "guard_loss": 0
+          },
+          "photographed/textured": {
+            "sample": 3,
+            "learned": 0,
+            "rgb": 0,
+            "pattern": 0,
+            "pattern_then_chroma": 0,
+            "flat_pattern": 0,
+            "guard_gain": 0,
+            "guard_loss": 0
+          },
+          "photographed/chart": {
+            "sample": 3,
+            "learned": 0,
+            "rgb": 0,
+            "pattern": 0,
+            "pattern_then_chroma": 0,
+            "flat_pattern": 0,
+            "guard_gain": 0,
+            "guard_loss": 0
+          }
+        },
+        "changed_photographed_ids": {}
+      },
+      {
+        "id": "offset-piers-09-v0-p0-near-frontal-noon",
+        "family": "offset-piers",
+        "visible": 223,
+        "outputs": 549,
+        "counts": {
+          "positions": {
+            "sample": 119,
+            "learned": 0,
+            "rgb": 14,
+            "pattern": 18,
+            "pattern_then_chroma": 19,
+            "flat_pattern": 24,
+            "guard_gain": 5,
+            "guard_loss": 0
+          },
+          "photographed": {
+            "sample": 24,
+            "learned": 0,
+            "rgb": 5,
+            "pattern": 7,
+            "pattern_then_chroma": 6,
+            "flat_pattern": 8,
+            "guard_gain": 2,
+            "guard_loss": 0
+          },
+          "photographed/textured": {
+            "sample": 9,
+            "learned": 0,
+            "rgb": 4,
+            "pattern": 4,
+            "pattern_then_chroma": 5,
+            "flat_pattern": 5,
+            "guard_gain": 0,
+            "guard_loss": 0
+          },
+          "photographed/chart": {
+            "sample": 11,
+            "learned": 0,
+            "rgb": 4,
+            "pattern": 6,
+            "pattern_then_chroma": 5,
+            "flat_pattern": 7,
+            "guard_gain": 2,
+            "guard_loss": 0
+          },
+          "photographed/no_chart": {
+            "sample": 13,
+            "learned": 0,
+            "rgb": 1,
+            "pattern": 1,
+            "pattern_then_chroma": 1,
+            "flat_pattern": 1,
+            "guard_gain": 0,
+            "guard_loss": 0
+          },
+          "photographed/flat": {
+            "sample": 2,
+            "learned": 0,
+            "rgb": 0,
+            "pattern": 2,
+            "pattern_then_chroma": 0,
+            "flat_pattern": 2,
+            "guard_gain": 2,
+            "guard_loss": 0
+          }
+        },
+        "changed_photographed_ids": {
+          "gained": {
+            "minecraft:smooth_stone": 2
+          }
+        }
+      },
+      {
+        "id": "offset-span-06-v0-p0-near-frontal-noon",
+        "family": "offset-span",
+        "visible": 61,
+        "outputs": 416,
+        "counts": {
+          "positions": {
+            "sample": 31,
+            "learned": 6,
+            "rgb": 18,
+            "pattern": 18,
+            "pattern_then_chroma": 18,
+            "flat_pattern": 18,
+            "guard_gain": 0,
+            "guard_loss": 0
+          },
+          "photographed": {
+            "sample": 1,
+            "learned": 0,
+            "rgb": 0,
+            "pattern": 0,
+            "pattern_then_chroma": 0,
+            "flat_pattern": 0,
+            "guard_gain": 0,
+            "guard_loss": 0
+          },
+          "photographed/no_chart": {
+            "sample": 1,
+            "learned": 0,
+            "rgb": 0,
+            "pattern": 0,
+            "pattern_then_chroma": 0,
+            "flat_pattern": 0,
+            "guard_gain": 0,
+            "guard_loss": 0
+          }
+        },
+        "changed_photographed_ids": {}
+      },
+      {
+        "id": "open-belfry-14-v0-p0-near-frontal-noon",
+        "family": "open-belfry",
+        "visible": 394,
+        "outputs": 320,
+        "counts": {
+          "positions": {
+            "sample": 83,
+            "learned": 56,
+            "rgb": 57,
+            "pattern": 57,
+            "pattern_then_chroma": 57,
+            "flat_pattern": 57,
+            "guard_gain": 0,
+            "guard_loss": 0
+          },
+          "photographed": {
+            "sample": 2,
+            "learned": 0,
+            "rgb": 0,
+            "pattern": 0,
+            "pattern_then_chroma": 0,
+            "flat_pattern": 0,
+            "guard_gain": 0,
+            "guard_loss": 0
+          },
+          "photographed/no_chart": {
+            "sample": 2,
+            "learned": 0,
+            "rgb": 0,
+            "pattern": 0,
+            "pattern_then_chroma": 0,
+            "flat_pattern": 0,
+            "guard_gain": 0,
+            "guard_loss": 0
+          }
+        },
+        "changed_photographed_ids": {}
+      },
+      {
+        "id": "recessed-loggia-19-v0-p1-near-frontal-noon",
+        "family": "recessed-loggia",
+        "visible": 427,
+        "outputs": 896,
+        "counts": {
+          "positions": {
+            "sample": 281,
+            "learned": 20,
+            "rgb": 8,
+            "pattern": 8,
+            "pattern_then_chroma": 7,
+            "flat_pattern": 8,
+            "guard_gain": 1,
+            "guard_loss": 0
+          },
+          "photographed": {
+            "sample": 76,
+            "learned": 4,
+            "rgb": 2,
+            "pattern": 2,
+            "pattern_then_chroma": 2,
+            "flat_pattern": 2,
+            "guard_gain": 0,
+            "guard_loss": 0
+          },
+          "photographed/no_chart": {
+            "sample": 76,
+            "learned": 4,
+            "rgb": 2,
+            "pattern": 2,
+            "pattern_then_chroma": 2,
+            "flat_pattern": 2,
+            "guard_gain": 0,
+            "guard_loss": 0
+          }
+        },
+        "changed_photographed_ids": {}
+      },
+      {
+        "id": "screen-wall-10-v0-p0-near-frontal-noon",
+        "family": "screen-wall",
+        "visible": 405,
+        "outputs": 776,
+        "counts": {
+          "positions": {
+            "sample": 231,
+            "learned": 130,
+            "rgb": 151,
+            "pattern": 168,
+            "pattern_then_chroma": 168,
+            "flat_pattern": 168,
+            "guard_gain": 0,
+            "guard_loss": 0
+          },
+          "photographed": {
+            "sample": 101,
+            "learned": 59,
+            "rgb": 66,
+            "pattern": 76,
+            "pattern_then_chroma": 76,
+            "flat_pattern": 76,
+            "guard_gain": 0,
+            "guard_loss": 0
+          },
+          "photographed/no_chart": {
+            "sample": 49,
+            "learned": 35,
+            "rgb": 34,
+            "pattern": 34,
+            "pattern_then_chroma": 34,
+            "flat_pattern": 34,
+            "guard_gain": 0,
+            "guard_loss": 0
+          },
+          "photographed/textured": {
+            "sample": 43,
+            "learned": 19,
+            "rgb": 32,
+            "pattern": 33,
+            "pattern_then_chroma": 33,
+            "flat_pattern": 33,
+            "guard_gain": 0,
+            "guard_loss": 0
+          },
+          "photographed/chart": {
+            "sample": 52,
+            "learned": 24,
+            "rgb": 32,
+            "pattern": 42,
+            "pattern_then_chroma": 42,
+            "flat_pattern": 42,
+            "guard_gain": 0,
+            "guard_loss": 0
+          },
+          "photographed/flat": {
+            "sample": 9,
+            "learned": 5,
+            "rgb": 0,
+            "pattern": 9,
+            "pattern_then_chroma": 9,
+            "flat_pattern": 9,
+            "guard_gain": 0,
+            "guard_loss": 0
+          }
+        },
+        "changed_photographed_ids": {}
+      },
+      {
+        "id": "split-doorway-00-v0-p0-near-frontal-noon",
+        "family": "split-doorway",
+        "visible": 188,
+        "outputs": 595,
+        "counts": {
+          "positions": {
+            "sample": 87,
+            "learned": 22,
+            "rgb": 37,
+            "pattern": 39,
+            "pattern_then_chroma": 39,
+            "flat_pattern": 39,
+            "guard_gain": 0,
+            "guard_loss": 0
+          },
+          "photographed": {
+            "sample": 4,
+            "learned": 0,
+            "rgb": 2,
+            "pattern": 2,
+            "pattern_then_chroma": 2,
+            "flat_pattern": 2,
+            "guard_gain": 0,
+            "guard_loss": 0
+          },
+          "photographed/textured": {
+            "sample": 2,
+            "learned": 0,
+            "rgb": 2,
+            "pattern": 2,
+            "pattern_then_chroma": 2,
+            "flat_pattern": 2,
+            "guard_gain": 0,
+            "guard_loss": 0
+          },
+          "photographed/chart": {
+            "sample": 2,
+            "learned": 0,
+            "rgb": 2,
+            "pattern": 2,
+            "pattern_then_chroma": 2,
+            "flat_pattern": 2,
+            "guard_gain": 0,
+            "guard_loss": 0
+          },
+          "photographed/no_chart": {
+            "sample": 2,
+            "learned": 0,
+            "rgb": 0,
+            "pattern": 0,
+            "pattern_then_chroma": 0,
+            "flat_pattern": 0,
+            "guard_gain": 0,
+            "guard_loss": 0
+          }
+        },
+        "changed_photographed_ids": {}
+      },
+      {
+        "id": "staggered-monuments-14-v0-p0-near-frontal-noon",
+        "family": "staggered-monuments",
+        "visible": 77,
+        "outputs": 163,
+        "counts": {
+          "positions": {
+            "sample": 32,
+            "learned": 9,
+            "rgb": 5,
+            "pattern": 5,
+            "pattern_then_chroma": 5,
+            "flat_pattern": 5,
+            "guard_gain": 0,
+            "guard_loss": 0
+          },
+          "photographed": {
+            "sample": 15,
+            "learned": 7,
+            "rgb": 3,
+            "pattern": 3,
+            "pattern_then_chroma": 3,
+            "flat_pattern": 3,
+            "guard_gain": 0,
+            "guard_loss": 0
+          },
+          "photographed/no_chart": {
+            "sample": 12,
+            "learned": 5,
+            "rgb": 0,
+            "pattern": 0,
+            "pattern_then_chroma": 0,
+            "flat_pattern": 0,
+            "guard_gain": 0,
+            "guard_loss": 0
+          },
+          "photographed/textured": {
+            "sample": 3,
+            "learned": 2,
+            "rgb": 3,
+            "pattern": 3,
+            "pattern_then_chroma": 3,
+            "flat_pattern": 3,
+            "guard_gain": 0,
+            "guard_loss": 0
+          },
+          "photographed/chart": {
+            "sample": 3,
+            "learned": 2,
+            "rgb": 3,
+            "pattern": 3,
+            "pattern_then_chroma": 3,
+            "flat_pattern": 3,
+            "guard_gain": 0,
+            "guard_loss": 0
+          }
+        },
+        "changed_photographed_ids": {}
+      },
+      {
+        "id": "staggered-pavilions-16-v0-p1-near-frontal-noon",
+        "family": "staggered-pavilions",
+        "visible": 687,
+        "outputs": 924,
+        "counts": {
+          "positions": {
+            "sample": 281,
+            "learned": 129,
+            "rgb": 60,
+            "pattern": 102,
+            "pattern_then_chroma": 62,
+            "flat_pattern": 104,
+            "guard_gain": 42,
+            "guard_loss": 0
+          },
+          "photographed": {
+            "sample": 78,
+            "learned": 48,
+            "rgb": 19,
+            "pattern": 29,
+            "pattern_then_chroma": 20,
+            "flat_pattern": 30,
+            "guard_gain": 10,
+            "guard_loss": 0
+          },
+          "photographed/no_chart": {
+            "sample": 46,
+            "learned": 23,
+            "rgb": 9,
+            "pattern": 9,
+            "pattern_then_chroma": 9,
+            "flat_pattern": 9,
+            "guard_gain": 0,
+            "guard_loss": 0
+          },
+          "photographed/textured": {
+            "sample": 17,
+            "learned": 12,
+            "rgb": 10,
+            "pattern": 10,
+            "pattern_then_chroma": 11,
+            "flat_pattern": 11,
+            "guard_gain": 0,
+            "guard_loss": 0
+          },
+          "photographed/chart": {
+            "sample": 32,
+            "learned": 25,
+            "rgb": 10,
+            "pattern": 20,
+            "pattern_then_chroma": 11,
+            "flat_pattern": 21,
+            "guard_gain": 10,
+            "guard_loss": 0
+          },
+          "photographed/flat": {
+            "sample": 15,
+            "learned": 13,
+            "rgb": 0,
+            "pattern": 10,
+            "pattern_then_chroma": 0,
+            "flat_pattern": 10,
+            "guard_gain": 10,
+            "guard_loss": 0
+          }
+        },
+        "changed_photographed_ids": {
+          "gained": {
+            "minecraft:sandstone": 10
+          }
+        }
+      },
+      {
+        "id": "zigzag-wall-01-v1-p0-near-frontal-noon",
+        "family": "zigzag-wall",
+        "visible": 113,
+        "outputs": 293,
+        "counts": {
+          "positions": {
+            "sample": 54,
+            "learned": 17,
+            "rgb": 38,
+            "pattern": 38,
+            "pattern_then_chroma": 38,
+            "flat_pattern": 38,
+            "guard_gain": 0,
+            "guard_loss": 0
+          },
+          "photographed": {
+            "sample": 4,
+            "learned": 0,
+            "rgb": 2,
+            "pattern": 2,
+            "pattern_then_chroma": 2,
+            "flat_pattern": 2,
+            "guard_gain": 0,
+            "guard_loss": 0
+          },
+          "photographed/no_chart": {
+            "sample": 4,
+            "learned": 0,
+            "rgb": 2,
+            "pattern": 2,
+            "pattern_then_chroma": 2,
+            "flat_pattern": 2,
+            "guard_gain": 0,
+            "guard_loss": 0
+          }
+        },
+        "changed_photographed_ids": {}
+      }
+    ]
+  }
+}

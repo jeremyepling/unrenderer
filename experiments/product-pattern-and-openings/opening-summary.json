@@ -1,0 +1,744 @@
+{
+  "policy": "Exact parent translations and per-frame ceil(80% of parent natural output) for every filter and scoring-side oracle. Parent natural count shown for context. Coordinates, IDs and evidence patches are unmodified.",
+  "frontal": {
+    "frames": 36,
+    "all": {
+      "parent": {
+        "outputs": 22868,
+        "visible": 10087,
+        "correct": 6234,
+        "correct_id": 1399,
+        "own": 1498,
+        "own_id": 409,
+        "extras": 16634,
+        "missing": 3853,
+        "position_f1": 0.3783340919435594,
+        "position_id_f1": 0.08490365650128964
+      },
+      "support": {
+        "outputs": 18311,
+        "visible": 10087,
+        "correct": 5820,
+        "correct_id": 1331,
+        "own": 1396,
+        "own_id": 392,
+        "extras": 12491,
+        "missing": 4267,
+        "position_f1": 0.40988802028311855,
+        "position_id_f1": 0.09373899570392281
+      },
+      "adjacency": {
+        "outputs": 18311,
+        "visible": 10087,
+        "correct": 5847,
+        "correct_id": 1337,
+        "own": 1408,
+        "own_id": 395,
+        "extras": 12464,
+        "missing": 4240,
+        "position_f1": 0.41178956264525673,
+        "position_id_f1": 0.09416156067328685
+      },
+      "depth_soft": {
+        "outputs": 18311,
+        "visible": 10087,
+        "correct": 5861,
+        "correct_id": 1341,
+        "own": 1412,
+        "own_id": 396,
+        "extras": 12450,
+        "missing": 4226,
+        "position_f1": 0.4127755475737728,
+        "position_id_f1": 0.09444327065286288
+      },
+      "depth_priority": {
+        "outputs": 18311,
+        "visible": 10087,
+        "correct": 5863,
+        "correct_id": 1340,
+        "own": 1412,
+        "own_id": 396,
+        "extras": 12448,
+        "missing": 4224,
+        "position_f1": 0.4129164025635608,
+        "position_id_f1": 0.09437284315796887
+      },
+      "oracle_exact": {
+        "outputs": 18311,
+        "visible": 10087,
+        "correct": 6234,
+        "correct_id": 1399,
+        "own": 1498,
+        "own_id": 409,
+        "extras": 12077,
+        "missing": 3853,
+        "position_f1": 0.4390450031692373,
+        "position_id_f1": 0.09852806535671527
+      }
+    },
+    "checkpoint_fit_disjoint_frames": 11,
+    "checkpoint_fit_disjoint": {
+      "parent": {
+        "outputs": 6688,
+        "visible": 3393,
+        "correct": 1975,
+        "correct_id": 372,
+        "own": 524,
+        "own_id": 89,
+        "extras": 4713,
+        "missing": 1418,
+        "position_f1": 0.39182620771748833,
+        "position_id_f1": 0.07380220216248388
+      },
+      "support": {
+        "outputs": 5354,
+        "visible": 3393,
+        "correct": 1836,
+        "correct_id": 357,
+        "own": 480,
+        "own_id": 87,
+        "extras": 3518,
+        "missing": 1557,
+        "position_f1": 0.41980107465416716,
+        "position_id_f1": 0.08162798673831027
+      },
+      "adjacency": {
+        "outputs": 5354,
+        "visible": 3393,
+        "correct": 1841,
+        "correct_id": 358,
+        "own": 487,
+        "own_id": 88,
+        "extras": 3513,
+        "missing": 1552,
+        "position_f1": 0.42094432376814905,
+        "position_id_f1": 0.08185663656110667
+      },
+      "depth_soft": {
+        "outputs": 5354,
+        "visible": 3393,
+        "correct": 1846,
+        "correct_id": 359,
+        "own": 489,
+        "own_id": 88,
+        "extras": 3508,
+        "missing": 1547,
+        "position_f1": 0.422087572882131,
+        "position_id_f1": 0.08208528638390306
+      },
+      "depth_priority": {
+        "outputs": 5354,
+        "visible": 3393,
+        "correct": 1846,
+        "correct_id": 359,
+        "own": 487,
+        "own_id": 88,
+        "extras": 3508,
+        "missing": 1547,
+        "position_f1": 0.422087572882131,
+        "position_id_f1": 0.08208528638390306
+      },
+      "oracle_exact": {
+        "outputs": 5354,
+        "visible": 3393,
+        "correct": 1975,
+        "correct_id": 372,
+        "own": 524,
+        "own_id": 89,
+        "extras": 3379,
+        "missing": 1418,
+        "position_f1": 0.45158340002286496,
+        "position_id_f1": 0.08505773408025609
+      }
+    }
+  },
+  "paired_angle": {
+    "frames": 8,
+    "ordinary": {
+      "parent": {
+        "outputs": 4678,
+        "visible": 2419,
+        "correct": 1391,
+        "correct_id": 474,
+        "own": 216,
+        "own_id": 61,
+        "extras": 3287,
+        "missing": 1028,
+        "position_f1": 0.39199661828941806,
+        "position_id_f1": 0.13357756798647316
+      },
+      "support": {
+        "outputs": 3745,
+        "visible": 2419,
+        "correct": 1263,
+        "correct_id": 452,
+        "own": 198,
+        "own_id": 59,
+        "extras": 2482,
+        "missing": 1156,
+        "position_f1": 0.4097988319273199,
+        "position_id_f1": 0.14665801427644387
+      },
+      "adjacency": {
+        "outputs": 3745,
+        "visible": 2419,
+        "correct": 1262,
+        "correct_id": 451,
+        "own": 198,
+        "own_id": 59,
+        "extras": 2483,
+        "missing": 1157,
+        "position_f1": 0.40947436729396497,
+        "position_id_f1": 0.1463335496430889
+      },
+      "depth_soft": {
+        "outputs": 3745,
+        "visible": 2419,
+        "correct": 1265,
+        "correct_id": 453,
+        "own": 198,
+        "own_id": 59,
+        "extras": 2480,
+        "missing": 1154,
+        "position_f1": 0.41044776119402987,
+        "position_id_f1": 0.14698247890979882
+      },
+      "depth_priority": {
+        "outputs": 3745,
+        "visible": 2419,
+        "correct": 1266,
+        "correct_id": 453,
+        "own": 198,
+        "own_id": 59,
+        "extras": 2479,
+        "missing": 1153,
+        "position_f1": 0.4107722258273848,
+        "position_id_f1": 0.14698247890979882
+      }
+    }
+  },
+  "paired_lighting": {
+    "frames": 8,
+    "ordinary": {
+      "parent": {
+        "outputs": 5092,
+        "visible": 2418,
+        "correct": 1386,
+        "correct_id": 291,
+        "own": 379,
+        "own_id": 84,
+        "extras": 3706,
+        "missing": 1032,
+        "position_f1": 0.36910785619174435,
+        "position_id_f1": 0.07749667110519308
+      },
+      "support": {
+        "outputs": 4077,
+        "visible": 2418,
+        "correct": 1286,
+        "correct_id": 278,
+        "own": 349,
+        "own_id": 81,
+        "extras": 2791,
+        "missing": 1132,
+        "position_f1": 0.3959969207082371,
+        "position_id_f1": 0.08560431100846805
+      },
+      "adjacency": {
+        "outputs": 4077,
+        "visible": 2418,
+        "correct": 1296,
+        "correct_id": 280,
+        "own": 354,
+        "own_id": 81,
+        "extras": 2781,
+        "missing": 1122,
+        "position_f1": 0.3990762124711316,
+        "position_id_f1": 0.08622016936104696
+      },
+      "depth_soft": {
+        "outputs": 4077,
+        "visible": 2418,
+        "correct": 1297,
+        "correct_id": 280,
+        "own": 354,
+        "own_id": 81,
+        "extras": 2780,
+        "missing": 1121,
+        "position_f1": 0.3993841416474211,
+        "position_id_f1": 0.08622016936104696
+      },
+      "depth_priority": {
+        "outputs": 4077,
+        "visible": 2418,
+        "correct": 1299,
+        "correct_id": 281,
+        "own": 354,
+        "own_id": 81,
+        "extras": 2778,
+        "missing": 1119,
+        "position_f1": 0.4,
+        "position_id_f1": 0.08652809853733641
+      }
+    }
+  },
+  "exploratory": {
+    "sky_frontal": {
+      "sky_soft": {
+        "outputs": 18311,
+        "visible": 10087,
+        "correct": 5853,
+        "correct_id": 1338,
+        "own": 1409,
+        "own_id": 395,
+        "extras": 12458,
+        "missing": 4234,
+        "position_f1": 0.4122121276146207,
+        "position_id_f1": 0.09423198816818086
+      },
+      "aperture_soft": {
+        "outputs": 18311,
+        "visible": 10087,
+        "correct": 5848,
+        "correct_id": 1337,
+        "own": 1408,
+        "own_id": 395,
+        "extras": 12463,
+        "missing": 4239,
+        "position_f1": 0.41185999014015073,
+        "position_id_f1": 0.09416156067328685
+      },
+      "sky_depth_soft": {
+        "outputs": 18311,
+        "visible": 10087,
+        "correct": 5869,
+        "correct_id": 1341,
+        "own": 1413,
+        "own_id": 396,
+        "extras": 12442,
+        "missing": 4218,
+        "position_f1": 0.4133389675329249,
+        "position_id_f1": 0.09444327065286288
+      },
+      "aperture_depth_soft": {
+        "outputs": 18311,
+        "visible": 10087,
+        "correct": 5861,
+        "correct_id": 1341,
+        "own": 1412,
+        "own_id": 396,
+        "extras": 12450,
+        "missing": 4226,
+        "position_f1": 0.4127755475737728,
+        "position_id_f1": 0.09444327065286288
+      }
+    },
+    "sky_fit_disjoint": {
+      "sky_depth_soft": {
+        "outputs": 5354,
+        "visible": 3393,
+        "correct": 1846,
+        "correct_id": 359,
+        "own": 489,
+        "own_id": 88,
+        "extras": 3508,
+        "missing": 1547,
+        "position_f1": 0.422087572882131,
+        "position_id_f1": 0.08208528638390306
+      }
+    },
+    "sky_angles": {
+      "sky_depth_soft": {
+        "outputs": 3745,
+        "visible": 2419,
+        "correct": 1266,
+        "correct_id": 453,
+        "own": 198,
+        "own_id": 59,
+        "extras": 2479,
+        "missing": 1153,
+        "position_f1": 0.4107722258273848,
+        "position_id_f1": 0.14698247890979882
+      }
+    },
+    "chart_fit_pass": {
+      "full_frontal": 4,
+      "normal_only_frontal": 2,
+      "full_angle": 0,
+      "normal_only_angle": 0
+    },
+    "chart_full_frontal": {
+      "projection_depth_soft": {
+        "outputs": 18311,
+        "visible": 10087,
+        "correct": 5860,
+        "correct_id": 1341,
+        "own": 1412,
+        "own_id": 396,
+        "extras": 12451,
+        "missing": 4227,
+        "position_f1": 0.4127051200788788,
+        "position_id_f1": 0.09444327065286288
+      },
+      "projection_sky_depth_soft": {
+        "outputs": 18311,
+        "visible": 10087,
+        "correct": 5869,
+        "correct_id": 1342,
+        "own": 1414,
+        "own_id": 397,
+        "extras": 12442,
+        "missing": 4218,
+        "position_f1": 0.4133389675329249,
+        "position_id_f1": 0.09451369814775688
+      },
+      "projection_chart_depth_soft": {
+        "outputs": 18311,
+        "visible": 10087,
+        "correct": 5860,
+        "correct_id": 1341,
+        "own": 1412,
+        "own_id": 396,
+        "extras": 12451,
+        "missing": 4227,
+        "position_f1": 0.4127051200788788,
+        "position_id_f1": 0.09444327065286288
+      }
+    },
+    "chart_normal_frontal": {
+      "projection_depth_soft": {
+        "outputs": 18311,
+        "visible": 10087,
+        "correct": 5859,
+        "correct_id": 1340,
+        "own": 1412,
+        "own_id": 396,
+        "extras": 12452,
+        "missing": 4228,
+        "position_f1": 0.4126346925839848,
+        "position_id_f1": 0.09437284315796887
+      },
+      "projection_sky_depth_soft": {
+        "outputs": 18311,
+        "visible": 10087,
+        "correct": 5868,
+        "correct_id": 1340,
+        "own": 1414,
+        "own_id": 396,
+        "extras": 12443,
+        "missing": 4219,
+        "position_f1": 0.4132685400380309,
+        "position_id_f1": 0.09437284315796887
+      },
+      "projection_chart_depth_soft": {
+        "outputs": 18311,
+        "visible": 10087,
+        "correct": 5859,
+        "correct_id": 1340,
+        "own": 1412,
+        "own_id": 396,
+        "extras": 12452,
+        "missing": 4228,
+        "position_f1": 0.4126346925839848,
+        "position_id_f1": 0.09437284315796887
+      }
+    }
+  },
+  "landmarks": {
+    "paired-colonnades-01-v1-p0-near-frontal-noon": {
+      "landmark_rays": {
+        "left narrow gap": {
+          "samples": 522,
+          "blocked": {
+            "parent": 522,
+            "support": 522,
+            "adjacency": 522,
+            "depth_soft": 522,
+            "depth_priority": 522
+          }
+        },
+        "right narrow gap": {
+          "samples": 812,
+          "blocked": {
+            "parent": 331,
+            "support": 259,
+            "adjacency": 133,
+            "depth_soft": 133,
+            "depth_priority": 205
+          }
+        }
+      },
+      "front_gaps": {
+        "gap 1": {
+          "reference_air": 12,
+          "filled": {
+            "parent": 0,
+            "support": 0,
+            "adjacency": 0,
+            "depth_soft": 0,
+            "depth_priority": 0
+          }
+        },
+        "gap 2": {
+          "reference_air": 12,
+          "filled": {
+            "parent": 8,
+            "support": 8,
+            "adjacency": 8,
+            "depth_soft": 8,
+            "depth_priority": 8
+          }
+        },
+        "gap 3": {
+          "reference_air": 12,
+          "filled": {
+            "parent": 7,
+            "support": 5,
+            "adjacency": 6,
+            "depth_soft": 6,
+            "depth_priority": 6
+          }
+        },
+        "gap 4": {
+          "reference_air": 12,
+          "filled": {
+            "parent": 0,
+            "support": 0,
+            "adjacency": 0,
+            "depth_soft": 0,
+            "depth_priority": 0
+          }
+        }
+      },
+      "pillars": {
+        "post 1": {
+          "reference_blocks": 7,
+          "retained": {
+            "parent": 7,
+            "support": 7,
+            "adjacency": 7,
+            "depth_soft": 7,
+            "depth_priority": 7
+          }
+        },
+        "post 2": {
+          "reference_blocks": 7,
+          "retained": {
+            "parent": 7,
+            "support": 7,
+            "adjacency": 7,
+            "depth_soft": 7,
+            "depth_priority": 7
+          }
+        },
+        "post 3": {
+          "reference_blocks": 7,
+          "retained": {
+            "parent": 0,
+            "support": 0,
+            "adjacency": 0,
+            "depth_soft": 0,
+            "depth_priority": 0
+          }
+        },
+        "post 4": {
+          "reference_blocks": 7,
+          "retained": {
+            "parent": 7,
+            "support": 7,
+            "adjacency": 7,
+            "depth_soft": 7,
+            "depth_priority": 7
+          }
+        },
+        "post 5": {
+          "reference_blocks": 7,
+          "retained": {
+            "parent": 7,
+            "support": 7,
+            "adjacency": 7,
+            "depth_soft": 7,
+            "depth_priority": 7
+          }
+        }
+      },
+      "oracle_blockers": {
+        "parent": 49,
+        "retained": 0
+      },
+      "oracle_exact_retained": 91,
+      "projection": {
+        "model_center_median_offset_px": 161.3261741035594,
+        "chart_normal_center_median_offset_px": 178.6148143116973,
+        "angle_difference_degrees": 4.868803974681936,
+        "sky_eligible_oracle_blockers": {
+          "model": 1,
+          "model_chart_normal": 0,
+          "capture": 8
+        }
+      }
+    },
+    "repeated-arcade-01-v1-p0-near-frontal-noon": {
+      "landmark_rays": {
+        "left doorway": {
+          "samples": 696,
+          "blocked": {
+            "parent": 568,
+            "support": 566,
+            "adjacency": 566,
+            "depth_soft": 566,
+            "depth_priority": 566
+          }
+        },
+        "right doorway": {
+          "samples": 1248,
+          "blocked": {
+            "parent": 555,
+            "support": 410,
+            "adjacency": 503,
+            "depth_soft": 503,
+            "depth_priority": 503
+          }
+        }
+      },
+      "front_gaps": {
+        "left doorway": {
+          "reference_air": 12,
+          "filled": {
+            "parent": 4,
+            "support": 4,
+            "adjacency": 4,
+            "depth_soft": 4,
+            "depth_priority": 4
+          }
+        },
+        "right doorway": {
+          "reference_air": 12,
+          "filled": {
+            "parent": 5,
+            "support": 4,
+            "adjacency": 5,
+            "depth_soft": 5,
+            "depth_priority": 5
+          }
+        }
+      },
+      "pillars": {
+        "center support": {
+          "reference_blocks": 3,
+          "retained": {
+            "parent": 3,
+            "support": 3,
+            "adjacency": 3,
+            "depth_soft": 3,
+            "depth_priority": 3
+          }
+        }
+      },
+      "oracle_blockers": {
+        "parent": 38,
+        "retained": 0
+      },
+      "oracle_exact_retained": 186,
+      "projection": {
+        "model_center_median_offset_px": 47.47555999911516,
+        "chart_normal_center_median_offset_px": 47.47555999911516,
+        "angle_difference_degrees": 2.3502506307450197,
+        "sky_eligible_oracle_blockers": {
+          "model": 0,
+          "model_chart_normal": 0,
+          "capture": 1
+        }
+      }
+    },
+    "split-doorway-03-v1-p0-near-frontal-noon": {
+      "landmark_rays": {
+        "left opening": {
+          "samples": 750,
+          "blocked": {
+            "parent": 472,
+            "support": 190,
+            "adjacency": 190,
+            "depth_soft": 106,
+            "depth_priority": 76
+          }
+        },
+        "right opening": {
+          "samples": 2356,
+          "blocked": {
+            "parent": 1455,
+            "support": 1316,
+            "adjacency": 1316,
+            "depth_soft": 1316,
+            "depth_priority": 1308
+          }
+        }
+      },
+      "front_gaps": {
+        "left opening": {
+          "reference_air": 24,
+          "filled": {
+            "parent": 8,
+            "support": 2,
+            "adjacency": 4,
+            "depth_soft": 2,
+            "depth_priority": 2
+          }
+        },
+        "right opening": {
+          "reference_air": 30,
+          "filled": {
+            "parent": 10,
+            "support": 7,
+            "adjacency": 8,
+            "depth_soft": 8,
+            "depth_priority": 8
+          }
+        }
+      },
+      "pillars": {
+        "pink center pillar": {
+          "reference_blocks": 8,
+          "retained": {
+            "parent": 8,
+            "support": 8,
+            "adjacency": 8,
+            "depth_soft": 8,
+            "depth_priority": 8
+          }
+        }
+      },
+      "oracle_blockers": {
+        "parent": 64,
+        "retained": 0
+      },
+      "oracle_exact_retained": 200,
+      "projection": {
+        "model_center_median_offset_px": 28.891110711857095,
+        "chart_normal_center_median_offset_px": 28.891110711857095,
+        "angle_difference_degrees": 1.7753287751384477,
+        "sky_eligible_oracle_blockers": {
+          "model": 0,
+          "model_chart_normal": 0,
+          "capture": 0
+        }
+      }
+    }
+  },
+  "private_artifact_root": "C:/code/minecraft/unrenderer/runs/product-pattern-and-openings-36/opening",
+  "artifact_sha256": {
+    "replay/source-receipt.json": "ff78b213486de167de5c74b7ed288daae8561b29c501feeff0f4f1725218b534",
+    "replay/scores.json": "2892a681b7fd28b1eab59bf70454b36d8d59c092f856c08688d9ce4cf2be85af",
+    "replay/landmark-scores.json": "986052056c05688aca2437aefb6ac92a2edb413b2bd1f4ad8004905fa0515162",
+    "replay/oracle_opening/scores.json": "ad0938099952c88092a36a0899ea965a517a125ddbab2a1938f62a1fd93a373d",
+    "replay/projection-audit.json": "87e01bad59b212f14e90ad27f12d1dbd42202f462c14ad5303f3eb9118338da3",
+    "angle/scores.json": "1d757ec41aff52a8190ed78f8b6000bbda74960992ea0b21e17b704ac8a9991e",
+    "lighting/scores.json": "a88902f3d3fac6e64aaaa4a42a567c549d3f029e5748f45089a845e561ffc501",
+    "sky/frontal/scores.json": "6aee95fb8001dea05e65b79016638c8ae6482a967ae9ce39f365fcac59bf18df",
+    "sky/angle/scores.json": "6bc3d90745feb955928b1b7cab9c32c3a5807fe44ec4aa4f4a3fc1423a9da363",
+    "chart/frontal/scores.json": "1b2e0e7d1721fdb98eff886815980653b07113228d82c954476bfb74e6782119",
+    "chart/angle/scores.json": "d49891267e1d7144fdfc6d635a6a8b25628e070fb254ba75e5fbde615578cead",
+    "chart-axis/frontal/scores.json": "fa045bb63a93d070df82403d81b4519dbdda150fe7c769c63e64ea7564bf0977",
+    "chart-axis/angle/scores.json": "31b1ae3598528201a086caf096bd5986350bfcfa6a54abb0e8058903c3dc3397"
+  }
+}

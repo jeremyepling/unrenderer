@@ -1,0 +1,303 @@
+{
+  "panels": [
+    {
+      "frame": "recessed-loggia-13-v0-p0-near-frontal-noon",
+      "relative_xyz": [
+        -2,
+        3,
+        0
+      ],
+      "exact_xyz": [
+        9600,
+        155,
+        16
+      ],
+      "evidence_xy": [
+        61,
+        55
+      ],
+      "chart": "mask-0",
+      "chart_uv": [
+        -1,
+        -9
+      ],
+      "source_quad": [
+        [
+          217.93978881835938,
+          203.8768768310547
+        ],
+        [
+          288.56951904296875,
+          203.1966552734375
+        ],
+        [
+          300.5459289550781,
+          270.9993591308594
+        ],
+        [
+          231.98214721679688,
+          272.1637878417969
+        ]
+      ],
+      "crop_index": 103,
+      "visible_block_id": "minecraft:terracotta",
+      "crop_own_fraction": 1.0,
+      "learned": "minecraft:spruce_planks",
+      "atlas": {
+        "rgb_common": {
+          "chosen": "minecraft:spruce_trapdoor",
+          "sprite": "minecraft:block/spruce_trapdoor",
+          "rotation": 6
+        },
+        "pattern": {
+          "chosen": "minecraft:orange_terracotta",
+          "sprite": "minecraft:block/orange_terracotta",
+          "rotation": 1
+        },
+        "chroma": {
+          "chosen": "minecraft:terracotta",
+          "sprite": "minecraft:block/terracotta",
+          "rotation": 6
+        },
+        "pattern_then_chroma": {
+          "chosen": "minecraft:terracotta",
+          "sprite": "minecraft:block/terracotta",
+          "rotation": 6
+        }
+      },
+      "panel": "appearance-gain-recessed-loggia-13-v0-p0-near-frontal-noon.jpg",
+      "kind": "Terracotta exact ID gained",
+      "chooser": {
+        "combo": "minecraft:terracotta",
+        "archive": "minecraft:podzol",
+        "by_method": "minecraft:terracotta",
+        "logistic": "minecraft:terracotta"
+      }
+    },
+    {
+      "frame": "log-cabin-stoop-09-v1-p1-near-frontal-noon",
+      "relative_xyz": [
+        15,
+        7,
+        -2
+      ],
+      "exact_xyz": [
+        6161,
+        149,
+        10
+      ],
+      "evidence_xy": [
+        249,
+        113
+      ],
+      "chart": "mask-1",
+      "chart_uv": [
+        3,
+        -1
+      ],
+      "source_quad": [
+        [
+          975.9305419921875,
+          483.9062805175781
+        ],
+        [
+          1011.4049682617188,
+          482.6958312988281
+        ],
+        [
+          1015.8731689453125,
+          448.36651611328125
+        ],
+        [
+          979.9388427734375,
+          449.47772216796875
+        ]
+      ],
+      "crop_index": 372,
+      "visible_block_id": "minecraft:oak_log",
+      "crop_own_fraction": 0.9791666666666666,
+      "learned": "minecraft:bricks",
+      "atlas": {
+        "rgb_common": {
+          "chosen": "minecraft:dark_oak_planks",
+          "sprite": "minecraft:block/dark_oak_planks",
+          "rotation": 0
+        },
+        "pattern": {
+          "chosen": "minecraft:white_concrete",
+          "sprite": "minecraft:block/white_concrete",
+          "rotation": 0
+        },
+        "chroma": {
+          "chosen": "minecraft:deepslate_tiles",
+          "sprite": "minecraft:block/deepslate_tiles",
+          "rotation": 4
+        },
+        "pattern_then_chroma": {
+          "chosen": "minecraft:deepslate_tiles",
+          "sprite": "minecraft:block/deepslate_tiles",
+          "rotation": 4
+        }
+      },
+      "panel": "appearance-loss-log-cabin-stoop-09-v1-p1-near-frontal-noon.jpg",
+      "kind": "Oak log exact ID lost",
+      "chooser": {
+        "combo": "minecraft:deepslate_tiles",
+        "archive": "minecraft:oak_log",
+        "by_method": "minecraft:oak_log",
+        "logistic": "minecraft:deepslate_tiles"
+      }
+    },
+    {
+      "frame": "log-cabin-stoop-09-v1-p1-near-frontal-noon",
+      "relative_xyz": [
+        -1,
+        12,
+        3
+      ],
+      "exact_xyz": [
+        6145,
+        154,
+        15
+      ],
+      "evidence_xy": [
+        64,
+        78
+      ],
+      "chart": "mask-0",
+      "chart_uv": [
+        0,
+        -1
+      ],
+      "source_quad": [
+        [
+          255.93179321289062,
+          363.41888427734375
+        ],
+        [
+          312.25799560546875,
+          362.2595520019531
+        ],
+        [
+          303.32281494140625,
+          308.41607666015625
+        ],
+        [
+          245.70726013183594,
+          309.3097839355469
+        ]
+      ],
+      "crop_index": 187,
+      "visible_block_id": "minecraft:oak_log",
+      "crop_own_fraction": 1.0,
+      "learned": "minecraft:spruce_planks",
+      "atlas": {
+        "rgb_common": {
+          "chosen": "minecraft:green_terracotta",
+          "sprite": "minecraft:block/green_terracotta",
+          "rotation": 0
+        },
+        "pattern": {
+          "chosen": "minecraft:orange_terracotta",
+          "sprite": "minecraft:block/orange_terracotta",
+          "rotation": 0
+        },
+        "chroma": {
+          "chosen": "minecraft:spruce_door",
+          "sprite": "minecraft:block/spruce_door_bottom",
+          "rotation": 0
+        },
+        "pattern_then_chroma": {
+          "chosen": "minecraft:waxed_exposed_cut_copper",
+          "sprite": "minecraft:block/exposed_cut_copper",
+          "rotation": 6
+        }
+      },
+      "panel": "retain-oov-log-cabin-stoop-09-v1-p1-near-frontal-noon.jpg",
+      "kind": "Archived oak log retained",
+      "chooser": {
+        "combo": "minecraft:waxed_exposed_cut_copper",
+        "archive": "minecraft:oak_log",
+        "by_method": "minecraft:oak_log",
+        "logistic": "minecraft:oak_log"
+      }
+    },
+    {
+      "frame": "corner-pavilion-00-v1-p1-near-frontal-noon",
+      "relative_xyz": [
+        -4,
+        -9,
+        -2
+      ],
+      "exact_xyz": [
+        3076,
+        148,
+        15
+      ],
+      "evidence_xy": [
+        202,
+        127
+      ],
+      "chart": "mask-1",
+      "chart_uv": [
+        3,
+        -5
+      ],
+      "source_quad": [
+        [
+          759.0103149414062,
+          543.9744262695312
+        ],
+        [
+          828.9412231445312,
+          541.0038452148438
+        ],
+        [
+          831.6376342773438,
+          474.0046691894531
+        ],
+        [
+          760.0269165039062,
+          476.47442626953125
+        ]
+      ],
+      "crop_index": 246,
+      "visible_block_id": "minecraft:waxed_weathered_cut_copper",
+      "crop_own_fraction": 1.0,
+      "learned": "minecraft:tuff",
+      "atlas": {
+        "rgb_common": {
+          "chosen": "minecraft:waxed_weathered_cut_copper",
+          "sprite": "minecraft:block/weathered_cut_copper",
+          "rotation": 0
+        },
+        "pattern": {
+          "chosen": "minecraft:waxed_weathered_cut_copper",
+          "sprite": "minecraft:block/weathered_cut_copper",
+          "rotation": 0
+        },
+        "chroma": {
+          "chosen": "minecraft:waxed_weathered_cut_copper",
+          "sprite": "minecraft:block/weathered_cut_copper",
+          "rotation": 0
+        },
+        "pattern_then_chroma": {
+          "chosen": "minecraft:waxed_weathered_cut_copper",
+          "sprite": "minecraft:block/weathered_cut_copper",
+          "rotation": 0
+        }
+      },
+      "panel": "wax-alias-corner-pavilion-00-v1-p1-near-frontal-noon.jpg",
+      "kind": "Copper faces with identical sprites",
+      "chooser": {
+        "combo": "minecraft:waxed_weathered_cut_copper",
+        "archive": "minecraft:weathered_cut_copper",
+        "by_method": "minecraft:weathered_cut_copper",
+        "logistic": "minecraft:waxed_weathered_cut_copper"
+      }
+    }
+  ],
+  "material_receipt_sha256": "38f7abe948198051ea866f06146583e751719bfe5b8390bf9ec1f0d6b9743849",
+  "chooser_receipt_sha256": "a65b7d6fe270e92c8225705b2f9eaa2b845e9d332e0cbfaaa35987d2ea66211b",
+  "alias_audit_sha256": "b724e1aa0229ab6820eba1f5c5e12d0a2cfc7adc91f9812893d407957e61b724"
+}

@@ -1,0 +1,12 @@
+{
+  "status": "Exploratory follow-up to the all-axis chart fit. Freeze before assessing this arm. Keep source chart cell matching and cube ordering settings fixed.",
+  "method": "Fit each world component only to observations whose chart normals snap to that axis. Use the median of fit-fold chart medians; corroborate it on the other cells of those charts. Abstain independently on untrusted components. The refinement moves the projection origin and metric depth coordinate, not the build coordinates.",
+  "min_chart_count": 3,
+  "min_independent_chart_fraction": 0.6666666666666666,
+  "max_heldout_median_disagreement_blocks": 0.75,
+  "min_shift_blocks": 0.35,
+  "max_shift_blocks": 8.0,
+  "min_validation_improvement_blocks": 0.15,
+  "min_validation_improvement_fraction": 0.25,
+  "chart_depth_witness": "Only cells on corroborating matched charts may provide an additional depth witness. Validate these cells on the same admitted chart-normal component and keep the nearest source-supported depth at overlaps."
+}
