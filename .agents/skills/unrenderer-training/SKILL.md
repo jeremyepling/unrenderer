@@ -33,6 +33,12 @@ The local Python process performs fitting and per-image scoring. Wait on that pr
 
 Delegate interpretation to `training_report_reviewer` using GPT-6.2 Sol with medium reasoning when there is a decision to make. Pass the receipt, score JSON, loss curve and fixed review panels. Separate training-set memorization from held-out-family performance. Check position-plus-ID F1, photographed ownership, misses and extras. Give one evidence-based recommendation and identify what the results leave unresolved.
 
+### Make experiment decisions explicit
+
+Explain what the test changed, what stayed fixed, and whether any weights were trained. Name the baseline and candidate in everyday language before presenting scores. Give matched before/after counts and denominators; distinguish correct positions from correct materials at those positions and from extras. Explain unfamiliar split names. Show gains and regressions separately and do not pool overlapping panels.
+
+End the comparison with an explicit **Decision**: adopt, retain as a candidate, reject, or await specified evidence. State the scope (next experiment, experiment default, or production) and whether adoption is only recommended or has actually been implemented. A baseline is a comparison reference, not automatically the best method for every condition. When a candidate improves one panel but regresses on another, explain the practical tradeoff and the smallest decisive next test. For conditional use, name the existing trigger, identify proposed triggers as hypotheses, and test them on independent development examples using only information available in the source image. Never imply that a material-only change improves placement or removes extras.
+
 ### Review longer runs with Jeremy
 
 When Jeremy needs to review screenshots, use the [guided visual review skill](../unrenderer-visual-review/SKILL.md) to prepare a round on the existing review site. The stage and evidence below determine the questions, images and answer options to put in that round.
