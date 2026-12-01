@@ -321,6 +321,7 @@
         {
           "id": "visible-block",
           "prompt": "What is the strongest clue that this crop shows one complete block?",
+          "help": "Choose Bad crop if the crop cuts off the block face, includes another face, or shows the wrong face.",
           "type": "choice",
           "choices": [
             {
@@ -342,6 +343,30 @@
             {
               "id": "unclear",
               "label": "I would not trust this crop to set the spacing"
+            },
+            {
+              "id": "bad-crop",
+              "label": "Bad crop — cannot judge the block"
+            }
+          ]
+        },
+        {
+          "id": "crop-problems",
+          "prompt": "Which crop problems do you see?",
+          "type": "multiple",
+          "required": false,
+          "choices": [
+            {
+              "id": "overlapping-block",
+              "label": "Another block overlaps the crop, such as an overhang"
+            },
+            {
+              "id": "partial-face",
+              "label": "Only part of the intended face is shown"
+            },
+            {
+              "id": "wrong-face",
+              "label": "The crop shows the wrong face"
             }
           ]
         },
@@ -349,7 +374,7 @@
           "id": "landmark",
           "prompt": "What landmark led you to that answer?",
           "type": "comment",
-          "help": "A short note, rough location, or dictated response is enough.",
+          "help": "For an overlap, describe where it appears in the crop or name the overlapping block. A short dictated note is fine.",
           "required": false
         }
       ]
@@ -370,6 +395,7 @@
         {
           "id": "visible-block",
           "prompt": "What is the strongest clue that this crop shows one complete block?",
+          "help": "Choose Bad crop if the crop cuts off the block face, includes another face, or shows the wrong face.",
           "type": "choice",
           "choices": [
             {
@@ -391,6 +417,30 @@
             {
               "id": "unclear",
               "label": "I would not trust this crop to set the spacing"
+            },
+            {
+              "id": "bad-crop",
+              "label": "Bad crop — cannot judge the block"
+            }
+          ]
+        },
+        {
+          "id": "crop-problems",
+          "prompt": "Which crop problems do you see?",
+          "type": "multiple",
+          "required": false,
+          "choices": [
+            {
+              "id": "overlapping-block",
+              "label": "Another block overlaps the crop, such as an overhang"
+            },
+            {
+              "id": "partial-face",
+              "label": "Only part of the intended face is shown"
+            },
+            {
+              "id": "wrong-face",
+              "label": "The crop shows the wrong face"
             }
           ]
         },
@@ -398,7 +448,7 @@
           "id": "landmark",
           "prompt": "What landmark led you to that answer?",
           "type": "comment",
-          "help": "A short note, rough location, or dictated response is enough.",
+          "help": "For an overlap, describe where it appears in the crop or name the overlapping block. A short dictated note is fine.",
           "required": false
         }
       ]
@@ -419,6 +469,7 @@
         {
           "id": "visible-block",
           "prompt": "What is the strongest clue that this crop shows one complete block?",
+          "help": "Choose Bad crop if the crop cuts off the block face, includes another face, or shows the wrong face.",
           "type": "choice",
           "choices": [
             {
@@ -440,6 +491,30 @@
             {
               "id": "unclear",
               "label": "I would not trust this crop to set the spacing"
+            },
+            {
+              "id": "bad-crop",
+              "label": "Bad crop — cannot judge the block"
+            }
+          ]
+        },
+        {
+          "id": "crop-problems",
+          "prompt": "Which crop problems do you see?",
+          "type": "multiple",
+          "required": false,
+          "choices": [
+            {
+              "id": "overlapping-block",
+              "label": "Another block overlaps the crop, such as an overhang"
+            },
+            {
+              "id": "partial-face",
+              "label": "Only part of the intended face is shown"
+            },
+            {
+              "id": "wrong-face",
+              "label": "The crop shows the wrong face"
             }
           ]
         },
@@ -447,7 +522,7 @@
           "id": "landmark",
           "prompt": "What landmark led you to that answer?",
           "type": "comment",
-          "help": "A short note, rough location, or dictated response is enough.",
+          "help": "For an overlap, describe where it appears in the crop or name the overlapping block. A short dictated note is fine.",
           "required": false
         }
       ]
@@ -468,6 +543,7 @@
         {
           "id": "visible-block",
           "prompt": "What is the strongest clue that this crop shows one complete block?",
+          "help": "Choose Bad crop if the crop cuts off the block face, includes another face, or shows the wrong face.",
           "type": "choice",
           "choices": [
             {
@@ -489,6 +565,30 @@
             {
               "id": "unclear",
               "label": "I would not trust this crop to set the spacing"
+            },
+            {
+              "id": "bad-crop",
+              "label": "Bad crop — cannot judge the block"
+            }
+          ]
+        },
+        {
+          "id": "crop-problems",
+          "prompt": "Which crop problems do you see?",
+          "type": "multiple",
+          "required": false,
+          "choices": [
+            {
+              "id": "overlapping-block",
+              "label": "Another block overlaps the crop, such as an overhang"
+            },
+            {
+              "id": "partial-face",
+              "label": "Only part of the intended face is shown"
+            },
+            {
+              "id": "wrong-face",
+              "label": "The crop shows the wrong face"
             }
           ]
         },
@@ -496,7 +596,7 @@
           "id": "landmark",
           "prompt": "What landmark led you to that answer?",
           "type": "comment",
-          "help": "A short note, rough location, or dictated response is enough.",
+          "help": "For an overlap, describe where it appears in the crop or name the overlapping block. A short dictated note is fine.",
           "required": false
         }
       ]
@@ -517,6 +617,7 @@
         {
           "id": "visible-block",
           "prompt": "What is the strongest clue that this crop shows one complete block?",
+          "help": "Choose Bad crop if the crop cuts off the block face, includes another face, or shows the wrong face.",
           "type": "choice",
           "choices": [
             {
@@ -538,6 +639,30 @@
             {
               "id": "unclear",
               "label": "I would not trust this crop to set the spacing"
+            },
+            {
+              "id": "bad-crop",
+              "label": "Bad crop — cannot judge the block"
+            }
+          ]
+        },
+        {
+          "id": "crop-problems",
+          "prompt": "Which crop problems do you see?",
+          "type": "multiple",
+          "required": false,
+          "choices": [
+            {
+              "id": "overlapping-block",
+              "label": "Another block overlaps the crop, such as an overhang"
+            },
+            {
+              "id": "partial-face",
+              "label": "Only part of the intended face is shown"
+            },
+            {
+              "id": "wrong-face",
+              "label": "The crop shows the wrong face"
             }
           ]
         },
@@ -545,7 +670,7 @@
           "id": "landmark",
           "prompt": "What landmark led you to that answer?",
           "type": "comment",
-          "help": "A short note, rough location, or dictated response is enough.",
+          "help": "For an overlap, describe where it appears in the crop or name the overlapping block. A short dictated note is fine.",
           "required": false
         }
       ]
@@ -566,6 +691,7 @@
         {
           "id": "visible-block",
           "prompt": "What is the strongest clue that this crop shows one complete block?",
+          "help": "Choose Bad crop if the crop cuts off the block face, includes another face, or shows the wrong face.",
           "type": "choice",
           "choices": [
             {
@@ -587,6 +713,30 @@
             {
               "id": "unclear",
               "label": "I would not trust this crop to set the spacing"
+            },
+            {
+              "id": "bad-crop",
+              "label": "Bad crop — cannot judge the block"
+            }
+          ]
+        },
+        {
+          "id": "crop-problems",
+          "prompt": "Which crop problems do you see?",
+          "type": "multiple",
+          "required": false,
+          "choices": [
+            {
+              "id": "overlapping-block",
+              "label": "Another block overlaps the crop, such as an overhang"
+            },
+            {
+              "id": "partial-face",
+              "label": "Only part of the intended face is shown"
+            },
+            {
+              "id": "wrong-face",
+              "label": "The crop shows the wrong face"
             }
           ]
         },
@@ -594,7 +744,7 @@
           "id": "landmark",
           "prompt": "What landmark led you to that answer?",
           "type": "comment",
-          "help": "A short note, rough location, or dictated response is enough.",
+          "help": "For an overlap, describe where it appears in the crop or name the overlapping block. A short dictated note is fine.",
           "required": false
         }
       ]
@@ -615,6 +765,7 @@
         {
           "id": "visible-block",
           "prompt": "What is the strongest clue that this crop shows one complete block?",
+          "help": "Choose Bad crop if the crop cuts off the block face, includes another face, or shows the wrong face.",
           "type": "choice",
           "choices": [
             {
@@ -636,6 +787,30 @@
             {
               "id": "unclear",
               "label": "I would not trust this crop to set the spacing"
+            },
+            {
+              "id": "bad-crop",
+              "label": "Bad crop — cannot judge the block"
+            }
+          ]
+        },
+        {
+          "id": "crop-problems",
+          "prompt": "Which crop problems do you see?",
+          "type": "multiple",
+          "required": false,
+          "choices": [
+            {
+              "id": "overlapping-block",
+              "label": "Another block overlaps the crop, such as an overhang"
+            },
+            {
+              "id": "partial-face",
+              "label": "Only part of the intended face is shown"
+            },
+            {
+              "id": "wrong-face",
+              "label": "The crop shows the wrong face"
             }
           ]
         },
@@ -643,7 +818,7 @@
           "id": "landmark",
           "prompt": "What landmark led you to that answer?",
           "type": "comment",
-          "help": "A short note, rough location, or dictated response is enough.",
+          "help": "For an overlap, describe where it appears in the crop or name the overlapping block. A short dictated note is fine.",
           "required": false
         }
       ]
@@ -681,6 +856,30 @@
             {
               "id": "ambiguous",
               "label": "These options are indistinguishable in this screenshot"
+            },
+            {
+              "id": "bad-crop",
+              "label": "Bad crop — cannot judge the block"
+            }
+          ]
+        },
+        {
+          "id": "crop-problems",
+          "prompt": "Which crop problems do you see?",
+          "type": "multiple",
+          "required": false,
+          "choices": [
+            {
+              "id": "overlapping-block",
+              "label": "Another block overlaps the crop, such as an overhang"
+            },
+            {
+              "id": "partial-face",
+              "label": "Only part of the intended face is shown"
+            },
+            {
+              "id": "wrong-face",
+              "label": "The crop shows the wrong face"
             }
           ]
         },
@@ -688,7 +887,7 @@
           "id": "landmark",
           "prompt": "What landmark led you to that answer?",
           "type": "comment",
-          "help": "A short note, rough location, or dictated response is enough.",
+          "help": "For an overlap, describe where it appears in the crop or name the overlapping block. A short dictated note is fine.",
           "required": false
         }
       ]
@@ -726,6 +925,30 @@
             {
               "id": "ambiguous",
               "label": "These options are indistinguishable in this screenshot"
+            },
+            {
+              "id": "bad-crop",
+              "label": "Bad crop — cannot judge the block"
+            }
+          ]
+        },
+        {
+          "id": "crop-problems",
+          "prompt": "Which crop problems do you see?",
+          "type": "multiple",
+          "required": false,
+          "choices": [
+            {
+              "id": "overlapping-block",
+              "label": "Another block overlaps the crop, such as an overhang"
+            },
+            {
+              "id": "partial-face",
+              "label": "Only part of the intended face is shown"
+            },
+            {
+              "id": "wrong-face",
+              "label": "The crop shows the wrong face"
             }
           ]
         },
@@ -733,7 +956,7 @@
           "id": "landmark",
           "prompt": "What landmark led you to that answer?",
           "type": "comment",
-          "help": "A short note, rough location, or dictated response is enough.",
+          "help": "For an overlap, describe where it appears in the crop or name the overlapping block. A short dictated note is fine.",
           "required": false
         }
       ]
@@ -771,6 +994,30 @@
             {
               "id": "ambiguous",
               "label": "These options are indistinguishable in this screenshot"
+            },
+            {
+              "id": "bad-crop",
+              "label": "Bad crop — cannot judge the block"
+            }
+          ]
+        },
+        {
+          "id": "crop-problems",
+          "prompt": "Which crop problems do you see?",
+          "type": "multiple",
+          "required": false,
+          "choices": [
+            {
+              "id": "overlapping-block",
+              "label": "Another block overlaps the crop, such as an overhang"
+            },
+            {
+              "id": "partial-face",
+              "label": "Only part of the intended face is shown"
+            },
+            {
+              "id": "wrong-face",
+              "label": "The crop shows the wrong face"
             }
           ]
         },
@@ -778,7 +1025,7 @@
           "id": "landmark",
           "prompt": "What landmark led you to that answer?",
           "type": "comment",
-          "help": "A short note, rough location, or dictated response is enough.",
+          "help": "For an overlap, describe where it appears in the crop or name the overlapping block. A short dictated note is fine.",
           "required": false
         }
       ]
@@ -816,6 +1063,30 @@
             {
               "id": "ambiguous",
               "label": "These options are indistinguishable in this screenshot"
+            },
+            {
+              "id": "bad-crop",
+              "label": "Bad crop — cannot judge the block"
+            }
+          ]
+        },
+        {
+          "id": "crop-problems",
+          "prompt": "Which crop problems do you see?",
+          "type": "multiple",
+          "required": false,
+          "choices": [
+            {
+              "id": "overlapping-block",
+              "label": "Another block overlaps the crop, such as an overhang"
+            },
+            {
+              "id": "partial-face",
+              "label": "Only part of the intended face is shown"
+            },
+            {
+              "id": "wrong-face",
+              "label": "The crop shows the wrong face"
             }
           ]
         },
@@ -823,7 +1094,7 @@
           "id": "landmark",
           "prompt": "What landmark led you to that answer?",
           "type": "comment",
-          "help": "A short note, rough location, or dictated response is enough.",
+          "help": "For an overlap, describe where it appears in the crop or name the overlapping block. A short dictated note is fine.",
           "required": false
         }
       ]
@@ -861,6 +1132,30 @@
             {
               "id": "ambiguous",
               "label": "These options are indistinguishable in this screenshot"
+            },
+            {
+              "id": "bad-crop",
+              "label": "Bad crop — cannot judge the block"
+            }
+          ]
+        },
+        {
+          "id": "crop-problems",
+          "prompt": "Which crop problems do you see?",
+          "type": "multiple",
+          "required": false,
+          "choices": [
+            {
+              "id": "overlapping-block",
+              "label": "Another block overlaps the crop, such as an overhang"
+            },
+            {
+              "id": "partial-face",
+              "label": "Only part of the intended face is shown"
+            },
+            {
+              "id": "wrong-face",
+              "label": "The crop shows the wrong face"
             }
           ]
         },
@@ -868,7 +1163,7 @@
           "id": "landmark",
           "prompt": "What landmark led you to that answer?",
           "type": "comment",
-          "help": "A short note, rough location, or dictated response is enough.",
+          "help": "For an overlap, describe where it appears in the crop or name the overlapping block. A short dictated note is fine.",
           "required": false
         }
       ]
@@ -906,6 +1201,30 @@
             {
               "id": "ambiguous",
               "label": "These options are indistinguishable in this screenshot"
+            },
+            {
+              "id": "bad-crop",
+              "label": "Bad crop — cannot judge the block"
+            }
+          ]
+        },
+        {
+          "id": "crop-problems",
+          "prompt": "Which crop problems do you see?",
+          "type": "multiple",
+          "required": false,
+          "choices": [
+            {
+              "id": "overlapping-block",
+              "label": "Another block overlaps the crop, such as an overhang"
+            },
+            {
+              "id": "partial-face",
+              "label": "Only part of the intended face is shown"
+            },
+            {
+              "id": "wrong-face",
+              "label": "The crop shows the wrong face"
             }
           ]
         },
@@ -913,7 +1232,7 @@
           "id": "landmark",
           "prompt": "What landmark led you to that answer?",
           "type": "comment",
-          "help": "A short note, rough location, or dictated response is enough.",
+          "help": "For an overlap, describe where it appears in the crop or name the overlapping block. A short dictated note is fine.",
           "required": false
         }
       ]
@@ -951,6 +1270,30 @@
             {
               "id": "ambiguous",
               "label": "These options are indistinguishable in this screenshot"
+            },
+            {
+              "id": "bad-crop",
+              "label": "Bad crop — cannot judge the block"
+            }
+          ]
+        },
+        {
+          "id": "crop-problems",
+          "prompt": "Which crop problems do you see?",
+          "type": "multiple",
+          "required": false,
+          "choices": [
+            {
+              "id": "overlapping-block",
+              "label": "Another block overlaps the crop, such as an overhang"
+            },
+            {
+              "id": "partial-face",
+              "label": "Only part of the intended face is shown"
+            },
+            {
+              "id": "wrong-face",
+              "label": "The crop shows the wrong face"
             }
           ]
         },
@@ -958,7 +1301,7 @@
           "id": "landmark",
           "prompt": "What landmark led you to that answer?",
           "type": "comment",
-          "help": "A short note, rough location, or dictated response is enough.",
+          "help": "For an overlap, describe where it appears in the crop or name the overlapping block. A short dictated note is fine.",
           "required": false
         }
       ]
@@ -996,6 +1339,30 @@
             {
               "id": "ambiguous",
               "label": "These options are indistinguishable in this screenshot"
+            },
+            {
+              "id": "bad-crop",
+              "label": "Bad crop — cannot judge the block"
+            }
+          ]
+        },
+        {
+          "id": "crop-problems",
+          "prompt": "Which crop problems do you see?",
+          "type": "multiple",
+          "required": false,
+          "choices": [
+            {
+              "id": "overlapping-block",
+              "label": "Another block overlaps the crop, such as an overhang"
+            },
+            {
+              "id": "partial-face",
+              "label": "Only part of the intended face is shown"
+            },
+            {
+              "id": "wrong-face",
+              "label": "The crop shows the wrong face"
             }
           ]
         },
@@ -1003,7 +1370,7 @@
           "id": "landmark",
           "prompt": "What landmark led you to that answer?",
           "type": "comment",
-          "help": "A short note, rough location, or dictated response is enough.",
+          "help": "For an overlap, describe where it appears in the crop or name the overlapping block. A short dictated note is fine.",
           "required": false
         }
       ]
@@ -1041,6 +1408,30 @@
             {
               "id": "ambiguous",
               "label": "These options are indistinguishable in this screenshot"
+            },
+            {
+              "id": "bad-crop",
+              "label": "Bad crop — cannot judge the block"
+            }
+          ]
+        },
+        {
+          "id": "crop-problems",
+          "prompt": "Which crop problems do you see?",
+          "type": "multiple",
+          "required": false,
+          "choices": [
+            {
+              "id": "overlapping-block",
+              "label": "Another block overlaps the crop, such as an overhang"
+            },
+            {
+              "id": "partial-face",
+              "label": "Only part of the intended face is shown"
+            },
+            {
+              "id": "wrong-face",
+              "label": "The crop shows the wrong face"
             }
           ]
         },
@@ -1048,7 +1439,7 @@
           "id": "landmark",
           "prompt": "What landmark led you to that answer?",
           "type": "comment",
-          "help": "A short note, rough location, or dictated response is enough.",
+          "help": "For an overlap, describe where it appears in the crop or name the overlapping block. A short dictated note is fine.",
           "required": false
         }
       ]
