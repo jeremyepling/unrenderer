@@ -52,6 +52,18 @@ Keep confidence in the observation separate from confidence in its explanation. 
 
 Confidence is high for these three measured cases, not an estimated dataset-wide failure rate. The priority shifts to validating source crop extent/scale/UV and ownership before adjusting grayscale gates or drawing stronger conclusions about broad material matching. Retain old measurements with their original crop-conditioned scope, then replay relevant controls after extraction changes. Raw review responses and incomplete choices remain private; no additional human answer blocks these diagnostics.
 
+## Automatic crop screen
+
+[Source-selected screen](review/crop-audit/AUTO_README.md): 288 distinct chart cells, eight per each of 36 archived development frames, selected by deterministic source-only hashes from 3,127 candidate cells. None overlap the three previously reviewed cells. All 288 were assessable in this run; guards preserve unassessable rows in other inputs. Forty-eight cells across 23 frames trigger at least one fixed descriptive extent/alignment/purity flag. Eleven cover less than half of a fully visible face despite at least 99% sample purity. The largest illustrative failure has 100% purity and 4.86% visible-face coverage. The output reproduced byte for byte.
+
+High confidence in these measured flags, not a calibrated runtime detector or dataset-wide failure rate. The sample is frame-balanced and conditional on existing source charts, uses previously studied frames, and uses reference labels only for evaluation. Exact-face anchor-relative flags can require attribution before calling them a specific extraction fault. No crop was repaired, no placement or material outcome changed, and no weights were trained. This supports automated diagnosis before another large human review.
+
+## Complete-face anchors: proposed strategy
+
+The independent Astra Medium OCR review recommends treating a recognizable complete face as an optional unit/phase proposal, checked on other visible blocks. Do not force foreground-first selection, transfer raw pixel spacing across planes, infer occupancy from a lattice, or commit wall extent/depth before supporting evidence. A useful ruler need not have an exact material ID. The historical ruler already succeeded on its admitted charts, so evaluate recovery of missed/bad cells separately from parity on good cells.
+
+[Three proposed comparisons](review/crop-audit/anchor-strategy.md): a reference-provided face tested on neighbors (not itself), then matched-budget source proposals anywhere versus foreground-first, then disjoint-family reconstruction. These tests have not run. Training a corner/extent predictor is conditional on first establishing anchor utility and identifying recognition as the remaining bottleneck. This is a proposed evidence interface, not a commitment to a sequential wall/grid architecture.
+
 ## Running and pending
 
 - [Issue 2: all visible faces and full atlas](https://github.com/jeremyepling/unrenderer/issues/2): the documented round is complete. The source-only shape test is now complete and not adopted. Next priority is validating complete source face crops and ranking before another routing comparison. No new fit is running from this round.

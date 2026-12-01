@@ -212,6 +212,47 @@
           "url": "https://github.com/jeremyepling/unrenderer/blob/76ea060/experiments/native-ownership/RUN.md"
         }
       ]
+    },
+    {
+      "id": "complete-face-anchor-strategy",
+      "title": "Complete-face anchor and neighboring-grid strategy",
+      "tracks": [
+        "geometry",
+        "materials",
+        "placement",
+        "learning"
+      ],
+      "status": "planned",
+      "trained_weights": false,
+      "branch": "feature/guided-image-review",
+      "decision": "Independent OCR review recommends bounded tests; no algorithm or training change adopted.",
+      "next": "First test whether a reference-provided full face improves neighboring cells, excluding the anchor from scoring. Then compare source anchors anywhere versus foreground-first at equal budget.",
+      "evidence": [
+        {
+          "label": "Proposed comparisons",
+          "url": "review/crop-audit/anchor-strategy.md"
+        }
+      ]
+    },
+    {
+      "id": "automatic-crop-screen",
+      "title": "Automatic source-selected crop screen",
+      "tracks": [
+        "geometry",
+        "materials",
+        "evaluation"
+      ],
+      "status": "completed",
+      "trained_weights": false,
+      "branch": "feature/guided-image-review",
+      "decision": "Measured crop validity problems without human-selected cells; no source correction adopted.",
+      "next": "Test anchor utility on neighboring cells; use automated labels to narrow future human review to ambiguous candidates.",
+      "evidence": [
+        {
+          "label": "Automatic scan",
+          "url": "review/crop-audit/AUTO_README.md"
+        }
+      ]
     }
   ]
 }
