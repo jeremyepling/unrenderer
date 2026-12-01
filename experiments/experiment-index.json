@@ -1,0 +1,990 @@
+{
+  "scope": "Committed Markdown under experiments on local branches; no fetch, no raw data or sealed examples read. Branch heads are not proof of publication. Discovery is not evidence review.",
+  "heads": {
+    "experiment/camera-relative": "9db103af4e41fdda3d9d85a3f6b1824563e92ff4",
+    "experiment/camera-texture-ruler": "e208f2e0ea2f17143ec843dbc3ac9de99dcf5d43",
+    "experiment/combined-material-cues": "cf6eaafdf383c1478138f012fddae04b6f40837f",
+    "experiment/front100-pretrained-transfer": "3cb30b444e066d9b794ffc98af7c799adb355bc4",
+    "experiment/hour-performance": "56a58e79338bb767e74a09cc55fbf7dcf680edbd",
+    "experiment/image-depth-calibration": "0c7838f0100d18a39f36ef1291cc77291edc7083",
+    "experiment/material-swap": "c609461e8de01e898076a1bec89c06f6aae96350",
+    "experiment/native-ownership": "76ea06050931c0f6710b59a7efa9216964fe68eb",
+    "experiment/pretrained-depth-prior": "bd5419bbcd0850288ef698ba7dc99d8c04179517",
+    "experiment/product-camera-texture": "9309a7c7ce3d375d033018ff486fc531ea240e8a",
+    "experiment/product-neighbor-filter": "24b30ba050fc16e625d7ad338077670763c6093e",
+    "experiment/product-pattern-and-openings": "b5fd9f1ffa42aa03e9d8e93c6e1f0431c1bb813f",
+    "experiment/specialist-evidence": "8aec809124c8cee2049870bbb80abc5881436429",
+    "experiment/vote-grouping": "0947d1a7b4880b18df1648f62fca97b0f15b4faf",
+    "feature/first-training-report": "743e13c4fae34ee7d0708581867172eb81c48fcc",
+    "feature/gpu-training-guidance": "16f5e5a231567ddfee6b3dfadf9b3d4924fa58a0",
+    "feature/guided-image-review": "7f4b3365e77ff898dc753661b20fc2a57bc7d8dd",
+    "feature/local-dataset-review": "388052b9f58971b21100b7a8b71d516119cf10e9",
+    "feature/main-training-throughput": "4a1eae27f2170057862a2b0b3bac955f3c7ec0a3",
+    "feature/pipeline-setup": "75d32e35ef608d3d5c2d053cd10f5a364299b4e5",
+    "feature/training-agent-routing": "03a5992cb26753c92fdb4539cf1bebcfb9088293",
+    "feature/training-visual-review": "002ef896897f448c210e723245f6a0e72ac05ec5",
+    "main": "002ef896897f448c210e723245f6a0e72ac05ec5"
+  },
+  "documents": [
+    {
+      "path": "experiments/camera-relative/RUN.md",
+      "blob": "b76d030f8616a69328c7dec32abb8f4112789a76",
+      "commit": "9db103af4e41fdda3d9d85a3f6b1824563e92ff4",
+      "branches": [
+        "experiment/camera-relative",
+        "experiment/camera-texture-ruler",
+        "experiment/combined-material-cues",
+        "experiment/front100-pretrained-transfer",
+        "experiment/hour-performance",
+        "experiment/image-depth-calibration",
+        "experiment/pretrained-depth-prior",
+        "experiment/product-camera-texture",
+        "experiment/product-neighbor-filter",
+        "experiment/product-pattern-and-openings",
+        "experiment/specialist-evidence"
+      ],
+      "url": "https://github.com/jeremyepling/unrenderer/blob/9db103af4e41fdda3d9d85a3f6b1824563e92ff4/experiments/camera-relative/RUN.md",
+      "status": "discovered-not-reassessed"
+    },
+    {
+      "path": "experiments/camera-texture-ruler/PILOT_FIT.md",
+      "blob": "fc35446f2951025687da098b2d2d1de6525676de",
+      "commit": "e208f2e0ea2f17143ec843dbc3ac9de99dcf5d43",
+      "branches": [
+        "experiment/camera-texture-ruler",
+        "experiment/combined-material-cues",
+        "experiment/hour-performance",
+        "experiment/image-depth-calibration",
+        "experiment/product-camera-texture",
+        "experiment/product-neighbor-filter",
+        "experiment/product-pattern-and-openings",
+        "experiment/specialist-evidence"
+      ],
+      "url": "https://github.com/jeremyepling/unrenderer/blob/e208f2e0ea2f17143ec843dbc3ac9de99dcf5d43/experiments/camera-texture-ruler/PILOT_FIT.md",
+      "status": "discovered-not-reassessed"
+    },
+    {
+      "path": "experiments/camera-texture-ruler/RUN.md",
+      "blob": "a9a3cee6b6572e3aacceed1e9384ac6de439a693",
+      "commit": "e208f2e0ea2f17143ec843dbc3ac9de99dcf5d43",
+      "branches": [
+        "experiment/camera-texture-ruler"
+      ],
+      "url": "https://github.com/jeremyepling/unrenderer/blob/e208f2e0ea2f17143ec843dbc3ac9de99dcf5d43/experiments/camera-texture-ruler/RUN.md",
+      "status": "discovered-not-reassessed"
+    },
+    {
+      "path": "experiments/camera-texture-ruler/RUN.md",
+      "blob": "d650befb947b339a266659309ff0d4c4448199d9",
+      "commit": "cf6eaafdf383c1478138f012fddae04b6f40837f",
+      "branches": [
+        "experiment/combined-material-cues",
+        "experiment/hour-performance",
+        "experiment/image-depth-calibration",
+        "experiment/product-camera-texture",
+        "experiment/product-neighbor-filter",
+        "experiment/product-pattern-and-openings",
+        "experiment/specialist-evidence"
+      ],
+      "url": "https://github.com/jeremyepling/unrenderer/blob/cf6eaafdf383c1478138f012fddae04b6f40837f/experiments/camera-texture-ruler/RUN.md",
+      "status": "discovered-not-reassessed"
+    },
+    {
+      "path": "experiments/camera-texture-ruler/STRATEGY.md",
+      "blob": "5bb9dfca4822fc3dad37a19212a79089cd9e9815",
+      "commit": "e208f2e0ea2f17143ec843dbc3ac9de99dcf5d43",
+      "branches": [
+        "experiment/camera-texture-ruler",
+        "experiment/combined-material-cues",
+        "experiment/hour-performance",
+        "experiment/image-depth-calibration",
+        "experiment/product-camera-texture",
+        "experiment/product-neighbor-filter",
+        "experiment/product-pattern-and-openings",
+        "experiment/specialist-evidence"
+      ],
+      "url": "https://github.com/jeremyepling/unrenderer/blob/e208f2e0ea2f17143ec843dbc3ac9de99dcf5d43/experiments/camera-texture-ruler/STRATEGY.md",
+      "status": "discovered-not-reassessed"
+    },
+    {
+      "path": "experiments/front100-pretrained-transfer/RUN.md",
+      "blob": "1e37a00cecbf5c2957f23cfc3d37b9e5dec82844",
+      "commit": "e208f2e0ea2f17143ec843dbc3ac9de99dcf5d43",
+      "branches": [
+        "experiment/camera-texture-ruler",
+        "experiment/combined-material-cues",
+        "experiment/front100-pretrained-transfer",
+        "experiment/hour-performance",
+        "experiment/image-depth-calibration",
+        "experiment/product-camera-texture",
+        "experiment/product-neighbor-filter",
+        "experiment/product-pattern-and-openings",
+        "experiment/specialist-evidence"
+      ],
+      "url": "https://github.com/jeremyepling/unrenderer/blob/e208f2e0ea2f17143ec843dbc3ac9de99dcf5d43/experiments/front100-pretrained-transfer/RUN.md",
+      "status": "discovered-not-reassessed"
+    },
+    {
+      "path": "experiments/hour-performance/DEPTH_FEATURES.md",
+      "blob": "5ca2f284ae6169a19b2ea3be83b609e466e819db",
+      "commit": "cf6eaafdf383c1478138f012fddae04b6f40837f",
+      "branches": [
+        "experiment/combined-material-cues",
+        "experiment/hour-performance",
+        "experiment/image-depth-calibration",
+        "experiment/product-camera-texture",
+        "experiment/product-neighbor-filter",
+        "experiment/product-pattern-and-openings",
+        "experiment/specialist-evidence"
+      ],
+      "url": "https://github.com/jeremyepling/unrenderer/blob/cf6eaafdf383c1478138f012fddae04b6f40837f/experiments/hour-performance/DEPTH_FEATURES.md",
+      "status": "discovered-not-reassessed"
+    },
+    {
+      "path": "experiments/hour-performance/DEPTH_RESIDUAL.md",
+      "blob": "f80a6cff1ad1e4423ab55d5a3e26826271f61fb1",
+      "commit": "cf6eaafdf383c1478138f012fddae04b6f40837f",
+      "branches": [
+        "experiment/combined-material-cues",
+        "experiment/hour-performance",
+        "experiment/image-depth-calibration",
+        "experiment/product-camera-texture",
+        "experiment/product-neighbor-filter",
+        "experiment/product-pattern-and-openings",
+        "experiment/specialist-evidence"
+      ],
+      "url": "https://github.com/jeremyepling/unrenderer/blob/cf6eaafdf383c1478138f012fddae04b6f40837f/experiments/hour-performance/DEPTH_RESIDUAL.md",
+      "status": "discovered-not-reassessed"
+    },
+    {
+      "path": "experiments/hour-performance/OWNERSHIP_PROBE.md",
+      "blob": "36bc5f904ad9c53571a11a36a8bbeba896a3d4d6",
+      "commit": "cf6eaafdf383c1478138f012fddae04b6f40837f",
+      "branches": [
+        "experiment/combined-material-cues",
+        "experiment/hour-performance",
+        "experiment/image-depth-calibration",
+        "experiment/product-camera-texture",
+        "experiment/product-neighbor-filter",
+        "experiment/product-pattern-and-openings",
+        "experiment/specialist-evidence"
+      ],
+      "url": "https://github.com/jeremyepling/unrenderer/blob/cf6eaafdf383c1478138f012fddae04b6f40837f/experiments/hour-performance/OWNERSHIP_PROBE.md",
+      "status": "discovered-not-reassessed"
+    },
+    {
+      "path": "experiments/hour-performance/RUN.md",
+      "blob": "513a77f8ffa04a90efe5ebdcd81f8d087c5c81d8",
+      "commit": "cf6eaafdf383c1478138f012fddae04b6f40837f",
+      "branches": [
+        "experiment/combined-material-cues",
+        "experiment/hour-performance",
+        "experiment/image-depth-calibration",
+        "experiment/product-camera-texture",
+        "experiment/product-neighbor-filter",
+        "experiment/product-pattern-and-openings",
+        "experiment/specialist-evidence"
+      ],
+      "url": "https://github.com/jeremyepling/unrenderer/blob/cf6eaafdf383c1478138f012fddae04b6f40837f/experiments/hour-performance/RUN.md",
+      "status": "discovered-not-reassessed"
+    },
+    {
+      "path": "experiments/hour-performance/SOURCE_GROUPING.md",
+      "blob": "44c0960124955386f1db50198ad8128cd068d848",
+      "commit": "cf6eaafdf383c1478138f012fddae04b6f40837f",
+      "branches": [
+        "experiment/combined-material-cues",
+        "experiment/hour-performance",
+        "experiment/image-depth-calibration",
+        "experiment/product-camera-texture",
+        "experiment/product-neighbor-filter",
+        "experiment/product-pattern-and-openings",
+        "experiment/specialist-evidence"
+      ],
+      "url": "https://github.com/jeremyepling/unrenderer/blob/cf6eaafdf383c1478138f012fddae04b6f40837f/experiments/hour-performance/SOURCE_GROUPING.md",
+      "status": "discovered-not-reassessed"
+    },
+    {
+      "path": "experiments/image-depth-calibration/FRONT100_TRANSFER.md",
+      "blob": "6d5753a14df46420612574ed54d1d6831e0d1e18",
+      "commit": "cf6eaafdf383c1478138f012fddae04b6f40837f",
+      "branches": [
+        "experiment/combined-material-cues",
+        "experiment/image-depth-calibration",
+        "experiment/product-camera-texture",
+        "experiment/product-neighbor-filter",
+        "experiment/product-pattern-and-openings",
+        "experiment/specialist-evidence"
+      ],
+      "url": "https://github.com/jeremyepling/unrenderer/blob/cf6eaafdf383c1478138f012fddae04b6f40837f/experiments/image-depth-calibration/FRONT100_TRANSFER.md",
+      "status": "discovered-not-reassessed"
+    },
+    {
+      "path": "experiments/image-depth-calibration/OFFSET_HEADROOM.md",
+      "blob": "d4e112b10c7db44ef30e0b7fa84f1c2f41f83d78",
+      "commit": "cf6eaafdf383c1478138f012fddae04b6f40837f",
+      "branches": [
+        "experiment/combined-material-cues",
+        "experiment/image-depth-calibration",
+        "experiment/product-camera-texture",
+        "experiment/product-neighbor-filter",
+        "experiment/product-pattern-and-openings",
+        "experiment/specialist-evidence"
+      ],
+      "url": "https://github.com/jeremyepling/unrenderer/blob/cf6eaafdf383c1478138f012fddae04b6f40837f/experiments/image-depth-calibration/OFFSET_HEADROOM.md",
+      "status": "discovered-not-reassessed"
+    },
+    {
+      "path": "experiments/image-depth-calibration/PLACEMENT_POLICY.md",
+      "blob": "fd2b07f162a1f74e37eeda682617027e4ba52694",
+      "commit": "cf6eaafdf383c1478138f012fddae04b6f40837f",
+      "branches": [
+        "experiment/combined-material-cues",
+        "experiment/image-depth-calibration",
+        "experiment/product-camera-texture",
+        "experiment/product-neighbor-filter",
+        "experiment/product-pattern-and-openings",
+        "experiment/specialist-evidence"
+      ],
+      "url": "https://github.com/jeremyepling/unrenderer/blob/cf6eaafdf383c1478138f012fddae04b6f40837f/experiments/image-depth-calibration/PLACEMENT_POLICY.md",
+      "status": "discovered-not-reassessed"
+    },
+    {
+      "path": "experiments/image-depth-calibration/POOLED_FEATURES.md",
+      "blob": "413cf2831beede60b7518cf8d817bb4f00913ac9",
+      "commit": "cf6eaafdf383c1478138f012fddae04b6f40837f",
+      "branches": [
+        "experiment/combined-material-cues",
+        "experiment/image-depth-calibration",
+        "experiment/product-camera-texture",
+        "experiment/product-neighbor-filter",
+        "experiment/product-pattern-and-openings",
+        "experiment/specialist-evidence"
+      ],
+      "url": "https://github.com/jeremyepling/unrenderer/blob/cf6eaafdf383c1478138f012fddae04b6f40837f/experiments/image-depth-calibration/POOLED_FEATURES.md",
+      "status": "discovered-not-reassessed"
+    },
+    {
+      "path": "experiments/image-depth-calibration/RUN.md",
+      "blob": "bbf002daab1047aae36cfe9342d21b12546c99bc",
+      "commit": "cf6eaafdf383c1478138f012fddae04b6f40837f",
+      "branches": [
+        "experiment/combined-material-cues",
+        "experiment/image-depth-calibration",
+        "experiment/product-camera-texture",
+        "experiment/product-neighbor-filter",
+        "experiment/product-pattern-and-openings",
+        "experiment/specialist-evidence"
+      ],
+      "url": "https://github.com/jeremyepling/unrenderer/blob/cf6eaafdf383c1478138f012fddae04b6f40837f/experiments/image-depth-calibration/RUN.md",
+      "status": "discovered-not-reassessed"
+    },
+    {
+      "path": "experiments/image-depth-calibration/SILHOUETTE.md",
+      "blob": "15663af8670d23895a68d0a49b9039219ddcbd9b",
+      "commit": "cf6eaafdf383c1478138f012fddae04b6f40837f",
+      "branches": [
+        "experiment/combined-material-cues",
+        "experiment/image-depth-calibration",
+        "experiment/product-camera-texture",
+        "experiment/product-neighbor-filter",
+        "experiment/product-pattern-and-openings",
+        "experiment/specialist-evidence"
+      ],
+      "url": "https://github.com/jeremyepling/unrenderer/blob/cf6eaafdf383c1478138f012fddae04b6f40837f/experiments/image-depth-calibration/SILHOUETTE.md",
+      "status": "discovered-not-reassessed"
+    },
+    {
+      "path": "experiments/material-swap/RUN.md",
+      "blob": "9efd9e334a0e0868b65fc6ddcd80c728cc60d01d",
+      "commit": "9db103af4e41fdda3d9d85a3f6b1824563e92ff4",
+      "branches": [
+        "experiment/camera-relative",
+        "experiment/camera-texture-ruler",
+        "experiment/combined-material-cues",
+        "experiment/front100-pretrained-transfer",
+        "experiment/hour-performance",
+        "experiment/image-depth-calibration",
+        "experiment/material-swap",
+        "experiment/pretrained-depth-prior",
+        "experiment/product-camera-texture",
+        "experiment/product-neighbor-filter",
+        "experiment/product-pattern-and-openings",
+        "experiment/specialist-evidence"
+      ],
+      "url": "https://github.com/jeremyepling/unrenderer/blob/9db103af4e41fdda3d9d85a3f6b1824563e92ff4/experiments/material-swap/RUN.md",
+      "status": "discovered-not-reassessed"
+    },
+    {
+      "path": "experiments/native-ownership/RUN.md",
+      "blob": "06eb522acc4ed0ab5bbe0cdd4410301529d3a19c",
+      "commit": "9db103af4e41fdda3d9d85a3f6b1824563e92ff4",
+      "branches": [
+        "experiment/camera-relative",
+        "experiment/camera-texture-ruler",
+        "experiment/combined-material-cues",
+        "experiment/front100-pretrained-transfer",
+        "experiment/hour-performance",
+        "experiment/image-depth-calibration",
+        "experiment/material-swap",
+        "experiment/native-ownership",
+        "experiment/pretrained-depth-prior",
+        "experiment/product-camera-texture",
+        "experiment/product-neighbor-filter",
+        "experiment/product-pattern-and-openings",
+        "experiment/specialist-evidence",
+        "experiment/vote-grouping",
+        "feature/gpu-training-guidance",
+        "feature/guided-image-review",
+        "feature/local-dataset-review",
+        "feature/main-training-throughput",
+        "feature/training-visual-review",
+        "main"
+      ],
+      "url": "https://github.com/jeremyepling/unrenderer/blob/9db103af4e41fdda3d9d85a3f6b1824563e92ff4/experiments/native-ownership/RUN.md",
+      "status": "discovered-not-reassessed"
+    },
+    {
+      "path": "experiments/native-ownership/baseline/README.md",
+      "blob": "ff202c638b01f205dcb71d62f7360b58fbbf49c3",
+      "commit": "9db103af4e41fdda3d9d85a3f6b1824563e92ff4",
+      "branches": [
+        "experiment/camera-relative",
+        "experiment/camera-texture-ruler",
+        "experiment/combined-material-cues",
+        "experiment/front100-pretrained-transfer",
+        "experiment/hour-performance",
+        "experiment/image-depth-calibration",
+        "experiment/material-swap",
+        "experiment/native-ownership",
+        "experiment/pretrained-depth-prior",
+        "experiment/product-camera-texture",
+        "experiment/product-neighbor-filter",
+        "experiment/product-pattern-and-openings",
+        "experiment/specialist-evidence",
+        "experiment/vote-grouping",
+        "feature/gpu-training-guidance",
+        "feature/guided-image-review",
+        "feature/local-dataset-review",
+        "feature/main-training-throughput",
+        "feature/training-visual-review",
+        "main"
+      ],
+      "url": "https://github.com/jeremyepling/unrenderer/blob/9db103af4e41fdda3d9d85a3f6b1824563e92ff4/experiments/native-ownership/baseline/README.md",
+      "status": "discovered-not-reassessed"
+    },
+    {
+      "path": "experiments/native-ownership/comparison/README.md",
+      "blob": "af497619c6f2f3a41bb80ae1cf948997a6b69ca0",
+      "commit": "9db103af4e41fdda3d9d85a3f6b1824563e92ff4",
+      "branches": [
+        "experiment/camera-relative",
+        "experiment/camera-texture-ruler",
+        "experiment/combined-material-cues",
+        "experiment/front100-pretrained-transfer",
+        "experiment/hour-performance",
+        "experiment/image-depth-calibration",
+        "experiment/material-swap",
+        "experiment/native-ownership",
+        "experiment/pretrained-depth-prior",
+        "experiment/product-camera-texture",
+        "experiment/product-neighbor-filter",
+        "experiment/product-pattern-and-openings",
+        "experiment/specialist-evidence",
+        "experiment/vote-grouping",
+        "feature/gpu-training-guidance",
+        "feature/guided-image-review",
+        "feature/local-dataset-review",
+        "feature/main-training-throughput",
+        "feature/training-visual-review",
+        "main"
+      ],
+      "url": "https://github.com/jeremyepling/unrenderer/blob/9db103af4e41fdda3d9d85a3f6b1824563e92ff4/experiments/native-ownership/comparison/README.md",
+      "status": "discovered-not-reassessed"
+    },
+    {
+      "path": "experiments/pilot-01/RUN.md",
+      "blob": "481fea0e78561a478ebe07ae66eec554b176a302",
+      "commit": "9db103af4e41fdda3d9d85a3f6b1824563e92ff4",
+      "branches": [
+        "experiment/camera-relative",
+        "experiment/camera-texture-ruler",
+        "experiment/combined-material-cues",
+        "experiment/front100-pretrained-transfer",
+        "experiment/hour-performance",
+        "experiment/image-depth-calibration",
+        "experiment/material-swap",
+        "experiment/native-ownership",
+        "experiment/pretrained-depth-prior",
+        "experiment/product-camera-texture",
+        "experiment/product-neighbor-filter",
+        "experiment/product-pattern-and-openings",
+        "experiment/specialist-evidence",
+        "experiment/vote-grouping",
+        "feature/first-training-report",
+        "feature/gpu-training-guidance",
+        "feature/guided-image-review",
+        "feature/local-dataset-review",
+        "feature/main-training-throughput",
+        "feature/training-agent-routing",
+        "feature/training-visual-review",
+        "main"
+      ],
+      "url": "https://github.com/jeremyepling/unrenderer/blob/9db103af4e41fdda3d9d85a3f6b1824563e92ff4/experiments/pilot-01/RUN.md",
+      "status": "discovered-not-reassessed"
+    },
+    {
+      "path": "experiments/pilot-01/tiny-train/README.md",
+      "blob": "ff202c638b01f205dcb71d62f7360b58fbbf49c3",
+      "commit": "9db103af4e41fdda3d9d85a3f6b1824563e92ff4",
+      "branches": [
+        "experiment/camera-relative",
+        "experiment/camera-texture-ruler",
+        "experiment/combined-material-cues",
+        "experiment/front100-pretrained-transfer",
+        "experiment/hour-performance",
+        "experiment/image-depth-calibration",
+        "experiment/material-swap",
+        "experiment/native-ownership",
+        "experiment/pretrained-depth-prior",
+        "experiment/product-camera-texture",
+        "experiment/product-neighbor-filter",
+        "experiment/product-pattern-and-openings",
+        "experiment/specialist-evidence",
+        "experiment/vote-grouping",
+        "feature/first-training-report",
+        "feature/gpu-training-guidance",
+        "feature/guided-image-review",
+        "feature/local-dataset-review",
+        "feature/main-training-throughput",
+        "feature/training-agent-routing",
+        "feature/training-visual-review",
+        "main"
+      ],
+      "url": "https://github.com/jeremyepling/unrenderer/blob/9db103af4e41fdda3d9d85a3f6b1824563e92ff4/experiments/pilot-01/tiny-train/README.md",
+      "status": "discovered-not-reassessed"
+    },
+    {
+      "path": "experiments/pilot-01/validation/README.md",
+      "blob": "169dce4e2a0c7b67df24426861fa23094fe20ccc",
+      "commit": "9db103af4e41fdda3d9d85a3f6b1824563e92ff4",
+      "branches": [
+        "experiment/camera-relative",
+        "experiment/camera-texture-ruler",
+        "experiment/combined-material-cues",
+        "experiment/front100-pretrained-transfer",
+        "experiment/hour-performance",
+        "experiment/image-depth-calibration",
+        "experiment/material-swap",
+        "experiment/native-ownership",
+        "experiment/pretrained-depth-prior",
+        "experiment/product-camera-texture",
+        "experiment/product-neighbor-filter",
+        "experiment/product-pattern-and-openings",
+        "experiment/specialist-evidence",
+        "experiment/vote-grouping",
+        "feature/first-training-report",
+        "feature/gpu-training-guidance",
+        "feature/guided-image-review",
+        "feature/local-dataset-review",
+        "feature/main-training-throughput",
+        "feature/training-agent-routing",
+        "feature/training-visual-review",
+        "main"
+      ],
+      "url": "https://github.com/jeremyepling/unrenderer/blob/9db103af4e41fdda3d9d85a3f6b1824563e92ff4/experiments/pilot-01/validation/README.md",
+      "status": "discovered-not-reassessed"
+    },
+    {
+      "path": "experiments/pretrained-depth-prior/RUN.md",
+      "blob": "f3599dadc15bc4c8a6f197ba99911b40e3c645be",
+      "commit": "e208f2e0ea2f17143ec843dbc3ac9de99dcf5d43",
+      "branches": [
+        "experiment/camera-texture-ruler",
+        "experiment/combined-material-cues",
+        "experiment/front100-pretrained-transfer",
+        "experiment/hour-performance",
+        "experiment/image-depth-calibration",
+        "experiment/pretrained-depth-prior",
+        "experiment/product-camera-texture",
+        "experiment/product-neighbor-filter",
+        "experiment/product-pattern-and-openings",
+        "experiment/specialist-evidence"
+      ],
+      "url": "https://github.com/jeremyepling/unrenderer/blob/e208f2e0ea2f17143ec843dbc3ac9de99dcf5d43/experiments/pretrained-depth-prior/RUN.md",
+      "status": "discovered-not-reassessed"
+    },
+    {
+      "path": "experiments/product-camera-texture/README.md",
+      "blob": "65c0b3dd0eb852412d4d5fc21b8cd88574eb6697",
+      "commit": "cf6eaafdf383c1478138f012fddae04b6f40837f",
+      "branches": [
+        "experiment/combined-material-cues",
+        "experiment/product-camera-texture",
+        "experiment/product-neighbor-filter",
+        "experiment/product-pattern-and-openings"
+      ],
+      "url": "https://github.com/jeremyepling/unrenderer/blob/cf6eaafdf383c1478138f012fddae04b6f40837f/experiments/product-camera-texture/README.md",
+      "status": "discovered-not-reassessed"
+    },
+    {
+      "path": "experiments/product-neighbor-filter/README.md",
+      "blob": "165b880057e68df788200cdeaa8365742fbed429",
+      "commit": "cf6eaafdf383c1478138f012fddae04b6f40837f",
+      "branches": [
+        "experiment/combined-material-cues",
+        "experiment/product-neighbor-filter",
+        "experiment/product-pattern-and-openings"
+      ],
+      "url": "https://github.com/jeremyepling/unrenderer/blob/cf6eaafdf383c1478138f012fddae04b6f40837f/experiments/product-neighbor-filter/README.md",
+      "status": "discovered-not-reassessed"
+    },
+    {
+      "path": "experiments/product-pattern-and-openings/README.md",
+      "blob": "071d90972ec02ad85f1b89b8cd478940cc95659e",
+      "commit": "cf6eaafdf383c1478138f012fddae04b6f40837f",
+      "branches": [
+        "experiment/combined-material-cues",
+        "experiment/product-pattern-and-openings"
+      ],
+      "url": "https://github.com/jeremyepling/unrenderer/blob/cf6eaafdf383c1478138f012fddae04b6f40837f/experiments/product-pattern-and-openings/README.md",
+      "status": "discovered-not-reassessed"
+    },
+    {
+      "path": "experiments/product-pattern-and-openings/material-all-visible-faces.md",
+      "blob": "c1a93ebfe8b3cd9780b679848b841ef5c0e4ce26",
+      "commit": "cf6eaafdf383c1478138f012fddae04b6f40837f",
+      "branches": [
+        "experiment/combined-material-cues"
+      ],
+      "url": "https://github.com/jeremyepling/unrenderer/blob/cf6eaafdf383c1478138f012fddae04b6f40837f/experiments/product-pattern-and-openings/material-all-visible-faces.md",
+      "status": "discovered-not-reassessed"
+    },
+    {
+      "path": "experiments/product-pattern-and-openings/material-combined-cues.md",
+      "blob": "7f539d10ec131be67e8349f6fa56728102b062d3",
+      "commit": "cf6eaafdf383c1478138f012fddae04b6f40837f",
+      "branches": [
+        "experiment/combined-material-cues"
+      ],
+      "url": "https://github.com/jeremyepling/unrenderer/blob/cf6eaafdf383c1478138f012fddae04b6f40837f/experiments/product-pattern-and-openings/material-combined-cues.md",
+      "status": "discovered-not-reassessed"
+    },
+    {
+      "path": "experiments/product-pattern-and-openings/material-shape-inventory.md",
+      "blob": "4f3e01fc416e7998aac111ae27ce8c78a8847a28",
+      "commit": "cf6eaafdf383c1478138f012fddae04b6f40837f",
+      "branches": [
+        "experiment/combined-material-cues"
+      ],
+      "url": "https://github.com/jeremyepling/unrenderer/blob/cf6eaafdf383c1478138f012fddae04b6f40837f/experiments/product-pattern-and-openings/material-shape-inventory.md",
+      "status": "discovered-not-reassessed"
+    },
+    {
+      "path": "experiments/product-pattern-and-openings/material.md",
+      "blob": "23363d9b65276d552e3c345eb9c08977fdd54d3b",
+      "commit": "cf6eaafdf383c1478138f012fddae04b6f40837f",
+      "branches": [
+        "experiment/combined-material-cues",
+        "experiment/product-pattern-and-openings"
+      ],
+      "url": "https://github.com/jeremyepling/unrenderer/blob/cf6eaafdf383c1478138f012fddae04b6f40837f/experiments/product-pattern-and-openings/material.md",
+      "status": "discovered-not-reassessed"
+    },
+    {
+      "path": "experiments/product-pattern-and-openings/opening-report.md",
+      "blob": "a321665b8f0535c1cfb17ce1a2e371a5a66ace1b",
+      "commit": "cf6eaafdf383c1478138f012fddae04b6f40837f",
+      "branches": [
+        "experiment/combined-material-cues",
+        "experiment/product-pattern-and-openings"
+      ],
+      "url": "https://github.com/jeremyepling/unrenderer/blob/cf6eaafdf383c1478138f012fddae04b6f40837f/experiments/product-pattern-and-openings/opening-report.md",
+      "status": "discovered-not-reassessed"
+    },
+    {
+      "path": "experiments/product-pattern-and-openings/ruler.md",
+      "blob": "829ae661a818800688759f3b97a2e0b874e0df79",
+      "commit": "cf6eaafdf383c1478138f012fddae04b6f40837f",
+      "branches": [
+        "experiment/combined-material-cues",
+        "experiment/product-pattern-and-openings"
+      ],
+      "url": "https://github.com/jeremyepling/unrenderer/blob/cf6eaafdf383c1478138f012fddae04b6f40837f/experiments/product-pattern-and-openings/ruler.md",
+      "status": "discovered-not-reassessed"
+    },
+    {
+      "path": "experiments/product-pattern-and-openings/views/REVIEW.md",
+      "blob": "2bee58ad8c605cba8efdeacbe17893de760e35cf",
+      "commit": "cf6eaafdf383c1478138f012fddae04b6f40837f",
+      "branches": [
+        "experiment/combined-material-cues",
+        "experiment/product-pattern-and-openings"
+      ],
+      "url": "https://github.com/jeremyepling/unrenderer/blob/cf6eaafdf383c1478138f012fddae04b6f40837f/experiments/product-pattern-and-openings/views/REVIEW.md",
+      "status": "discovered-not-reassessed"
+    },
+    {
+      "path": "experiments/review/README.md",
+      "blob": "845c3daea60a3520f8a747858ba8fbbc3bd6f80e",
+      "commit": "7f4b3365e77ff898dc753661b20fc2a57bc7d8dd",
+      "branches": [
+        "feature/guided-image-review"
+      ],
+      "url": "https://github.com/jeremyepling/unrenderer/blob/7f4b3365e77ff898dc753661b20fc2a57bc7d8dd/experiments/review/README.md",
+      "status": "discovered-not-reassessed"
+    },
+    {
+      "path": "experiments/specialist-evidence/CANDIDATE_AUDIT.md",
+      "blob": "047836468c8d18ea9117ce25602b05f0cfd61b9f",
+      "commit": "cf6eaafdf383c1478138f012fddae04b6f40837f",
+      "branches": [
+        "experiment/combined-material-cues",
+        "experiment/product-camera-texture",
+        "experiment/product-neighbor-filter",
+        "experiment/product-pattern-and-openings",
+        "experiment/specialist-evidence"
+      ],
+      "url": "https://github.com/jeremyepling/unrenderer/blob/cf6eaafdf383c1478138f012fddae04b6f40837f/experiments/specialist-evidence/CANDIDATE_AUDIT.md",
+      "status": "discovered-not-reassessed"
+    },
+    {
+      "path": "experiments/specialist-evidence/CANDIDATE_VERIFIER.md",
+      "blob": "acbd0914ee56395a2f1f9300973e2b4fd159bfdc",
+      "commit": "cf6eaafdf383c1478138f012fddae04b6f40837f",
+      "branches": [
+        "experiment/combined-material-cues",
+        "experiment/product-camera-texture",
+        "experiment/product-neighbor-filter",
+        "experiment/product-pattern-and-openings",
+        "experiment/specialist-evidence"
+      ],
+      "url": "https://github.com/jeremyepling/unrenderer/blob/cf6eaafdf383c1478138f012fddae04b6f40837f/experiments/specialist-evidence/CANDIDATE_VERIFIER.md",
+      "status": "discovered-not-reassessed"
+    },
+    {
+      "path": "experiments/specialist-evidence/LIGHTING_EDGES.md",
+      "blob": "dc02df1a827ef06ae8cdd7e92988f1e3a4d6c81e",
+      "commit": "cf6eaafdf383c1478138f012fddae04b6f40837f",
+      "branches": [
+        "experiment/combined-material-cues",
+        "experiment/product-camera-texture",
+        "experiment/product-neighbor-filter",
+        "experiment/product-pattern-and-openings",
+        "experiment/specialist-evidence"
+      ],
+      "url": "https://github.com/jeremyepling/unrenderer/blob/cf6eaafdf383c1478138f012fddae04b6f40837f/experiments/specialist-evidence/LIGHTING_EDGES.md",
+      "status": "discovered-not-reassessed"
+    },
+    {
+      "path": "experiments/specialist-evidence/MATERIAL_SHORTLIST.md",
+      "blob": "cf6c2d4f6d6cb8e0a53f453d22e611e5eb9cdc3f",
+      "commit": "cf6eaafdf383c1478138f012fddae04b6f40837f",
+      "branches": [
+        "experiment/combined-material-cues",
+        "experiment/product-camera-texture",
+        "experiment/product-neighbor-filter",
+        "experiment/product-pattern-and-openings",
+        "experiment/specialist-evidence"
+      ],
+      "url": "https://github.com/jeremyepling/unrenderer/blob/cf6eaafdf383c1478138f012fddae04b6f40837f/experiments/specialist-evidence/MATERIAL_SHORTLIST.md",
+      "status": "discovered-not-reassessed"
+    },
+    {
+      "path": "experiments/specialist-evidence/NATIVE_SCALE.md",
+      "blob": "697c69f69af849212cad763b68621a48620f75a1",
+      "commit": "cf6eaafdf383c1478138f012fddae04b6f40837f",
+      "branches": [
+        "experiment/combined-material-cues",
+        "experiment/product-camera-texture",
+        "experiment/product-neighbor-filter",
+        "experiment/product-pattern-and-openings",
+        "experiment/specialist-evidence"
+      ],
+      "url": "https://github.com/jeremyepling/unrenderer/blob/cf6eaafdf383c1478138f012fddae04b6f40837f/experiments/specialist-evidence/NATIVE_SCALE.md",
+      "status": "discovered-not-reassessed"
+    },
+    {
+      "path": "experiments/specialist-evidence/NATIVE_SCALE_CHARTS.md",
+      "blob": "d95280e343c9a899572e84be5ea25776cfe1c0a8",
+      "commit": "cf6eaafdf383c1478138f012fddae04b6f40837f",
+      "branches": [
+        "experiment/combined-material-cues",
+        "experiment/product-camera-texture",
+        "experiment/product-neighbor-filter",
+        "experiment/product-pattern-and-openings",
+        "experiment/specialist-evidence"
+      ],
+      "url": "https://github.com/jeremyepling/unrenderer/blob/cf6eaafdf383c1478138f012fddae04b6f40837f/experiments/specialist-evidence/NATIVE_SCALE_CHARTS.md",
+      "status": "discovered-not-reassessed"
+    },
+    {
+      "path": "experiments/specialist-evidence/PROGRESS.md",
+      "blob": "22fe6b69e812ae6a355e1cd98c735c219fb6f954",
+      "commit": "cf6eaafdf383c1478138f012fddae04b6f40837f",
+      "branches": [
+        "experiment/combined-material-cues",
+        "experiment/product-camera-texture",
+        "experiment/product-neighbor-filter",
+        "experiment/product-pattern-and-openings",
+        "experiment/specialist-evidence"
+      ],
+      "url": "https://github.com/jeremyepling/unrenderer/blob/cf6eaafdf383c1478138f012fddae04b6f40837f/experiments/specialist-evidence/PROGRESS.md",
+      "status": "discovered-not-reassessed"
+    },
+    {
+      "path": "experiments/specialist-evidence/RUN.md",
+      "blob": "3a242f5feff2757ebcb0f6ad489d2fe98fb28cbe",
+      "commit": "cf6eaafdf383c1478138f012fddae04b6f40837f",
+      "branches": [
+        "experiment/combined-material-cues",
+        "experiment/product-camera-texture",
+        "experiment/product-neighbor-filter",
+        "experiment/product-pattern-and-openings",
+        "experiment/specialist-evidence"
+      ],
+      "url": "https://github.com/jeremyepling/unrenderer/blob/cf6eaafdf383c1478138f012fddae04b6f40837f/experiments/specialist-evidence/RUN.md",
+      "status": "discovered-not-reassessed"
+    },
+    {
+      "path": "experiments/specialist-evidence/review/R01-feedback.md",
+      "blob": "ec3c477b2c036b9681d698a0d3dac2e9e72cc7bc",
+      "commit": "cf6eaafdf383c1478138f012fddae04b6f40837f",
+      "branches": [
+        "experiment/combined-material-cues",
+        "experiment/product-camera-texture",
+        "experiment/product-neighbor-filter",
+        "experiment/product-pattern-and-openings",
+        "experiment/specialist-evidence"
+      ],
+      "url": "https://github.com/jeremyepling/unrenderer/blob/cf6eaafdf383c1478138f012fddae04b6f40837f/experiments/specialist-evidence/review/R01-feedback.md",
+      "status": "discovered-not-reassessed"
+    },
+    {
+      "path": "experiments/specialist-evidence/review/R02-feedback.md",
+      "blob": "5b9b7003d976b86e44004e5ca09891892c521d1e",
+      "commit": "cf6eaafdf383c1478138f012fddae04b6f40837f",
+      "branches": [
+        "experiment/combined-material-cues",
+        "experiment/product-camera-texture",
+        "experiment/product-neighbor-filter",
+        "experiment/product-pattern-and-openings",
+        "experiment/specialist-evidence"
+      ],
+      "url": "https://github.com/jeremyepling/unrenderer/blob/cf6eaafdf383c1478138f012fddae04b6f40837f/experiments/specialist-evidence/review/R02-feedback.md",
+      "status": "discovered-not-reassessed"
+    },
+    {
+      "path": "experiments/specialist-evidence/review/README.md",
+      "blob": "ac7b27d3fa72957cd68126b285f7598b45bde530",
+      "commit": "cf6eaafdf383c1478138f012fddae04b6f40837f",
+      "branches": [
+        "experiment/combined-material-cues",
+        "experiment/product-camera-texture",
+        "experiment/product-neighbor-filter",
+        "experiment/product-pattern-and-openings",
+        "experiment/specialist-evidence"
+      ],
+      "url": "https://github.com/jeremyepling/unrenderer/blob/cf6eaafdf383c1478138f012fddae04b6f40837f/experiments/specialist-evidence/review/README.md",
+      "status": "discovered-not-reassessed"
+    },
+    {
+      "path": "experiments/vote-grouping/RUN.md",
+      "blob": "49cb3c588bd32a1a391dde3ea4f5f04e728eb7ec",
+      "commit": "9db103af4e41fdda3d9d85a3f6b1824563e92ff4",
+      "branches": [
+        "experiment/camera-relative",
+        "experiment/camera-texture-ruler",
+        "experiment/combined-material-cues",
+        "experiment/front100-pretrained-transfer",
+        "experiment/hour-performance",
+        "experiment/image-depth-calibration",
+        "experiment/material-swap",
+        "experiment/pretrained-depth-prior",
+        "experiment/product-camera-texture",
+        "experiment/product-neighbor-filter",
+        "experiment/product-pattern-and-openings",
+        "experiment/specialist-evidence",
+        "experiment/vote-grouping"
+      ],
+      "url": "https://github.com/jeremyepling/unrenderer/blob/9db103af4e41fdda3d9d85a3f6b1824563e92ff4/experiments/vote-grouping/RUN.md",
+      "status": "discovered-not-reassessed"
+    },
+    {
+      "path": "experiments/vote-grouping/affinity-xyz/README.md",
+      "blob": "83b1bf39d1dbf1699d1535d7377dbb8fc0963425",
+      "commit": "9db103af4e41fdda3d9d85a3f6b1824563e92ff4",
+      "branches": [
+        "experiment/camera-relative",
+        "experiment/camera-texture-ruler",
+        "experiment/combined-material-cues",
+        "experiment/front100-pretrained-transfer",
+        "experiment/hour-performance",
+        "experiment/image-depth-calibration",
+        "experiment/material-swap",
+        "experiment/pretrained-depth-prior",
+        "experiment/product-camera-texture",
+        "experiment/product-neighbor-filter",
+        "experiment/product-pattern-and-openings",
+        "experiment/specialist-evidence",
+        "experiment/vote-grouping"
+      ],
+      "url": "https://github.com/jeremyepling/unrenderer/blob/9db103af4e41fdda3d9d85a3f6b1824563e92ff4/experiments/vote-grouping/affinity-xyz/README.md",
+      "status": "discovered-not-reassessed"
+    },
+    {
+      "path": "experiments/vote-grouping/affinity/README.md",
+      "blob": "314452641601a1e3f4e5eed0f9fa92785b1922a5",
+      "commit": "9db103af4e41fdda3d9d85a3f6b1824563e92ff4",
+      "branches": [
+        "experiment/camera-relative",
+        "experiment/camera-texture-ruler",
+        "experiment/combined-material-cues",
+        "experiment/front100-pretrained-transfer",
+        "experiment/hour-performance",
+        "experiment/image-depth-calibration",
+        "experiment/material-swap",
+        "experiment/pretrained-depth-prior",
+        "experiment/product-camera-texture",
+        "experiment/product-neighbor-filter",
+        "experiment/product-pattern-and-openings",
+        "experiment/specialist-evidence",
+        "experiment/vote-grouping"
+      ],
+      "url": "https://github.com/jeremyepling/unrenderer/blob/9db103af4e41fdda3d9d85a3f6b1824563e92ff4/experiments/vote-grouping/affinity/README.md",
+      "status": "discovered-not-reassessed"
+    },
+    {
+      "path": "experiments/vote-grouping/independent/README.md",
+      "blob": "bdbb35d8166dc1671c6808e08635a6315a4051c4",
+      "commit": "9db103af4e41fdda3d9d85a3f6b1824563e92ff4",
+      "branches": [
+        "experiment/camera-relative",
+        "experiment/camera-texture-ruler",
+        "experiment/combined-material-cues",
+        "experiment/front100-pretrained-transfer",
+        "experiment/hour-performance",
+        "experiment/image-depth-calibration",
+        "experiment/material-swap",
+        "experiment/pretrained-depth-prior",
+        "experiment/product-camera-texture",
+        "experiment/product-neighbor-filter",
+        "experiment/product-pattern-and-openings",
+        "experiment/specialist-evidence",
+        "experiment/vote-grouping"
+      ],
+      "url": "https://github.com/jeremyepling/unrenderer/blob/9db103af4e41fdda3d9d85a3f6b1824563e92ff4/experiments/vote-grouping/independent/README.md",
+      "status": "discovered-not-reassessed"
+    },
+    {
+      "path": "experiments/vote-round/RUN.md",
+      "blob": "d68d2d5729c6708820f585b11e2fdda9b109da6b",
+      "commit": "9db103af4e41fdda3d9d85a3f6b1824563e92ff4",
+      "branches": [
+        "experiment/camera-relative",
+        "experiment/camera-texture-ruler",
+        "experiment/combined-material-cues",
+        "experiment/front100-pretrained-transfer",
+        "experiment/hour-performance",
+        "experiment/image-depth-calibration",
+        "experiment/material-swap",
+        "experiment/pretrained-depth-prior",
+        "experiment/product-camera-texture",
+        "experiment/product-neighbor-filter",
+        "experiment/product-pattern-and-openings",
+        "experiment/specialist-evidence",
+        "experiment/vote-grouping"
+      ],
+      "url": "https://github.com/jeremyepling/unrenderer/blob/9db103af4e41fdda3d9d85a3f6b1824563e92ff4/experiments/vote-round/RUN.md",
+      "status": "discovered-not-reassessed"
+    },
+    {
+      "path": "experiments/vote-round/coordinate-fit/README.md",
+      "blob": "7abab4d4746bec03353d57df7159f709e54bf59c",
+      "commit": "9db103af4e41fdda3d9d85a3f6b1824563e92ff4",
+      "branches": [
+        "experiment/camera-relative",
+        "experiment/camera-texture-ruler",
+        "experiment/combined-material-cues",
+        "experiment/front100-pretrained-transfer",
+        "experiment/hour-performance",
+        "experiment/image-depth-calibration",
+        "experiment/material-swap",
+        "experiment/pretrained-depth-prior",
+        "experiment/product-camera-texture",
+        "experiment/product-neighbor-filter",
+        "experiment/product-pattern-and-openings",
+        "experiment/specialist-evidence",
+        "experiment/vote-grouping"
+      ],
+      "url": "https://github.com/jeremyepling/unrenderer/blob/9db103af4e41fdda3d9d85a3f6b1824563e92ff4/experiments/vote-round/coordinate-fit/README.md",
+      "status": "discovered-not-reassessed"
+    },
+    {
+      "path": "experiments/vote-round/coordinate-pilot/README.md",
+      "blob": "405b1cb532c85e13497db38d51a01c62731cf1e2",
+      "commit": "9db103af4e41fdda3d9d85a3f6b1824563e92ff4",
+      "branches": [
+        "experiment/camera-relative",
+        "experiment/camera-texture-ruler",
+        "experiment/combined-material-cues",
+        "experiment/front100-pretrained-transfer",
+        "experiment/hour-performance",
+        "experiment/image-depth-calibration",
+        "experiment/material-swap",
+        "experiment/pretrained-depth-prior",
+        "experiment/product-camera-texture",
+        "experiment/product-neighbor-filter",
+        "experiment/product-pattern-and-openings",
+        "experiment/specialist-evidence",
+        "experiment/vote-grouping"
+      ],
+      "url": "https://github.com/jeremyepling/unrenderer/blob/9db103af4e41fdda3d9d85a3f6b1824563e92ff4/experiments/vote-round/coordinate-pilot/README.md",
+      "status": "discovered-not-reassessed"
+    },
+    {
+      "path": "experiments/vote-round/frozen-transfer/README.md",
+      "blob": "0ed0cee2d63e86007af6f6ad130af7a5fccf3b1f",
+      "commit": "9db103af4e41fdda3d9d85a3f6b1824563e92ff4",
+      "branches": [
+        "experiment/camera-relative",
+        "experiment/camera-texture-ruler",
+        "experiment/combined-material-cues",
+        "experiment/front100-pretrained-transfer",
+        "experiment/hour-performance",
+        "experiment/image-depth-calibration",
+        "experiment/material-swap",
+        "experiment/pretrained-depth-prior",
+        "experiment/product-camera-texture",
+        "experiment/product-neighbor-filter",
+        "experiment/product-pattern-and-openings",
+        "experiment/specialist-evidence",
+        "experiment/vote-grouping"
+      ],
+      "url": "https://github.com/jeremyepling/unrenderer/blob/9db103af4e41fdda3d9d85a3f6b1824563e92ff4/experiments/vote-round/frozen-transfer/README.md",
+      "status": "discovered-not-reassessed"
+    },
+    {
+      "path": "experiments/vote-round/relative-pilot/README.md",
+      "blob": "061ce6133612839e6f8b32eab8f3c5abb507d966",
+      "commit": "9db103af4e41fdda3d9d85a3f6b1824563e92ff4",
+      "branches": [
+        "experiment/camera-relative",
+        "experiment/camera-texture-ruler",
+        "experiment/combined-material-cues",
+        "experiment/front100-pretrained-transfer",
+        "experiment/hour-performance",
+        "experiment/image-depth-calibration",
+        "experiment/material-swap",
+        "experiment/pretrained-depth-prior",
+        "experiment/product-camera-texture",
+        "experiment/product-neighbor-filter",
+        "experiment/product-pattern-and-openings",
+        "experiment/specialist-evidence",
+        "experiment/vote-grouping"
+      ],
+      "url": "https://github.com/jeremyepling/unrenderer/blob/9db103af4e41fdda3d9d85a3f6b1824563e92ff4/experiments/vote-round/relative-pilot/README.md",
+      "status": "discovered-not-reassessed"
+    }
+  ]
+}

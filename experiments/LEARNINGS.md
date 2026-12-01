@@ -1,0 +1,44 @@
+# What we have learned
+
+This is the decision log, not a replacement for run receipts. **Coverage is partial:** this initial sweep assesses the findings below; the [generated document index](EXPERIMENT_INDEX.md) lists historical reports whose conclusions have not all been reassessed. Do not interpret an indexed report as an endorsed conclusion. Main and experiment branches differ; adoption requires an explicit implementation revision.
+
+## How to read confidence
+
+- **High within tested scope:** result directly checked in code/receipts or reproduced on fixed inputs. This does not mean broad product generalization.
+- **Moderate:** consistent development evidence with limits such as reused families, chart-conditioned crops, or no independent replication.
+- **Low / hypothesis:** plausible mechanism or synthetic/oracle evidence without a deployable screenshot comparison.
+
+Keep confidence in the observation separate from confidence in its explanation. Record contrary results and the smallest test that would change the decision. Do not invent numerical probabilities.
+
+## Current findings
+
+| Finding | Evidence and scope | Confidence | Decision / adoption | What could change it |
+| --- | --- | --- | --- | --- |
+| Native detail and ownership supervision improved tiny training-set matches but increased extras. | [Issue 1](https://github.com/jeremyepling/unrenderer/issues/1): four fitting views, photographed position+ID 24 to 53 of 1,519 visible blocks; extras 1,206 to 3,261. [Receipt](https://github.com/jeremyepling/unrenderer/blob/76ea060/experiments/native-ownership/RUN.md). | High in this tiny training comparison; low for generalization. | Historical result; does not establish readiness to scale. | Memorization and held-out tests with fixed output budget and independently supported placements. |
+| Whole rectified texture patterns contain useful material evidence. | [Material report](https://github.com/jeremyepling/unrenderer/blob/b5fd9f1/experiments/product-pattern-and-openings/material.md): same 601 photographed chart crops, pattern+chroma 474 vs spatial RGB 421; 57 gains, 4 losses. Closed catalog and chart-conditioned input. | Moderate for usable chart crops; not all source blocks. | Retain pattern evidence in candidates. No claim that this solves position or crop extraction. | Matched broader-catalog and independent crop coverage tests. |
+| Adding grayscale to the earlier additional-face policy helps some panels but does not transfer uniformly. | [Combined receipt](https://github.com/jeremyepling/unrenderer/blob/4a0ecd6e43c3b6f64cd5de1c2736587dba081d81/experiments/product-pattern-and-openings/material-combined-cues.md): confirmation 172 to 215 photographed IDs, discovery 224 to 280; fit-disjoint product 302 to 292, alternate light 152 to 147. Positions/extras fixed. Panels overlap in families and are now reused development data. | High for recorded counts; low for the proposed dark-texture explanation. | Combined remains a candidate; additional faces alone is a comparison reference, not a product-wide restricted-catalog commitment. | Conditional rule that retains gains on independent data and addresses the recorded oak/terracotta regressions. |
+| The previous expansion does not jointly use all visible faces for every block. | Same receipt and `material_multiface.py`: alternate replaces missing original chart; sprite-to-ID mapping permits different sprites but loses joint state constraints. | High, source-supported. | Test all usable visible faces with same-catalog controls. | Results of [issue 2](https://github.com/jeremyepling/unrenderer/issues/2). |
+| All blocks must be eligible, not only IDs in the training vocabulary. | Product requirement clarified by Jeremy. Existing broad atlas maps 1,191 IDs; not all special-renderer blocks are represented. Shared textures create material/shape ambiguity. | Requirement, not an accuracy finding. | Broad atlas is the candidate direction; closed catalog is a diagnostic control only. | No benchmark gain justifies silently narrowing product scope. Coverage gaps must be explicit. |
+| Full/non-full shape hypotheses could help distinguish blocks sharing a texture. | User hypothesis; inventory and targeted diagnostics in issue 2. Hard early gates may exclude correct IDs; mixed states such as double slabs need explicit treatment. | Low until source-only comparison. | Test unrestricted, hard-gated and soft-hypothesis variants on the same evidence; no production adoption. | Candidate recall, material accuracy and final placements on independent decorative examples, especially ambiguous/occluded shapes. |
+
+## Latest assessed run: full atlas, faces and shape
+
+[All-face receipt](https://github.com/jeremyepling/unrenderer/blob/cf6eaafdf383c1478138f012fddae04b6f40837f/experiments/product-pattern-and-openings/material-all-visible-faces.md) · [Shape inventory, synthetic checks and oracle](https://github.com/jeremyepling/unrenderer/blob/cf6eaafdf383c1478138f012fddae04b6f40837f/experiments/product-pattern-and-openings/material-shape-inventory.md) · [Issue 2](https://github.com/jeremyepling/unrenderer/issues/2).
+
+- **Measured, high confidence in tested scope:** same 1,191-ID bank, one selected face versus all selected faces ties on four panels and gains one photographed exact ID on angle. Only 12 frame-block observations have two independently owner-verified selected face anchors, none with different selected coherent sprites. This does not establish that complementary sides are unhelpful. Whole-crop purity and exact orientation remain unverified.
+- **Measured:** broad pattern candidates then color improve confirmation 90 to 134 and discovery 87 to 109 photographed IDs, but lose lighting 59 to 55. Do not adopt as a universal final chooser. Candidate recall and tie accounting are needed; the broad top-one policy falls well below historical restricted-catalog scores.
+- **Inventory, source-supported:** 432 full, 392 partial-only, 104 mixed and 263 unresolved IDs among the 1,191 mapped atlas IDs. The remaining 97 client blockstate IDs lack mapped textures. Current dedicated secondary validation has 927 partial blocks in 16 frames. Its eight family IDs are disjoint from the eight in the 16-frame development manifest; pilot validation overlaps secondary and is not another independent holdout.
+- **Oracle-assisted diagnostic:** excluding known partial-only IDs while retaining full/mixed/unknown candidates raises confirmation 90 to 122 / 513 and lighting 59 to 77 / 354. Coordinates and prior predictions replay identically. No-chart fallback remains unchanged. The panel-wide full-cube assumption comes from reference counts; this is not a screenshot detector. Zero losses are expected because the oracle retains the truth, not evidence of safe source routing. High confidence in conditional counts; low confidence in net product gains until tested with real shape errors.
+- **Independent review:** Sol Medium checked implementation/receipts; outside Astra Medium independently recommended evidence-ownership diagnostics and a mixed decorative source-only hard/soft/unrestricted comparison. The oracle addendum raised the priority of the shape test but did not justify adoption. Coordinator agrees. Do not revert product scope to 57 IDs.
+- **Adoption:** experiments only on `experiment/combined-material-cues` at `cf6eaaf`; no production predictor, checkpoint or default changed. Keep the broad bank as candidates, not an automatically trusted final winner.
+
+## Running and pending
+
+- [Issue 2: all visible faces and full atlas](https://github.com/jeremyepling/unrenderer/issues/2): the documented round is complete. Next proposed experiment is source-only shape routing on mixed decorative development examples, with matched baselines and separate confirmation. No new fit is running from this round.
+- Broader history: see the generated index for the current count of document revisions and local branches. These include depth controls, camera/texture, vote grouping, performance and neighbor-filter work. Discovery is automated; causal conclusions still require receipt review. No claim that this first sweep reviewed every historical result.
+
+## Updating this log
+
+For each completed research question, add or revise: claim, comparable baseline/candidate, split and denominator, code/data/scorer revisions via receipt, counterevidence, confidence with reason, adoption scope/revision, and next disconfirming test. Link the GitHub issue and immutable evidence. Keep a superseded claim with its replacement rather than silently reversing it. Git history preserves revisions.
+
+At the end of an authorized hour-long round, reconcile new findings and relevant earlier counterevidence, refresh the scripted index, and request the independent OCR/data-science review described in the training skill. A routine status answer or formatting change does not trigger a new sweep, fit or reviewer.

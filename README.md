@@ -20,6 +20,10 @@ unrenderer-score --root $root --snapshot $snapshot --split train --id $id --buil
 
 The build JSON contains integer positions in a common relative frame, predicted block IDs, and a supporting image sample in the declared evidence resolution. The bootstrap scorer selects a single translation by position overlap and reuses it for material scoring. It is intended for small frames. The train-frame run verifies plumbing. Held-out accuracy, state prediction and joint placement selection are subsequent milestones.
 
+## Experiment history
+
+Read the [findings and confidence log](experiments/LEARNINGS.md) for decisions and unresolved questions, the [experiment document index](experiments/EXPERIMENT_INDEX.md) for historical receipts across branches, and [GitHub issues](https://github.com/jeremyepling/unrenderer/issues) for active research questions. The index is discovery; it does not imply every report has been reviewed.
+
 ## Training reports
 
 Use the [guided screenshot review](https://unrenderer-training-review.vercel.app/review/) when a reconstruction decision needs visual feedback. The review page shows the evidence, offers frame-specific questions, and exports answers for sharing in chat.
