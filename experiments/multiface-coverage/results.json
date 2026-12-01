@@ -1,0 +1,2794 @@
+{
+  "dataset": "visible-block-training-v1",
+  "plan_sha256": "f0ca35963502b77c8777c6f2264c331d67ca89e70ee560bb2728fcee63d3fb36",
+  "client_sha256": "4508d006323f24fa02876310c192d739af56516eb259000ac50f0909a68c9a2d",
+  "atlas_metadata_sha256": "f33529ac90984827e82bf8720d8bd122e11f1386fb6c49a70379437a3c4c54a2",
+  "primary_threshold": 64,
+  "total_frames": {
+    "train": 18432,
+    "validation": 4608
+  },
+  "distinct_frame_counts": {
+    "train": 1494,
+    "validation": 830
+  },
+  "distinct_families": {
+    "train": [
+      "cantilever-balcony",
+      "columned-porch",
+      "courtyard-u",
+      "covered-bridge",
+      "deck-bridge",
+      "deep-l-corner",
+      "gable-eaves",
+      "garden-pavilions",
+      "hip-roof",
+      "lean-to",
+      "offset-keep",
+      "offset-piers",
+      "paired-colonnades",
+      "paired-spires",
+      "parallel-sheds",
+      "pier-viaduct",
+      "projecting-oriel",
+      "recessed-bays",
+      "repeated-arcade",
+      "sawtooth-roof",
+      "screen-wall",
+      "side-veranda",
+      "stacked-balconies",
+      "staggered-monuments",
+      "staggered-pavilions",
+      "staggered-windows",
+      "stepped-opening",
+      "stepped-return",
+      "tall-core-low-wings",
+      "tiered-terrace",
+      "yard-and-gateway",
+      "zigzag-wall"
+    ],
+    "validation": [
+      "corner-pavilion",
+      "cross-gable",
+      "log-cabin-stoop",
+      "market-court",
+      "offset-span",
+      "open-belfry",
+      "recessed-loggia",
+      "split-doorway"
+    ]
+  },
+  "distinct_layout_counts": {
+    "train": 128,
+    "validation": 52
+  },
+  "split_threshold_counts": {
+    "train": {
+      "16": {
+        "visible_blocks": 6694790,
+        "two_directions": 1837422,
+        "two_directions_full_cube": 1410394,
+        "supported": 1360144,
+        "same_artwork": 1290264,
+        "unsupported_cube_state": 50250,
+        "two_directions_partial": 427028,
+        "unsupported_partial": 427028,
+        "distinct_artwork": 69880
+      },
+      "64": {
+        "visible_blocks": 6694790,
+        "two_directions": 1701320,
+        "two_directions_full_cube": 1309190,
+        "supported": 1262036,
+        "same_artwork": 1199386,
+        "unsupported_cube_state": 47154,
+        "two_directions_partial": 392130,
+        "unsupported_partial": 392130,
+        "distinct_artwork": 62650,
+        "all_distinct_faces_in_atlas": 62650
+      },
+      "128": {
+        "visible_blocks": 6694790,
+        "two_directions": 1527738,
+        "two_directions_full_cube": 1182458,
+        "supported": 1139026,
+        "same_artwork": 1085296,
+        "unsupported_cube_state": 43432,
+        "two_directions_partial": 345280,
+        "unsupported_partial": 345280,
+        "distinct_artwork": 53730
+      }
+    },
+    "validation": {
+      "16": {
+        "visible_blocks": 1657162,
+        "two_directions": 456708,
+        "two_directions_full_cube": 355392,
+        "supported": 345924,
+        "same_artwork": 325828,
+        "two_directions_partial": 101316,
+        "unsupported_partial": 101316,
+        "distinct_artwork": 20096,
+        "unsupported_cube_state": 9468
+      },
+      "64": {
+        "visible_blocks": 1657162,
+        "two_directions": 424306,
+        "two_directions_full_cube": 330034,
+        "supported": 321036,
+        "same_artwork": 303454,
+        "two_directions_partial": 94272,
+        "unsupported_partial": 94272,
+        "distinct_artwork": 17582,
+        "all_distinct_faces_in_atlas": 17582,
+        "unsupported_cube_state": 8998
+      },
+      "128": {
+        "visible_blocks": 1657162,
+        "two_directions": 386144,
+        "two_directions_full_cube": 301830,
+        "supported": 293310,
+        "same_artwork": 278250,
+        "two_directions_partial": 84314,
+        "unsupported_partial": 84314,
+        "distinct_artwork": 15060,
+        "unsupported_cube_state": 8520
+      }
+    }
+  },
+  "seconds": 293.95,
+  "totals_by_split": {
+    "train": {
+      "2_distinct_named_sprites": 62650,
+      "all_faces_linked_to_correct_atlas_id": 62650,
+      "up_and_distinct_side": 55502,
+      "down_and_distinct_side": 7148
+    },
+    "validation": {
+      "2_distinct_named_sprites": 17582,
+      "all_faces_linked_to_correct_atlas_id": 17582,
+      "up_and_distinct_side": 13680,
+      "down_and_distinct_side": 2758
+    }
+  },
+  "distinct_block_types": [
+    {
+      "id": "minecraft:cut_sandstone",
+      "frame_blocks": 50042,
+      "family": 39,
+      "layout": 156,
+      "split": [
+        "train",
+        "validation"
+      ],
+      "state": [
+        "Block{minecraft:cut_sandstone}"
+      ],
+      "up": 1482,
+      "down": 500,
+      "richest_samples": {
+        "train": {
+          "blocks": 180,
+          "frame": "hip-roof-10-v0-p0-left-noon"
+        },
+        "validation": {
+          "blocks": 87,
+          "frame": "cross-gable-11-v0-p1-left-noon"
+        }
+      }
+    },
+    {
+      "id": "minecraft:sandstone",
+      "frame_blocks": 28194,
+      "family": 33,
+      "layout": 128,
+      "split": [
+        "train",
+        "validation"
+      ],
+      "state": [
+        "Block{minecraft:sandstone}"
+      ],
+      "up": 1336,
+      "down": 112,
+      "richest_samples": {
+        "train": {
+          "blocks": 90,
+          "frame": "parallel-sheds-15-v0-p1-near-frontal-noon"
+        },
+        "validation": {
+          "blocks": 58,
+          "frame": "cross-gable-11-v0-p1-near-frontal-noon"
+        }
+      }
+    },
+    {
+      "id": "minecraft:birch_log",
+      "frame_blocks": 576,
+      "family": 1,
+      "layout": 8,
+      "split": [
+        "validation"
+      ],
+      "state": [
+        "Block{minecraft:birch_log}[axis=y]",
+        "Block{minecraft:birch_log}[axis=z]"
+      ],
+      "up": 106,
+      "down": 4,
+      "richest_samples": {
+        "validation": {
+          "blocks": 14,
+          "frame": "log-cabin-stoop-23-v0-p0-right-noon"
+        }
+      }
+    },
+    {
+      "id": "minecraft:spruce_log",
+      "frame_blocks": 330,
+      "family": 1,
+      "layout": 8,
+      "split": [
+        "validation"
+      ],
+      "state": [
+        "Block{minecraft:spruce_log}[axis=x]",
+        "Block{minecraft:spruce_log}[axis=y]",
+        "Block{minecraft:spruce_log}[axis=z]"
+      ],
+      "up": 76,
+      "down": 4,
+      "richest_samples": {
+        "validation": {
+          "blocks": 15,
+          "frame": "log-cabin-stoop-12-v1-p0-left-noon"
+        }
+      }
+    },
+    {
+      "id": "minecraft:oak_log",
+      "frame_blocks": 326,
+      "family": 1,
+      "layout": 8,
+      "split": [
+        "validation"
+      ],
+      "state": [
+        "Block{minecraft:oak_log}[axis=y]",
+        "Block{minecraft:oak_log}[axis=z]"
+      ],
+      "up": 80,
+      "richest_samples": {
+        "validation": {
+          "blocks": 11,
+          "frame": "log-cabin-stoop-21-v0-p1-left-noon"
+        }
+      }
+    },
+    {
+      "id": "minecraft:dark_oak_log",
+      "frame_blocks": 302,
+      "family": 1,
+      "layout": 8,
+      "split": [
+        "validation"
+      ],
+      "state": [
+        "Block{minecraft:dark_oak_log}[axis=x]",
+        "Block{minecraft:dark_oak_log}[axis=y]",
+        "Block{minecraft:dark_oak_log}[axis=z]"
+      ],
+      "up": 72,
+      "richest_samples": {
+        "validation": {
+          "blocks": 15,
+          "frame": "log-cabin-stoop-12-v1-p1-left-noon"
+        }
+      }
+    },
+    {
+      "id": "minecraft:cherry_log",
+      "frame_blocks": 210,
+      "family": 1,
+      "layout": 4,
+      "split": [
+        "validation"
+      ],
+      "state": [
+        "Block{minecraft:cherry_log}[axis=y]",
+        "Block{minecraft:cherry_log}[axis=z]"
+      ],
+      "up": 40,
+      "richest_samples": {
+        "validation": {
+          "blocks": 11,
+          "frame": "log-cabin-stoop-21-v0-p0-left-noon"
+        }
+      }
+    },
+    {
+      "id": "minecraft:acacia_log",
+      "frame_blocks": 136,
+      "family": 1,
+      "layout": 4,
+      "split": [
+        "validation"
+      ],
+      "state": [
+        "Block{minecraft:acacia_log}[axis=y]",
+        "Block{minecraft:acacia_log}[axis=z]"
+      ],
+      "up": 34,
+      "richest_samples": {
+        "validation": {
+          "blocks": 12,
+          "frame": "log-cabin-stoop-19-v1-p0-right-noon"
+        }
+      }
+    },
+    {
+      "id": "minecraft:mangrove_log",
+      "frame_blocks": 116,
+      "family": 1,
+      "layout": 4,
+      "split": [
+        "validation"
+      ],
+      "state": [
+        "Block{minecraft:mangrove_log}[axis=y]",
+        "Block{minecraft:mangrove_log}[axis=z]"
+      ],
+      "up": 40,
+      "richest_samples": {
+        "validation": {
+          "blocks": 5,
+          "frame": "log-cabin-stoop-22-v0-p1-left-noon"
+        }
+      }
+    }
+  ],
+  "unique_variant_placements": 22464,
+  "unique_complementary_states": 18,
+  "wanted_block_observations_even_without_complementarity": {
+    "acacia_log": 8704,
+    "birch_log": 30494,
+    "cherry_log": 9614,
+    "dark_oak_log": 15240,
+    "mangrove_log": 9934,
+    "oak_log": 19548,
+    "spruce_log": 15354
+  },
+  "complementary_states": [
+    {
+      "block_id": "minecraft:acacia_log",
+      "state": "Block{minecraft:acacia_log}[axis=y]",
+      "frame_blocks": 802,
+      "families": 1,
+      "layouts": 4,
+      "kinds": {
+        "full_cube": 802
+      },
+      "distinct_frame_blocks": 66,
+      "distinct_families": 1,
+      "distinct_layouts": 4,
+      "distinct_layout_variants": 8,
+      "distinct_placements": 18,
+      "face_combinations": [
+        {
+          "faces": [
+            [
+              "south",
+              "minecraft:block/acacia_log"
+            ],
+            [
+              "up",
+              "minecraft:block/acacia_log_top"
+            ]
+          ],
+          "observations": 62
+        },
+        {
+          "faces": [
+            [
+              "south",
+              "minecraft:block/acacia_log"
+            ],
+            [
+              "up",
+              "minecraft:block/acacia_log_top"
+            ],
+            [
+              "west",
+              "minecraft:block/acacia_log"
+            ]
+          ],
+          "observations": 4
+        }
+      ]
+    },
+    {
+      "block_id": "minecraft:acacia_log",
+      "state": "Block{minecraft:acacia_log}[axis=z]",
+      "frame_blocks": 4688,
+      "families": 1,
+      "layouts": 4,
+      "kinds": {
+        "full_cube": 4688
+      },
+      "distinct_frame_blocks": 70,
+      "distinct_families": 1,
+      "distinct_layouts": 2,
+      "distinct_layout_variants": 2,
+      "distinct_placements": 18,
+      "face_combinations": [
+        {
+          "faces": [
+            [
+              "east",
+              "minecraft:block/acacia_log"
+            ],
+            [
+              "south",
+              "minecraft:block/acacia_log_top"
+            ]
+          ],
+          "observations": 44
+        },
+        {
+          "faces": [
+            [
+              "south",
+              "minecraft:block/acacia_log_top"
+            ],
+            [
+              "west",
+              "minecraft:block/acacia_log"
+            ]
+          ],
+          "observations": 26
+        }
+      ]
+    },
+    {
+      "block_id": "minecraft:birch_log",
+      "state": "Block{minecraft:birch_log}[axis=y]",
+      "frame_blocks": 2062,
+      "families": 1,
+      "layouts": 8,
+      "kinds": {
+        "full_cube": 2062
+      },
+      "distinct_frame_blocks": 200,
+      "distinct_families": 1,
+      "distinct_layouts": 8,
+      "distinct_layout_variants": 24,
+      "distinct_placements": 53,
+      "face_combinations": [
+        {
+          "faces": [
+            [
+              "down",
+              "minecraft:block/birch_log_top"
+            ],
+            [
+              "south",
+              "minecraft:block/birch_log"
+            ],
+            [
+              "west",
+              "minecraft:block/birch_log"
+            ]
+          ],
+          "observations": 4
+        },
+        {
+          "faces": [
+            [
+              "east",
+              "minecraft:block/birch_log"
+            ],
+            [
+              "south",
+              "minecraft:block/birch_log"
+            ],
+            [
+              "up",
+              "minecraft:block/birch_log_top"
+            ]
+          ],
+          "observations": 6
+        },
+        {
+          "faces": [
+            [
+              "south",
+              "minecraft:block/birch_log"
+            ],
+            [
+              "up",
+              "minecraft:block/birch_log_top"
+            ]
+          ],
+          "observations": 170
+        },
+        {
+          "faces": [
+            [
+              "south",
+              "minecraft:block/birch_log"
+            ],
+            [
+              "up",
+              "minecraft:block/birch_log_top"
+            ],
+            [
+              "west",
+              "minecraft:block/birch_log"
+            ]
+          ],
+          "observations": 20
+        }
+      ]
+    },
+    {
+      "block_id": "minecraft:birch_log",
+      "state": "Block{minecraft:birch_log}[axis=z]",
+      "frame_blocks": 13744,
+      "families": 1,
+      "layouts": 8,
+      "kinds": {
+        "full_cube": 13744
+      },
+      "distinct_frame_blocks": 376,
+      "distinct_families": 1,
+      "distinct_layouts": 4,
+      "distinct_layout_variants": 9,
+      "distinct_placements": 100,
+      "face_combinations": [
+        {
+          "faces": [
+            [
+              "east",
+              "minecraft:block/birch_log"
+            ],
+            [
+              "south",
+              "minecraft:block/birch_log_top"
+            ]
+          ],
+          "observations": 200
+        },
+        {
+          "faces": [
+            [
+              "south",
+              "minecraft:block/birch_log_top"
+            ],
+            [
+              "west",
+              "minecraft:block/birch_log"
+            ]
+          ],
+          "observations": 176
+        }
+      ]
+    },
+    {
+      "block_id": "minecraft:cherry_log",
+      "state": "Block{minecraft:cherry_log}[axis=y]",
+      "frame_blocks": 696,
+      "families": 1,
+      "layouts": 4,
+      "kinds": {
+        "full_cube": 696
+      },
+      "distinct_frame_blocks": 80,
+      "distinct_families": 1,
+      "distinct_layouts": 4,
+      "distinct_layout_variants": 8,
+      "distinct_placements": 18,
+      "face_combinations": [
+        {
+          "faces": [
+            [
+              "east",
+              "minecraft:block/cherry_log"
+            ],
+            [
+              "south",
+              "minecraft:block/cherry_log"
+            ],
+            [
+              "up",
+              "minecraft:block/cherry_log_top"
+            ]
+          ],
+          "observations": 8
+        },
+        {
+          "faces": [
+            [
+              "south",
+              "minecraft:block/cherry_log"
+            ],
+            [
+              "up",
+              "minecraft:block/cherry_log_top"
+            ]
+          ],
+          "observations": 64
+        },
+        {
+          "faces": [
+            [
+              "south",
+              "minecraft:block/cherry_log"
+            ],
+            [
+              "up",
+              "minecraft:block/cherry_log_top"
+            ],
+            [
+              "west",
+              "minecraft:block/cherry_log"
+            ]
+          ],
+          "observations": 8
+        }
+      ]
+    },
+    {
+      "block_id": "minecraft:cherry_log",
+      "state": "Block{minecraft:cherry_log}[axis=z]",
+      "frame_blocks": 3962,
+      "families": 1,
+      "layouts": 4,
+      "kinds": {
+        "full_cube": 3962
+      },
+      "distinct_frame_blocks": 130,
+      "distinct_families": 1,
+      "distinct_layouts": 2,
+      "distinct_layout_variants": 3,
+      "distinct_placements": 29,
+      "face_combinations": [
+        {
+          "faces": [
+            [
+              "east",
+              "minecraft:block/cherry_log"
+            ],
+            [
+              "south",
+              "minecraft:block/cherry_log_top"
+            ]
+          ],
+          "observations": 68
+        },
+        {
+          "faces": [
+            [
+              "south",
+              "minecraft:block/cherry_log_top"
+            ],
+            [
+              "west",
+              "minecraft:block/cherry_log"
+            ]
+          ],
+          "observations": 62
+        }
+      ]
+    },
+    {
+      "block_id": "minecraft:cut_sandstone",
+      "state": "Block{minecraft:cut_sandstone}",
+      "frame_blocks": 270854,
+      "families": 40,
+      "layouts": 160,
+      "kinds": {
+        "full_cube": 270854
+      },
+      "distinct_frame_blocks": 50042,
+      "distinct_families": 39,
+      "distinct_layouts": 156,
+      "distinct_layout_variants": 312,
+      "distinct_placements": 14648,
+      "face_combinations": [
+        {
+          "faces": [
+            [
+              "down",
+              "minecraft:block/sandstone_top"
+            ],
+            [
+              "east",
+              "minecraft:block/cut_sandstone"
+            ]
+          ],
+          "observations": 3534
+        },
+        {
+          "faces": [
+            [
+              "down",
+              "minecraft:block/sandstone_top"
+            ],
+            [
+              "east",
+              "minecraft:block/cut_sandstone"
+            ],
+            [
+              "south",
+              "minecraft:block/cut_sandstone"
+            ]
+          ],
+          "observations": 994
+        },
+        {
+          "faces": [
+            [
+              "down",
+              "minecraft:block/sandstone_top"
+            ],
+            [
+              "south",
+              "minecraft:block/cut_sandstone"
+            ]
+          ],
+          "observations": 4602
+        },
+        {
+          "faces": [
+            [
+              "down",
+              "minecraft:block/sandstone_top"
+            ],
+            [
+              "south",
+              "minecraft:block/cut_sandstone"
+            ],
+            [
+              "west",
+              "minecraft:block/cut_sandstone"
+            ]
+          ],
+          "observations": 16
+        },
+        {
+          "faces": [
+            [
+              "down",
+              "minecraft:block/sandstone_top"
+            ],
+            [
+              "west",
+              "minecraft:block/cut_sandstone"
+            ]
+          ],
+          "observations": 8
+        },
+        {
+          "faces": [
+            [
+              "east",
+              "minecraft:block/cut_sandstone"
+            ],
+            [
+              "south",
+              "minecraft:block/cut_sandstone"
+            ],
+            [
+              "up",
+              "minecraft:block/sandstone_top"
+            ]
+          ],
+          "observations": 996
+        },
+        {
+          "faces": [
+            [
+              "east",
+              "minecraft:block/cut_sandstone"
+            ],
+            [
+              "up",
+              "minecraft:block/sandstone_top"
+            ]
+          ],
+          "observations": 2358
+        },
+        {
+          "faces": [
+            [
+              "south",
+              "minecraft:block/cut_sandstone"
+            ],
+            [
+              "up",
+              "minecraft:block/sandstone_top"
+            ]
+          ],
+          "observations": 24294
+        },
+        {
+          "faces": [
+            [
+              "south",
+              "minecraft:block/cut_sandstone"
+            ],
+            [
+              "up",
+              "minecraft:block/sandstone_top"
+            ],
+            [
+              "west",
+              "minecraft:block/cut_sandstone"
+            ]
+          ],
+          "observations": 2536
+        },
+        {
+          "faces": [
+            [
+              "up",
+              "minecraft:block/sandstone_top"
+            ],
+            [
+              "west",
+              "minecraft:block/cut_sandstone"
+            ]
+          ],
+          "observations": 10704
+        }
+      ]
+    },
+    {
+      "block_id": "minecraft:dark_oak_log",
+      "state": "Block{minecraft:dark_oak_log}[axis=x]",
+      "frame_blocks": 5426,
+      "families": 1,
+      "layouts": 8,
+      "kinds": {
+        "full_cube": 5426
+      },
+      "distinct_frame_blocks": 2,
+      "distinct_families": 1,
+      "distinct_layouts": 1,
+      "distinct_layout_variants": 1,
+      "distinct_placements": 1,
+      "face_combinations": [
+        {
+          "faces": [
+            [
+              "south",
+              "minecraft:block/dark_oak_log"
+            ],
+            [
+              "west",
+              "minecraft:block/dark_oak_log_top"
+            ]
+          ],
+          "observations": 2
+        }
+      ]
+    },
+    {
+      "block_id": "minecraft:dark_oak_log",
+      "state": "Block{minecraft:dark_oak_log}[axis=y]",
+      "frame_blocks": 1486,
+      "families": 1,
+      "layouts": 8,
+      "kinds": {
+        "full_cube": 1486
+      },
+      "distinct_frame_blocks": 134,
+      "distinct_families": 1,
+      "distinct_layouts": 8,
+      "distinct_layout_variants": 16,
+      "distinct_placements": 35,
+      "face_combinations": [
+        {
+          "faces": [
+            [
+              "south",
+              "minecraft:block/dark_oak_log"
+            ],
+            [
+              "up",
+              "minecraft:block/dark_oak_log_top"
+            ]
+          ],
+          "observations": 124
+        },
+        {
+          "faces": [
+            [
+              "south",
+              "minecraft:block/dark_oak_log"
+            ],
+            [
+              "up",
+              "minecraft:block/dark_oak_log_top"
+            ],
+            [
+              "west",
+              "minecraft:block/dark_oak_log"
+            ]
+          ],
+          "observations": 10
+        }
+      ]
+    },
+    {
+      "block_id": "minecraft:dark_oak_log",
+      "state": "Block{minecraft:dark_oak_log}[axis=z]",
+      "frame_blocks": 8328,
+      "families": 1,
+      "layouts": 8,
+      "kinds": {
+        "full_cube": 8328
+      },
+      "distinct_frame_blocks": 166,
+      "distinct_families": 1,
+      "distinct_layouts": 4,
+      "distinct_layout_variants": 4,
+      "distinct_placements": 46,
+      "face_combinations": [
+        {
+          "faces": [
+            [
+              "east",
+              "minecraft:block/dark_oak_log"
+            ],
+            [
+              "south",
+              "minecraft:block/dark_oak_log_top"
+            ]
+          ],
+          "observations": 74
+        },
+        {
+          "faces": [
+            [
+              "south",
+              "minecraft:block/dark_oak_log_top"
+            ],
+            [
+              "west",
+              "minecraft:block/dark_oak_log"
+            ]
+          ],
+          "observations": 92
+        }
+      ]
+    },
+    {
+      "block_id": "minecraft:mangrove_log",
+      "state": "Block{minecraft:mangrove_log}[axis=y]",
+      "frame_blocks": 860,
+      "families": 1,
+      "layouts": 4,
+      "kinds": {
+        "full_cube": 860
+      },
+      "distinct_frame_blocks": 76,
+      "distinct_families": 1,
+      "distinct_layouts": 4,
+      "distinct_layout_variants": 8,
+      "distinct_placements": 18,
+      "face_combinations": [
+        {
+          "faces": [
+            [
+              "east",
+              "minecraft:block/mangrove_log"
+            ],
+            [
+              "south",
+              "minecraft:block/mangrove_log"
+            ],
+            [
+              "up",
+              "minecraft:block/mangrove_log_top"
+            ]
+          ],
+          "observations": 4
+        },
+        {
+          "faces": [
+            [
+              "south",
+              "minecraft:block/mangrove_log"
+            ],
+            [
+              "up",
+              "minecraft:block/mangrove_log_top"
+            ]
+          ],
+          "observations": 64
+        },
+        {
+          "faces": [
+            [
+              "south",
+              "minecraft:block/mangrove_log"
+            ],
+            [
+              "up",
+              "minecraft:block/mangrove_log_top"
+            ],
+            [
+              "west",
+              "minecraft:block/mangrove_log"
+            ]
+          ],
+          "observations": 8
+        }
+      ]
+    },
+    {
+      "block_id": "minecraft:mangrove_log",
+      "state": "Block{minecraft:mangrove_log}[axis=z]",
+      "frame_blocks": 3340,
+      "families": 1,
+      "layouts": 4,
+      "kinds": {
+        "full_cube": 3340
+      },
+      "distinct_frame_blocks": 40,
+      "distinct_families": 1,
+      "distinct_layouts": 2,
+      "distinct_layout_variants": 3,
+      "distinct_placements": 10,
+      "face_combinations": [
+        {
+          "faces": [
+            [
+              "east",
+              "minecraft:block/mangrove_log"
+            ],
+            [
+              "south",
+              "minecraft:block/mangrove_log_top"
+            ]
+          ],
+          "observations": 10
+        },
+        {
+          "faces": [
+            [
+              "south",
+              "minecraft:block/mangrove_log_top"
+            ],
+            [
+              "west",
+              "minecraft:block/mangrove_log"
+            ]
+          ],
+          "observations": 30
+        }
+      ]
+    },
+    {
+      "block_id": "minecraft:oak_log",
+      "state": "Block{minecraft:oak_log}[axis=y]",
+      "frame_blocks": 1556,
+      "families": 1,
+      "layouts": 8,
+      "kinds": {
+        "full_cube": 1556
+      },
+      "distinct_frame_blocks": 156,
+      "distinct_families": 1,
+      "distinct_layouts": 8,
+      "distinct_layout_variants": 16,
+      "distinct_placements": 36,
+      "face_combinations": [
+        {
+          "faces": [
+            [
+              "east",
+              "minecraft:block/oak_log"
+            ],
+            [
+              "south",
+              "minecraft:block/oak_log"
+            ],
+            [
+              "up",
+              "minecraft:block/oak_log_top"
+            ]
+          ],
+          "observations": 12
+        },
+        {
+          "faces": [
+            [
+              "south",
+              "minecraft:block/oak_log"
+            ],
+            [
+              "up",
+              "minecraft:block/oak_log_top"
+            ]
+          ],
+          "observations": 128
+        },
+        {
+          "faces": [
+            [
+              "south",
+              "minecraft:block/oak_log"
+            ],
+            [
+              "up",
+              "minecraft:block/oak_log_top"
+            ],
+            [
+              "west",
+              "minecraft:block/oak_log"
+            ]
+          ],
+          "observations": 16
+        }
+      ]
+    },
+    {
+      "block_id": "minecraft:oak_log",
+      "state": "Block{minecraft:oak_log}[axis=z]",
+      "frame_blocks": 7302,
+      "families": 1,
+      "layouts": 8,
+      "kinds": {
+        "full_cube": 7302
+      },
+      "distinct_frame_blocks": 170,
+      "distinct_families": 1,
+      "distinct_layouts": 4,
+      "distinct_layout_variants": 6,
+      "distinct_placements": 39,
+      "face_combinations": [
+        {
+          "faces": [
+            [
+              "east",
+              "minecraft:block/oak_log"
+            ],
+            [
+              "south",
+              "minecraft:block/oak_log_top"
+            ]
+          ],
+          "observations": 78
+        },
+        {
+          "faces": [
+            [
+              "south",
+              "minecraft:block/oak_log_top"
+            ],
+            [
+              "west",
+              "minecraft:block/oak_log"
+            ]
+          ],
+          "observations": 92
+        }
+      ]
+    },
+    {
+      "block_id": "minecraft:sandstone",
+      "state": "Block{minecraft:sandstone}",
+      "frame_blocks": 320780,
+      "families": 35,
+      "layouts": 140,
+      "kinds": {
+        "full_cube": 320780
+      },
+      "distinct_frame_blocks": 28194,
+      "distinct_families": 33,
+      "distinct_layouts": 128,
+      "distinct_layout_variants": 253,
+      "distinct_placements": 7310,
+      "face_combinations": [
+        {
+          "faces": [
+            [
+              "down",
+              "minecraft:block/sandstone_bottom"
+            ],
+            [
+              "east",
+              "minecraft:block/sandstone"
+            ]
+          ],
+          "observations": 8
+        },
+        {
+          "faces": [
+            [
+              "down",
+              "minecraft:block/sandstone_bottom"
+            ],
+            [
+              "east",
+              "minecraft:block/sandstone"
+            ],
+            [
+              "south",
+              "minecraft:block/sandstone"
+            ]
+          ],
+          "observations": 8
+        },
+        {
+          "faces": [
+            [
+              "down",
+              "minecraft:block/sandstone_bottom"
+            ],
+            [
+              "south",
+              "minecraft:block/sandstone"
+            ]
+          ],
+          "observations": 728
+        },
+        {
+          "faces": [
+            [
+              "east",
+              "minecraft:block/sandstone"
+            ],
+            [
+              "south",
+              "minecraft:block/sandstone"
+            ],
+            [
+              "up",
+              "minecraft:block/sandstone_top"
+            ]
+          ],
+          "observations": 406
+        },
+        {
+          "faces": [
+            [
+              "east",
+              "minecraft:block/sandstone"
+            ],
+            [
+              "up",
+              "minecraft:block/sandstone_top"
+            ]
+          ],
+          "observations": 1862
+        },
+        {
+          "faces": [
+            [
+              "south",
+              "minecraft:block/sandstone"
+            ],
+            [
+              "up",
+              "minecraft:block/sandstone_top"
+            ]
+          ],
+          "observations": 22202
+        },
+        {
+          "faces": [
+            [
+              "south",
+              "minecraft:block/sandstone"
+            ],
+            [
+              "up",
+              "minecraft:block/sandstone_top"
+            ],
+            [
+              "west",
+              "minecraft:block/sandstone"
+            ]
+          ],
+          "observations": 580
+        },
+        {
+          "faces": [
+            [
+              "up",
+              "minecraft:block/sandstone_top"
+            ],
+            [
+              "west",
+              "minecraft:block/sandstone"
+            ]
+          ],
+          "observations": 2400
+        }
+      ]
+    },
+    {
+      "block_id": "minecraft:spruce_log",
+      "state": "Block{minecraft:spruce_log}[axis=x]",
+      "frame_blocks": 6372,
+      "families": 1,
+      "layouts": 8,
+      "kinds": {
+        "full_cube": 6372
+      },
+      "distinct_frame_blocks": 2,
+      "distinct_families": 1,
+      "distinct_layouts": 1,
+      "distinct_layout_variants": 1,
+      "distinct_placements": 1,
+      "face_combinations": [
+        {
+          "faces": [
+            [
+              "south",
+              "minecraft:block/spruce_log"
+            ],
+            [
+              "west",
+              "minecraft:block/spruce_log_top"
+            ]
+          ],
+          "observations": 2
+        }
+      ]
+    },
+    {
+      "block_id": "minecraft:spruce_log",
+      "state": "Block{minecraft:spruce_log}[axis=y]",
+      "frame_blocks": 1462,
+      "families": 1,
+      "layouts": 8,
+      "kinds": {
+        "full_cube": 1462
+      },
+      "distinct_frame_blocks": 140,
+      "distinct_families": 1,
+      "distinct_layouts": 8,
+      "distinct_layout_variants": 16,
+      "distinct_placements": 34,
+      "face_combinations": [
+        {
+          "faces": [
+            [
+              "down",
+              "minecraft:block/spruce_log_top"
+            ],
+            [
+              "south",
+              "minecraft:block/spruce_log"
+            ],
+            [
+              "west",
+              "minecraft:block/spruce_log"
+            ]
+          ],
+          "observations": 4
+        },
+        {
+          "faces": [
+            [
+              "east",
+              "minecraft:block/spruce_log"
+            ],
+            [
+              "south",
+              "minecraft:block/spruce_log"
+            ],
+            [
+              "up",
+              "minecraft:block/spruce_log_top"
+            ]
+          ],
+          "observations": 2
+        },
+        {
+          "faces": [
+            [
+              "south",
+              "minecraft:block/spruce_log"
+            ],
+            [
+              "up",
+              "minecraft:block/spruce_log_top"
+            ]
+          ],
+          "observations": 120
+        },
+        {
+          "faces": [
+            [
+              "south",
+              "minecraft:block/spruce_log"
+            ],
+            [
+              "up",
+              "minecraft:block/spruce_log_top"
+            ],
+            [
+              "west",
+              "minecraft:block/spruce_log"
+            ]
+          ],
+          "observations": 14
+        }
+      ]
+    },
+    {
+      "block_id": "minecraft:spruce_log",
+      "state": "Block{minecraft:spruce_log}[axis=z]",
+      "frame_blocks": 7520,
+      "families": 1,
+      "layouts": 8,
+      "kinds": {
+        "full_cube": 7520
+      },
+      "distinct_frame_blocks": 188,
+      "distinct_families": 1,
+      "distinct_layouts": 4,
+      "distinct_layout_variants": 5,
+      "distinct_placements": 50,
+      "face_combinations": [
+        {
+          "faces": [
+            [
+              "east",
+              "minecraft:block/spruce_log"
+            ],
+            [
+              "south",
+              "minecraft:block/spruce_log_top"
+            ]
+          ],
+          "observations": 66
+        },
+        {
+          "faces": [
+            [
+              "south",
+              "minecraft:block/spruce_log_top"
+            ],
+            [
+              "west",
+              "minecraft:block/spruce_log"
+            ]
+          ],
+          "observations": 122
+        }
+      ]
+    }
+  ],
+  "source_saved": {
+    "confirmation": {
+      "frame_count": 16,
+      "frames_with_available": 4,
+      "counts": {
+        "available_blocks": 111,
+        "available_faces": 227,
+        "placed_blocks": 63,
+        "placed_faces": 129,
+        "at_least_one_crop": 21,
+        "owned_faces": 9,
+        "pure_faces": 9,
+        "pure_and_exact_sprite_faces": 9
+      }
+    },
+    "lighting": {
+      "frame_count": 8,
+      "frames_with_available": 0,
+      "counts": {}
+    },
+    "product": {
+      "frame_count": 36,
+      "frames_with_available": 3,
+      "counts": {
+        "available_blocks": 95,
+        "available_faces": 192,
+        "placed_blocks": 73,
+        "placed_faces": 148,
+        "at_least_one_crop": 37,
+        "owned_faces": 21,
+        "pure_faces": 19,
+        "pure_and_exact_sprite_faces": 12
+      }
+    },
+    "discovery": {
+      "frame_count": 16,
+      "frames_with_available": 1,
+      "counts": {
+        "available_blocks": 2,
+        "available_faces": 4,
+        "placed_blocks": 2,
+        "placed_faces": 4,
+        "at_least_one_crop": 2,
+        "owned_faces": 1,
+        "pure_faces": 1,
+        "pure_and_exact_sprite_faces": 1
+      }
+    },
+    "angle": {
+      "frame_count": 8,
+      "frames_with_available": 0,
+      "counts": {}
+    }
+  },
+  "oracle": {
+    "label_assisted": true,
+    "no_fit": true,
+    "panel_sha256": "9c99a63e04ec7e878dc2ab8ebfdfa4c68d051d1e1a885e195afd251be76fb325",
+    "atlas": {
+      "metadata_sha256": "f33529ac90984827e82bf8720d8bd122e11f1386fb6c49a70379437a3c4c54a2",
+      "png_sha256": "49b477fbfe5f2171c2529e3ffe1722f09fee5a094de2b6b99831512b8601c950",
+      "client_sha256": "4508d006323f24fa02876310c192d739af56516eb259000ac50f0909a68c9a2d"
+    },
+    "bank": {
+      "closed_ids": 0,
+      "closed_sprites": 0,
+      "expanded_ids": 1191,
+      "expanded_sprites": 1246,
+      "closed_coherent_ids": 0,
+      "expanded_coherent_ids": 373,
+      "coherent_models": 649,
+      "fallback_count": 818
+    },
+    "client_sha256": "4508d006323f24fa02876310c192d739af56516eb259000ac50f0909a68c9a2d",
+    "device": "cpu",
+    "scorer_sha256": "a834e94430d7a0ec34c5bac0371ebc20ddf18467d50d5e728d9d93ee4c8461fc",
+    "mask_coverage": 0.75,
+    "summary": {
+      "discovery": {
+        "targets": 32,
+        "graded": 29,
+        "exact_reference_layout_in_bank": 29,
+        "one/top_one": 29,
+        "one/in_top_tie": 29,
+        "one/tied_first": 29,
+        "one/top_five": 29,
+        "one/visible_art_alias_top_one": 29,
+        "one/visible_art_alias_in_top_tie": 29,
+        "all/top_one": 29,
+        "all/in_top_tie": 29,
+        "all/tied_first": 29,
+        "all/top_five": 29,
+        "all/visible_art_alias_top_one": 29,
+        "all/visible_art_alias_in_top_tie": 29,
+        "joint/top_one": 16,
+        "joint/in_top_tie": 16,
+        "joint/tied_first": 17,
+        "joint/top_five": 27,
+        "joint/visible_art_alias_top_one": 16,
+        "joint/visible_art_alias_in_top_tie": 16,
+        "all/gain": 0,
+        "all/loss": 0,
+        "all/loss_to_unmodeled": 0,
+        "joint/gain": 0,
+        "joint/loss": 13,
+        "joint/loss_to_unmodeled": 13,
+        "fewer_than_two_distinct_sprites_after_coverage_filter": 3
+      },
+      "confirmation": {
+        "targets": 32,
+        "fewer_than_two_distinct_sprites_after_coverage_filter": 3,
+        "graded": 29,
+        "exact_reference_layout_in_bank": 29,
+        "one/top_one": 27,
+        "one/in_top_tie": 27,
+        "one/tied_first": 27,
+        "one/top_five": 27,
+        "one/visible_art_alias_top_one": 27,
+        "one/visible_art_alias_in_top_tie": 27,
+        "all/top_one": 27,
+        "all/in_top_tie": 27,
+        "all/tied_first": 27,
+        "all/top_five": 28,
+        "all/visible_art_alias_top_one": 27,
+        "all/visible_art_alias_in_top_tie": 27,
+        "joint/top_one": 22,
+        "joint/in_top_tie": 22,
+        "joint/tied_first": 22,
+        "joint/top_five": 28,
+        "joint/visible_art_alias_top_one": 22,
+        "joint/visible_art_alias_in_top_tie": 22,
+        "all/gain": 0,
+        "all/loss": 0,
+        "all/loss_to_unmodeled": 0,
+        "joint/gain": 0,
+        "joint/loss": 5,
+        "joint/loss_to_unmodeled": 5
+      }
+    },
+    "seconds": 20.41,
+    "panel_families": {
+      "discovery": [
+        "deep-l-corner",
+        "gable-eaves",
+        "parallel-sheds",
+        "projecting-oriel",
+        "repeated-arcade",
+        "sawtooth-roof",
+        "side-veranda",
+        "staggered-windows"
+      ],
+      "confirmation": [
+        "corner-pavilion",
+        "cross-gable",
+        "log-cabin-stoop",
+        "market-court",
+        "offset-span",
+        "open-belfry",
+        "recessed-loggia",
+        "split-doorway"
+      ]
+    },
+    "frame_scores": [
+      {
+        "id": "repeated-arcade-01-v1-p0-right-noon",
+        "family": "repeated-arcade",
+        "role": "discovery",
+        "counts": {
+          "targets": 4,
+          "graded": 3,
+          "exact_reference_layout_in_bank": 3,
+          "one/top_one": 3,
+          "one/in_top_tie": 3,
+          "one/tied_first": 3,
+          "one/top_five": 3,
+          "one/visible_art_alias_top_one": 3,
+          "one/visible_art_alias_in_top_tie": 3,
+          "all/top_one": 3,
+          "all/in_top_tie": 3,
+          "all/tied_first": 3,
+          "all/top_five": 3,
+          "all/visible_art_alias_top_one": 3,
+          "all/visible_art_alias_in_top_tie": 3,
+          "joint/top_one": 0,
+          "joint/in_top_tie": 0,
+          "joint/tied_first": 1,
+          "joint/top_five": 3,
+          "joint/visible_art_alias_top_one": 0,
+          "joint/visible_art_alias_in_top_tie": 0,
+          "all/gain": 0,
+          "all/loss": 0,
+          "all/loss_to_unmodeled": 0,
+          "joint/gain": 0,
+          "joint/loss": 3,
+          "joint/loss_to_unmodeled": 3,
+          "fewer_than_two_distinct_sprites_after_coverage_filter": 1
+        }
+      },
+      {
+        "id": "projecting-oriel-02-v0-p1-right-noon",
+        "family": "projecting-oriel",
+        "role": "discovery",
+        "counts": {
+          "targets": 4,
+          "graded": 4,
+          "exact_reference_layout_in_bank": 4,
+          "one/top_one": 4,
+          "one/in_top_tie": 4,
+          "one/tied_first": 4,
+          "one/top_five": 4,
+          "one/visible_art_alias_top_one": 4,
+          "one/visible_art_alias_in_top_tie": 4,
+          "all/top_one": 4,
+          "all/in_top_tie": 4,
+          "all/tied_first": 4,
+          "all/top_five": 4,
+          "all/visible_art_alias_top_one": 4,
+          "all/visible_art_alias_in_top_tie": 4,
+          "joint/top_one": 2,
+          "joint/in_top_tie": 2,
+          "joint/tied_first": 2,
+          "joint/top_five": 3,
+          "joint/visible_art_alias_top_one": 2,
+          "joint/visible_art_alias_in_top_tie": 2,
+          "all/gain": 0,
+          "all/loss": 0,
+          "all/loss_to_unmodeled": 0,
+          "joint/gain": 0,
+          "joint/loss": 2,
+          "joint/loss_to_unmodeled": 2
+        }
+      },
+      {
+        "id": "parallel-sheds-03-v1-p1-right-noon",
+        "family": "parallel-sheds",
+        "role": "discovery",
+        "counts": {
+          "targets": 4,
+          "fewer_than_two_distinct_sprites_after_coverage_filter": 2,
+          "graded": 2,
+          "exact_reference_layout_in_bank": 2,
+          "one/top_one": 2,
+          "one/in_top_tie": 2,
+          "one/tied_first": 2,
+          "one/top_five": 2,
+          "one/visible_art_alias_top_one": 2,
+          "one/visible_art_alias_in_top_tie": 2,
+          "all/top_one": 2,
+          "all/in_top_tie": 2,
+          "all/tied_first": 2,
+          "all/top_five": 2,
+          "all/visible_art_alias_top_one": 2,
+          "all/visible_art_alias_in_top_tie": 2,
+          "joint/top_one": 1,
+          "joint/in_top_tie": 1,
+          "joint/tied_first": 1,
+          "joint/top_five": 2,
+          "joint/visible_art_alias_top_one": 1,
+          "joint/visible_art_alias_in_top_tie": 1,
+          "all/gain": 0,
+          "all/loss": 0,
+          "all/loss_to_unmodeled": 0,
+          "joint/gain": 0,
+          "joint/loss": 1,
+          "joint/loss_to_unmodeled": 1
+        }
+      },
+      {
+        "id": "staggered-windows-08-v1-p0-right-noon",
+        "family": "staggered-windows",
+        "role": "discovery",
+        "counts": {
+          "targets": 4,
+          "graded": 4,
+          "exact_reference_layout_in_bank": 4,
+          "one/top_one": 4,
+          "one/in_top_tie": 4,
+          "one/tied_first": 4,
+          "one/top_five": 4,
+          "one/visible_art_alias_top_one": 4,
+          "one/visible_art_alias_in_top_tie": 4,
+          "all/top_one": 4,
+          "all/in_top_tie": 4,
+          "all/tied_first": 4,
+          "all/top_five": 4,
+          "all/visible_art_alias_top_one": 4,
+          "all/visible_art_alias_in_top_tie": 4,
+          "joint/top_one": 1,
+          "joint/in_top_tie": 1,
+          "joint/tied_first": 1,
+          "joint/top_five": 4,
+          "joint/visible_art_alias_top_one": 1,
+          "joint/visible_art_alias_in_top_tie": 1,
+          "all/gain": 0,
+          "all/loss": 0,
+          "all/loss_to_unmodeled": 0,
+          "joint/gain": 0,
+          "joint/loss": 3,
+          "joint/loss_to_unmodeled": 3
+        }
+      },
+      {
+        "id": "side-veranda-09-v1-p0-right-noon",
+        "family": "side-veranda",
+        "role": "discovery",
+        "counts": {
+          "targets": 4,
+          "graded": 4,
+          "exact_reference_layout_in_bank": 4,
+          "one/top_one": 4,
+          "one/in_top_tie": 4,
+          "one/tied_first": 4,
+          "one/top_five": 4,
+          "one/visible_art_alias_top_one": 4,
+          "one/visible_art_alias_in_top_tie": 4,
+          "all/top_one": 4,
+          "all/in_top_tie": 4,
+          "all/tied_first": 4,
+          "all/top_five": 4,
+          "all/visible_art_alias_top_one": 4,
+          "all/visible_art_alias_in_top_tie": 4,
+          "joint/top_one": 4,
+          "joint/in_top_tie": 4,
+          "joint/tied_first": 4,
+          "joint/top_five": 4,
+          "joint/visible_art_alias_top_one": 4,
+          "joint/visible_art_alias_in_top_tie": 4,
+          "all/gain": 0,
+          "all/loss": 0,
+          "all/loss_to_unmodeled": 0,
+          "joint/gain": 0,
+          "joint/loss": 0,
+          "joint/loss_to_unmodeled": 0
+        }
+      },
+      {
+        "id": "gable-eaves-01-v1-p0-right-noon",
+        "family": "gable-eaves",
+        "role": "discovery",
+        "counts": {
+          "targets": 4,
+          "graded": 4,
+          "exact_reference_layout_in_bank": 4,
+          "one/top_one": 4,
+          "one/in_top_tie": 4,
+          "one/tied_first": 4,
+          "one/top_five": 4,
+          "one/visible_art_alias_top_one": 4,
+          "one/visible_art_alias_in_top_tie": 4,
+          "all/top_one": 4,
+          "all/in_top_tie": 4,
+          "all/tied_first": 4,
+          "all/top_five": 4,
+          "all/visible_art_alias_top_one": 4,
+          "all/visible_art_alias_in_top_tie": 4,
+          "joint/top_one": 3,
+          "joint/in_top_tie": 3,
+          "joint/tied_first": 3,
+          "joint/top_five": 4,
+          "joint/visible_art_alias_top_one": 3,
+          "joint/visible_art_alias_in_top_tie": 3,
+          "all/gain": 0,
+          "all/loss": 0,
+          "all/loss_to_unmodeled": 0,
+          "joint/gain": 0,
+          "joint/loss": 1,
+          "joint/loss_to_unmodeled": 1
+        }
+      },
+      {
+        "id": "sawtooth-roof-03-v1-p0-right-noon",
+        "family": "sawtooth-roof",
+        "role": "discovery",
+        "counts": {
+          "targets": 4,
+          "graded": 4,
+          "exact_reference_layout_in_bank": 4,
+          "one/top_one": 4,
+          "one/in_top_tie": 4,
+          "one/tied_first": 4,
+          "one/top_five": 4,
+          "one/visible_art_alias_top_one": 4,
+          "one/visible_art_alias_in_top_tie": 4,
+          "all/top_one": 4,
+          "all/in_top_tie": 4,
+          "all/tied_first": 4,
+          "all/top_five": 4,
+          "all/visible_art_alias_top_one": 4,
+          "all/visible_art_alias_in_top_tie": 4,
+          "joint/top_one": 1,
+          "joint/in_top_tie": 1,
+          "joint/tied_first": 1,
+          "joint/top_five": 3,
+          "joint/visible_art_alias_top_one": 1,
+          "joint/visible_art_alias_in_top_tie": 1,
+          "all/gain": 0,
+          "all/loss": 0,
+          "all/loss_to_unmodeled": 0,
+          "joint/gain": 0,
+          "joint/loss": 3,
+          "joint/loss_to_unmodeled": 3
+        }
+      },
+      {
+        "id": "deep-l-corner-02-v1-p0-right-noon",
+        "family": "deep-l-corner",
+        "role": "discovery",
+        "counts": {
+          "targets": 4,
+          "graded": 4,
+          "exact_reference_layout_in_bank": 4,
+          "one/top_one": 4,
+          "one/in_top_tie": 4,
+          "one/tied_first": 4,
+          "one/top_five": 4,
+          "one/visible_art_alias_top_one": 4,
+          "one/visible_art_alias_in_top_tie": 4,
+          "all/top_one": 4,
+          "all/in_top_tie": 4,
+          "all/tied_first": 4,
+          "all/top_five": 4,
+          "all/visible_art_alias_top_one": 4,
+          "all/visible_art_alias_in_top_tie": 4,
+          "joint/top_one": 4,
+          "joint/in_top_tie": 4,
+          "joint/tied_first": 4,
+          "joint/top_five": 4,
+          "joint/visible_art_alias_top_one": 4,
+          "joint/visible_art_alias_in_top_tie": 4,
+          "all/gain": 0,
+          "all/loss": 0,
+          "all/loss_to_unmodeled": 0,
+          "joint/gain": 0,
+          "joint/loss": 0,
+          "joint/loss_to_unmodeled": 0
+        }
+      },
+      {
+        "id": "log-cabin-stoop-17-v1-p1-right-noon",
+        "family": "log-cabin-stoop",
+        "role": "confirmation",
+        "counts": {
+          "targets": 4,
+          "fewer_than_two_distinct_sprites_after_coverage_filter": 3,
+          "graded": 1,
+          "exact_reference_layout_in_bank": 1,
+          "one/top_one": 1,
+          "one/in_top_tie": 1,
+          "one/tied_first": 1,
+          "one/top_five": 1,
+          "one/visible_art_alias_top_one": 1,
+          "one/visible_art_alias_in_top_tie": 1,
+          "all/top_one": 1,
+          "all/in_top_tie": 1,
+          "all/tied_first": 1,
+          "all/top_five": 1,
+          "all/visible_art_alias_top_one": 1,
+          "all/visible_art_alias_in_top_tie": 1,
+          "joint/top_one": 1,
+          "joint/in_top_tie": 1,
+          "joint/tied_first": 1,
+          "joint/top_five": 1,
+          "joint/visible_art_alias_top_one": 1,
+          "joint/visible_art_alias_in_top_tie": 1,
+          "all/gain": 0,
+          "all/loss": 0,
+          "all/loss_to_unmodeled": 0,
+          "joint/gain": 0,
+          "joint/loss": 0,
+          "joint/loss_to_unmodeled": 0
+        }
+      },
+      {
+        "id": "split-doorway-05-v0-p0-right-noon",
+        "family": "split-doorway",
+        "role": "confirmation",
+        "counts": {
+          "targets": 4,
+          "graded": 4,
+          "exact_reference_layout_in_bank": 4,
+          "one/top_one": 3,
+          "one/in_top_tie": 3,
+          "one/tied_first": 3,
+          "one/top_five": 3,
+          "one/visible_art_alias_top_one": 3,
+          "one/visible_art_alias_in_top_tie": 3,
+          "all/top_one": 3,
+          "all/in_top_tie": 3,
+          "all/tied_first": 3,
+          "all/top_five": 3,
+          "all/visible_art_alias_top_one": 3,
+          "all/visible_art_alias_in_top_tie": 3,
+          "joint/top_one": 1,
+          "joint/in_top_tie": 1,
+          "joint/tied_first": 1,
+          "joint/top_five": 3,
+          "joint/visible_art_alias_top_one": 1,
+          "joint/visible_art_alias_in_top_tie": 1,
+          "all/gain": 0,
+          "all/loss": 0,
+          "all/loss_to_unmodeled": 0,
+          "joint/gain": 0,
+          "joint/loss": 2,
+          "joint/loss_to_unmodeled": 2
+        }
+      },
+      {
+        "id": "recessed-loggia-05-v0-p0-right-noon",
+        "family": "recessed-loggia",
+        "role": "confirmation",
+        "counts": {
+          "targets": 4,
+          "graded": 4,
+          "exact_reference_layout_in_bank": 4,
+          "one/top_one": 4,
+          "one/in_top_tie": 4,
+          "one/tied_first": 4,
+          "one/top_five": 4,
+          "one/visible_art_alias_top_one": 4,
+          "one/visible_art_alias_in_top_tie": 4,
+          "all/top_one": 4,
+          "all/in_top_tie": 4,
+          "all/tied_first": 4,
+          "all/top_five": 4,
+          "all/visible_art_alias_top_one": 4,
+          "all/visible_art_alias_in_top_tie": 4,
+          "joint/top_one": 3,
+          "joint/in_top_tie": 3,
+          "joint/tied_first": 3,
+          "joint/top_five": 4,
+          "joint/visible_art_alias_top_one": 3,
+          "joint/visible_art_alias_in_top_tie": 3,
+          "all/gain": 0,
+          "all/loss": 0,
+          "all/loss_to_unmodeled": 0,
+          "joint/gain": 0,
+          "joint/loss": 1,
+          "joint/loss_to_unmodeled": 1
+        }
+      },
+      {
+        "id": "open-belfry-05-v1-p0-right-noon",
+        "family": "open-belfry",
+        "role": "confirmation",
+        "counts": {
+          "targets": 4,
+          "graded": 4,
+          "exact_reference_layout_in_bank": 4,
+          "one/top_one": 4,
+          "one/in_top_tie": 4,
+          "one/tied_first": 4,
+          "one/top_five": 4,
+          "one/visible_art_alias_top_one": 4,
+          "one/visible_art_alias_in_top_tie": 4,
+          "all/top_one": 4,
+          "all/in_top_tie": 4,
+          "all/tied_first": 4,
+          "all/top_five": 4,
+          "all/visible_art_alias_top_one": 4,
+          "all/visible_art_alias_in_top_tie": 4,
+          "joint/top_one": 4,
+          "joint/in_top_tie": 4,
+          "joint/tied_first": 4,
+          "joint/top_five": 4,
+          "joint/visible_art_alias_top_one": 4,
+          "joint/visible_art_alias_in_top_tie": 4,
+          "all/gain": 0,
+          "all/loss": 0,
+          "all/loss_to_unmodeled": 0,
+          "joint/gain": 0,
+          "joint/loss": 0,
+          "joint/loss_to_unmodeled": 0
+        }
+      },
+      {
+        "id": "cross-gable-05-v1-p0-right-noon",
+        "family": "cross-gable",
+        "role": "confirmation",
+        "counts": {
+          "targets": 4,
+          "graded": 4,
+          "exact_reference_layout_in_bank": 4,
+          "one/top_one": 4,
+          "one/in_top_tie": 4,
+          "one/tied_first": 4,
+          "one/top_five": 4,
+          "one/visible_art_alias_top_one": 4,
+          "one/visible_art_alias_in_top_tie": 4,
+          "all/top_one": 4,
+          "all/in_top_tie": 4,
+          "all/tied_first": 4,
+          "all/top_five": 4,
+          "all/visible_art_alias_top_one": 4,
+          "all/visible_art_alias_in_top_tie": 4,
+          "joint/top_one": 4,
+          "joint/in_top_tie": 4,
+          "joint/tied_first": 4,
+          "joint/top_five": 4,
+          "joint/visible_art_alias_top_one": 4,
+          "joint/visible_art_alias_in_top_tie": 4,
+          "all/gain": 0,
+          "all/loss": 0,
+          "all/loss_to_unmodeled": 0,
+          "joint/gain": 0,
+          "joint/loss": 0,
+          "joint/loss_to_unmodeled": 0
+        }
+      },
+      {
+        "id": "corner-pavilion-11-v1-p0-right-noon",
+        "family": "corner-pavilion",
+        "role": "confirmation",
+        "counts": {
+          "targets": 4,
+          "graded": 4,
+          "exact_reference_layout_in_bank": 4,
+          "one/top_one": 4,
+          "one/in_top_tie": 4,
+          "one/tied_first": 4,
+          "one/top_five": 4,
+          "one/visible_art_alias_top_one": 4,
+          "one/visible_art_alias_in_top_tie": 4,
+          "all/top_one": 4,
+          "all/in_top_tie": 4,
+          "all/tied_first": 4,
+          "all/top_five": 4,
+          "all/visible_art_alias_top_one": 4,
+          "all/visible_art_alias_in_top_tie": 4,
+          "joint/top_one": 4,
+          "joint/in_top_tie": 4,
+          "joint/tied_first": 4,
+          "joint/top_five": 4,
+          "joint/visible_art_alias_top_one": 4,
+          "joint/visible_art_alias_in_top_tie": 4,
+          "all/gain": 0,
+          "all/loss": 0,
+          "all/loss_to_unmodeled": 0,
+          "joint/gain": 0,
+          "joint/loss": 0,
+          "joint/loss_to_unmodeled": 0
+        }
+      },
+      {
+        "id": "market-court-17-v0-p1-left-noon",
+        "family": "market-court",
+        "role": "confirmation",
+        "counts": {
+          "targets": 4,
+          "graded": 4,
+          "exact_reference_layout_in_bank": 4,
+          "one/top_one": 3,
+          "one/in_top_tie": 3,
+          "one/tied_first": 3,
+          "one/top_five": 3,
+          "one/visible_art_alias_top_one": 3,
+          "one/visible_art_alias_in_top_tie": 3,
+          "all/top_one": 3,
+          "all/in_top_tie": 3,
+          "all/tied_first": 3,
+          "all/top_five": 4,
+          "all/visible_art_alias_top_one": 3,
+          "all/visible_art_alias_in_top_tie": 3,
+          "joint/top_one": 1,
+          "joint/in_top_tie": 1,
+          "joint/tied_first": 1,
+          "joint/top_five": 4,
+          "joint/visible_art_alias_top_one": 1,
+          "joint/visible_art_alias_in_top_tie": 1,
+          "all/gain": 0,
+          "all/loss": 0,
+          "all/loss_to_unmodeled": 0,
+          "joint/gain": 0,
+          "joint/loss": 2,
+          "joint/loss_to_unmodeled": 2
+        }
+      },
+      {
+        "id": "offset-span-05-v1-p1-right-noon",
+        "family": "offset-span",
+        "role": "confirmation",
+        "counts": {
+          "targets": 4,
+          "graded": 4,
+          "exact_reference_layout_in_bank": 4,
+          "one/top_one": 4,
+          "one/in_top_tie": 4,
+          "one/tied_first": 4,
+          "one/top_five": 4,
+          "one/visible_art_alias_top_one": 4,
+          "one/visible_art_alias_in_top_tie": 4,
+          "all/top_one": 4,
+          "all/in_top_tie": 4,
+          "all/tied_first": 4,
+          "all/top_five": 4,
+          "all/visible_art_alias_top_one": 4,
+          "all/visible_art_alias_in_top_tie": 4,
+          "joint/top_one": 4,
+          "joint/in_top_tie": 4,
+          "joint/tied_first": 4,
+          "joint/top_five": 4,
+          "joint/visible_art_alias_top_one": 4,
+          "joint/visible_art_alias_in_top_tie": 4,
+          "all/gain": 0,
+          "all/loss": 0,
+          "all/loss_to_unmodeled": 0,
+          "joint/gain": 0,
+          "joint/loss": 0,
+          "joint/loss_to_unmodeled": 0
+        }
+      }
+    ]
+  },
+  "log_oracle": {
+    "label_assisted": true,
+    "no_fit": true,
+    "panel_sha256": "684bd955863a9417b2f632cd198f1a8b37862b0d8c49f0a842f9c7492e01f502",
+    "atlas": {
+      "metadata_sha256": "f33529ac90984827e82bf8720d8bd122e11f1386fb6c49a70379437a3c4c54a2",
+      "png_sha256": "49b477fbfe5f2171c2529e3ffe1722f09fee5a094de2b6b99831512b8601c950",
+      "client_sha256": "4508d006323f24fa02876310c192d739af56516eb259000ac50f0909a68c9a2d"
+    },
+    "bank": {
+      "closed_ids": 0,
+      "closed_sprites": 0,
+      "expanded_ids": 1191,
+      "expanded_sprites": 1246,
+      "closed_coherent_ids": 0,
+      "expanded_coherent_ids": 373,
+      "coherent_models": 649,
+      "fallback_count": 818
+    },
+    "client_sha256": "4508d006323f24fa02876310c192d739af56516eb259000ac50f0909a68c9a2d",
+    "device": "cpu",
+    "scorer_sha256": "a834e94430d7a0ec34c5bac0371ebc20ddf18467d50d5e728d9d93ee4c8461fc",
+    "mask_coverage": 0.75,
+    "summary": {
+      "log_probe": {
+        "targets": 31,
+        "graded": 31,
+        "exact_reference_layout_in_bank": 31,
+        "one/top_one": 18,
+        "one/in_top_tie": 18,
+        "one/tied_first": 18,
+        "one/top_five": 24,
+        "one/visible_art_alias_top_one": 18,
+        "one/visible_art_alias_in_top_tie": 18,
+        "all/top_one": 24,
+        "all/in_top_tie": 24,
+        "all/tied_first": 1,
+        "all/top_five": 30,
+        "all/visible_art_alias_top_one": 24,
+        "all/visible_art_alias_in_top_tie": 24,
+        "joint/top_one": 24,
+        "joint/in_top_tie": 24,
+        "joint/tied_first": 1,
+        "joint/top_five": 30,
+        "joint/visible_art_alias_top_one": 24,
+        "joint/visible_art_alias_in_top_tie": 24,
+        "all/gain": 7,
+        "all/loss": 1,
+        "all/loss_to_unmodeled": 1,
+        "joint/gain": 7,
+        "joint/loss": 1,
+        "joint/loss_to_unmodeled": 1
+      }
+    },
+    "seconds": 11.2,
+    "panel_families": {
+      "log_probe": [
+        "log-cabin-stoop"
+      ]
+    },
+    "frame_scores": [
+      {
+        "id": "log-cabin-stoop-02-v1-p1-near-frontal-noon",
+        "family": "log-cabin-stoop",
+        "role": "log_probe",
+        "counts": {
+          "targets": 2,
+          "graded": 2,
+          "exact_reference_layout_in_bank": 2,
+          "one/top_one": 2,
+          "one/in_top_tie": 2,
+          "one/tied_first": 2,
+          "one/top_five": 2,
+          "one/visible_art_alias_top_one": 2,
+          "one/visible_art_alias_in_top_tie": 2,
+          "all/top_one": 2,
+          "all/in_top_tie": 2,
+          "all/tied_first": 0,
+          "all/top_five": 2,
+          "all/visible_art_alias_top_one": 2,
+          "all/visible_art_alias_in_top_tie": 2,
+          "joint/top_one": 2,
+          "joint/in_top_tie": 2,
+          "joint/tied_first": 0,
+          "joint/top_five": 2,
+          "joint/visible_art_alias_top_one": 2,
+          "joint/visible_art_alias_in_top_tie": 2,
+          "all/gain": 0,
+          "all/loss": 0,
+          "all/loss_to_unmodeled": 0,
+          "joint/gain": 0,
+          "joint/loss": 0,
+          "joint/loss_to_unmodeled": 0
+        }
+      },
+      {
+        "id": "log-cabin-stoop-20-v1-p1-left-noon",
+        "family": "log-cabin-stoop",
+        "role": "log_probe",
+        "counts": {
+          "targets": 1,
+          "graded": 1,
+          "exact_reference_layout_in_bank": 1,
+          "one/top_one": 0,
+          "one/in_top_tie": 0,
+          "one/tied_first": 0,
+          "one/top_five": 0,
+          "one/visible_art_alias_top_one": 0,
+          "one/visible_art_alias_in_top_tie": 0,
+          "all/top_one": 0,
+          "all/in_top_tie": 0,
+          "all/tied_first": 0,
+          "all/top_five": 0,
+          "all/visible_art_alias_top_one": 0,
+          "all/visible_art_alias_in_top_tie": 0,
+          "joint/top_one": 0,
+          "joint/in_top_tie": 0,
+          "joint/tied_first": 0,
+          "joint/top_five": 0,
+          "joint/visible_art_alias_top_one": 0,
+          "joint/visible_art_alias_in_top_tie": 0,
+          "all/gain": 0,
+          "all/loss": 0,
+          "all/loss_to_unmodeled": 0,
+          "joint/gain": 0,
+          "joint/loss": 0,
+          "joint/loss_to_unmodeled": 0
+        }
+      },
+      {
+        "id": "log-cabin-stoop-15-v0-p1-left-noon",
+        "family": "log-cabin-stoop",
+        "role": "log_probe",
+        "counts": {
+          "targets": 2,
+          "graded": 2,
+          "exact_reference_layout_in_bank": 2,
+          "one/top_one": 2,
+          "one/in_top_tie": 2,
+          "one/tied_first": 2,
+          "one/top_five": 2,
+          "one/visible_art_alias_top_one": 2,
+          "one/visible_art_alias_in_top_tie": 2,
+          "all/top_one": 2,
+          "all/in_top_tie": 2,
+          "all/tied_first": 0,
+          "all/top_five": 2,
+          "all/visible_art_alias_top_one": 2,
+          "all/visible_art_alias_in_top_tie": 2,
+          "joint/top_one": 2,
+          "joint/in_top_tie": 2,
+          "joint/tied_first": 0,
+          "joint/top_five": 2,
+          "joint/visible_art_alias_top_one": 2,
+          "joint/visible_art_alias_in_top_tie": 2,
+          "all/gain": 0,
+          "all/loss": 0,
+          "all/loss_to_unmodeled": 0,
+          "joint/gain": 0,
+          "joint/loss": 0,
+          "joint/loss_to_unmodeled": 0
+        }
+      },
+      {
+        "id": "log-cabin-stoop-00-v1-p1-near-frontal-noon",
+        "family": "log-cabin-stoop",
+        "role": "log_probe",
+        "counts": {
+          "targets": 2,
+          "graded": 2,
+          "exact_reference_layout_in_bank": 2,
+          "one/top_one": 0,
+          "one/in_top_tie": 0,
+          "one/tied_first": 0,
+          "one/top_five": 2,
+          "one/visible_art_alias_top_one": 0,
+          "one/visible_art_alias_in_top_tie": 0,
+          "all/top_one": 0,
+          "all/in_top_tie": 0,
+          "all/tied_first": 0,
+          "all/top_five": 2,
+          "all/visible_art_alias_top_one": 0,
+          "all/visible_art_alias_in_top_tie": 0,
+          "joint/top_one": 0,
+          "joint/in_top_tie": 0,
+          "joint/tied_first": 0,
+          "joint/top_five": 2,
+          "joint/visible_art_alias_top_one": 0,
+          "joint/visible_art_alias_in_top_tie": 0,
+          "all/gain": 0,
+          "all/loss": 0,
+          "all/loss_to_unmodeled": 0,
+          "joint/gain": 0,
+          "joint/loss": 0,
+          "joint/loss_to_unmodeled": 0
+        }
+      },
+      {
+        "id": "log-cabin-stoop-03-v1-p0-near-frontal-noon",
+        "family": "log-cabin-stoop",
+        "role": "log_probe",
+        "counts": {
+          "targets": 2,
+          "graded": 2,
+          "exact_reference_layout_in_bank": 2,
+          "one/top_one": 2,
+          "one/in_top_tie": 2,
+          "one/tied_first": 2,
+          "one/top_five": 2,
+          "one/visible_art_alias_top_one": 2,
+          "one/visible_art_alias_in_top_tie": 2,
+          "all/top_one": 2,
+          "all/in_top_tie": 2,
+          "all/tied_first": 0,
+          "all/top_five": 2,
+          "all/visible_art_alias_top_one": 2,
+          "all/visible_art_alias_in_top_tie": 2,
+          "joint/top_one": 2,
+          "joint/in_top_tie": 2,
+          "joint/tied_first": 0,
+          "joint/top_five": 2,
+          "joint/visible_art_alias_top_one": 2,
+          "joint/visible_art_alias_in_top_tie": 2,
+          "all/gain": 0,
+          "all/loss": 0,
+          "all/loss_to_unmodeled": 0,
+          "joint/gain": 0,
+          "joint/loss": 0,
+          "joint/loss_to_unmodeled": 0
+        }
+      },
+      {
+        "id": "log-cabin-stoop-01-v1-p1-near-frontal-noon",
+        "family": "log-cabin-stoop",
+        "role": "log_probe",
+        "counts": {
+          "targets": 2,
+          "graded": 2,
+          "exact_reference_layout_in_bank": 2,
+          "one/top_one": 2,
+          "one/in_top_tie": 2,
+          "one/tied_first": 2,
+          "one/top_five": 2,
+          "one/visible_art_alias_top_one": 2,
+          "one/visible_art_alias_in_top_tie": 2,
+          "all/top_one": 2,
+          "all/in_top_tie": 2,
+          "all/tied_first": 0,
+          "all/top_five": 2,
+          "all/visible_art_alias_top_one": 2,
+          "all/visible_art_alias_in_top_tie": 2,
+          "joint/top_one": 2,
+          "joint/in_top_tie": 2,
+          "joint/tied_first": 0,
+          "joint/top_five": 2,
+          "joint/visible_art_alias_top_one": 2,
+          "joint/visible_art_alias_in_top_tie": 2,
+          "all/gain": 0,
+          "all/loss": 0,
+          "all/loss_to_unmodeled": 0,
+          "joint/gain": 0,
+          "joint/loss": 0,
+          "joint/loss_to_unmodeled": 0
+        }
+      },
+      {
+        "id": "log-cabin-stoop-04-v1-p0-near-frontal-noon",
+        "family": "log-cabin-stoop",
+        "role": "log_probe",
+        "counts": {
+          "targets": 2,
+          "graded": 2,
+          "exact_reference_layout_in_bank": 2,
+          "one/top_one": 0,
+          "one/in_top_tie": 0,
+          "one/tied_first": 0,
+          "one/top_five": 1,
+          "one/visible_art_alias_top_one": 0,
+          "one/visible_art_alias_in_top_tie": 0,
+          "all/top_one": 2,
+          "all/in_top_tie": 2,
+          "all/tied_first": 0,
+          "all/top_five": 2,
+          "all/visible_art_alias_top_one": 2,
+          "all/visible_art_alias_in_top_tie": 2,
+          "joint/top_one": 2,
+          "joint/in_top_tie": 2,
+          "joint/tied_first": 0,
+          "joint/top_five": 2,
+          "joint/visible_art_alias_top_one": 2,
+          "joint/visible_art_alias_in_top_tie": 2,
+          "all/gain": 2,
+          "all/loss": 0,
+          "all/loss_to_unmodeled": 0,
+          "joint/gain": 2,
+          "joint/loss": 0,
+          "joint/loss_to_unmodeled": 0
+        }
+      },
+      {
+        "id": "log-cabin-stoop-05-v1-p1-near-frontal-noon",
+        "family": "log-cabin-stoop",
+        "role": "log_probe",
+        "counts": {
+          "targets": 2,
+          "graded": 2,
+          "exact_reference_layout_in_bank": 2,
+          "one/top_one": 2,
+          "one/in_top_tie": 2,
+          "one/tied_first": 2,
+          "one/top_five": 2,
+          "one/visible_art_alias_top_one": 2,
+          "one/visible_art_alias_in_top_tie": 2,
+          "all/top_one": 2,
+          "all/in_top_tie": 2,
+          "all/tied_first": 0,
+          "all/top_five": 2,
+          "all/visible_art_alias_top_one": 2,
+          "all/visible_art_alias_in_top_tie": 2,
+          "joint/top_one": 2,
+          "joint/in_top_tie": 2,
+          "joint/tied_first": 0,
+          "joint/top_five": 2,
+          "joint/visible_art_alias_top_one": 2,
+          "joint/visible_art_alias_in_top_tie": 2,
+          "all/gain": 0,
+          "all/loss": 0,
+          "all/loss_to_unmodeled": 0,
+          "joint/gain": 0,
+          "joint/loss": 0,
+          "joint/loss_to_unmodeled": 0
+        }
+      },
+      {
+        "id": "log-cabin-stoop-13-v1-p1-near-frontal-noon",
+        "family": "log-cabin-stoop",
+        "role": "log_probe",
+        "counts": {
+          "targets": 2,
+          "graded": 2,
+          "exact_reference_layout_in_bank": 2,
+          "one/top_one": 2,
+          "one/in_top_tie": 2,
+          "one/tied_first": 2,
+          "one/top_five": 2,
+          "one/visible_art_alias_top_one": 2,
+          "one/visible_art_alias_in_top_tie": 2,
+          "all/top_one": 1,
+          "all/in_top_tie": 1,
+          "all/tied_first": 0,
+          "all/top_five": 2,
+          "all/visible_art_alias_top_one": 1,
+          "all/visible_art_alias_in_top_tie": 1,
+          "joint/top_one": 1,
+          "joint/in_top_tie": 1,
+          "joint/tied_first": 0,
+          "joint/top_five": 2,
+          "joint/visible_art_alias_top_one": 1,
+          "joint/visible_art_alias_in_top_tie": 1,
+          "all/gain": 0,
+          "all/loss": 1,
+          "all/loss_to_unmodeled": 1,
+          "joint/gain": 0,
+          "joint/loss": 1,
+          "joint/loss_to_unmodeled": 1
+        }
+      },
+      {
+        "id": "log-cabin-stoop-09-v1-p1-near-frontal-noon",
+        "family": "log-cabin-stoop",
+        "role": "log_probe",
+        "counts": {
+          "targets": 2,
+          "graded": 2,
+          "exact_reference_layout_in_bank": 2,
+          "one/top_one": 2,
+          "one/in_top_tie": 2,
+          "one/tied_first": 2,
+          "one/top_five": 2,
+          "one/visible_art_alias_top_one": 2,
+          "one/visible_art_alias_in_top_tie": 2,
+          "all/top_one": 2,
+          "all/in_top_tie": 2,
+          "all/tied_first": 0,
+          "all/top_five": 2,
+          "all/visible_art_alias_top_one": 2,
+          "all/visible_art_alias_in_top_tie": 2,
+          "joint/top_one": 2,
+          "joint/in_top_tie": 2,
+          "joint/tied_first": 0,
+          "joint/top_five": 2,
+          "joint/visible_art_alias_top_one": 2,
+          "joint/visible_art_alias_in_top_tie": 2,
+          "all/gain": 0,
+          "all/loss": 0,
+          "all/loss_to_unmodeled": 0,
+          "joint/gain": 0,
+          "joint/loss": 0,
+          "joint/loss_to_unmodeled": 0
+        }
+      },
+      {
+        "id": "log-cabin-stoop-14-v1-p1-near-frontal-noon",
+        "family": "log-cabin-stoop",
+        "role": "log_probe",
+        "counts": {
+          "targets": 2,
+          "graded": 2,
+          "exact_reference_layout_in_bank": 2,
+          "one/top_one": 2,
+          "one/in_top_tie": 2,
+          "one/tied_first": 2,
+          "one/top_five": 2,
+          "one/visible_art_alias_top_one": 2,
+          "one/visible_art_alias_in_top_tie": 2,
+          "all/top_one": 2,
+          "all/in_top_tie": 2,
+          "all/tied_first": 0,
+          "all/top_five": 2,
+          "all/visible_art_alias_top_one": 2,
+          "all/visible_art_alias_in_top_tie": 2,
+          "joint/top_one": 2,
+          "joint/in_top_tie": 2,
+          "joint/tied_first": 0,
+          "joint/top_five": 2,
+          "joint/visible_art_alias_top_one": 2,
+          "joint/visible_art_alias_in_top_tie": 2,
+          "all/gain": 0,
+          "all/loss": 0,
+          "all/loss_to_unmodeled": 0,
+          "joint/gain": 0,
+          "joint/loss": 0,
+          "joint/loss_to_unmodeled": 0
+        }
+      },
+      {
+        "id": "log-cabin-stoop-08-v1-p1-near-frontal-noon",
+        "family": "log-cabin-stoop",
+        "role": "log_probe",
+        "counts": {
+          "targets": 2,
+          "graded": 2,
+          "exact_reference_layout_in_bank": 2,
+          "one/top_one": 0,
+          "one/in_top_tie": 0,
+          "one/tied_first": 0,
+          "one/top_five": 0,
+          "one/visible_art_alias_top_one": 0,
+          "one/visible_art_alias_in_top_tie": 0,
+          "all/top_one": 2,
+          "all/in_top_tie": 2,
+          "all/tied_first": 0,
+          "all/top_five": 2,
+          "all/visible_art_alias_top_one": 2,
+          "all/visible_art_alias_in_top_tie": 2,
+          "joint/top_one": 2,
+          "joint/in_top_tie": 2,
+          "joint/tied_first": 0,
+          "joint/top_five": 2,
+          "joint/visible_art_alias_top_one": 2,
+          "joint/visible_art_alias_in_top_tie": 2,
+          "all/gain": 2,
+          "all/loss": 0,
+          "all/loss_to_unmodeled": 0,
+          "joint/gain": 2,
+          "joint/loss": 0,
+          "joint/loss_to_unmodeled": 0
+        }
+      },
+      {
+        "id": "log-cabin-stoop-10-v1-p1-near-frontal-noon",
+        "family": "log-cabin-stoop",
+        "role": "log_probe",
+        "counts": {
+          "targets": 2,
+          "graded": 2,
+          "exact_reference_layout_in_bank": 2,
+          "one/top_one": 0,
+          "one/in_top_tie": 0,
+          "one/tied_first": 0,
+          "one/top_five": 1,
+          "one/visible_art_alias_top_one": 0,
+          "one/visible_art_alias_in_top_tie": 0,
+          "all/top_one": 2,
+          "all/in_top_tie": 2,
+          "all/tied_first": 0,
+          "all/top_five": 2,
+          "all/visible_art_alias_top_one": 2,
+          "all/visible_art_alias_in_top_tie": 2,
+          "joint/top_one": 2,
+          "joint/in_top_tie": 2,
+          "joint/tied_first": 0,
+          "joint/top_five": 2,
+          "joint/visible_art_alias_top_one": 2,
+          "joint/visible_art_alias_in_top_tie": 2,
+          "all/gain": 2,
+          "all/loss": 0,
+          "all/loss_to_unmodeled": 0,
+          "joint/gain": 2,
+          "joint/loss": 0,
+          "joint/loss_to_unmodeled": 0
+        }
+      },
+      {
+        "id": "log-cabin-stoop-12-v0-p1-near-frontal-noon",
+        "family": "log-cabin-stoop",
+        "role": "log_probe",
+        "counts": {
+          "targets": 2,
+          "graded": 2,
+          "exact_reference_layout_in_bank": 2,
+          "one/top_one": 0,
+          "one/in_top_tie": 0,
+          "one/tied_first": 0,
+          "one/top_five": 2,
+          "one/visible_art_alias_top_one": 0,
+          "one/visible_art_alias_in_top_tie": 0,
+          "all/top_one": 0,
+          "all/in_top_tie": 0,
+          "all/tied_first": 0,
+          "all/top_five": 2,
+          "all/visible_art_alias_top_one": 0,
+          "all/visible_art_alias_in_top_tie": 0,
+          "joint/top_one": 0,
+          "joint/in_top_tie": 0,
+          "joint/tied_first": 0,
+          "joint/top_five": 2,
+          "joint/visible_art_alias_top_one": 0,
+          "joint/visible_art_alias_in_top_tie": 0,
+          "all/gain": 0,
+          "all/loss": 0,
+          "all/loss_to_unmodeled": 0,
+          "joint/gain": 0,
+          "joint/loss": 0,
+          "joint/loss_to_unmodeled": 0
+        }
+      },
+      {
+        "id": "log-cabin-stoop-06-v1-p1-near-frontal-noon",
+        "family": "log-cabin-stoop",
+        "role": "log_probe",
+        "counts": {
+          "targets": 2,
+          "graded": 2,
+          "exact_reference_layout_in_bank": 2,
+          "one/top_one": 0,
+          "one/in_top_tie": 0,
+          "one/tied_first": 0,
+          "one/top_five": 0,
+          "one/visible_art_alias_top_one": 0,
+          "one/visible_art_alias_in_top_tie": 0,
+          "all/top_one": 1,
+          "all/in_top_tie": 1,
+          "all/tied_first": 1,
+          "all/top_five": 2,
+          "all/visible_art_alias_top_one": 1,
+          "all/visible_art_alias_in_top_tie": 1,
+          "joint/top_one": 1,
+          "joint/in_top_tie": 1,
+          "joint/tied_first": 1,
+          "joint/top_five": 2,
+          "joint/visible_art_alias_top_one": 1,
+          "joint/visible_art_alias_in_top_tie": 1,
+          "all/gain": 1,
+          "all/loss": 0,
+          "all/loss_to_unmodeled": 0,
+          "joint/gain": 1,
+          "joint/loss": 0,
+          "joint/loss_to_unmodeled": 0
+        }
+      },
+      {
+        "id": "log-cabin-stoop-11-v1-p1-near-frontal-noon",
+        "family": "log-cabin-stoop",
+        "role": "log_probe",
+        "counts": {
+          "targets": 2,
+          "graded": 2,
+          "exact_reference_layout_in_bank": 2,
+          "one/top_one": 2,
+          "one/in_top_tie": 2,
+          "one/tied_first": 2,
+          "one/top_five": 2,
+          "one/visible_art_alias_top_one": 2,
+          "one/visible_art_alias_in_top_tie": 2,
+          "all/top_one": 2,
+          "all/in_top_tie": 2,
+          "all/tied_first": 0,
+          "all/top_five": 2,
+          "all/visible_art_alias_top_one": 2,
+          "all/visible_art_alias_in_top_tie": 2,
+          "joint/top_one": 2,
+          "joint/in_top_tie": 2,
+          "joint/tied_first": 0,
+          "joint/top_five": 2,
+          "joint/visible_art_alias_top_one": 2,
+          "joint/visible_art_alias_in_top_tie": 2,
+          "all/gain": 0,
+          "all/loss": 0,
+          "all/loss_to_unmodeled": 0,
+          "joint/gain": 0,
+          "joint/loss": 0,
+          "joint/loss_to_unmodeled": 0
+        }
+      }
+    ]
+  },
+  "code_sha256": {
+    "freeze_panel.py": "b4c5a7c9b388177aaf40e3908deb07503781f1fd30a6a5ce5aa3d7b82297e22c",
+    "inventory.py": "63facb1213275e2bc50975fcd11a337b748665016d071242508f0de1b15679e1",
+    "oracle.py": "a834e94430d7a0ec34c5bac0371ebc20ddf18467d50d5e728d9d93ee4c8461fc",
+    "saved_coverage.py": "36d099f68bd9ca54d8f8861645623a941eb51fc5549944d571d5f049250ac8d0",
+    "summarize.py": "e4df38e7f71687b90ffa1ef709d4501e1f7d3756b9f87ab1158d898e60f323db"
+  }
+}

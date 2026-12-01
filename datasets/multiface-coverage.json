@@ -1,0 +1,1224 @@
+{
+  "schema": "unrenderer-reference-multiface-panel/v1",
+  "dataset": "visible-block-training-v1",
+  "label_selected": true,
+  "threshold": 64,
+  "plan_sha256": "f0ca35963502b77c8777c6f2264c331d67ca89e70ee560bb2728fcee63d3fb36",
+  "distinct_block_metadata_sha256": "572ca1537540c99613da4da741de159a96fdb1670d99a1b59104a7c234649997",
+  "frames": [
+    {
+      "role": "discovery",
+      "id": "repeated-arcade-01-v1-p0-right-noon",
+      "layout": "repeated-arcade-01",
+      "archetype": "walls-openings",
+      "family": "repeated-arcade",
+      "split": "train",
+      "seed": 1,
+      "pair_kind": "cube-cube",
+      "pair_property": "band-depth.projecting",
+      "member": 1,
+      "variant": "v1",
+      "palette": 0,
+      "palette_id": "sandstone",
+      "angle": "right",
+      "angle_deg": 35,
+      "elevation_deg": 9,
+      "lighting": "noon",
+      "clock_ticks": 6000,
+      "parent_id": "repeated-arcade-01-v1-p0-right-noon",
+      "settle_policy": "ready",
+      "distinct_blocks": 30,
+      "distinct_ids": [
+        "minecraft:cut_sandstone",
+        "minecraft:sandstone"
+      ],
+      "categories": [
+        "cut_sandstone",
+        "down",
+        "sandstone",
+        "up"
+      ],
+      "targets": [
+        {
+          "xyz_local": [
+            15,
+            0,
+            11
+          ],
+          "block_id": "minecraft:cut_sandstone",
+          "state": "Block{minecraft:cut_sandstone}"
+        },
+        {
+          "xyz_local": [
+            9,
+            5,
+            11
+          ],
+          "block_id": "minecraft:sandstone",
+          "state": "Block{minecraft:sandstone}"
+        },
+        {
+          "xyz_local": [
+            14,
+            0,
+            11
+          ],
+          "block_id": "minecraft:cut_sandstone",
+          "state": "Block{minecraft:cut_sandstone}"
+        },
+        {
+          "xyz_local": [
+            15,
+            0,
+            7
+          ],
+          "block_id": "minecraft:cut_sandstone",
+          "state": "Block{minecraft:cut_sandstone}"
+        }
+      ],
+      "files": {
+        "rgb.png": "12cc054fad93a594b31bc8b838dccd9f7034bc433fea9fc7dd94a8a91a10679d",
+        "labels.json": "c0262a1a19681365f7198ee2074d3f053580352b72d14fce2755306a9760c779",
+        "labels.npz": "67936b7b8c0237026aafbabc1852e9b441566e68d7fa65f42ccba75a317bd886"
+      }
+    },
+    {
+      "role": "discovery",
+      "id": "projecting-oriel-02-v0-p1-right-noon",
+      "layout": "projecting-oriel-02",
+      "archetype": "depth-changes",
+      "family": "projecting-oriel",
+      "split": "train",
+      "seed": 2,
+      "pair_kind": "cube-cube",
+      "pair_property": "band-depth.set-back",
+      "member": 0,
+      "variant": "v0",
+      "palette": 1,
+      "palette_id": "sandstone",
+      "angle": "right",
+      "angle_deg": 42,
+      "elevation_deg": 10,
+      "lighting": "noon",
+      "clock_ticks": 6000,
+      "parent_id": "projecting-oriel-02-v0-p1-right-noon",
+      "settle_policy": "ready",
+      "distinct_blocks": 28,
+      "distinct_ids": [
+        "minecraft:cut_sandstone",
+        "minecraft:sandstone"
+      ],
+      "categories": [
+        "cut_sandstone",
+        "down",
+        "sandstone",
+        "up"
+      ],
+      "targets": [
+        {
+          "xyz_local": [
+            13,
+            9,
+            11
+          ],
+          "block_id": "minecraft:cut_sandstone",
+          "state": "Block{minecraft:cut_sandstone}"
+        },
+        {
+          "xyz_local": [
+            8,
+            3,
+            10
+          ],
+          "block_id": "minecraft:sandstone",
+          "state": "Block{minecraft:sandstone}"
+        },
+        {
+          "xyz_local": [
+            12,
+            9,
+            11
+          ],
+          "block_id": "minecraft:cut_sandstone",
+          "state": "Block{minecraft:cut_sandstone}"
+        },
+        {
+          "xyz_local": [
+            13,
+            9,
+            10
+          ],
+          "block_id": "minecraft:cut_sandstone",
+          "state": "Block{minecraft:cut_sandstone}"
+        }
+      ],
+      "files": {
+        "rgb.png": "992e271011d4299a72e2f6266c471ad76174fd2701b999007bbdd0170587d3c7",
+        "labels.json": "822ac68ed1bbe7e4ce9510aa50f9f26f907144925d9b16c9007c242a4691d788",
+        "labels.npz": "b02882b13e594e9ce8133184aa1b620e466efd85cdcc30cecb795816dd9457eb"
+      }
+    },
+    {
+      "role": "discovery",
+      "id": "parallel-sheds-03-v1-p1-right-noon",
+      "layout": "parallel-sheds-03",
+      "archetype": "multi-part",
+      "family": "parallel-sheds",
+      "split": "train",
+      "seed": 3,
+      "pair_kind": "cube-cube",
+      "pair_property": "band-depth.projecting",
+      "member": 1,
+      "variant": "v1",
+      "palette": 1,
+      "palette_id": "sandstone",
+      "angle": "right",
+      "angle_deg": 34,
+      "elevation_deg": 11,
+      "lighting": "noon",
+      "clock_ticks": 6000,
+      "parent_id": "parallel-sheds-03-v1-p1-right-noon",
+      "settle_policy": "ready",
+      "distinct_blocks": 84,
+      "distinct_ids": [
+        "minecraft:cut_sandstone",
+        "minecraft:sandstone"
+      ],
+      "categories": [
+        "cut_sandstone",
+        "down",
+        "sandstone",
+        "up"
+      ],
+      "targets": [
+        {
+          "xyz_local": [
+            15,
+            7,
+            19
+          ],
+          "block_id": "minecraft:cut_sandstone",
+          "state": "Block{minecraft:cut_sandstone}"
+        },
+        {
+          "xyz_local": [
+            17,
+            5,
+            19
+          ],
+          "block_id": "minecraft:cut_sandstone",
+          "state": "Block{minecraft:cut_sandstone}"
+        },
+        {
+          "xyz_local": [
+            16,
+            4,
+            18
+          ],
+          "block_id": "minecraft:sandstone",
+          "state": "Block{minecraft:sandstone}"
+        },
+        {
+          "xyz_local": [
+            13,
+            0,
+            18
+          ],
+          "block_id": "minecraft:sandstone",
+          "state": "Block{minecraft:sandstone}"
+        }
+      ],
+      "files": {
+        "rgb.png": "7fe4d3ec82c85b9278e2c8182e5c6218e5b92db81c9772a3647fb44b37b3f05c",
+        "labels.json": "d31a9020733e5bd8f8a0a341818faa4463acc73ce40fa3c904df5f3f232581f3",
+        "labels.npz": "73568d559eedcc9c5d60245c29933f83aff64687eca459598207ce0a37a00669"
+      }
+    },
+    {
+      "role": "discovery",
+      "id": "staggered-windows-08-v1-p0-right-noon",
+      "layout": "staggered-windows-08",
+      "archetype": "walls-openings",
+      "family": "staggered-windows",
+      "split": "train",
+      "seed": 8,
+      "pair_kind": "cube-cube",
+      "pair_property": "band-depth.set-back",
+      "member": 1,
+      "variant": "v1",
+      "palette": 0,
+      "palette_id": "sandstone",
+      "angle": "right",
+      "angle_deg": 39,
+      "elevation_deg": 11,
+      "lighting": "noon",
+      "clock_ticks": 6000,
+      "parent_id": "staggered-windows-08-v1-p0-right-noon",
+      "settle_policy": "ready",
+      "distinct_blocks": 41,
+      "distinct_ids": [
+        "minecraft:cut_sandstone",
+        "minecraft:sandstone"
+      ],
+      "categories": [
+        "cut_sandstone",
+        "down",
+        "sandstone",
+        "up"
+      ],
+      "targets": [
+        {
+          "xyz_local": [
+            16,
+            9,
+            9
+          ],
+          "block_id": "minecraft:cut_sandstone",
+          "state": "Block{minecraft:cut_sandstone}"
+        },
+        {
+          "xyz_local": [
+            16,
+            0,
+            9
+          ],
+          "block_id": "minecraft:cut_sandstone",
+          "state": "Block{minecraft:cut_sandstone}"
+        },
+        {
+          "xyz_local": [
+            15,
+            0,
+            9
+          ],
+          "block_id": "minecraft:cut_sandstone",
+          "state": "Block{minecraft:cut_sandstone}"
+        },
+        {
+          "xyz_local": [
+            14,
+            3,
+            8
+          ],
+          "block_id": "minecraft:sandstone",
+          "state": "Block{minecraft:sandstone}"
+        }
+      ],
+      "files": {
+        "rgb.png": "90d89da08165f43b8f4f45979057171ee262ac9f374dcf50bba7488447a230c8",
+        "labels.json": "9ff2472e523f84f0293f51741d44f7949634190fb0945bfae3637dd199792ea1",
+        "labels.npz": "63aad128f7b3593e3378f2f87b908ff19335c6ad44d41f4363441d2beef877e8"
+      }
+    },
+    {
+      "role": "discovery",
+      "id": "side-veranda-09-v1-p0-right-noon",
+      "layout": "side-veranda-09",
+      "archetype": "porches-balconies",
+      "family": "side-veranda",
+      "split": "train",
+      "seed": 9,
+      "pair_kind": "cube-cube",
+      "pair_property": "band-depth.projecting",
+      "member": 1,
+      "variant": "v1",
+      "palette": 0,
+      "palette_id": "sandstone",
+      "angle": "right",
+      "angle_deg": 31,
+      "elevation_deg": 12,
+      "lighting": "noon",
+      "clock_ticks": 6000,
+      "parent_id": "side-veranda-09-v1-p0-right-noon",
+      "settle_policy": "ready",
+      "distinct_blocks": 62,
+      "distinct_ids": [
+        "minecraft:cut_sandstone",
+        "minecraft:sandstone"
+      ],
+      "categories": [
+        "cut_sandstone",
+        "down",
+        "sandstone",
+        "up"
+      ],
+      "targets": [
+        {
+          "xyz_local": [
+            22,
+            0,
+            8
+          ],
+          "block_id": "minecraft:cut_sandstone",
+          "state": "Block{minecraft:cut_sandstone}"
+        },
+        {
+          "xyz_local": [
+            21,
+            0,
+            8
+          ],
+          "block_id": "minecraft:cut_sandstone",
+          "state": "Block{minecraft:cut_sandstone}"
+        },
+        {
+          "xyz_local": [
+            22,
+            8,
+            9
+          ],
+          "block_id": "minecraft:cut_sandstone",
+          "state": "Block{minecraft:cut_sandstone}"
+        },
+        {
+          "xyz_local": [
+            14,
+            0,
+            6
+          ],
+          "block_id": "minecraft:sandstone",
+          "state": "Block{minecraft:sandstone}"
+        }
+      ],
+      "files": {
+        "rgb.png": "3b7027a0726e9b0030c5722f2bd431a877ec9cdb323b9dfe5aa7413a3e235af3",
+        "labels.json": "3502459b25117fcdc5cc40105d9b5cc6cc63c2f24159dde3113b20b05af91b28",
+        "labels.npz": "5882fd1cd6cd7f463cce4a052f62b28bd06e896d82f2b959b746f01689241d6e"
+      }
+    },
+    {
+      "role": "discovery",
+      "id": "gable-eaves-01-v1-p0-right-noon",
+      "layout": "gable-eaves-01",
+      "archetype": "roofs-overhangs",
+      "family": "gable-eaves",
+      "split": "train",
+      "seed": 1,
+      "pair_kind": "cube-cube",
+      "pair_property": "band-depth.projecting",
+      "member": 1,
+      "variant": "v1",
+      "palette": 0,
+      "palette_id": "sandstone",
+      "angle": "right",
+      "angle_deg": 35,
+      "elevation_deg": 9,
+      "lighting": "noon",
+      "clock_ticks": 6000,
+      "parent_id": "gable-eaves-01-v1-p0-right-noon",
+      "settle_policy": "ready",
+      "distinct_blocks": 83,
+      "distinct_ids": [
+        "minecraft:cut_sandstone",
+        "minecraft:sandstone"
+      ],
+      "categories": [
+        "cut_sandstone",
+        "down",
+        "sandstone",
+        "up"
+      ],
+      "targets": [
+        {
+          "xyz_local": [
+            12,
+            12,
+            10
+          ],
+          "block_id": "minecraft:cut_sandstone",
+          "state": "Block{minecraft:cut_sandstone}"
+        },
+        {
+          "xyz_local": [
+            18,
+            8,
+            9
+          ],
+          "block_id": "minecraft:cut_sandstone",
+          "state": "Block{minecraft:cut_sandstone}"
+        },
+        {
+          "xyz_local": [
+            16,
+            6,
+            6
+          ],
+          "block_id": "minecraft:sandstone",
+          "state": "Block{minecraft:sandstone}"
+        },
+        {
+          "xyz_local": [
+            13,
+            0,
+            6
+          ],
+          "block_id": "minecraft:sandstone",
+          "state": "Block{minecraft:sandstone}"
+        }
+      ],
+      "files": {
+        "rgb.png": "0fbd182ae6e9e5208303c6cedf2c62b4052098a3ce269f1d230af3863fe14d30",
+        "labels.json": "1ed6c788b9e5e7da5c7037f70a41e13722dca46e73feff8d4d9013bc4586d926",
+        "labels.npz": "759f6283442ee45defb53ef91dad7e2dc8b7cac605078b85005be9fd277d6df8"
+      }
+    },
+    {
+      "role": "discovery",
+      "id": "sawtooth-roof-03-v1-p0-right-noon",
+      "layout": "sawtooth-roof-03",
+      "archetype": "roofs-overhangs",
+      "family": "sawtooth-roof",
+      "split": "train",
+      "seed": 3,
+      "pair_kind": "cube-cube",
+      "pair_property": "band-depth.projecting",
+      "member": 1,
+      "variant": "v1",
+      "palette": 0,
+      "palette_id": "sandstone",
+      "angle": "right",
+      "angle_deg": 34,
+      "elevation_deg": 11,
+      "lighting": "noon",
+      "clock_ticks": 6000,
+      "parent_id": "sawtooth-roof-03-v1-p0-right-noon",
+      "settle_policy": "ready",
+      "distinct_blocks": 68,
+      "distinct_ids": [
+        "minecraft:cut_sandstone",
+        "minecraft:sandstone"
+      ],
+      "categories": [
+        "cut_sandstone",
+        "down",
+        "sandstone",
+        "up"
+      ],
+      "targets": [
+        {
+          "xyz_local": [
+            11,
+            12,
+            12
+          ],
+          "block_id": "minecraft:cut_sandstone",
+          "state": "Block{minecraft:cut_sandstone}"
+        },
+        {
+          "xyz_local": [
+            12,
+            7,
+            13
+          ],
+          "block_id": "minecraft:cut_sandstone",
+          "state": "Block{minecraft:cut_sandstone}"
+        },
+        {
+          "xyz_local": [
+            15,
+            0,
+            10
+          ],
+          "block_id": "minecraft:sandstone",
+          "state": "Block{minecraft:sandstone}"
+        },
+        {
+          "xyz_local": [
+            17,
+            12,
+            11
+          ],
+          "block_id": "minecraft:cut_sandstone",
+          "state": "Block{minecraft:cut_sandstone}"
+        }
+      ],
+      "files": {
+        "rgb.png": "807d24ee246aaff3bd3e26f25fc562a35ba51df6d277f0653321900264e47723",
+        "labels.json": "99987c7c95d224f5e0952015e71eecfa812f6cb2c07bddf619a25d1c0c20e2f2",
+        "labels.npz": "7aef972a6f1a4447b3ddfa25a517547e40430a77bd2e7336fde03539a1b395de"
+      }
+    },
+    {
+      "role": "discovery",
+      "id": "deep-l-corner-02-v1-p0-right-noon",
+      "layout": "deep-l-corner-02",
+      "archetype": "corners-returns",
+      "family": "deep-l-corner",
+      "split": "train",
+      "seed": 2,
+      "pair_kind": "cube-cube",
+      "pair_property": "band-depth.set-back",
+      "member": 1,
+      "variant": "v1",
+      "palette": 0,
+      "palette_id": "sandstone",
+      "angle": "right",
+      "angle_deg": 42,
+      "elevation_deg": 10,
+      "lighting": "noon",
+      "clock_ticks": 6000,
+      "parent_id": "deep-l-corner-02-v1-p0-right-noon",
+      "settle_policy": "ready",
+      "distinct_blocks": 13,
+      "distinct_ids": [
+        "minecraft:cut_sandstone",
+        "minecraft:sandstone"
+      ],
+      "categories": [
+        "cut_sandstone",
+        "down",
+        "sandstone",
+        "up"
+      ],
+      "targets": [
+        {
+          "xyz_local": [
+            16,
+            4,
+            7
+          ],
+          "block_id": "minecraft:sandstone",
+          "state": "Block{minecraft:sandstone}"
+        },
+        {
+          "xyz_local": [
+            16,
+            1,
+            3
+          ],
+          "block_id": "minecraft:sandstone",
+          "state": "Block{minecraft:sandstone}"
+        },
+        {
+          "xyz_local": [
+            15,
+            4,
+            7
+          ],
+          "block_id": "minecraft:sandstone",
+          "state": "Block{minecraft:sandstone}"
+        },
+        {
+          "xyz_local": [
+            7,
+            10,
+            2
+          ],
+          "block_id": "minecraft:cut_sandstone",
+          "state": "Block{minecraft:cut_sandstone}"
+        }
+      ],
+      "files": {
+        "rgb.png": "a010c4fb4c06d67843defdbf7f4cda5e589ba77ea7512c34d506030442f24d3d",
+        "labels.json": "4db35707a62ac61e9493a8c8116c4f9804255238ec4b9e54bea9d9c490931d6e",
+        "labels.npz": "55f49c8a3498f692f078eb79a132be82bd84e3eab9220150c1c1d365bd37d69d"
+      }
+    },
+    {
+      "role": "confirmation",
+      "id": "log-cabin-stoop-17-v1-p1-right-noon",
+      "layout": "log-cabin-stoop-17",
+      "archetype": "porches-balconies",
+      "family": "log-cabin-stoop",
+      "split": "validation",
+      "seed": 17,
+      "pair_kind": "cube-decorated",
+      "pair_property": "exterior-trim",
+      "member": 1,
+      "variant": "v1",
+      "palette": 1,
+      "palette_id": "sandstone",
+      "angle": "right",
+      "angle_deg": 42,
+      "elevation_deg": 10,
+      "lighting": "noon",
+      "clock_ticks": 6000,
+      "parent_id": "log-cabin-stoop-17-v1-p1-right-noon",
+      "settle_policy": "ready",
+      "distinct_blocks": 38,
+      "distinct_ids": [
+        "minecraft:birch_log",
+        "minecraft:cut_sandstone",
+        "minecraft:sandstone"
+      ],
+      "categories": [
+        "birch_log",
+        "cut_sandstone",
+        "down",
+        "log_axis_y",
+        "log_axis_z",
+        "sandstone",
+        "up"
+      ],
+      "targets": [
+        {
+          "xyz_local": [
+            22,
+            8,
+            6
+          ],
+          "block_id": "minecraft:birch_log",
+          "state": "Block{minecraft:birch_log}[axis=y]"
+        },
+        {
+          "xyz_local": [
+            21,
+            14,
+            7
+          ],
+          "block_id": "minecraft:cut_sandstone",
+          "state": "Block{minecraft:cut_sandstone}"
+        },
+        {
+          "xyz_local": [
+            22,
+            10,
+            5
+          ],
+          "block_id": "minecraft:birch_log",
+          "state": "Block{minecraft:birch_log}[axis=z]"
+        },
+        {
+          "xyz_local": [
+            19,
+            0,
+            6
+          ],
+          "block_id": "minecraft:sandstone",
+          "state": "Block{minecraft:sandstone}"
+        }
+      ],
+      "files": {
+        "rgb.png": "5b21f420934c0de7de87d4e7ae00960d0f77ba6338595388290f0a0568630449",
+        "labels.json": "7390a20513bac9754ecc9651dd025d08924c265a8a29befd736f8d84103213c0",
+        "labels.npz": "b90ef51cc1437d3b1e2d3dab9c46e595664a2d3105b83ba92d60510b72f9abb7"
+      }
+    },
+    {
+      "role": "confirmation",
+      "id": "split-doorway-05-v0-p0-right-noon",
+      "layout": "split-doorway-05",
+      "archetype": "walls-openings",
+      "family": "split-doorway",
+      "split": "validation",
+      "seed": 5,
+      "pair_kind": "cube-cube",
+      "pair_property": "band-depth.projecting",
+      "member": 0,
+      "variant": "v0",
+      "palette": 0,
+      "palette_id": "sandstone",
+      "angle": "right",
+      "angle_deg": 33,
+      "elevation_deg": 8,
+      "lighting": "noon",
+      "clock_ticks": 6000,
+      "parent_id": "split-doorway-05-v0-p0-right-noon",
+      "settle_policy": "ready",
+      "distinct_blocks": 37,
+      "distinct_ids": [
+        "minecraft:cut_sandstone",
+        "minecraft:sandstone"
+      ],
+      "categories": [
+        "cut_sandstone",
+        "down",
+        "sandstone",
+        "up"
+      ],
+      "targets": [
+        {
+          "xyz_local": [
+            23,
+            0,
+            6
+          ],
+          "block_id": "minecraft:cut_sandstone",
+          "state": "Block{minecraft:cut_sandstone}"
+        },
+        {
+          "xyz_local": [
+            21,
+            1,
+            5
+          ],
+          "block_id": "minecraft:sandstone",
+          "state": "Block{minecraft:sandstone}"
+        },
+        {
+          "xyz_local": [
+            21,
+            6,
+            5
+          ],
+          "block_id": "minecraft:sandstone",
+          "state": "Block{minecraft:sandstone}"
+        },
+        {
+          "xyz_local": [
+            22,
+            0,
+            6
+          ],
+          "block_id": "minecraft:cut_sandstone",
+          "state": "Block{minecraft:cut_sandstone}"
+        }
+      ],
+      "files": {
+        "rgb.png": "0987893cff4fd1f5bd161a92430fa01672cea260cc58376fc8a1ddd0231011fb",
+        "labels.json": "3e94c4c74ea922aa3efb07b0bec89c36ea964282ca8bc6612d261477f53ab8e7",
+        "labels.npz": "b1d22842ab94006bd1b3e8c9cfb2a5f8b08a6e672bdbcc764c5ca8274c5fdb7f"
+      }
+    },
+    {
+      "role": "confirmation",
+      "id": "recessed-loggia-05-v0-p0-right-noon",
+      "layout": "recessed-loggia-05",
+      "archetype": "depth-changes",
+      "family": "recessed-loggia",
+      "split": "validation",
+      "seed": 5,
+      "pair_kind": "cube-cube",
+      "pair_property": "band-depth.projecting",
+      "member": 0,
+      "variant": "v0",
+      "palette": 0,
+      "palette_id": "sandstone",
+      "angle": "right",
+      "angle_deg": 33,
+      "elevation_deg": 8,
+      "lighting": "noon",
+      "clock_ticks": 6000,
+      "parent_id": "recessed-loggia-05-v0-p0-right-noon",
+      "settle_policy": "ready",
+      "distinct_blocks": 41,
+      "distinct_ids": [
+        "minecraft:cut_sandstone",
+        "minecraft:sandstone"
+      ],
+      "categories": [
+        "cut_sandstone",
+        "down",
+        "sandstone",
+        "up"
+      ],
+      "targets": [
+        {
+          "xyz_local": [
+            21,
+            0,
+            9
+          ],
+          "block_id": "minecraft:sandstone",
+          "state": "Block{minecraft:sandstone}"
+        },
+        {
+          "xyz_local": [
+            25,
+            8,
+            10
+          ],
+          "block_id": "minecraft:cut_sandstone",
+          "state": "Block{minecraft:cut_sandstone}"
+        },
+        {
+          "xyz_local": [
+            22,
+            0,
+            9
+          ],
+          "block_id": "minecraft:sandstone",
+          "state": "Block{minecraft:sandstone}"
+        },
+        {
+          "xyz_local": [
+            24,
+            8,
+            10
+          ],
+          "block_id": "minecraft:cut_sandstone",
+          "state": "Block{minecraft:cut_sandstone}"
+        }
+      ],
+      "files": {
+        "rgb.png": "8d588658d131213e3d4b98016257a7253bbc344a69bad166432ef8e629b01c83",
+        "labels.json": "7084737a900a313a9553db10427be6c7cfd11ad8d5f8538a8478d74598cbde6f",
+        "labels.npz": "6fd6f7539958faa0d52cb43d9dae196d953816c2c140994d4779975286f52d73"
+      }
+    },
+    {
+      "role": "confirmation",
+      "id": "open-belfry-05-v1-p0-right-noon",
+      "layout": "open-belfry-05",
+      "archetype": "towers-joined-wings",
+      "family": "open-belfry",
+      "split": "validation",
+      "seed": 5,
+      "pair_kind": "cube-cube",
+      "pair_property": "band-depth.projecting",
+      "member": 1,
+      "variant": "v1",
+      "palette": 0,
+      "palette_id": "sandstone",
+      "angle": "right",
+      "angle_deg": 33,
+      "elevation_deg": 8,
+      "lighting": "noon",
+      "clock_ticks": 6000,
+      "parent_id": "open-belfry-05-v1-p0-right-noon",
+      "settle_policy": "ready",
+      "distinct_blocks": 70,
+      "distinct_ids": [
+        "minecraft:cut_sandstone",
+        "minecraft:sandstone"
+      ],
+      "categories": [
+        "cut_sandstone",
+        "down",
+        "sandstone",
+        "up"
+      ],
+      "targets": [
+        {
+          "xyz_local": [
+            13,
+            8,
+            11
+          ],
+          "block_id": "minecraft:cut_sandstone",
+          "state": "Block{minecraft:cut_sandstone}"
+        },
+        {
+          "xyz_local": [
+            16,
+            13,
+            10
+          ],
+          "block_id": "minecraft:cut_sandstone",
+          "state": "Block{minecraft:cut_sandstone}"
+        },
+        {
+          "xyz_local": [
+            12,
+            0,
+            9
+          ],
+          "block_id": "minecraft:sandstone",
+          "state": "Block{minecraft:sandstone}"
+        },
+        {
+          "xyz_local": [
+            12,
+            16,
+            10
+          ],
+          "block_id": "minecraft:cut_sandstone",
+          "state": "Block{minecraft:cut_sandstone}"
+        }
+      ],
+      "files": {
+        "rgb.png": "a7b12d584cdc014c3c43432383267e747c98a028059238171bd5dd3d3acef1da",
+        "labels.json": "eb1f7ce6b10fa745f2d748fb6afc875c882fd4e6be9c92b8d85f11edeb2b3b78",
+        "labels.npz": "c0964ad2cd1fb3095f771f42afc2deb293fa9ca6e0edbfdec0c761821543b683"
+      }
+    },
+    {
+      "role": "confirmation",
+      "id": "cross-gable-05-v1-p0-right-noon",
+      "layout": "cross-gable-05",
+      "archetype": "roofs-overhangs",
+      "family": "cross-gable",
+      "split": "validation",
+      "seed": 5,
+      "pair_kind": "cube-cube",
+      "pair_property": "band-depth.projecting",
+      "member": 1,
+      "variant": "v1",
+      "palette": 0,
+      "palette_id": "sandstone",
+      "angle": "right",
+      "angle_deg": 33,
+      "elevation_deg": 8,
+      "lighting": "noon",
+      "clock_ticks": 6000,
+      "parent_id": "cross-gable-05-v1-p0-right-noon",
+      "settle_policy": "ready",
+      "distinct_blocks": 70,
+      "distinct_ids": [
+        "minecraft:cut_sandstone",
+        "minecraft:sandstone"
+      ],
+      "categories": [
+        "cut_sandstone",
+        "down",
+        "sandstone",
+        "up"
+      ],
+      "targets": [
+        {
+          "xyz_local": [
+            21,
+            12,
+            8
+          ],
+          "block_id": "minecraft:cut_sandstone",
+          "state": "Block{minecraft:cut_sandstone}"
+        },
+        {
+          "xyz_local": [
+            20,
+            0,
+            5
+          ],
+          "block_id": "minecraft:sandstone",
+          "state": "Block{minecraft:sandstone}"
+        },
+        {
+          "xyz_local": [
+            20,
+            12,
+            8
+          ],
+          "block_id": "minecraft:cut_sandstone",
+          "state": "Block{minecraft:cut_sandstone}"
+        },
+        {
+          "xyz_local": [
+            23,
+            7,
+            5
+          ],
+          "block_id": "minecraft:sandstone",
+          "state": "Block{minecraft:sandstone}"
+        }
+      ],
+      "files": {
+        "rgb.png": "d875222529a26f95dff932aed16a12eb2baefc8405203504c4b05c2d298acf58",
+        "labels.json": "84c3cc3f7e114af3ebdf35053c2645f9eac103af8837c8dcae72b34aa88d98fd",
+        "labels.npz": "fe1aac227e09d7aadce41e2716bc748ef7e8acfc826f2b3817f6ab6b42b19b58"
+      }
+    },
+    {
+      "role": "confirmation",
+      "id": "corner-pavilion-11-v1-p0-right-noon",
+      "layout": "corner-pavilion-11",
+      "archetype": "corners-returns",
+      "family": "corner-pavilion",
+      "split": "validation",
+      "seed": 11,
+      "pair_kind": "cube-cube",
+      "pair_property": "band-depth.projecting",
+      "member": 1,
+      "variant": "v1",
+      "palette": 0,
+      "palette_id": "sandstone",
+      "angle": "right",
+      "angle_deg": 30,
+      "elevation_deg": 9,
+      "lighting": "noon",
+      "clock_ticks": 6000,
+      "parent_id": "corner-pavilion-11-v1-p0-right-noon",
+      "settle_policy": "ready",
+      "distinct_blocks": 29,
+      "distinct_ids": [
+        "minecraft:cut_sandstone",
+        "minecraft:sandstone"
+      ],
+      "categories": [
+        "cut_sandstone",
+        "down",
+        "sandstone",
+        "up"
+      ],
+      "targets": [
+        {
+          "xyz_local": [
+            12,
+            10,
+            11
+          ],
+          "block_id": "minecraft:cut_sandstone",
+          "state": "Block{minecraft:cut_sandstone}"
+        },
+        {
+          "xyz_local": [
+            7,
+            0,
+            9
+          ],
+          "block_id": "minecraft:sandstone",
+          "state": "Block{minecraft:sandstone}"
+        },
+        {
+          "xyz_local": [
+            12,
+            10,
+            10
+          ],
+          "block_id": "minecraft:cut_sandstone",
+          "state": "Block{minecraft:cut_sandstone}"
+        },
+        {
+          "xyz_local": [
+            9,
+            10,
+            11
+          ],
+          "block_id": "minecraft:cut_sandstone",
+          "state": "Block{minecraft:cut_sandstone}"
+        }
+      ],
+      "files": {
+        "rgb.png": "311c93eb95a69a0bdd451201d275e286dc1d6eeb6861fee56ace49026b55bd13",
+        "labels.json": "18a70a2bf0766e7a09ad7e411f24e6773e4017e7ded41d3507acdaaf2e58e919",
+        "labels.npz": "4435182e482395a3e1a41bca5ef470c371909a3e7ef327aee36d7642444ad606"
+      }
+    },
+    {
+      "role": "confirmation",
+      "id": "market-court-17-v0-p1-left-noon",
+      "layout": "market-court-17",
+      "archetype": "multi-part",
+      "family": "market-court",
+      "split": "validation",
+      "seed": 17,
+      "pair_kind": "cube-decorated",
+      "pair_property": "exterior-trim",
+      "member": 0,
+      "variant": "v0",
+      "palette": 1,
+      "palette_id": "sandstone",
+      "angle": "left",
+      "angle_deg": -29,
+      "elevation_deg": 29,
+      "lighting": "noon",
+      "clock_ticks": 6000,
+      "parent_id": "market-court-17-v0-p1-left-noon",
+      "settle_policy": "ready",
+      "distinct_blocks": 42,
+      "distinct_ids": [
+        "minecraft:cut_sandstone"
+      ],
+      "categories": [
+        "cut_sandstone",
+        "up"
+      ],
+      "targets": [
+        {
+          "xyz_local": [
+            9,
+            10,
+            16
+          ],
+          "block_id": "minecraft:cut_sandstone",
+          "state": "Block{minecraft:cut_sandstone}"
+        },
+        {
+          "xyz_local": [
+            10,
+            10,
+            16
+          ],
+          "block_id": "minecraft:cut_sandstone",
+          "state": "Block{minecraft:cut_sandstone}"
+        },
+        {
+          "xyz_local": [
+            9,
+            10,
+            15
+          ],
+          "block_id": "minecraft:cut_sandstone",
+          "state": "Block{minecraft:cut_sandstone}"
+        },
+        {
+          "xyz_local": [
+            10,
+            11,
+            15
+          ],
+          "block_id": "minecraft:cut_sandstone",
+          "state": "Block{minecraft:cut_sandstone}"
+        }
+      ],
+      "files": {
+        "rgb.png": "99fc7a8ed78eb8d3f52f8a8dcbe6a00f690268be88687e1c84740baf69b824c6",
+        "labels.json": "41bf2cc2459d24bd68aa09b684370fa9897002f4909272fee339752d3217ae41",
+        "labels.npz": "d08f030d3b2d9cd22a3e862da417b50aa9da00506a8d236fea988e79b77ce441"
+      }
+    },
+    {
+      "role": "confirmation",
+      "id": "offset-span-05-v1-p1-right-noon",
+      "layout": "offset-span-05",
+      "archetype": "bridges-colonnades",
+      "family": "offset-span",
+      "split": "validation",
+      "seed": 5,
+      "pair_kind": "cube-cube",
+      "pair_property": "band-depth.projecting",
+      "member": 1,
+      "variant": "v1",
+      "palette": 1,
+      "palette_id": "sandstone",
+      "angle": "right",
+      "angle_deg": 33,
+      "elevation_deg": 8,
+      "lighting": "noon",
+      "clock_ticks": 6000,
+      "parent_id": "offset-span-05-v1-p1-right-noon",
+      "settle_policy": "ready",
+      "distinct_blocks": 23,
+      "distinct_ids": [
+        "minecraft:cut_sandstone"
+      ],
+      "categories": [
+        "cut_sandstone",
+        "down"
+      ],
+      "targets": [
+        {
+          "xyz_local": [
+            17,
+            6,
+            10
+          ],
+          "block_id": "minecraft:cut_sandstone",
+          "state": "Block{minecraft:cut_sandstone}"
+        },
+        {
+          "xyz_local": [
+            21,
+            6,
+            9
+          ],
+          "block_id": "minecraft:cut_sandstone",
+          "state": "Block{minecraft:cut_sandstone}"
+        },
+        {
+          "xyz_local": [
+            22,
+            6,
+            8
+          ],
+          "block_id": "minecraft:cut_sandstone",
+          "state": "Block{minecraft:cut_sandstone}"
+        },
+        {
+          "xyz_local": [
+            22,
+            6,
+            9
+          ],
+          "block_id": "minecraft:cut_sandstone",
+          "state": "Block{minecraft:cut_sandstone}"
+        }
+      ],
+      "files": {
+        "rgb.png": "65fae566f0ff771c5b33038aaa470a86b399639f0c5f495420dc44e50e5fe011",
+        "labels.json": "0643c9e5dda69b8fbc25c7301c12803033cbbba7150993c1fe375edd91d1bee8",
+        "labels.npz": "d2f19aa5a295719df67edff08fbcbc314b8bba401bab8ae4ce97954373febeba"
+      }
+    }
+  ]
+}

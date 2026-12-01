@@ -1,0 +1,899 @@
+{
+  "schema": "unrenderer-reference-multiface-panel/v1",
+  "dataset": "visible-block-training-v1",
+  "label_selected": true,
+  "threshold": 64,
+  "plan_sha256": "f0ca35963502b77c8777c6f2264c331d67ca89e70ee560bb2728fcee63d3fb36",
+  "distinct_block_metadata_sha256": "572ca1537540c99613da4da741de159a96fdb1670d99a1b59104a7c234649997",
+  "frames": [
+    {
+      "role": "log_probe",
+      "id": "log-cabin-stoop-02-v1-p1-near-frontal-noon",
+      "layout": "log-cabin-stoop-02",
+      "archetype": "porches-balconies",
+      "family": "log-cabin-stoop",
+      "split": "validation",
+      "seed": 2,
+      "pair_kind": "cube-cube",
+      "pair_property": "band-depth.set-back",
+      "member": 1,
+      "variant": "v1",
+      "palette": 1,
+      "palette_id": "concrete",
+      "angle": "near-frontal",
+      "angle_deg": 0,
+      "elevation_deg": 19.0,
+      "lighting": "noon",
+      "clock_ticks": 6000,
+      "parent_id": "log-cabin-stoop-02-v1-p1-near-frontal-noon",
+      "settle_policy": "ready",
+      "distinct_blocks": 2,
+      "distinct_ids": [
+        "minecraft:birch_log"
+      ],
+      "categories": [
+        "birch_log",
+        "log_axis_y",
+        "up"
+      ],
+      "targets": [
+        {
+          "xyz_local": [
+            1,
+            6,
+            9
+          ],
+          "block_id": "minecraft:birch_log",
+          "state": "Block{minecraft:birch_log}[axis=y]"
+        },
+        {
+          "xyz_local": [
+            15,
+            6,
+            9
+          ],
+          "block_id": "minecraft:birch_log",
+          "state": "Block{minecraft:birch_log}[axis=y]"
+        }
+      ],
+      "files": {
+        "rgb.png": "4965c1fb9ce3b937104e31cebd4f0d152aad1657aa6b551da98ec85a64c6c221",
+        "labels.json": "81d436b124101f44e0a0a3b94ba3d7ba36fe0763c381fd832d4021b564792d20",
+        "labels.npz": "aec841b6dc94010093404d91e06de6c160fb922c8f88c348f6b6f07f8f0f888a"
+      }
+    },
+    {
+      "role": "log_probe",
+      "id": "log-cabin-stoop-20-v1-p1-left-noon",
+      "layout": "log-cabin-stoop-20",
+      "archetype": "porches-balconies",
+      "family": "log-cabin-stoop",
+      "split": "validation",
+      "seed": 20,
+      "pair_kind": "decorated-decorated",
+      "pair_property": "fence_gate.open",
+      "member": 1,
+      "variant": "v1",
+      "palette": 1,
+      "palette_id": "deepslate",
+      "angle": "left",
+      "angle_deg": -32,
+      "elevation_deg": 8,
+      "lighting": "noon",
+      "clock_ticks": 6000,
+      "parent_id": "log-cabin-stoop-20-v1-p1-left-noon",
+      "settle_policy": "ready",
+      "distinct_blocks": 7,
+      "distinct_ids": [
+        "minecraft:spruce_log"
+      ],
+      "categories": [
+        "down",
+        "log_axis_y",
+        "spruce_log"
+      ],
+      "targets": [
+        {
+          "xyz_local": [
+            1,
+            13,
+            5
+          ],
+          "block_id": "minecraft:spruce_log",
+          "state": "Block{minecraft:spruce_log}[axis=y]"
+        }
+      ],
+      "files": {
+        "rgb.png": "9fff8e5037ba47a31a4fc5e3f77cec48ccb154a93057e9aad05400dd044ab291",
+        "labels.json": "d8cf6b51b17945ae8bf3e5e2939b071964a5a83d11b1df4445606b0a6677081a",
+        "labels.npz": "5282b2befc414c39d75610c3789b457ff13f7cf2a3c5f106b9fdbf44a8b5869f"
+      }
+    },
+    {
+      "role": "log_probe",
+      "id": "log-cabin-stoop-15-v0-p1-left-noon",
+      "layout": "log-cabin-stoop-15",
+      "archetype": "porches-balconies",
+      "family": "log-cabin-stoop",
+      "split": "validation",
+      "seed": 15,
+      "pair_kind": "cube-decorated",
+      "pair_property": "exterior-trim",
+      "member": 0,
+      "variant": "v0",
+      "palette": 1,
+      "palette_id": "mixed",
+      "angle": "left",
+      "angle_deg": -27,
+      "elevation_deg": 27,
+      "lighting": "noon",
+      "clock_ticks": 6000,
+      "parent_id": "log-cabin-stoop-15-v0-p1-left-noon",
+      "settle_policy": "ready",
+      "distinct_blocks": 2,
+      "distinct_ids": [
+        "minecraft:cherry_log"
+      ],
+      "categories": [
+        "cherry_log",
+        "log_axis_y",
+        "up"
+      ],
+      "targets": [
+        {
+          "xyz_local": [
+            1,
+            10,
+            8
+          ],
+          "block_id": "minecraft:cherry_log",
+          "state": "Block{minecraft:cherry_log}[axis=y]"
+        },
+        {
+          "xyz_local": [
+            17,
+            10,
+            8
+          ],
+          "block_id": "minecraft:cherry_log",
+          "state": "Block{minecraft:cherry_log}[axis=y]"
+        }
+      ],
+      "files": {
+        "rgb.png": "c62d3c60b7032c623241a5847486588591e6e0b6c22d044ac4f18401d5d6da1a",
+        "labels.json": "d32458252857961aec4dbec0aa12b778126d230b039a6910153c58aaa20dc7e2",
+        "labels.npz": "ca83838b3aa8d50fab669b00fb156c64d200c4f1714b87404a4bd2bd58e31e0c"
+      }
+    },
+    {
+      "role": "log_probe",
+      "id": "log-cabin-stoop-00-v1-p1-near-frontal-noon",
+      "layout": "log-cabin-stoop-00",
+      "archetype": "porches-balconies",
+      "family": "log-cabin-stoop",
+      "split": "validation",
+      "seed": 0,
+      "pair_kind": "cube-cube",
+      "pair_property": "band-depth.set-back",
+      "member": 1,
+      "variant": "v1",
+      "palette": 1,
+      "palette_id": "aged-copper",
+      "angle": "near-frontal",
+      "angle_deg": -6,
+      "elevation_deg": 17.0,
+      "lighting": "noon",
+      "clock_ticks": 6000,
+      "parent_id": "log-cabin-stoop-00-v1-p1-near-frontal-noon",
+      "settle_policy": "ready",
+      "distinct_blocks": 2,
+      "distinct_ids": [
+        "minecraft:dark_oak_log"
+      ],
+      "categories": [
+        "dark_oak_log",
+        "log_axis_y",
+        "up"
+      ],
+      "targets": [
+        {
+          "xyz_local": [
+            1,
+            6,
+            6
+          ],
+          "block_id": "minecraft:dark_oak_log",
+          "state": "Block{minecraft:dark_oak_log}[axis=y]"
+        },
+        {
+          "xyz_local": [
+            12,
+            6,
+            6
+          ],
+          "block_id": "minecraft:dark_oak_log",
+          "state": "Block{minecraft:dark_oak_log}[axis=y]"
+        }
+      ],
+      "files": {
+        "rgb.png": "1ac4f0d8b6fbb63bfa52da3c67a5258e51fcba9465cd5bd89a6f3e9cafee21f4",
+        "labels.json": "1de795a8c491a59a100831df096e873aab3c32804eda90d72a65c70253ca15fb",
+        "labels.npz": "1ac88509c7fc7736d4641b4bcbf334f775d51f4cd38ecac57c1bc6907c37ecdc"
+      }
+    },
+    {
+      "role": "log_probe",
+      "id": "log-cabin-stoop-03-v1-p0-near-frontal-noon",
+      "layout": "log-cabin-stoop-03",
+      "archetype": "porches-balconies",
+      "family": "log-cabin-stoop",
+      "split": "validation",
+      "seed": 3,
+      "pair_kind": "cube-cube",
+      "pair_property": "band-depth.projecting",
+      "member": 1,
+      "variant": "v1",
+      "palette": 0,
+      "palette_id": "warm-woods",
+      "angle": "near-frontal",
+      "angle_deg": 3,
+      "elevation_deg": 20.0,
+      "lighting": "noon",
+      "clock_ticks": 6000,
+      "parent_id": "log-cabin-stoop-03-v1-p0-near-frontal-noon",
+      "settle_policy": "ready",
+      "distinct_blocks": 2,
+      "distinct_ids": [
+        "minecraft:oak_log"
+      ],
+      "categories": [
+        "log_axis_y",
+        "oak_log",
+        "up"
+      ],
+      "targets": [
+        {
+          "xyz_local": [
+            18,
+            6,
+            9
+          ],
+          "block_id": "minecraft:oak_log",
+          "state": "Block{minecraft:oak_log}[axis=y]"
+        },
+        {
+          "xyz_local": [
+            1,
+            6,
+            9
+          ],
+          "block_id": "minecraft:oak_log",
+          "state": "Block{minecraft:oak_log}[axis=y]"
+        }
+      ],
+      "files": {
+        "rgb.png": "f25d264304c6f5d16767393b56560153912a731d98a892ebf2459bd4bad13fe6",
+        "labels.json": "15cff8404087baaecea5d82d1971e8820bdbbe1c488dc72427a7639e50500502",
+        "labels.npz": "759f8069a07f2372a5c22706c36281818eb29c75752f69311cb4800d114cdb95"
+      }
+    },
+    {
+      "role": "log_probe",
+      "id": "log-cabin-stoop-01-v1-p1-near-frontal-noon",
+      "layout": "log-cabin-stoop-01",
+      "archetype": "porches-balconies",
+      "family": "log-cabin-stoop",
+      "split": "validation",
+      "seed": 1,
+      "pair_kind": "cube-cube",
+      "pair_property": "band-depth.projecting",
+      "member": 1,
+      "variant": "v1",
+      "palette": 1,
+      "palette_id": "terracotta",
+      "angle": "near-frontal",
+      "angle_deg": -3,
+      "elevation_deg": 18.0,
+      "lighting": "noon",
+      "clock_ticks": 6000,
+      "parent_id": "log-cabin-stoop-01-v1-p1-near-frontal-noon",
+      "settle_policy": "ready",
+      "distinct_blocks": 2,
+      "distinct_ids": [
+        "minecraft:acacia_log"
+      ],
+      "categories": [
+        "acacia_log",
+        "log_axis_y",
+        "up"
+      ],
+      "targets": [
+        {
+          "xyz_local": [
+            1,
+            6,
+            9
+          ],
+          "block_id": "minecraft:acacia_log",
+          "state": "Block{minecraft:acacia_log}[axis=y]"
+        },
+        {
+          "xyz_local": [
+            13,
+            6,
+            9
+          ],
+          "block_id": "minecraft:acacia_log",
+          "state": "Block{minecraft:acacia_log}[axis=y]"
+        }
+      ],
+      "files": {
+        "rgb.png": "95205e75c5bdd982a1bfc7a5e413e178271c4a13a81609185e8ffc9e13940cb6",
+        "labels.json": "b506beb0be2de332d51a77f4b9aba02ed00017b40f1c651e055e6ca7e32f5560",
+        "labels.npz": "2ce4dc1d0012ea1a375f4a8a3da82784e76f2364612776bcab43c0006fcd3f8e"
+      }
+    },
+    {
+      "role": "log_probe",
+      "id": "log-cabin-stoop-04-v1-p0-near-frontal-noon",
+      "layout": "log-cabin-stoop-04",
+      "archetype": "porches-balconies",
+      "family": "log-cabin-stoop",
+      "split": "validation",
+      "seed": 4,
+      "pair_kind": "cube-cube",
+      "pair_property": "band-depth.set-back",
+      "member": 1,
+      "variant": "v1",
+      "palette": 0,
+      "palette_id": "dark-woods",
+      "angle": "near-frontal",
+      "angle_deg": 6,
+      "elevation_deg": 21.0,
+      "lighting": "noon",
+      "clock_ticks": 6000,
+      "parent_id": "log-cabin-stoop-04-v1-p0-near-frontal-noon",
+      "settle_policy": "ready",
+      "distinct_blocks": 2,
+      "distinct_ids": [
+        "minecraft:mangrove_log"
+      ],
+      "categories": [
+        "log_axis_y",
+        "mangrove_log",
+        "up"
+      ],
+      "targets": [
+        {
+          "xyz_local": [
+            20,
+            7,
+            6
+          ],
+          "block_id": "minecraft:mangrove_log",
+          "state": "Block{minecraft:mangrove_log}[axis=y]"
+        },
+        {
+          "xyz_local": [
+            1,
+            7,
+            6
+          ],
+          "block_id": "minecraft:mangrove_log",
+          "state": "Block{minecraft:mangrove_log}[axis=y]"
+        }
+      ],
+      "files": {
+        "rgb.png": "6d517fa11ab67dcdea2e5ffe5ca4b56a6a1f503e5a91ee0774501107dc10b493",
+        "labels.json": "3bf056bc10f54c0874ac7e03206f7d2eb0ac7b1db519a20e5b884c2e5195ad29",
+        "labels.npz": "5c27a4f306124423b02bf94f8bf514098530c4da38f97bd9c847ce0898cce8d5"
+      }
+    },
+    {
+      "role": "log_probe",
+      "id": "log-cabin-stoop-05-v1-p1-near-frontal-noon",
+      "layout": "log-cabin-stoop-05",
+      "archetype": "porches-balconies",
+      "family": "log-cabin-stoop",
+      "split": "validation",
+      "seed": 5,
+      "pair_kind": "cube-cube",
+      "pair_property": "band-depth.projecting",
+      "member": 1,
+      "variant": "v1",
+      "palette": 1,
+      "palette_id": "sandstone",
+      "angle": "near-frontal",
+      "angle_deg": -4,
+      "elevation_deg": 19.5,
+      "lighting": "noon",
+      "clock_ticks": 6000,
+      "parent_id": "log-cabin-stoop-05-v1-p1-near-frontal-noon",
+      "settle_policy": "ready",
+      "distinct_blocks": 51,
+      "distinct_ids": [
+        "minecraft:birch_log",
+        "minecraft:cut_sandstone",
+        "minecraft:sandstone"
+      ],
+      "categories": [
+        "birch_log",
+        "log_axis_y",
+        "up"
+      ],
+      "targets": [
+        {
+          "xyz_local": [
+            1,
+            7,
+            8
+          ],
+          "block_id": "minecraft:birch_log",
+          "state": "Block{minecraft:birch_log}[axis=y]"
+        },
+        {
+          "xyz_local": [
+            21,
+            7,
+            8
+          ],
+          "block_id": "minecraft:birch_log",
+          "state": "Block{minecraft:birch_log}[axis=y]"
+        }
+      ],
+      "files": {
+        "rgb.png": "d02c2a6d2225138a4d0e4f2d742c3d257b87a1dc926ac1017acb949972aafbe9",
+        "labels.json": "bc8191f2e5acdff15219fb4029919750bd02f386c4a76d4beb074875aa637c75",
+        "labels.npz": "606b8813578f8795aa847ecb1475aef6e508b29628a0db5dd6e5f9ed8b77e0ac"
+      }
+    },
+    {
+      "role": "log_probe",
+      "id": "log-cabin-stoop-13-v1-p1-near-frontal-noon",
+      "layout": "log-cabin-stoop-13",
+      "archetype": "porches-balconies",
+      "family": "log-cabin-stoop",
+      "split": "validation",
+      "seed": 13,
+      "pair_kind": "cube-decorated",
+      "pair_property": "exterior-trim",
+      "member": 1,
+      "variant": "v1",
+      "palette": 1,
+      "palette_id": "terracotta",
+      "angle": "near-frontal",
+      "angle_deg": -6,
+      "elevation_deg": 21.5,
+      "lighting": "noon",
+      "clock_ticks": 6000,
+      "parent_id": "log-cabin-stoop-13-v1-p1-near-frontal-noon",
+      "settle_policy": "ready",
+      "distinct_blocks": 5,
+      "distinct_ids": [
+        "minecraft:acacia_log"
+      ],
+      "categories": [
+        "acacia_log",
+        "log_axis_y",
+        "up"
+      ],
+      "targets": [
+        {
+          "xyz_local": [
+            1,
+            7,
+            6
+          ],
+          "block_id": "minecraft:acacia_log",
+          "state": "Block{minecraft:acacia_log}[axis=y]"
+        },
+        {
+          "xyz_local": [
+            1,
+            11,
+            6
+          ],
+          "block_id": "minecraft:acacia_log",
+          "state": "Block{minecraft:acacia_log}[axis=y]"
+        }
+      ],
+      "files": {
+        "rgb.png": "8ca334f3002af36ff3d249462776b198e07173a9a9c8904bd2af45a2b5f4e795",
+        "labels.json": "11a6a3b60dd9d227d2ed207dfa82c16ab204b1d7ce17d285226f4735523708cd",
+        "labels.npz": "9d8c9625bd74e418c7919b2d152bd1c6d5237cbab025a1e18ead0a1748f88fb3"
+      }
+    },
+    {
+      "role": "log_probe",
+      "id": "log-cabin-stoop-09-v1-p1-near-frontal-noon",
+      "layout": "log-cabin-stoop-09",
+      "archetype": "porches-balconies",
+      "family": "log-cabin-stoop",
+      "split": "validation",
+      "seed": 9,
+      "pair_kind": "cube-cube",
+      "pair_property": "band-depth.projecting",
+      "member": 1,
+      "variant": "v1",
+      "palette": 1,
+      "palette_id": "warm-woods",
+      "angle": "near-frontal",
+      "angle_deg": -5,
+      "elevation_deg": 20.0,
+      "lighting": "noon",
+      "clock_ticks": 6000,
+      "parent_id": "log-cabin-stoop-09-v1-p1-near-frontal-noon",
+      "settle_policy": "ready",
+      "distinct_blocks": 2,
+      "distinct_ids": [
+        "minecraft:oak_log"
+      ],
+      "categories": [
+        "log_axis_y",
+        "oak_log",
+        "up"
+      ],
+      "targets": [
+        {
+          "xyz_local": [
+            1,
+            9,
+            6
+          ],
+          "block_id": "minecraft:oak_log",
+          "state": "Block{minecraft:oak_log}[axis=y]"
+        },
+        {
+          "xyz_local": [
+            18,
+            9,
+            6
+          ],
+          "block_id": "minecraft:oak_log",
+          "state": "Block{minecraft:oak_log}[axis=y]"
+        }
+      ],
+      "files": {
+        "rgb.png": "d2bfa3bcdeee7b547ca9860f62bd6a69be23642d648b90d65ebad5431e6e667e",
+        "labels.json": "2fa78e3112dad5b1d4cd1a7dd1e124b7b98460705d0dfbb899f3a9ddc596cf3c",
+        "labels.npz": "02389b2251576d8ec351daed07cfa6c49ae70f65ca086f7a71e99f51ff7953f9"
+      }
+    },
+    {
+      "role": "log_probe",
+      "id": "log-cabin-stoop-14-v1-p1-near-frontal-noon",
+      "layout": "log-cabin-stoop-14",
+      "archetype": "porches-balconies",
+      "family": "log-cabin-stoop",
+      "split": "validation",
+      "seed": 14,
+      "pair_kind": "cube-decorated",
+      "pair_property": "exterior-trim",
+      "member": 1,
+      "variant": "v1",
+      "palette": 1,
+      "palette_id": "concrete",
+      "angle": "near-frontal",
+      "angle_deg": -3,
+      "elevation_deg": 19.0,
+      "lighting": "noon",
+      "clock_ticks": 6000,
+      "parent_id": "log-cabin-stoop-14-v1-p1-near-frontal-noon",
+      "settle_policy": "ready",
+      "distinct_blocks": 8,
+      "distinct_ids": [
+        "minecraft:birch_log"
+      ],
+      "categories": [
+        "birch_log",
+        "log_axis_y",
+        "up"
+      ],
+      "targets": [
+        {
+          "xyz_local": [
+            15,
+            4,
+            9
+          ],
+          "block_id": "minecraft:birch_log",
+          "state": "Block{minecraft:birch_log}[axis=y]"
+        },
+        {
+          "xyz_local": [
+            1,
+            11,
+            9
+          ],
+          "block_id": "minecraft:birch_log",
+          "state": "Block{minecraft:birch_log}[axis=y]"
+        }
+      ],
+      "files": {
+        "rgb.png": "3c8de97c06b4b73a8015b659f6465d3cb69187b1ce43ec9509fbba57c2784b7a",
+        "labels.json": "a17946cfb03a0649cc096835b34daa7f1fb9c5947cae35a820bbfbf2efad1bab",
+        "labels.npz": "5bc34f237c896d868ff676f478db1a9a7ecd183ba80ecf08f7b75ed6c89ef13c"
+      }
+    },
+    {
+      "role": "log_probe",
+      "id": "log-cabin-stoop-08-v1-p1-near-frontal-noon",
+      "layout": "log-cabin-stoop-08",
+      "archetype": "porches-balconies",
+      "family": "log-cabin-stoop",
+      "split": "validation",
+      "seed": 8,
+      "pair_kind": "cube-cube",
+      "pair_property": "band-depth.set-back",
+      "member": 1,
+      "variant": "v1",
+      "palette": 1,
+      "palette_id": "deepslate",
+      "angle": "near-frontal",
+      "angle_deg": 5,
+      "elevation_deg": 19.0,
+      "lighting": "noon",
+      "clock_ticks": 6000,
+      "parent_id": "log-cabin-stoop-08-v1-p1-near-frontal-noon",
+      "settle_policy": "ready",
+      "distinct_blocks": 2,
+      "distinct_ids": [
+        "minecraft:spruce_log"
+      ],
+      "categories": [
+        "log_axis_y",
+        "spruce_log",
+        "up"
+      ],
+      "targets": [
+        {
+          "xyz_local": [
+            15,
+            9,
+            6
+          ],
+          "block_id": "minecraft:spruce_log",
+          "state": "Block{minecraft:spruce_log}[axis=y]"
+        },
+        {
+          "xyz_local": [
+            1,
+            9,
+            6
+          ],
+          "block_id": "minecraft:spruce_log",
+          "state": "Block{minecraft:spruce_log}[axis=y]"
+        }
+      ],
+      "files": {
+        "rgb.png": "dc906450dc2209b3db55aaa98e464c68d3c622af3ca2b355c099097c30e754fc",
+        "labels.json": "7e216971e66d38ab3672f3bb10fd3e103ea9403afd0e661bd2c92faa9634e923",
+        "labels.npz": "f1eb6f9791c8ffd2e1881b244f4988d3169293b5346a49e4d927548df422cb82"
+      }
+    },
+    {
+      "role": "log_probe",
+      "id": "log-cabin-stoop-10-v1-p1-near-frontal-noon",
+      "layout": "log-cabin-stoop-10",
+      "archetype": "porches-balconies",
+      "family": "log-cabin-stoop",
+      "split": "validation",
+      "seed": 10,
+      "pair_kind": "cube-cube",
+      "pair_property": "band-depth.set-back",
+      "member": 1,
+      "variant": "v1",
+      "palette": 1,
+      "palette_id": "dark-woods",
+      "angle": "near-frontal",
+      "angle_deg": -2,
+      "elevation_deg": 18.5,
+      "lighting": "noon",
+      "clock_ticks": 6000,
+      "parent_id": "log-cabin-stoop-10-v1-p1-near-frontal-noon",
+      "settle_policy": "ready",
+      "distinct_blocks": 2,
+      "distinct_ids": [
+        "minecraft:mangrove_log"
+      ],
+      "categories": [
+        "log_axis_y",
+        "mangrove_log",
+        "up"
+      ],
+      "targets": [
+        {
+          "xyz_local": [
+            1,
+            9,
+            10
+          ],
+          "block_id": "minecraft:mangrove_log",
+          "state": "Block{minecraft:mangrove_log}[axis=y]"
+        },
+        {
+          "xyz_local": [
+            19,
+            9,
+            10
+          ],
+          "block_id": "minecraft:mangrove_log",
+          "state": "Block{minecraft:mangrove_log}[axis=y]"
+        }
+      ],
+      "files": {
+        "rgb.png": "a0b1f8b069fd08f0395b787bf0cfd46cf5f4a7fdfdb80387d1927f2c52031bc6",
+        "labels.json": "f43cdb99723b9dd762a10493cbe570c38a5c1270033078295b9283a10bbfa55e",
+        "labels.npz": "2bf82345b15d03d5e29ebdb8ea3f9e123d57eee1da677e8ec3433ae1434deeec"
+      }
+    },
+    {
+      "role": "log_probe",
+      "id": "log-cabin-stoop-12-v0-p1-near-frontal-noon",
+      "layout": "log-cabin-stoop-12",
+      "archetype": "porches-balconies",
+      "family": "log-cabin-stoop",
+      "split": "validation",
+      "seed": 12,
+      "pair_kind": "cube-decorated",
+      "pair_property": "exterior-trim",
+      "member": 0,
+      "variant": "v0",
+      "palette": 1,
+      "palette_id": "aged-copper",
+      "angle": "near-frontal",
+      "angle_deg": 4,
+      "elevation_deg": 20.5,
+      "lighting": "noon",
+      "clock_ticks": 6000,
+      "parent_id": "log-cabin-stoop-12-v0-p1-near-frontal-noon",
+      "settle_policy": "ready",
+      "distinct_blocks": 2,
+      "distinct_ids": [
+        "minecraft:dark_oak_log"
+      ],
+      "categories": [
+        "dark_oak_log",
+        "log_axis_y",
+        "up"
+      ],
+      "targets": [
+        {
+          "xyz_local": [
+            11,
+            11,
+            10
+          ],
+          "block_id": "minecraft:dark_oak_log",
+          "state": "Block{minecraft:dark_oak_log}[axis=y]"
+        },
+        {
+          "xyz_local": [
+            1,
+            11,
+            10
+          ],
+          "block_id": "minecraft:dark_oak_log",
+          "state": "Block{minecraft:dark_oak_log}[axis=y]"
+        }
+      ],
+      "files": {
+        "rgb.png": "e973be1f8f29227b0666ead879f2fa9a471cf18464a260e014366088b98bfbe6",
+        "labels.json": "c9f79eee87baf7e605853adc6e76213e049386ead58e6bf4704186297ba98991",
+        "labels.npz": "3b4ed7cd5fd293b20ecb1ba4c1d7f29ba8158fbd6ad7490146503fda0c8fbb50"
+      }
+    },
+    {
+      "role": "log_probe",
+      "id": "log-cabin-stoop-06-v1-p1-near-frontal-noon",
+      "layout": "log-cabin-stoop-06",
+      "archetype": "porches-balconies",
+      "family": "log-cabin-stoop",
+      "split": "validation",
+      "seed": 6,
+      "pair_kind": "cube-cube",
+      "pair_property": "band-depth.set-back",
+      "member": 1,
+      "variant": "v1",
+      "palette": 1,
+      "palette_id": "masonry",
+      "angle": "near-frontal",
+      "angle_deg": -1,
+      "elevation_deg": 20.5,
+      "lighting": "noon",
+      "clock_ticks": 6000,
+      "parent_id": "log-cabin-stoop-06-v1-p1-near-frontal-noon",
+      "settle_policy": "ready",
+      "distinct_blocks": 2,
+      "distinct_ids": [
+        "minecraft:spruce_log"
+      ],
+      "categories": [
+        "log_axis_y",
+        "spruce_log",
+        "up"
+      ],
+      "targets": [
+        {
+          "xyz_local": [
+            1,
+            9,
+            6
+          ],
+          "block_id": "minecraft:spruce_log",
+          "state": "Block{minecraft:spruce_log}[axis=y]"
+        },
+        {
+          "xyz_local": [
+            11,
+            9,
+            6
+          ],
+          "block_id": "minecraft:spruce_log",
+          "state": "Block{minecraft:spruce_log}[axis=y]"
+        }
+      ],
+      "files": {
+        "rgb.png": "5e934b5d255622924a22199f7e6cf2964e0a4d4c3104fa0e05719bd9c5136f8a",
+        "labels.json": "5f286ba4681cbb606f17282903d2015cb1730816f37711a484f478800944d6aa",
+        "labels.npz": "1ab2703781a81c1b19aec2de8f8d3f377b51d15611fc3198db6595ab1ab13597"
+      }
+    },
+    {
+      "role": "log_probe",
+      "id": "log-cabin-stoop-11-v1-p1-near-frontal-noon",
+      "layout": "log-cabin-stoop-11",
+      "archetype": "porches-balconies",
+      "family": "log-cabin-stoop",
+      "split": "validation",
+      "seed": 11,
+      "pair_kind": "cube-cube",
+      "pair_property": "band-depth.projecting",
+      "member": 1,
+      "variant": "v1",
+      "palette": 1,
+      "palette_id": "fresh-copper",
+      "angle": "near-frontal",
+      "angle_deg": 1,
+      "elevation_deg": 19.5,
+      "lighting": "noon",
+      "clock_ticks": 6000,
+      "parent_id": "log-cabin-stoop-11-v1-p1-near-frontal-noon",
+      "settle_policy": "ready",
+      "distinct_blocks": 2,
+      "distinct_ids": [
+        "minecraft:birch_log"
+      ],
+      "categories": [
+        "birch_log",
+        "log_axis_y",
+        "up"
+      ],
+      "targets": [
+        {
+          "xyz_local": [
+            1,
+            9,
+            8
+          ],
+          "block_id": "minecraft:birch_log",
+          "state": "Block{minecraft:birch_log}[axis=y]"
+        },
+        {
+          "xyz_local": [
+            21,
+            9,
+            8
+          ],
+          "block_id": "minecraft:birch_log",
+          "state": "Block{minecraft:birch_log}[axis=y]"
+        }
+      ],
+      "files": {
+        "rgb.png": "796b8e88c4e99218f2f84c5c1d8db92651edc5ee7696bcd3f55d3e7cb0121179",
+        "labels.json": "fdfdfe263773a5bd91ba1f7ecb4086e75c40eb67537d35d1151eb0ec796c3c13",
+        "labels.npz": "324212a276469992fc44f746620238a60f15863eb2cb3755309aa4722f9fb4da"
+      }
+    }
+  ]
+}
