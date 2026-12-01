@@ -2,6 +2,8 @@
 
 The [review home](https://unrenderer-training-review.vercel.app/review/) is the permanent entry point. A round changes its case data, question controls and evidence through JSON. Older rounds keep their own links and browser drafts.
 
+Static experiment reports from other branches may be listed in `experiments/published-reports.json`. Pin a full commit and explicitly list the public HTML, receipt, documentation and image paths under `experiments/<name>/`. The staging script exports those files from Git; it does not copy private run directories or require switching branches. Update the pinned revision when publishing a changed report and verify its homepage and evidence links.
+
 ## Add a round
 
 1. Create `rounds/<round-id>/review.json` and put approved images next to it, usually under `images/`. Use stable development frame IDs for the cases and short IDs for each question and choice. Keep evidence on the Vercel site so the user can open it directly.

@@ -5,6 +5,7 @@
     "experiment/camera-texture-ruler": "e208f2e0ea2f17143ec843dbc3ac9de99dcf5d43",
     "experiment/combined-material-cues": "cf6eaafdf383c1478138f012fddae04b6f40837f",
     "experiment/decorative-shape-routing": "e8d33e62490ca8c397d8e04c76aeaf3aef5280f8",
+    "experiment/face-anchor-neighbors": "4497af15a2d3d41a55db6ccbc3c02a0986541616",
     "experiment/front100-pretrained-transfer": "3cb30b444e066d9b794ffc98af7c799adb355bc4",
     "experiment/hour-performance": "56a58e79338bb767e74a09cc55fbf7dcf680edbd",
     "experiment/image-depth-calibration": "0c7838f0100d18a39f36ef1291cc77291edc7083",
@@ -19,7 +20,7 @@
     "experiment/vote-grouping": "0947d1a7b4880b18df1648f62fca97b0f15b4faf",
     "feature/first-training-report": "743e13c4fae34ee7d0708581867172eb81c48fcc",
     "feature/gpu-training-guidance": "16f5e5a231567ddfee6b3dfadf9b3d4924fa58a0",
-    "feature/guided-image-review": "3d2becda2ed7f2dca095e91f441c99c7b9280850",
+    "feature/guided-image-review": "6012ca3de33c1363d4dbe80aed37bc2ef2529903",
     "feature/local-dataset-review": "388052b9f58971b21100b7a8b71d516119cf10e9",
     "feature/main-training-throughput": "4a1eae27f2170057862a2b0b3bac955f3c7ec0a3",
     "feature/pipeline-setup": "75d32e35ef608d3d5c2d053cd10f5a364299b4e5",
@@ -29,6 +30,16 @@
   },
   "documents": [
     {
+      "path": "experiments/STATUS.md",
+      "blob": "1feac7cea5cd3802216a3d244df714c51f08cec1",
+      "commit": "6012ca3de33c1363d4dbe80aed37bc2ef2529903",
+      "branches": [
+        "feature/guided-image-review"
+      ],
+      "url": "https://github.com/jeremyepling/unrenderer/blob/6012ca3de33c1363d4dbe80aed37bc2ef2529903/experiments/STATUS.md",
+      "status": "discovered-not-reassessed"
+    },
+    {
       "path": "experiments/camera-relative/RUN.md",
       "blob": "b76d030f8616a69328c7dec32abb8f4112789a76",
       "commit": "9db103af4e41fdda3d9d85a3f6b1824563e92ff4",
@@ -37,6 +48,7 @@
         "experiment/camera-texture-ruler",
         "experiment/combined-material-cues",
         "experiment/decorative-shape-routing",
+        "experiment/face-anchor-neighbors",
         "experiment/front100-pretrained-transfer",
         "experiment/hour-performance",
         "experiment/image-depth-calibration",
@@ -58,6 +70,7 @@
         "experiment/camera-texture-ruler",
         "experiment/combined-material-cues",
         "experiment/decorative-shape-routing",
+        "experiment/face-anchor-neighbors",
         "experiment/hour-performance",
         "experiment/image-depth-calibration",
         "experiment/multiface-coverage",
@@ -86,6 +99,7 @@
       "branches": [
         "experiment/combined-material-cues",
         "experiment/decorative-shape-routing",
+        "experiment/face-anchor-neighbors",
         "experiment/hour-performance",
         "experiment/image-depth-calibration",
         "experiment/multiface-coverage",
@@ -105,6 +119,7 @@
         "experiment/camera-texture-ruler",
         "experiment/combined-material-cues",
         "experiment/decorative-shape-routing",
+        "experiment/face-anchor-neighbors",
         "experiment/hour-performance",
         "experiment/image-depth-calibration",
         "experiment/multiface-coverage",
@@ -147,6 +162,66 @@
       "status": "discovered-not-reassessed"
     },
     {
+      "path": "experiments/face-anchor-neighbors/ABLATIONS.md",
+      "blob": "c217c30e1f66e749b93e253d4db39140f56d0cfa",
+      "commit": "4497af15a2d3d41a55db6ccbc3c02a0986541616",
+      "branches": [
+        "experiment/face-anchor-neighbors"
+      ],
+      "url": "https://github.com/jeremyepling/unrenderer/blob/4497af15a2d3d41a55db6ccbc3c02a0986541616/experiments/face-anchor-neighbors/ABLATIONS.md",
+      "status": "discovered-not-reassessed"
+    },
+    {
+      "path": "experiments/face-anchor-neighbors/OUTSIDE_REVIEW.md",
+      "blob": "63fabae8244bbe62fdc607040bdae7da1c8deb54",
+      "commit": "4497af15a2d3d41a55db6ccbc3c02a0986541616",
+      "branches": [
+        "experiment/face-anchor-neighbors"
+      ],
+      "url": "https://github.com/jeremyepling/unrenderer/blob/4497af15a2d3d41a55db6ccbc3c02a0986541616/experiments/face-anchor-neighbors/OUTSIDE_REVIEW.md",
+      "status": "discovered-not-reassessed"
+    },
+    {
+      "path": "experiments/face-anchor-neighbors/README.md",
+      "blob": "bfa327731c8d1f07a2262e000e31ea7bc8f7cbb1",
+      "commit": "4497af15a2d3d41a55db6ccbc3c02a0986541616",
+      "branches": [
+        "experiment/face-anchor-neighbors"
+      ],
+      "url": "https://github.com/jeremyepling/unrenderer/blob/4497af15a2d3d41a55db6ccbc3c02a0986541616/experiments/face-anchor-neighbors/README.md",
+      "status": "discovered-not-reassessed"
+    },
+    {
+      "path": "experiments/face-anchor-neighbors/REVIEW.md",
+      "blob": "d3ca028ff7dea925a75c1e5310817cfe6b672b61",
+      "commit": "4497af15a2d3d41a55db6ccbc3c02a0986541616",
+      "branches": [
+        "experiment/face-anchor-neighbors"
+      ],
+      "url": "https://github.com/jeremyepling/unrenderer/blob/4497af15a2d3d41a55db6ccbc3c02a0986541616/experiments/face-anchor-neighbors/REVIEW.md",
+      "status": "discovered-not-reassessed"
+    },
+    {
+      "path": "experiments/face-anchor-neighbors/TRANSFER.md",
+      "blob": "8fc351b3b995ebb6c8568c4f143d3f3c2e42b774",
+      "commit": "4497af15a2d3d41a55db6ccbc3c02a0986541616",
+      "branches": [
+        "experiment/face-anchor-neighbors"
+      ],
+      "url": "https://github.com/jeremyepling/unrenderer/blob/4497af15a2d3d41a55db6ccbc3c02a0986541616/experiments/face-anchor-neighbors/TRANSFER.md",
+      "status": "discovered-not-reassessed"
+    },
+    {
+      "path": "experiments/face-anchor-neighbors/VERIFIER.md",
+      "blob": "ca8d643b183f651ffa403cea59656dee38bb7ed9",
+      "commit": "4497af15a2d3d41a55db6ccbc3c02a0986541616",
+      "branches": [
+        "experiment/face-anchor-neighbors"
+      ],
+      "url": "https://github.com/jeremyepling/unrenderer/blob/4497af15a2d3d41a55db6ccbc3c02a0986541616/experiments/face-anchor-neighbors/VERIFIER.md",
+      "status": "discovered-not-reassessed"
+    },
+    {
       "path": "experiments/front100-pretrained-transfer/RUN.md",
       "blob": "1e37a00cecbf5c2957f23cfc3d37b9e5dec82844",
       "commit": "e208f2e0ea2f17143ec843dbc3ac9de99dcf5d43",
@@ -154,6 +229,7 @@
         "experiment/camera-texture-ruler",
         "experiment/combined-material-cues",
         "experiment/decorative-shape-routing",
+        "experiment/face-anchor-neighbors",
         "experiment/front100-pretrained-transfer",
         "experiment/hour-performance",
         "experiment/image-depth-calibration",
@@ -173,6 +249,7 @@
       "branches": [
         "experiment/combined-material-cues",
         "experiment/decorative-shape-routing",
+        "experiment/face-anchor-neighbors",
         "experiment/hour-performance",
         "experiment/image-depth-calibration",
         "experiment/multiface-coverage",
@@ -191,6 +268,7 @@
       "branches": [
         "experiment/combined-material-cues",
         "experiment/decorative-shape-routing",
+        "experiment/face-anchor-neighbors",
         "experiment/hour-performance",
         "experiment/image-depth-calibration",
         "experiment/multiface-coverage",
@@ -209,6 +287,7 @@
       "branches": [
         "experiment/combined-material-cues",
         "experiment/decorative-shape-routing",
+        "experiment/face-anchor-neighbors",
         "experiment/hour-performance",
         "experiment/image-depth-calibration",
         "experiment/multiface-coverage",
@@ -227,6 +306,7 @@
       "branches": [
         "experiment/combined-material-cues",
         "experiment/decorative-shape-routing",
+        "experiment/face-anchor-neighbors",
         "experiment/hour-performance",
         "experiment/image-depth-calibration",
         "experiment/multiface-coverage",
@@ -245,6 +325,7 @@
       "branches": [
         "experiment/combined-material-cues",
         "experiment/decorative-shape-routing",
+        "experiment/face-anchor-neighbors",
         "experiment/hour-performance",
         "experiment/image-depth-calibration",
         "experiment/multiface-coverage",
@@ -263,6 +344,7 @@
       "branches": [
         "experiment/combined-material-cues",
         "experiment/decorative-shape-routing",
+        "experiment/face-anchor-neighbors",
         "experiment/image-depth-calibration",
         "experiment/multiface-coverage",
         "experiment/product-camera-texture",
@@ -280,6 +362,7 @@
       "branches": [
         "experiment/combined-material-cues",
         "experiment/decorative-shape-routing",
+        "experiment/face-anchor-neighbors",
         "experiment/image-depth-calibration",
         "experiment/multiface-coverage",
         "experiment/product-camera-texture",
@@ -297,6 +380,7 @@
       "branches": [
         "experiment/combined-material-cues",
         "experiment/decorative-shape-routing",
+        "experiment/face-anchor-neighbors",
         "experiment/image-depth-calibration",
         "experiment/multiface-coverage",
         "experiment/product-camera-texture",
@@ -314,6 +398,7 @@
       "branches": [
         "experiment/combined-material-cues",
         "experiment/decorative-shape-routing",
+        "experiment/face-anchor-neighbors",
         "experiment/image-depth-calibration",
         "experiment/multiface-coverage",
         "experiment/product-camera-texture",
@@ -331,6 +416,7 @@
       "branches": [
         "experiment/combined-material-cues",
         "experiment/decorative-shape-routing",
+        "experiment/face-anchor-neighbors",
         "experiment/image-depth-calibration",
         "experiment/multiface-coverage",
         "experiment/product-camera-texture",
@@ -348,6 +434,7 @@
       "branches": [
         "experiment/combined-material-cues",
         "experiment/decorative-shape-routing",
+        "experiment/face-anchor-neighbors",
         "experiment/image-depth-calibration",
         "experiment/multiface-coverage",
         "experiment/product-camera-texture",
@@ -367,6 +454,7 @@
         "experiment/camera-texture-ruler",
         "experiment/combined-material-cues",
         "experiment/decorative-shape-routing",
+        "experiment/face-anchor-neighbors",
         "experiment/front100-pretrained-transfer",
         "experiment/hour-performance",
         "experiment/image-depth-calibration",
@@ -410,6 +498,7 @@
         "experiment/camera-texture-ruler",
         "experiment/combined-material-cues",
         "experiment/decorative-shape-routing",
+        "experiment/face-anchor-neighbors",
         "experiment/front100-pretrained-transfer",
         "experiment/hour-performance",
         "experiment/image-depth-calibration",
@@ -441,6 +530,7 @@
         "experiment/camera-texture-ruler",
         "experiment/combined-material-cues",
         "experiment/decorative-shape-routing",
+        "experiment/face-anchor-neighbors",
         "experiment/front100-pretrained-transfer",
         "experiment/hour-performance",
         "experiment/image-depth-calibration",
@@ -472,6 +562,7 @@
         "experiment/camera-texture-ruler",
         "experiment/combined-material-cues",
         "experiment/decorative-shape-routing",
+        "experiment/face-anchor-neighbors",
         "experiment/front100-pretrained-transfer",
         "experiment/hour-performance",
         "experiment/image-depth-calibration",
@@ -503,6 +594,7 @@
         "experiment/camera-texture-ruler",
         "experiment/combined-material-cues",
         "experiment/decorative-shape-routing",
+        "experiment/face-anchor-neighbors",
         "experiment/front100-pretrained-transfer",
         "experiment/hour-performance",
         "experiment/image-depth-calibration",
@@ -536,6 +628,7 @@
         "experiment/camera-texture-ruler",
         "experiment/combined-material-cues",
         "experiment/decorative-shape-routing",
+        "experiment/face-anchor-neighbors",
         "experiment/front100-pretrained-transfer",
         "experiment/hour-performance",
         "experiment/image-depth-calibration",
@@ -569,6 +662,7 @@
         "experiment/camera-texture-ruler",
         "experiment/combined-material-cues",
         "experiment/decorative-shape-routing",
+        "experiment/face-anchor-neighbors",
         "experiment/front100-pretrained-transfer",
         "experiment/hour-performance",
         "experiment/image-depth-calibration",
@@ -601,6 +695,7 @@
         "experiment/camera-texture-ruler",
         "experiment/combined-material-cues",
         "experiment/decorative-shape-routing",
+        "experiment/face-anchor-neighbors",
         "experiment/front100-pretrained-transfer",
         "experiment/hour-performance",
         "experiment/image-depth-calibration",
@@ -621,6 +716,7 @@
       "branches": [
         "experiment/combined-material-cues",
         "experiment/decorative-shape-routing",
+        "experiment/face-anchor-neighbors",
         "experiment/multiface-coverage",
         "experiment/product-camera-texture",
         "experiment/product-neighbor-filter",
@@ -636,6 +732,7 @@
       "branches": [
         "experiment/combined-material-cues",
         "experiment/decorative-shape-routing",
+        "experiment/face-anchor-neighbors",
         "experiment/multiface-coverage",
         "experiment/product-neighbor-filter",
         "experiment/product-pattern-and-openings"
@@ -650,6 +747,7 @@
       "branches": [
         "experiment/combined-material-cues",
         "experiment/decorative-shape-routing",
+        "experiment/face-anchor-neighbors",
         "experiment/multiface-coverage",
         "experiment/product-pattern-and-openings"
       ],
@@ -663,6 +761,7 @@
       "branches": [
         "experiment/combined-material-cues",
         "experiment/decorative-shape-routing",
+        "experiment/face-anchor-neighbors",
         "experiment/multiface-coverage"
       ],
       "url": "https://github.com/jeremyepling/unrenderer/blob/cf6eaafdf383c1478138f012fddae04b6f40837f/experiments/product-pattern-and-openings/material-all-visible-faces.md",
@@ -675,6 +774,7 @@
       "branches": [
         "experiment/combined-material-cues",
         "experiment/decorative-shape-routing",
+        "experiment/face-anchor-neighbors",
         "experiment/multiface-coverage"
       ],
       "url": "https://github.com/jeremyepling/unrenderer/blob/cf6eaafdf383c1478138f012fddae04b6f40837f/experiments/product-pattern-and-openings/material-combined-cues.md",
@@ -687,6 +787,7 @@
       "branches": [
         "experiment/combined-material-cues",
         "experiment/decorative-shape-routing",
+        "experiment/face-anchor-neighbors",
         "experiment/multiface-coverage"
       ],
       "url": "https://github.com/jeremyepling/unrenderer/blob/cf6eaafdf383c1478138f012fddae04b6f40837f/experiments/product-pattern-and-openings/material-shape-inventory.md",
@@ -699,6 +800,7 @@
       "branches": [
         "experiment/combined-material-cues",
         "experiment/decorative-shape-routing",
+        "experiment/face-anchor-neighbors",
         "experiment/multiface-coverage",
         "experiment/product-pattern-and-openings"
       ],
@@ -712,6 +814,7 @@
       "branches": [
         "experiment/combined-material-cues",
         "experiment/decorative-shape-routing",
+        "experiment/face-anchor-neighbors",
         "experiment/multiface-coverage",
         "experiment/product-pattern-and-openings"
       ],
@@ -725,6 +828,7 @@
       "branches": [
         "experiment/combined-material-cues",
         "experiment/decorative-shape-routing",
+        "experiment/face-anchor-neighbors",
         "experiment/multiface-coverage",
         "experiment/product-pattern-and-openings"
       ],
@@ -738,6 +842,7 @@
       "branches": [
         "experiment/combined-material-cues",
         "experiment/decorative-shape-routing",
+        "experiment/face-anchor-neighbors",
         "experiment/multiface-coverage",
         "experiment/product-pattern-and-openings"
       ],
@@ -746,12 +851,42 @@
     },
     {
       "path": "experiments/review/README.md",
-      "blob": "845c3daea60a3520f8a747858ba8fbbc3bd6f80e",
-      "commit": "3d2becda2ed7f2dca095e91f441c99c7b9280850",
+      "blob": "65df6c1bedc6d30c4efe7414289c8016ea88fd24",
+      "commit": "6012ca3de33c1363d4dbe80aed37bc2ef2529903",
       "branches": [
         "feature/guided-image-review"
       ],
-      "url": "https://github.com/jeremyepling/unrenderer/blob/3d2becda2ed7f2dca095e91f441c99c7b9280850/experiments/review/README.md",
+      "url": "https://github.com/jeremyepling/unrenderer/blob/6012ca3de33c1363d4dbe80aed37bc2ef2529903/experiments/review/README.md",
+      "status": "discovered-not-reassessed"
+    },
+    {
+      "path": "experiments/review/crop-audit/AUTO_README.md",
+      "blob": "58883b20361ba731befe981be3debd09f3701c2b",
+      "commit": "6012ca3de33c1363d4dbe80aed37bc2ef2529903",
+      "branches": [
+        "feature/guided-image-review"
+      ],
+      "url": "https://github.com/jeremyepling/unrenderer/blob/6012ca3de33c1363d4dbe80aed37bc2ef2529903/experiments/review/crop-audit/AUTO_README.md",
+      "status": "discovered-not-reassessed"
+    },
+    {
+      "path": "experiments/review/crop-audit/README.md",
+      "blob": "5a5eefab1ec5ae072bd4d1bc9c1aee855ecdc595",
+      "commit": "6012ca3de33c1363d4dbe80aed37bc2ef2529903",
+      "branches": [
+        "feature/guided-image-review"
+      ],
+      "url": "https://github.com/jeremyepling/unrenderer/blob/6012ca3de33c1363d4dbe80aed37bc2ef2529903/experiments/review/crop-audit/README.md",
+      "status": "discovered-not-reassessed"
+    },
+    {
+      "path": "experiments/review/crop-audit/anchor-strategy.md",
+      "blob": "39c84eecc4085b319c1034f5ed0e08a674f01a23",
+      "commit": "6012ca3de33c1363d4dbe80aed37bc2ef2529903",
+      "branches": [
+        "feature/guided-image-review"
+      ],
+      "url": "https://github.com/jeremyepling/unrenderer/blob/6012ca3de33c1363d4dbe80aed37bc2ef2529903/experiments/review/crop-audit/anchor-strategy.md",
       "status": "discovered-not-reassessed"
     },
     {
@@ -761,6 +896,7 @@
       "branches": [
         "experiment/combined-material-cues",
         "experiment/decorative-shape-routing",
+        "experiment/face-anchor-neighbors",
         "experiment/multiface-coverage",
         "experiment/product-camera-texture",
         "experiment/product-neighbor-filter",
@@ -777,6 +913,7 @@
       "branches": [
         "experiment/combined-material-cues",
         "experiment/decorative-shape-routing",
+        "experiment/face-anchor-neighbors",
         "experiment/multiface-coverage",
         "experiment/product-camera-texture",
         "experiment/product-neighbor-filter",
@@ -793,6 +930,7 @@
       "branches": [
         "experiment/combined-material-cues",
         "experiment/decorative-shape-routing",
+        "experiment/face-anchor-neighbors",
         "experiment/multiface-coverage",
         "experiment/product-camera-texture",
         "experiment/product-neighbor-filter",
@@ -809,6 +947,7 @@
       "branches": [
         "experiment/combined-material-cues",
         "experiment/decorative-shape-routing",
+        "experiment/face-anchor-neighbors",
         "experiment/multiface-coverage",
         "experiment/product-camera-texture",
         "experiment/product-neighbor-filter",
@@ -825,6 +964,7 @@
       "branches": [
         "experiment/combined-material-cues",
         "experiment/decorative-shape-routing",
+        "experiment/face-anchor-neighbors",
         "experiment/multiface-coverage",
         "experiment/product-camera-texture",
         "experiment/product-neighbor-filter",
@@ -841,6 +981,7 @@
       "branches": [
         "experiment/combined-material-cues",
         "experiment/decorative-shape-routing",
+        "experiment/face-anchor-neighbors",
         "experiment/multiface-coverage",
         "experiment/product-camera-texture",
         "experiment/product-neighbor-filter",
@@ -857,6 +998,7 @@
       "branches": [
         "experiment/combined-material-cues",
         "experiment/decorative-shape-routing",
+        "experiment/face-anchor-neighbors",
         "experiment/multiface-coverage",
         "experiment/product-camera-texture",
         "experiment/product-neighbor-filter",
@@ -873,6 +1015,7 @@
       "branches": [
         "experiment/combined-material-cues",
         "experiment/decorative-shape-routing",
+        "experiment/face-anchor-neighbors",
         "experiment/multiface-coverage",
         "experiment/product-camera-texture",
         "experiment/product-neighbor-filter",
@@ -889,6 +1032,7 @@
       "branches": [
         "experiment/combined-material-cues",
         "experiment/decorative-shape-routing",
+        "experiment/face-anchor-neighbors",
         "experiment/multiface-coverage",
         "experiment/product-camera-texture",
         "experiment/product-neighbor-filter",
@@ -905,6 +1049,7 @@
       "branches": [
         "experiment/combined-material-cues",
         "experiment/decorative-shape-routing",
+        "experiment/face-anchor-neighbors",
         "experiment/multiface-coverage",
         "experiment/product-camera-texture",
         "experiment/product-neighbor-filter",
@@ -921,6 +1066,7 @@
       "branches": [
         "experiment/combined-material-cues",
         "experiment/decorative-shape-routing",
+        "experiment/face-anchor-neighbors",
         "experiment/multiface-coverage",
         "experiment/product-camera-texture",
         "experiment/product-neighbor-filter",
@@ -939,6 +1085,7 @@
         "experiment/camera-texture-ruler",
         "experiment/combined-material-cues",
         "experiment/decorative-shape-routing",
+        "experiment/face-anchor-neighbors",
         "experiment/front100-pretrained-transfer",
         "experiment/hour-performance",
         "experiment/image-depth-calibration",
@@ -963,6 +1110,7 @@
         "experiment/camera-texture-ruler",
         "experiment/combined-material-cues",
         "experiment/decorative-shape-routing",
+        "experiment/face-anchor-neighbors",
         "experiment/front100-pretrained-transfer",
         "experiment/hour-performance",
         "experiment/image-depth-calibration",
@@ -987,6 +1135,7 @@
         "experiment/camera-texture-ruler",
         "experiment/combined-material-cues",
         "experiment/decorative-shape-routing",
+        "experiment/face-anchor-neighbors",
         "experiment/front100-pretrained-transfer",
         "experiment/hour-performance",
         "experiment/image-depth-calibration",
@@ -1011,6 +1160,7 @@
         "experiment/camera-texture-ruler",
         "experiment/combined-material-cues",
         "experiment/decorative-shape-routing",
+        "experiment/face-anchor-neighbors",
         "experiment/front100-pretrained-transfer",
         "experiment/hour-performance",
         "experiment/image-depth-calibration",
@@ -1035,6 +1185,7 @@
         "experiment/camera-texture-ruler",
         "experiment/combined-material-cues",
         "experiment/decorative-shape-routing",
+        "experiment/face-anchor-neighbors",
         "experiment/front100-pretrained-transfer",
         "experiment/hour-performance",
         "experiment/image-depth-calibration",
@@ -1059,6 +1210,7 @@
         "experiment/camera-texture-ruler",
         "experiment/combined-material-cues",
         "experiment/decorative-shape-routing",
+        "experiment/face-anchor-neighbors",
         "experiment/front100-pretrained-transfer",
         "experiment/hour-performance",
         "experiment/image-depth-calibration",
@@ -1083,6 +1235,7 @@
         "experiment/camera-texture-ruler",
         "experiment/combined-material-cues",
         "experiment/decorative-shape-routing",
+        "experiment/face-anchor-neighbors",
         "experiment/front100-pretrained-transfer",
         "experiment/hour-performance",
         "experiment/image-depth-calibration",
@@ -1107,6 +1260,7 @@
         "experiment/camera-texture-ruler",
         "experiment/combined-material-cues",
         "experiment/decorative-shape-routing",
+        "experiment/face-anchor-neighbors",
         "experiment/front100-pretrained-transfer",
         "experiment/hour-performance",
         "experiment/image-depth-calibration",
@@ -1131,6 +1285,7 @@
         "experiment/camera-texture-ruler",
         "experiment/combined-material-cues",
         "experiment/decorative-shape-routing",
+        "experiment/face-anchor-neighbors",
         "experiment/front100-pretrained-transfer",
         "experiment/hour-performance",
         "experiment/image-depth-calibration",

@@ -1,0 +1,37 @@
+{
+  "reports": [
+    {
+      "name": "face-anchor-neighbors",
+      "revision": "4497af15a2d3d41a55db6ccbc3c02a0986541616",
+      "files": [
+        "ABLATIONS.json",
+        "ABLATIONS.md",
+        "OUTSIDE_REVIEW.md",
+        "README.md",
+        "RESULTS.json",
+        "REVIEW.md",
+        "TRANSFER.json",
+        "TRANSFER.md",
+        "VERIFIER.json",
+        "VERIFIER.md",
+        "ablations.py",
+        "collect_results.py",
+        "evidence/depth.webp",
+        "evidence/examples.json",
+        "evidence/good.webp",
+        "evidence/undersized.webp",
+        "extent_bank.py",
+        "index.html",
+        "measure.py",
+        "mixed.py",
+        "proposals.py",
+        "render_examples.py",
+        "run.py",
+        "source.py",
+        "test_grids.py",
+        "transfer.py",
+        "verify_neighbors.py"
+      ]
+    }
+  ]
+}

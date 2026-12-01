@@ -321,7 +321,6 @@
         {
           "id": "visible-block",
           "prompt": "What is the strongest clue that this crop shows one complete block?",
-          "help": "Choose Bad crop if the crop cuts off the block face, includes another face, or shows the wrong face.",
           "type": "choice",
           "choices": [
             {
@@ -348,7 +347,8 @@
               "id": "bad-crop",
               "label": "Bad crop — cannot judge the block"
             }
-          ]
+          ],
+          "help": "Choose Bad crop when the visible evidence is too incomplete or obstructed to judge. If you can still answer, keep your answer and flag the overlap or other problem below."
         },
         {
           "id": "crop-problems",
@@ -395,7 +395,6 @@
         {
           "id": "visible-block",
           "prompt": "What is the strongest clue that this crop shows one complete block?",
-          "help": "Choose Bad crop if the crop cuts off the block face, includes another face, or shows the wrong face.",
           "type": "choice",
           "choices": [
             {
@@ -422,7 +421,8 @@
               "id": "bad-crop",
               "label": "Bad crop — cannot judge the block"
             }
-          ]
+          ],
+          "help": "Choose Bad crop when the visible evidence is too incomplete or obstructed to judge. If you can still answer, keep your answer and flag the overlap or other problem below."
         },
         {
           "id": "crop-problems",
@@ -469,7 +469,6 @@
         {
           "id": "visible-block",
           "prompt": "What is the strongest clue that this crop shows one complete block?",
-          "help": "Choose Bad crop if the crop cuts off the block face, includes another face, or shows the wrong face.",
           "type": "choice",
           "choices": [
             {
@@ -496,7 +495,8 @@
               "id": "bad-crop",
               "label": "Bad crop — cannot judge the block"
             }
-          ]
+          ],
+          "help": "Choose Bad crop when the visible evidence is too incomplete or obstructed to judge. If you can still answer, keep your answer and flag the overlap or other problem below."
         },
         {
           "id": "crop-problems",
@@ -543,7 +543,6 @@
         {
           "id": "visible-block",
           "prompt": "What is the strongest clue that this crop shows one complete block?",
-          "help": "Choose Bad crop if the crop cuts off the block face, includes another face, or shows the wrong face.",
           "type": "choice",
           "choices": [
             {
@@ -570,7 +569,8 @@
               "id": "bad-crop",
               "label": "Bad crop — cannot judge the block"
             }
-          ]
+          ],
+          "help": "Choose Bad crop when the visible evidence is too incomplete or obstructed to judge. If you can still answer, keep your answer and flag the overlap or other problem below."
         },
         {
           "id": "crop-problems",
@@ -617,7 +617,6 @@
         {
           "id": "visible-block",
           "prompt": "What is the strongest clue that this crop shows one complete block?",
-          "help": "Choose Bad crop if the crop cuts off the block face, includes another face, or shows the wrong face.",
           "type": "choice",
           "choices": [
             {
@@ -644,7 +643,8 @@
               "id": "bad-crop",
               "label": "Bad crop — cannot judge the block"
             }
-          ]
+          ],
+          "help": "Choose Bad crop when the visible evidence is too incomplete or obstructed to judge. If you can still answer, keep your answer and flag the overlap or other problem below."
         },
         {
           "id": "crop-problems",
@@ -691,7 +691,6 @@
         {
           "id": "visible-block",
           "prompt": "What is the strongest clue that this crop shows one complete block?",
-          "help": "Choose Bad crop if the crop cuts off the block face, includes another face, or shows the wrong face.",
           "type": "choice",
           "choices": [
             {
@@ -718,7 +717,8 @@
               "id": "bad-crop",
               "label": "Bad crop — cannot judge the block"
             }
-          ]
+          ],
+          "help": "Choose Bad crop when the visible evidence is too incomplete or obstructed to judge. If you can still answer, keep your answer and flag the overlap or other problem below."
         },
         {
           "id": "crop-problems",
@@ -765,7 +765,6 @@
         {
           "id": "visible-block",
           "prompt": "What is the strongest clue that this crop shows one complete block?",
-          "help": "Choose Bad crop if the crop cuts off the block face, includes another face, or shows the wrong face.",
           "type": "choice",
           "choices": [
             {
@@ -792,7 +791,8 @@
               "id": "bad-crop",
               "label": "Bad crop — cannot judge the block"
             }
-          ]
+          ],
+          "help": "Choose Bad crop when the visible evidence is too incomplete or obstructed to judge. If you can still answer, keep your answer and flag the overlap or other problem below."
         },
         {
           "id": "crop-problems",
@@ -861,7 +861,8 @@
               "id": "bad-crop",
               "label": "Bad crop — cannot judge the block"
             }
-          ]
+          ],
+          "help": "Choose Bad crop when the visible evidence is too incomplete or obstructed to judge. If you can still answer, keep your answer and flag the overlap or other problem below."
         },
         {
           "id": "crop-problems",
@@ -930,7 +931,8 @@
               "id": "bad-crop",
               "label": "Bad crop — cannot judge the block"
             }
-          ]
+          ],
+          "help": "Choose Bad crop when the visible evidence is too incomplete or obstructed to judge. If you can still answer, keep your answer and flag the overlap or other problem below."
         },
         {
           "id": "crop-problems",
@@ -999,7 +1001,8 @@
               "id": "bad-crop",
               "label": "Bad crop — cannot judge the block"
             }
-          ]
+          ],
+          "help": "Choose Bad crop when the visible evidence is too incomplete or obstructed to judge. If you can still answer, keep your answer and flag the overlap or other problem below."
         },
         {
           "id": "crop-problems",
@@ -1068,7 +1071,8 @@
               "id": "bad-crop",
               "label": "Bad crop — cannot judge the block"
             }
-          ]
+          ],
+          "help": "Choose Bad crop when the visible evidence is too incomplete or obstructed to judge. If you can still answer, keep your answer and flag the overlap or other problem below."
         },
         {
           "id": "crop-problems",
@@ -1137,7 +1141,8 @@
               "id": "bad-crop",
               "label": "Bad crop — cannot judge the block"
             }
-          ]
+          ],
+          "help": "Choose Bad crop when the visible evidence is too incomplete or obstructed to judge. If you can still answer, keep your answer and flag the overlap or other problem below."
         },
         {
           "id": "crop-problems",
@@ -1206,7 +1211,8 @@
               "id": "bad-crop",
               "label": "Bad crop — cannot judge the block"
             }
-          ]
+          ],
+          "help": "Choose Bad crop when the visible evidence is too incomplete or obstructed to judge. If you can still answer, keep your answer and flag the overlap or other problem below."
         },
         {
           "id": "crop-problems",
@@ -1275,7 +1281,8 @@
               "id": "bad-crop",
               "label": "Bad crop — cannot judge the block"
             }
-          ]
+          ],
+          "help": "Choose Bad crop when the visible evidence is too incomplete or obstructed to judge. If you can still answer, keep your answer and flag the overlap or other problem below."
         },
         {
           "id": "crop-problems",
@@ -1344,7 +1351,8 @@
               "id": "bad-crop",
               "label": "Bad crop — cannot judge the block"
             }
-          ]
+          ],
+          "help": "Choose Bad crop when the visible evidence is too incomplete or obstructed to judge. If you can still answer, keep your answer and flag the overlap or other problem below."
         },
         {
           "id": "crop-problems",
@@ -1413,7 +1421,8 @@
               "id": "bad-crop",
               "label": "Bad crop — cannot judge the block"
             }
-          ]
+          ],
+          "help": "Choose Bad crop when the visible evidence is too incomplete or obstructed to judge. If you can still answer, keep your answer and flag the overlap or other problem below."
         },
         {
           "id": "crop-problems",

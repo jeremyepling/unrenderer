@@ -6,13 +6,13 @@
       "id": "geometry",
       "name": "Camera and geometry",
       "question": "Where are surfaces, grids, depths and local block boundaries?",
-      "current": "Audit whole-face crop extent and alignment; camera/depth weights unchanged."
+      "current": "Exact-face and 29-candidate extent diagnostics completed; no source crop repair adopted."
     },
     {
       "id": "placement",
       "name": "Block placement and assembly",
       "question": "Which visible faces belong to one block, and where should each block go without extras?",
-      "current": "Complementary-face selection is a bottleneck; no assembly/placement change adopted."
+      "current": "Cached geometry helps rank some additions, but fixed quotas force unsupported crops. Test abstention and opportunity selection next."
     },
     {
       "id": "materials",
@@ -36,7 +36,7 @@
       "id": "evaluation",
       "name": "Dataset, evaluation and review",
       "question": "Does the data cover real builds, and do scores reflect correctly supported reconstruction?",
-      "current": "Dataset gaps measured, category reports and tracking implemented; guided feedback received privately."
+      "current": "Overlap and bad-crop choices published; reference pixel audits completed; family-disjoint source replay preserves failures and abstentions."
     }
   ],
   "experiments": [
@@ -222,15 +222,15 @@
         "placement",
         "learning"
       ],
-      "status": "planned",
+      "status": "completed",
       "trained_weights": false,
-      "branch": "feature/guided-image-review",
-      "decision": "Independent OCR review recommends bounded tests; no algorithm or training change adopted.",
-      "next": "First test whether a reference-provided full face improves neighboring cells, excluding the anchor from scoring. Then compare source anchors anywhere versus foreground-first at equal budget.",
+      "branch": "experiment/face-anchor-neighbors",
+      "decision": "Exact anchors expose conditional crop headroom; observed support wins at matched count. No production change.",
+      "next": "Preserve existing observed crops; evaluate opportunity selection and abstention before adding neighbors.",
       "evidence": [
         {
-          "label": "Proposed comparisons",
-          "url": "review/crop-audit/anchor-strategy.md"
+          "label": "Visual report",
+          "url": "https://unrenderer-training-review.vercel.app/face-anchor-neighbors/"
         }
       ]
     },
@@ -251,6 +251,67 @@
         {
           "label": "Automatic scan",
           "url": "review/crop-audit/AUTO_README.md"
+        }
+      ]
+    },
+    {
+      "id": "face-extent-bank",
+      "title": "Source-only repeat and finite extent repairs",
+      "tracks": [
+        "geometry",
+        "materials"
+      ],
+      "status": "completed",
+      "trained_weights": false,
+      "branch": "experiment/face-anchor-neighbors",
+      "decision": "Reject tested repair recipes as defaults. Repeat verifier abstains throughout; best of 29 offered variants repairs only 6 of 50 measured failures.",
+      "next": "Do not spend on atlas selection over missing geometry candidates; retain original crops.",
+      "evidence": [
+        {
+          "label": "Report",
+          "url": "https://unrenderer-training-review.vercel.app/face-anchor-neighbors/README.md"
+        }
+      ]
+    },
+    {
+      "id": "geometry-neighbor-verifier",
+      "title": "Depth and normal verification of additional face crops",
+      "tracks": [
+        "geometry",
+        "placement"
+      ],
+      "status": "completed",
+      "trained_weights": false,
+      "branch": "experiment/face-anchor-neighbors",
+      "decision": "Experimental evidence only. Oracle crop gain weakens on source replay; 15/60 vs14/60 and45 false. No rule adopted.",
+      "next": "Test when to abstain and where missing evidence is recoverable, preserving all existing supported crops.",
+      "evidence": [
+        {
+          "label": "Oracle comparison",
+          "url": "https://unrenderer-training-review.vercel.app/face-anchor-neighbors/VERIFIER.md"
+        },
+        {
+          "label": "Family-disjoint source replay",
+          "url": "https://unrenderer-training-review.vercel.app/face-anchor-neighbors/TRANSFER.md"
+        }
+      ]
+    },
+    {
+      "id": "overlap-review-audit",
+      "title": "Overhang flags and retained-pixel crop audit",
+      "tracks": [
+        "evaluation",
+        "materials"
+      ],
+      "status": "completed",
+      "trained_weights": false,
+      "branch": "feature/guided-image-review",
+      "decision": "Adopted review choices only; no crop correction. Existing responses preserved.",
+      "next": "Use overlap independently of whether a crop remains recognizable; third archival case unavailable.",
+      "evidence": [
+        {
+          "label": "Audit",
+          "url": "review/crop-audit/OVERLAP_README.md"
         }
       ]
     }

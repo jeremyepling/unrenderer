@@ -89,6 +89,26 @@ def stage(experiments, destination):
                 if not target.exists():
                     target.parent.mkdir(parents=True, exist_ok=True)
                     target.write_bytes(legacy.read(entry))
+    published = experiments / "published-reports.json"
+    if published.exists():
+        for report in load(published)["reports"]:
+            name, revision = report["name"], report["revision"]
+            require(ID.fullmatch(name) and re.fullmatch(r"[0-9a-f]{40}", revision), "Expected report name and pinned commit")
+            relative_paths = [PurePosixPath(path) for path in report["files"]]
+            require(relative_paths and all(not p.is_absolute() and ".." not in p.parts and
+                    not set(str(p)) & set(":\\") for p in relative_paths), "Invalid public report paths")
+            prefix = f"experiments/{name}/"
+            bundle = subprocess.check_output(["git", "-c", "core.autocrlf=false", "archive", "--format=zip", revision,
+                                               *[prefix + str(p) for p in relative_paths]], cwd=ROOT)
+            with ZipFile(BytesIO(bundle)) as source:
+                for entry in source.infolist():
+                    if not entry.is_dir():
+                        require(entry.filename.startswith(prefix) and ".." not in PurePosixPath(entry.filename).parts,
+                                "Unexpected report archive path")
+                        target = destination / name / entry.filename[len(prefix):]
+                        target.parent.mkdir(parents=True, exist_ok=True)
+                        target.write_bytes(source.read(entry))
+            require((destination / name / "index.html").is_file(), f"Missing published report homepage: {name}")
     for report in ("review", "pilot-01", "native-ownership", *ARCHIVE_REPORTS):
         require((destination / report / "index.html").is_file(), f"Missing homepage for {report}")
 

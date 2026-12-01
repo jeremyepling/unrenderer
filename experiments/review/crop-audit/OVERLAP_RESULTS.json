@@ -1,0 +1,148 @@
+{
+  "scope": "Two matched development crop audits; no new predictions, repair or training. Third case unavailable in this archive.",
+  "hashes": {
+    "source_receipt": "053424cc307db3b86f6d1291c4317c0c8254df8fd102097e90efe82f96ba4e5e",
+    "examples": "5c6c61ee86ca5d1c2673deba9992be34fc680fd8b758ea9af30e82c8a5672d12",
+    "panel": "b4215818351ba4409f8f440ef33215f5a040a6156d3f43a022108f125a45f82e",
+    "review_manifest": "1bb8efcd556d40f8ac6e4f928241043d033bf8246daf459f2091e7bd545bdca3",
+    "audit_code": "1c2196eb08ee155cdedcfced1b79e1dad690bff40d32dba0bb099fefb17a1aa5",
+    "wrapper_code": "7a1ee9e264b386f571c4440a677b3b18a70edb2b77f567d17b49a5012862d0df"
+  },
+  "cases": [
+    {
+      "case": "open-belfry-01-v1-p0-near-frontal-noon",
+      "status": "audited",
+      "metrics": {
+        "case": "open-belfry-01-v1-p0-near-frontal-noon",
+        "review_image": "images/12-open-belfry-01-v1-p0-near-frontal-noon-material.webp",
+        "crop_index": 303,
+        "face_direction": "south",
+        "true_corners_visible": 3,
+        "chart": "mask-7-wall-0",
+        "chart_cell": [
+          2,
+          0
+        ],
+        "input_hashes": {
+          "frame_receipt": "e2695cf816398fcbe4d4b29f54cf81bf04dd0218780adde81176f3b57c3c849b",
+          "projected_face_labels": "0c6bb96abae6abbe4b956afe8870088861bd7e865d6d049a1c364285b3c086e3",
+          "native_owner_map": "8500a72a13bdd74d61355caa7c2f0b5a1f93f86aed97bcec315bc0ddf3316944",
+          "source_rankings": "11e16483906c109657dc845173c01fd9f2e970e68a0bb5a90eea69a43b85942e",
+          "source_samples": "7a512e346ec51f19cdca59567bf2dfb48594855a631c74124da5f2482d9efd1f"
+        },
+        "source_area_to_true_area": 1.011974,
+        "visible_target_pixels_in_quad": 2421,
+        "visible_target_pixels": 2456,
+        "exact_face_samples": 125,
+        "exact_block_samples": 125,
+        "retained_samples": 127,
+        "nominal_samples": 144,
+        "normalized_corner_rms": 0.015955,
+        "quad_unit_corners": [
+          [
+            0.012896,
+            1.002904
+          ],
+          [
+            1.015787,
+            1.00259
+          ],
+          [
+            1.015859,
+            -0.006828
+          ],
+          [
+            0.013121,
+            -0.006437
+          ]
+        ],
+        "exact_sample_unit_bounds": [
+          [
+            0.04627,
+            0.026481
+          ],
+          [
+            0.897403,
+            0.969647
+          ]
+        ],
+        "sample_accounting": {
+          "target_face": 125,
+          "same_block_other_face": 0,
+          "not_target_block_including_background": 2,
+          "excluded_not_scored": 17
+        }
+      }
+    },
+    {
+      "case": "staggered-windows-03-v1-p0-near-frontal-noon",
+      "status": "audited",
+      "metrics": {
+        "case": "staggered-windows-03-v1-p0-near-frontal-noon",
+        "review_image": "images/18-staggered-windows-03-v1-p0-near-frontal-noon-material.webp",
+        "crop_index": 88,
+        "face_direction": "south",
+        "true_corners_visible": 2,
+        "chart": "mask-0",
+        "chart_cell": [
+          4,
+          -1
+        ],
+        "input_hashes": {
+          "frame_receipt": "3410ea01244ae0f3f920569a90fb759a3a6fde8c738c6b22a8343a1155d7722d",
+          "projected_face_labels": "42165aea07c5be17f90fc7238a67001786dcf94ccbb971357c4863455b2957f9",
+          "native_owner_map": "2d5bc0ea3b3873e5fa2f9587e3f7172134961a607355962117477b5f207fd0a7",
+          "source_rankings": "59f0c60128effa491c05986286ed563ada6b2831e732646c6690b1af469f2f83",
+          "source_samples": "69ffdd05bab26fac88c71b1d1791a58bce7b507a420ddb4a6451fdaf515b8a2c"
+        },
+        "source_area_to_true_area": 0.999432,
+        "visible_target_pixels_in_quad": 2577,
+        "visible_target_pixels": 2590,
+        "exact_face_samples": 120,
+        "exact_block_samples": 120,
+        "retained_samples": 120,
+        "nominal_samples": 144,
+        "normalized_corner_rms": 0.005049,
+        "quad_unit_corners": [
+          [
+            -0.004141,
+            -0.000745
+          ],
+          [
+            0.995328,
+            -0.000602
+          ],
+          [
+            0.993984,
+            0.999439
+          ],
+          [
+            -0.005569,
+            0.999242
+          ]
+        ],
+        "exact_sample_unit_bounds": [
+          [
+            0.031214,
+            0.032634
+          ],
+          [
+            0.961012,
+            0.799145
+          ]
+        ],
+        "sample_accounting": {
+          "target_face": 120,
+          "same_block_other_face": 0,
+          "not_target_block_including_background": 0,
+          "excluded_not_scored": 24
+        }
+      }
+    },
+    {
+      "case": "recessed-loggia-13-v0-p0-near-frontal-noon",
+      "status": "unavailable",
+      "reason": "No matching crop in this run; no substitution."
+    }
+  ]
+}
