@@ -1,0 +1,217 @@
+{
+  "scope": "This is a curated map of current research and relevant completed controls. It is not a claim that every historical experiment has been reviewed. Each experiment records execution separately from adoption.",
+  "production_note": "The current round changes experiment and reporting branches only. No production predictor, default, or released checkpoint has been replaced. Saved model inference, atlas matching and diagnostics are not new training.",
+  "tracks": [
+    {
+      "id": "geometry",
+      "name": "Camera and geometry",
+      "question": "Where are surfaces, grids, depths and local block boundaries?",
+      "current": "Audit whole-face crop extent and alignment; camera/depth weights unchanged."
+    },
+    {
+      "id": "placement",
+      "name": "Block placement and assembly",
+      "question": "Which visible faces belong to one block, and where should each block go without extras?",
+      "current": "Complementary-face selection is a bottleneck; no assembly/placement change adopted."
+    },
+    {
+      "id": "materials",
+      "name": "Material and atlas matching",
+      "question": "Which block IDs and face textures explain the observed pixels?",
+      "current": "Reference-cropped upright logs improve18 to24/31 with two faces; source extraction remains unresolved."
+    },
+    {
+      "id": "shape",
+      "name": "Shape and observable states",
+      "question": "Is it a cube, slab, stair or another shape, and which visible orientation/state fits?",
+      "current": "Mixed source-only hard/soft gates tied and excluded true candidates; do not adopt this recipe."
+    },
+    {
+      "id": "learning",
+      "name": "Model training and representation",
+      "question": "What should learned models predict, and can training improve those outputs?",
+      "current": "No new optimizer steps or weights this round; use saved model controls."
+    },
+    {
+      "id": "evaluation",
+      "name": "Dataset, evaluation and review",
+      "question": "Does the data cover real builds, and do scores reflect correctly supported reconstruction?",
+      "current": "Dataset gaps measured, category reports and tracking implemented; guided feedback received privately."
+    }
+  ],
+  "experiments": [
+    {
+      "id": "all-visible-face-material",
+      "title": "All visible face evidence",
+      "tracks": [
+        "materials",
+        "placement"
+      ],
+      "status": "completed",
+      "trained_weights": false,
+      "branch": "experiment/combined-material-cues",
+      "decision": "Tested; broad top-one matcher not adopted. Keep full-catalog candidates.",
+      "next": "Measure available versus selected complementary faces and ownership before inferring multi-face value.",
+      "evidence": [
+        {
+          "label": "Results",
+          "url": "https://github.com/jeremyepling/unrenderer/blob/cf6eaaf/experiments/product-pattern-and-openings/material-all-visible-faces.md"
+        }
+      ]
+    },
+    {
+      "id": "shape-oracle",
+      "title": "Known-full-cube shape filter",
+      "tracks": [
+        "shape",
+        "materials"
+      ],
+      "status": "completed",
+      "trained_weights": false,
+      "branch": "experiment/combined-material-cues",
+      "decision": "Oracle diagnostic supports a source-only test; no detector adopted.",
+      "next": "Replace reference shape knowledge with measured source-only evidence on mixed scenes.",
+      "evidence": [
+        {
+          "label": "Results",
+          "url": "https://github.com/jeremyepling/unrenderer/blob/cf6eaaf/experiments/product-pattern-and-openings/material-shape-inventory.md"
+        }
+      ]
+    },
+    {
+      "id": "multiface-coverage",
+      "title": "Distinct face texture coverage and subset",
+      "tracks": [
+        "materials",
+        "evaluation",
+        "placement"
+      ],
+      "status": "completed",
+      "trained_weights": false,
+      "branch": "experiment/multiface-coverage",
+      "decision": "Retain all-face scoring for source-only testing; oracle result is not production adoption.",
+      "next": "Recover complete complementary crops; add workstation/stripped and axis-diverse data in a separately scoped capture task.",
+      "evidence": [
+        {
+          "label": "Coverage and test",
+          "url": "https://github.com/jeremyepling/unrenderer/blob/1f00ea77ae65d74b5f30973962076076db52c8b5/experiments/multiface-coverage/RUN.md"
+        }
+      ]
+    },
+    {
+      "id": "decorative-shape-routing",
+      "title": "Source-only mixed-shape routing",
+      "tracks": [
+        "shape",
+        "materials",
+        "geometry"
+      ],
+      "status": "completed",
+      "trained_weights": false,
+      "branch": "experiment/decorative-shape-routing",
+      "decision": "Do not adopt this projected-crop matcher or hard/soft routing recipe.",
+      "next": "Validate source crop extent and alpha/foreground ranking first; shape hypothesis remains open.",
+      "evidence": [
+        {
+          "label": "Results by shape",
+          "url": "https://github.com/jeremyepling/unrenderer/blob/e8d33e62490ca8c397d8e04c76aeaf3aef5280f8/experiments/decorative-shape-routing/RESULTS.md"
+        }
+      ]
+    },
+    {
+      "id": "crop-completeness-audit",
+      "title": "Whole-face crop extent audit",
+      "tracks": [
+        "geometry",
+        "materials",
+        "evaluation"
+      ],
+      "status": "completed",
+      "trained_weights": false,
+      "branch": "feature/guided-image-review",
+      "decision": "Two undersized/misaligned crops verified; prioritize extraction checks, no runtime fix adopted.",
+      "next": "Test complete-face extent/phase plus ownership; keep display padding separate from matched samples.",
+      "evidence": [
+        {
+          "label": "Quantitative audit",
+          "url": "review/crop-audit/README.md"
+        }
+      ]
+    },
+    {
+      "id": "guided-review-and-ledger",
+      "title": "Review site and research tracking",
+      "tracks": [
+        "evaluation"
+      ],
+      "status": "completed",
+      "trained_weights": false,
+      "branch": "feature/guided-image-review",
+      "decision": "Workstream map, findings log and reporting instructions implemented on feature branch.",
+      "next": "Update from receipts after each round; preserve private responses separately from public tested findings.",
+      "evidence": [
+        {
+          "label": "Review site",
+          "url": "https://unrenderer-training-review.vercel.app/review/"
+        }
+      ]
+    },
+    {
+      "id": "historical-camera-texture",
+      "title": "Historical camera and texture product comparison",
+      "tracks": [
+        "geometry",
+        "materials"
+      ],
+      "status": "completed",
+      "trained_weights": false,
+      "branch": "experiment/product-camera-texture",
+      "decision": "Historical comparison; adoption not reassessed in this round.",
+      "next": "Reuse its evidence; rerun matched geometry controls if camera/grid inputs change.",
+      "evidence": [
+        {
+          "label": "Receipt",
+          "url": "https://github.com/jeremyepling/unrenderer/blob/9309a7c/experiments/product-camera-texture/README.md"
+        }
+      ]
+    },
+    {
+      "id": "historical-neighbor-filter",
+      "title": "Historical neighboring-face extra-block filter",
+      "tracks": [
+        "placement",
+        "geometry"
+      ],
+      "status": "completed",
+      "trained_weights": false,
+      "branch": "experiment/product-neighbor-filter",
+      "decision": "Historical comparison; no new assembly change this round.",
+      "next": "Recheck effects on extras and openings after upstream geometry changes, not after material-only swaps.",
+      "evidence": [
+        {
+          "label": "Receipt",
+          "url": "https://github.com/jeremyepling/unrenderer/blob/24b30ba/experiments/product-neighbor-filter/README.md"
+        }
+      ]
+    },
+    {
+      "id": "historical-native-ownership",
+      "title": "Historical native-detail ownership training",
+      "tracks": [
+        "learning",
+        "placement"
+      ],
+      "status": "completed",
+      "trained_weights": true,
+      "branch": "experiment/native-ownership",
+      "decision": "Small fitting-set result, not generalization evidence.",
+      "next": "Use as training history; do not imply that current atlas tests retrain this model.",
+      "evidence": [
+        {
+          "label": "Receipt",
+          "url": "https://github.com/jeremyepling/unrenderer/blob/76ea060/experiments/native-ownership/RUN.md"
+        }
+      ]
+    }
+  ]
+}

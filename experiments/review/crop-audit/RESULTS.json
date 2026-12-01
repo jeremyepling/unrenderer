@@ -1,0 +1,174 @@
+{
+  "review_source_revision": "b5fd9f1ffa42aa03e9d8e93c6e1f0431c1bb813f",
+  "review_manifest_sha256": "6690444841a7bb9c396291be9fc743e0b1fd985ed3fa8ca3d203a8e44b6a628a",
+  "source_receipt_sha256": "053424cc307db3b86f6d1291c4317c0c8254df8fd102097e90efe82f96ba4e5e",
+  "material_examples_sha256": "5c6c61ee86ca5d1c2673deba9992be34fc680fd8b758ea9af30e82c8a5672d12",
+  "geometry_panel_sha256": "b4215818351ba4409f8f440ef33215f5a040a6156d3f43a022108f125a45f82e",
+  "cases": [
+    {
+      "case": "hip-roof-03-v1-p0-near-frontal-noon",
+      "review_image": "images/08-hip-roof-03-v1-p0-near-frontal-noon-material.webp",
+      "crop_index": 281,
+      "face_direction": "south",
+      "true_corners_visible": 4,
+      "chart": "mask-2",
+      "chart_cell": [
+        6,
+        0
+      ],
+      "input_hashes": {
+        "frame_receipt": "a7a1ea94e32d49c66b5d10ca829d11ee83cebf7bb519831308f1ddb3e6ae71ce",
+        "projected_face_labels": "3145fab083c8f028bdf627f7175e98a865c8d54237c6e95128b12ac712b0f8a0",
+        "native_owner_map": "fa5656ae96b27fd5bad09e3c4bca729d41239ca5c9a6b55d8ce24e4c294a0780",
+        "source_rankings": "5160f88f9c8736f06d7bb81e73b9152ce5fa44e9b3e5cc59744458fffeec4bcc",
+        "source_samples": "6b91ef144a5270c3f99f15dd3e46ba95ea69b3f607ceb4f7d41a31afcd9b387b"
+      },
+      "source_area_to_true_area": 1.004515,
+      "visible_target_pixels_in_quad": 2537,
+      "visible_target_pixels": 2668,
+      "exact_face_samples": 127,
+      "exact_block_samples": 127,
+      "retained_samples": 127,
+      "nominal_samples": 144,
+      "normalized_corner_rms": 0.037682,
+      "quad_unit_corners": [
+        [
+          0.012539,
+          1.030848
+        ],
+        [
+          1.015546,
+          1.034178
+        ],
+        [
+          1.015978,
+          0.034769
+        ],
+        [
+          0.012939,
+          0.031589
+        ]
+      ],
+      "exact_sample_unit_bounds": [
+        [
+          0.044537,
+          0.149124
+        ],
+        [
+          0.982116,
+          0.999036
+        ]
+      ]
+    },
+    {
+      "case": "open-belfry-03-v1-p0-near-frontal-noon",
+      "review_image": "images/10-open-belfry-03-v1-p0-near-frontal-noon-material.webp",
+      "crop_index": 59,
+      "face_direction": "south",
+      "true_corners_visible": 4,
+      "chart": "mask-15",
+      "chart_cell": [
+        1,
+        -2
+      ],
+      "input_hashes": {
+        "frame_receipt": "46cc7212c4805ee60fe5c83a449e34e7aa3fa72dd7d161fbe7c456c0e20f2889",
+        "projected_face_labels": "8eadbe554d838a91cbbcdebb495e95ceb4b2492a51aed3b1cf1858edb12c1ac8",
+        "native_owner_map": "53b3d806e9b29b89cb68eb962b8cecea7b1b8d67f5f076b7049311d0b67690d2",
+        "source_rankings": "71d9bd27fa1f4e2f69bc1e80676eb2fdd07240030a1b7227145d21e69edbe01a",
+        "source_samples": "7aeb058af3658cf534d2871a505cba729194a91eaca03d0ddbc9051eb86243f5"
+      },
+      "source_area_to_true_area": 0.051853,
+      "visible_target_pixels_in_quad": 197,
+      "visible_target_pixels": 3803,
+      "exact_face_samples": 144,
+      "exact_block_samples": 144,
+      "retained_samples": 144,
+      "nominal_samples": 144,
+      "normalized_corner_rms": 0.642899,
+      "quad_unit_corners": [
+        [
+          0.723975,
+          0.307987
+        ],
+        [
+          0.942334,
+          0.328539
+        ],
+        [
+          0.943544,
+          0.559429
+        ],
+        [
+          0.721276,
+          0.54839
+        ]
+      ],
+      "exact_sample_unit_bounds": [
+        [
+          0.723528,
+          0.317434
+        ],
+        [
+          0.941599,
+          0.556514
+        ]
+      ]
+    },
+    {
+      "case": "cross-gable-00-v0-p0-near-frontal-noon",
+      "review_image": "images/13-cross-gable-00-v0-p0-near-frontal-noon-material.webp",
+      "crop_index": 187,
+      "face_direction": "south",
+      "true_corners_visible": 2,
+      "chart": "mask-11",
+      "chart_cell": [
+        1,
+        1
+      ],
+      "input_hashes": {
+        "frame_receipt": "3b508e0fa72ff772b789e9b993df52d39e35b644bdc13f58c5492a50b84187e1",
+        "projected_face_labels": "4f0b4f36634957e6d76708668110735cd80d4cc9c3c7dd19dc04eca363c2f5a5",
+        "native_owner_map": "7463cfb36ed2fb5210cb31e08a197ff9f3ce5044ba0f84f5cefe4fdbe5ff07bb",
+        "source_rankings": "6c40229971d74cf89e1c8706f691e5f27597d79ed21de26427bb5425f16965b6",
+        "source_samples": "c2f36919adb8b1b55a29741022acfc280cd9572e2377195b303424f9c3f54ff0"
+      },
+      "source_area_to_true_area": 0.189063,
+      "visible_target_pixels_in_quad": 160,
+      "visible_target_pixels": 334,
+      "exact_face_samples": 107,
+      "exact_block_samples": 107,
+      "retained_samples": 125,
+      "nominal_samples": 144,
+      "normalized_corner_rms": 0.587468,
+      "quad_unit_corners": [
+        [
+          0.017686,
+          -0.051019
+        ],
+        [
+          0.492396,
+          -0.04939
+        ],
+        [
+          0.499057,
+          0.35474
+        ],
+        [
+          0.032527,
+          0.355768
+        ]
+      ],
+      "exact_sample_unit_bounds": [
+        [
+          0.044017,
+          0.001051
+        ],
+        [
+          0.493015,
+          0.308781
+        ]
+      ]
+    }
+  ]
+}

@@ -5,7 +5,7 @@ about: Track a reconstruction question across one or more comparable runs
 
 ## Question and decision
 
-State what would change based on the result.
+State what would change based on the result. Name the workstream(s), stable experiment ID and branch from `experiments/research-tracks.json`; distinguish execution status from adoption and state whether weights will change.
 
 ## Comparison
 

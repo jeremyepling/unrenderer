@@ -1,6 +1,6 @@
 # What we have learned
 
-This is the decision log, not a replacement for run receipts. **Coverage is partial:** this initial sweep assesses the findings below; the [generated document index](EXPERIMENT_INDEX.md) lists historical reports whose conclusions have not all been reassessed. Do not interpret an indexed report as an endorsed conclusion. Main and experiment branches differ; adoption requires an explicit implementation revision.
+This is the decision log, not a replacement for run receipts. See [STATUS.md](STATUS.md) for the workstream/experiment/branch map and current execution status. **Coverage is partial:** this initial sweep assesses the findings below; the [generated document index](EXPERIMENT_INDEX.md) lists historical reports whose conclusions have not all been reassessed. Do not interpret an indexed report as an endorsed conclusion. Main and experiment branches differ; adoption requires an explicit implementation revision.
 
 ## How to read confidence
 
@@ -23,7 +23,7 @@ Keep confidence in the observation separate from confidence in its explanation. 
 
 ## Latest assessed run: full atlas, faces and shape
 
-[All-face receipt](https://github.com/jeremyepling/unrenderer/blob/cf6eaafdf383c1478138f012fddae04b6f40837f/experiments/product-pattern-and-openings/material-all-visible-faces.md) · [Shape inventory, synthetic checks and oracle](https://github.com/jeremyepling/unrenderer/blob/cf6eaafdf383c1478138f012fddae04b6f40837f/experiments/product-pattern-and-openings/material-shape-inventory.md) · [Issue 2](https://github.com/jeremyepling/unrenderer/issues/2).
+[All-face receipt](https://github.com/jeremyepling/unrenderer/blob/cf6eaafdf383c1478138f012fddae04b6f40837f/experiments/product-pattern-and-openings/material-all-visible-faces.md) Â· [Shape inventory, synthetic checks and oracle](https://github.com/jeremyepling/unrenderer/blob/cf6eaafdf383c1478138f012fddae04b6f40837f/experiments/product-pattern-and-openings/material-shape-inventory.md) Â· [Issue 2](https://github.com/jeremyepling/unrenderer/issues/2).
 
 - **Measured, high confidence in tested scope:** same 1,191-ID bank, one selected face versus all selected faces ties on four panels and gains one photographed exact ID on angle. Only 12 frame-block observations have two independently owner-verified selected face anchors, none with different selected coherent sprites. This does not establish that complementary sides are unhelpful. Whole-crop purity and exact orientation remain unverified.
 - **Measured:** broad pattern candidates then color improve confirmation 90 to 134 and discovery 87 to 109 photographed IDs, but lose lighting 59 to 55. Do not adopt as a universal final chooser. Candidate recall and tie accounting are needed; the broad top-one policy falls well below historical restricted-catalog scores.
@@ -32,9 +32,29 @@ Keep confidence in the observation separate from confidence in its explanation. 
 - **Independent review:** Sol Medium checked implementation/receipts; outside Astra Medium independently recommended evidence-ownership diagnostics and a mixed decorative source-only hard/soft/unrestricted comparison. The oracle addendum raised the priority of the shape test but did not justify adoption. Coordinator agrees. Do not revert product scope to 57 IDs.
 - **Adoption:** experiments only on `experiment/combined-material-cues` at `cf6eaaf`; no production predictor, checkpoint or default changed. Keep the broad bank as candidates, not an automatically trusted final winner.
 
+## Complementary faces and mixed-shape round
+
+[Coverage and oracle log test](https://github.com/jeremyepling/unrenderer/blob/1f00ea77ae65d74b5f30973962076076db52c8b5/experiments/multiface-coverage/RUN.md) Â· [Source-only shape results by category](https://github.com/jeremyepling/unrenderer/blob/e8d33e62490ca8c397d8e04c76aeaf3aef5280f8/experiments/decorative-shape-routing/RESULTS.md).
+
+- **Measured dataset gap:** 23,040 admitted train/validation frames, no sealed examples read. At least 64 first-visible pixels on each of two genuinely different face textures yields 80,232 observations: 78,236 sandstone/cut sandstone and 1,996 unstripped logs. Logs cover 506 layout/variant/palette coordinates in 24 layouts, all one validation family. X-axis coverage is only 2 such placements. No visible named workstations or stripped logs occur even before the visibility threshold. Counts are not independent block/family replications. Atlas assets already include those missing materials; this is photographed-data coverage, not missing furnace face textures.
+- **Positive reference-assisted result:** 31 upright logs, seven species, 16 layouts, one family; exact ID 18 to 24, top-five 24 to 30, seven gains/one loss, top-score ties 18 to 1. Ground-truth extraction/direction, not deployable source crops. High confidence in conditional counts, low in cross-family/axis generalization. Retain the multi-face hypothesis and prioritize source extraction. Saved source panels select zero pairs on their available complementary blocks.
+- **Joint-score limitation:** all 18 sandstone coherent-layout losses went to slab competitors using unconstrained fallback, while all correct layouts were in the bank. This is evidence of asymmetric candidate treatment, not evidence that physical coherence is harmful. Do not promote that hybrid score.
+- **Negative source-only recipe:** on 16 development and 16 disjoint-family secondary views, unrestricted/hard/soft gates tie at 0/163 and 6/298 photographed exact IDs. The preserved learned material winner on those same positions gets 28 and56. The hard gate excludes 12 true IDs, all already missed. No partial category gains. Source crop/rank quality is too weak to conclude a general shape-detector ceiling; sparse-alpha scoring is a plausible confound whose causal contribution remains unmeasured. Do not adopt this recipe. No weights changed.
+- **Historical scope:** earlier fixed-panel counts remain reproducible. Grayscale, pattern/color and shape recommendations need matched reruns after crop/scale/atlas changes. Dataset coverage and reference-crop log evidence survive those changes. Assembly/extras need rerunning if positions/grid/ownership change, not merely because a material label changed.
+
+## Crop completeness audit
+
+[Reproducible three-case audit](review/crop-audit/README.md). No new predictions or training; recorded source chart cells are compared with native first-hit labels only for evaluation.
+
+- Cherry: all 144 retained samples belong to the correct face, but the crop encloses only 197/3,803 visible pixels (5.2%). The reference face has all four corners visible. This directly demonstrates that perfect ownership can coexist with a very incomplete whole-face crop.
+- Cut copper: source area is 18.9% of nominal full-face area, encloses 160/334 actually visible target pixels (47.9%), and includes 18 retained samples from other faces. Two reference corners are occluded. Separate true occlusion from failure to cover pixels that are visible.
+- Dark oak: source area is 100.5% of nominal face area, encloses 95.1% of visible target pixels and has 127/127 owned samples. Its 17 excluded grid samples are gray only in the preview. This is not evidence of a gross scale/warp failure, and the matcher does not read that gray padding.
+
+Confidence is high for these three measured cases, not an estimated dataset-wide failure rate. The priority shifts to validating source crop extent/scale/UV and ownership before adjusting grayscale gates or drawing stronger conclusions about broad material matching. Retain old measurements with their original crop-conditioned scope, then replay relevant controls after extraction changes. Raw review responses and incomplete choices remain private; no additional human answer blocks these diagnostics.
+
 ## Running and pending
 
-- [Issue 2: all visible faces and full atlas](https://github.com/jeremyepling/unrenderer/issues/2): the documented round is complete. Next proposed experiment is source-only shape routing on mixed decorative development examples, with matched baselines and separate confirmation. No new fit is running from this round.
+- [Issue 2: all visible faces and full atlas](https://github.com/jeremyepling/unrenderer/issues/2): the documented round is complete. The source-only shape test is now complete and not adopted. Next priority is validating complete source face crops and ranking before another routing comparison. No new fit is running from this round.
 - Broader history: see the generated index for the current count of document revisions and local branches. These include depth controls, camera/texture, vote grouping, performance and neighbor-filter work. Discovery is automated; causal conclusions still require receipt review. No claim that this first sweep reviewed every historical result.
 
 ## Updating this log

@@ -22,7 +22,7 @@ The build JSON contains integer positions in a common relative frame, predicted 
 
 ## Experiment history
 
-Read the [findings and confidence log](experiments/LEARNINGS.md) for decisions and unresolved questions, the [experiment document index](experiments/EXPERIMENT_INDEX.md) for historical receipts across branches, and [GitHub issues](https://github.com/jeremyepling/unrenderer/issues) for active research questions. The index is discovery; it does not imply every report has been reviewed.
+Start with the [research workstreams and active experiments](experiments/STATUS.md) to see which branches are doing what, whether any weights changed, and what has been adopted. Read the [findings and confidence log](experiments/LEARNINGS.md) for decisions and unresolved questions, the [experiment document index](experiments/EXPERIMENT_INDEX.md) for historical receipts across branches, and [GitHub issues](https://github.com/jeremyepling/unrenderer/issues) for active research questions. The index is discovery; it does not imply every report has been reviewed.
 
 ## Training reports
 
