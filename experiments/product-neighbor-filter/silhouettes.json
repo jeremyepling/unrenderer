@@ -1,0 +1,542 @@
+[
+  {
+    "id": "columned-porch-01-v1-p0-near-frontal-noon",
+    "reference": {
+      "intersection": 26593,
+      "union": 26593
+    },
+    "rgb": {
+      "intersection": 26545,
+      "union": 42104
+    },
+    "challenger": {
+      "intersection": 26478,
+      "union": 40974
+    }
+  },
+  {
+    "id": "courtyard-u-03-v1-p0-near-frontal-noon",
+    "reference": {
+      "intersection": 34119,
+      "union": 34119
+    },
+    "rgb": {
+      "intersection": 34066,
+      "union": 38109
+    },
+    "challenger": {
+      "intersection": 33377,
+      "union": 36228
+    }
+  },
+  {
+    "id": "cross-gable-00-v0-p0-near-frontal-noon",
+    "reference": {
+      "intersection": 26377,
+      "union": 26377
+    },
+    "rgb": {
+      "intersection": 17626,
+      "union": 28458
+    },
+    "challenger": {
+      "intersection": 17028,
+      "union": 28183
+    }
+  },
+  {
+    "id": "deck-bridge-01-v1-p0-near-frontal-noon",
+    "reference": {
+      "intersection": 24817,
+      "union": 24817
+    },
+    "rgb": {
+      "intersection": 23521,
+      "union": 44825
+    },
+    "challenger": {
+      "intersection": 23455,
+      "union": 44480
+    }
+  },
+  {
+    "id": "deep-l-corner-03-v1-p0-near-frontal-noon",
+    "reference": {
+      "intersection": 34297,
+      "union": 34297
+    },
+    "rgb": {
+      "intersection": 34297,
+      "union": 52328
+    },
+    "challenger": {
+      "intersection": 34265,
+      "union": 50447
+    }
+  },
+  {
+    "id": "hip-roof-01-v1-p0-near-frontal-noon",
+    "reference": {
+      "intersection": 30134,
+      "union": 30134
+    },
+    "rgb": {
+      "intersection": 29757,
+      "union": 32811
+    },
+    "challenger": {
+      "intersection": 29248,
+      "union": 32039
+    }
+  },
+  {
+    "id": "hip-roof-03-v1-p0-near-frontal-noon",
+    "reference": {
+      "intersection": 29701,
+      "union": 29701
+    },
+    "rgb": {
+      "intersection": 29701,
+      "union": 40129
+    },
+    "challenger": {
+      "intersection": 29701,
+      "union": 39510
+    }
+  },
+  {
+    "id": "lean-to-01-v1-p0-near-frontal-noon",
+    "reference": {
+      "intersection": 42938,
+      "union": 42938
+    },
+    "rgb": {
+      "intersection": 42216,
+      "union": 52229
+    },
+    "challenger": {
+      "intersection": 42026,
+      "union": 51147
+    }
+  },
+  {
+    "id": "lean-to-02-v1-p0-near-frontal-noon",
+    "reference": {
+      "intersection": 39191,
+      "union": 39191
+    },
+    "rgb": {
+      "intersection": 39116,
+      "union": 59536
+    },
+    "challenger": {
+      "intersection": 39116,
+      "union": 58623
+    }
+  },
+  {
+    "id": "offset-keep-01-v1-p0-near-frontal-noon",
+    "reference": {
+      "intersection": 28038,
+      "union": 28038
+    },
+    "rgb": {
+      "intersection": 27438,
+      "union": 32947
+    },
+    "challenger": {
+      "intersection": 27240,
+      "union": 32485
+    }
+  },
+  {
+    "id": "offset-keep-02-v1-p0-near-frontal-noon",
+    "reference": {
+      "intersection": 32849,
+      "union": 32849
+    },
+    "rgb": {
+      "intersection": 30931,
+      "union": 36365
+    },
+    "challenger": {
+      "intersection": 30810,
+      "union": 35860
+    }
+  },
+  {
+    "id": "offset-span-03-v1-p0-near-frontal-noon",
+    "reference": {
+      "intersection": 15765,
+      "union": 15765
+    },
+    "rgb": {
+      "intersection": 13238,
+      "union": 37557
+    },
+    "challenger": {
+      "intersection": 12989,
+      "union": 36388
+    }
+  },
+  {
+    "id": "open-belfry-01-v1-p0-near-frontal-noon",
+    "reference": {
+      "intersection": 19703,
+      "union": 19703
+    },
+    "rgb": {
+      "intersection": 19133,
+      "union": 26778
+    },
+    "challenger": {
+      "intersection": 19108,
+      "union": 26346
+    }
+  },
+  {
+    "id": "open-belfry-03-v1-p0-near-frontal-noon",
+    "reference": {
+      "intersection": 20359,
+      "union": 20359
+    },
+    "rgb": {
+      "intersection": 20185,
+      "union": 27289
+    },
+    "challenger": {
+      "intersection": 20173,
+      "union": 26481
+    }
+  },
+  {
+    "id": "paired-colonnades-01-v1-p0-near-frontal-noon",
+    "reference": {
+      "intersection": 28774,
+      "union": 28774
+    },
+    "rgb": {
+      "intersection": 27146,
+      "union": 74917
+    },
+    "challenger": {
+      "intersection": 26776,
+      "union": 73095
+    }
+  },
+  {
+    "id": "paired-spires-00-v0-p0-near-frontal-noon",
+    "reference": {
+      "intersection": 20322,
+      "union": 20322
+    },
+    "rgb": {
+      "intersection": 20247,
+      "union": 27288
+    },
+    "challenger": {
+      "intersection": 20183,
+      "union": 26475
+    }
+  },
+  {
+    "id": "paired-spires-01-v1-p0-near-frontal-noon",
+    "reference": {
+      "intersection": 25883,
+      "union": 25883
+    },
+    "rgb": {
+      "intersection": 25680,
+      "union": 32950
+    },
+    "challenger": {
+      "intersection": 25528,
+      "union": 32230
+    }
+  },
+  {
+    "id": "parallel-sheds-00-v0-p0-near-frontal-noon",
+    "reference": {
+      "intersection": 43492,
+      "union": 43492
+    },
+    "rgb": {
+      "intersection": 40896,
+      "union": 79157
+    },
+    "challenger": {
+      "intersection": 40812,
+      "union": 78852
+    }
+  },
+  {
+    "id": "pier-viaduct-01-v1-p0-near-frontal-noon",
+    "reference": {
+      "intersection": 22786,
+      "union": 22786
+    },
+    "rgb": {
+      "intersection": 22463,
+      "union": 30511
+    },
+    "challenger": {
+      "intersection": 22374,
+      "union": 29923
+    }
+  },
+  {
+    "id": "pier-viaduct-03-v1-p0-near-frontal-noon",
+    "reference": {
+      "intersection": 22418,
+      "union": 22418
+    },
+    "rgb": {
+      "intersection": 22357,
+      "union": 29765
+    },
+    "challenger": {
+      "intersection": 22294,
+      "union": 27972
+    }
+  },
+  {
+    "id": "projecting-oriel-01-v1-p0-near-frontal-noon",
+    "reference": {
+      "intersection": 37901,
+      "union": 37901
+    },
+    "rgb": {
+      "intersection": 35747,
+      "union": 80959
+    },
+    "challenger": {
+      "intersection": 34568,
+      "union": 80949
+    }
+  },
+  {
+    "id": "recessed-bays-01-v1-p0-near-frontal-noon",
+    "reference": {
+      "intersection": 36483,
+      "union": 36483
+    },
+    "rgb": {
+      "intersection": 35944,
+      "union": 78848
+    },
+    "challenger": {
+      "intersection": 35698,
+      "union": 78548
+    }
+  },
+  {
+    "id": "recessed-bays-03-v1-p0-near-frontal-noon",
+    "reference": {
+      "intersection": 31607,
+      "union": 31607
+    },
+    "rgb": {
+      "intersection": 31607,
+      "union": 36272
+    },
+    "challenger": {
+      "intersection": 31607,
+      "union": 35411
+    }
+  },
+  {
+    "id": "recessed-loggia-03-v1-p0-near-frontal-noon",
+    "reference": {
+      "intersection": 30230,
+      "union": 30230
+    },
+    "rgb": {
+      "intersection": 29862,
+      "union": 34541
+    },
+    "challenger": {
+      "intersection": 29806,
+      "union": 33976
+    }
+  },
+  {
+    "id": "repeated-arcade-01-v1-p0-near-frontal-noon",
+    "reference": {
+      "intersection": 37503,
+      "union": 37503
+    },
+    "rgb": {
+      "intersection": 37488,
+      "union": 45379
+    },
+    "challenger": {
+      "intersection": 37023,
+      "union": 44962
+    }
+  },
+  {
+    "id": "screen-wall-01-v1-p0-near-frontal-noon",
+    "reference": {
+      "intersection": 32155,
+      "union": 32155
+    },
+    "rgb": {
+      "intersection": 31986,
+      "union": 43914
+    },
+    "challenger": {
+      "intersection": 31496,
+      "union": 42935
+    }
+  },
+  {
+    "id": "screen-wall-03-v1-p0-near-frontal-noon",
+    "reference": {
+      "intersection": 26984,
+      "union": 26984
+    },
+    "rgb": {
+      "intersection": 26982,
+      "union": 32735
+    },
+    "challenger": {
+      "intersection": 26964,
+      "union": 32191
+    }
+  },
+  {
+    "id": "side-veranda-01-v1-p0-near-frontal-noon",
+    "reference": {
+      "intersection": 29632,
+      "union": 29632
+    },
+    "rgb": {
+      "intersection": 29597,
+      "union": 38013
+    },
+    "challenger": {
+      "intersection": 29563,
+      "union": 37232
+    }
+  },
+  {
+    "id": "side-veranda-03-v1-p0-near-frontal-noon",
+    "reference": {
+      "intersection": 25134,
+      "union": 25134
+    },
+    "rgb": {
+      "intersection": 24918,
+      "union": 34744
+    },
+    "challenger": {
+      "intersection": 24626,
+      "union": 33734
+    }
+  },
+  {
+    "id": "split-doorway-03-v1-p0-near-frontal-noon",
+    "reference": {
+      "intersection": 36652,
+      "union": 36652
+    },
+    "rgb": {
+      "intersection": 36473,
+      "union": 44248
+    },
+    "challenger": {
+      "intersection": 36465,
+      "union": 43545
+    }
+  },
+  {
+    "id": "stacked-balconies-01-v1-p0-near-frontal-noon",
+    "reference": {
+      "intersection": 35828,
+      "union": 35828
+    },
+    "rgb": {
+      "intersection": 35828,
+      "union": 78594
+    },
+    "challenger": {
+      "intersection": 35483,
+      "union": 75378
+    }
+  },
+  {
+    "id": "staggered-pavilions-01-v1-p0-near-frontal-noon",
+    "reference": {
+      "intersection": 37004,
+      "union": 37004
+    },
+    "rgb": {
+      "intersection": 36919,
+      "union": 46685
+    },
+    "challenger": {
+      "intersection": 36919,
+      "union": 45443
+    }
+  },
+  {
+    "id": "staggered-windows-01-v1-p0-near-frontal-noon",
+    "reference": {
+      "intersection": 40301,
+      "union": 40301
+    },
+    "rgb": {
+      "intersection": 40301,
+      "union": 56140
+    },
+    "challenger": {
+      "intersection": 40301,
+      "union": 53682
+    }
+  },
+  {
+    "id": "staggered-windows-03-v1-p0-near-frontal-noon",
+    "reference": {
+      "intersection": 33899,
+      "union": 33899
+    },
+    "rgb": {
+      "intersection": 33899,
+      "union": 39063
+    },
+    "challenger": {
+      "intersection": 33829,
+      "union": 37799
+    }
+  },
+  {
+    "id": "tall-core-low-wings-01-v1-p0-near-frontal-noon",
+    "reference": {
+      "intersection": 23360,
+      "union": 23360
+    },
+    "rgb": {
+      "intersection": 22549,
+      "union": 28207
+    },
+    "challenger": {
+      "intersection": 21504,
+      "union": 27459
+    }
+  },
+  {
+    "id": "yard-and-gateway-03-v1-p0-near-frontal-noon",
+    "reference": {
+      "intersection": 33234,
+      "union": 33234
+    },
+    "rgb": {
+      "intersection": 33074,
+      "union": 43382
+    },
+    "challenger": {
+      "intersection": 33048,
+      "union": 43020
+    }
+  }
+]

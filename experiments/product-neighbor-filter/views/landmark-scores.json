@@ -1,0 +1,395 @@
+{
+  "paired-colonnades-01-v1-p0-near-frontal-noon": {
+    "cells": {
+      "pillars": {
+        "post 1": {
+          "reference_blocks": 7,
+          "arms": {
+            "before": {
+              "kept": 7,
+              "longest_vertical_run": 7
+            },
+            "confidence": {
+              "kept": 7,
+              "longest_vertical_run": 7
+            },
+            "support": {
+              "kept": 7,
+              "longest_vertical_run": 7
+            },
+            "adjacency": {
+              "kept": 7,
+              "longest_vertical_run": 7
+            },
+            "face_edges": {
+              "kept": 7,
+              "longest_vertical_run": 7
+            }
+          }
+        },
+        "post 2": {
+          "reference_blocks": 7,
+          "arms": {
+            "before": {
+              "kept": 7,
+              "longest_vertical_run": 7
+            },
+            "confidence": {
+              "kept": 7,
+              "longest_vertical_run": 7
+            },
+            "support": {
+              "kept": 7,
+              "longest_vertical_run": 7
+            },
+            "adjacency": {
+              "kept": 7,
+              "longest_vertical_run": 7
+            },
+            "face_edges": {
+              "kept": 7,
+              "longest_vertical_run": 7
+            }
+          }
+        },
+        "post 3": {
+          "reference_blocks": 7,
+          "arms": {
+            "before": {
+              "kept": 0,
+              "longest_vertical_run": 0
+            },
+            "confidence": {
+              "kept": 0,
+              "longest_vertical_run": 0
+            },
+            "support": {
+              "kept": 0,
+              "longest_vertical_run": 0
+            },
+            "adjacency": {
+              "kept": 0,
+              "longest_vertical_run": 0
+            },
+            "face_edges": {
+              "kept": 0,
+              "longest_vertical_run": 0
+            }
+          }
+        },
+        "post 4": {
+          "reference_blocks": 7,
+          "arms": {
+            "before": {
+              "kept": 7,
+              "longest_vertical_run": 7
+            },
+            "confidence": {
+              "kept": 5,
+              "longest_vertical_run": 3
+            },
+            "support": {
+              "kept": 7,
+              "longest_vertical_run": 7
+            },
+            "adjacency": {
+              "kept": 7,
+              "longest_vertical_run": 7
+            },
+            "face_edges": {
+              "kept": 7,
+              "longest_vertical_run": 7
+            }
+          }
+        },
+        "post 5": {
+          "reference_blocks": 7,
+          "arms": {
+            "before": {
+              "kept": 7,
+              "longest_vertical_run": 7
+            },
+            "confidence": {
+              "kept": 7,
+              "longest_vertical_run": 7
+            },
+            "support": {
+              "kept": 7,
+              "longest_vertical_run": 7
+            },
+            "adjacency": {
+              "kept": 7,
+              "longest_vertical_run": 7
+            },
+            "face_edges": {
+              "kept": 7,
+              "longest_vertical_run": 7
+            }
+          }
+        }
+      },
+      "front_gaps": {
+        "gap 1": {
+          "reference_air": 12,
+          "filled": {
+            "before": 0,
+            "confidence": 0,
+            "support": 0,
+            "adjacency": 0,
+            "face_edges": 0
+          }
+        },
+        "gap 2": {
+          "reference_air": 12,
+          "filled": {
+            "before": 8,
+            "confidence": 8,
+            "support": 8,
+            "adjacency": 8,
+            "face_edges": 8
+          }
+        },
+        "gap 3": {
+          "reference_air": 12,
+          "filled": {
+            "before": 7,
+            "confidence": 6,
+            "support": 5,
+            "adjacency": 6,
+            "face_edges": 6
+          }
+        },
+        "gap 4": {
+          "reference_air": 12,
+          "filled": {
+            "before": 0,
+            "confidence": 0,
+            "support": 0,
+            "adjacency": 0,
+            "face_edges": 0
+          }
+        }
+      }
+    },
+    "screenshot_windows": {
+      "center post": {
+        "kind": "pillar",
+        "reference_blocks": 8,
+        "retained": {
+          "reference": 8,
+          "before": 0,
+          "confidence": 0,
+          "support": 0,
+          "adjacency": 0,
+          "face_edges": 0
+        }
+      },
+      "left narrow gap": {
+        "kind": "opening",
+        "samples": 522,
+        "blocked": {
+          "reference": 0,
+          "before": 522,
+          "confidence": 522,
+          "support": 522,
+          "adjacency": 522,
+          "face_edges": 522
+        }
+      },
+      "right narrow gap": {
+        "kind": "opening",
+        "samples": 812,
+        "blocked": {
+          "reference": 0,
+          "before": 331,
+          "confidence": 255,
+          "support": 259,
+          "adjacency": 133,
+          "face_edges": 259
+        }
+      }
+    }
+  },
+  "repeated-arcade-01-v1-p0-near-frontal-noon": {
+    "cells": {
+      "pillars": {
+        "center support": {
+          "reference_blocks": 3,
+          "arms": {
+            "before": {
+              "kept": 3,
+              "longest_vertical_run": 3
+            },
+            "confidence": {
+              "kept": 3,
+              "longest_vertical_run": 3
+            },
+            "support": {
+              "kept": 3,
+              "longest_vertical_run": 3
+            },
+            "adjacency": {
+              "kept": 3,
+              "longest_vertical_run": 3
+            },
+            "face_edges": {
+              "kept": 3,
+              "longest_vertical_run": 3
+            }
+          }
+        }
+      },
+      "front_gaps": {
+        "left doorway": {
+          "reference_air": 12,
+          "filled": {
+            "before": 4,
+            "confidence": 4,
+            "support": 4,
+            "adjacency": 4,
+            "face_edges": 4
+          }
+        },
+        "right doorway": {
+          "reference_air": 12,
+          "filled": {
+            "before": 5,
+            "confidence": 4,
+            "support": 4,
+            "adjacency": 5,
+            "face_edges": 5
+          }
+        }
+      }
+    },
+    "screenshot_windows": {
+      "center support": {
+        "kind": "pillar",
+        "reference_blocks": 3,
+        "retained": {
+          "reference": 3,
+          "before": 3,
+          "confidence": 3,
+          "support": 3,
+          "adjacency": 3,
+          "face_edges": 3
+        }
+      },
+      "left doorway": {
+        "kind": "opening",
+        "samples": 696,
+        "blocked": {
+          "reference": 0,
+          "before": 568,
+          "confidence": 568,
+          "support": 566,
+          "adjacency": 566,
+          "face_edges": 568
+        }
+      },
+      "right doorway": {
+        "kind": "opening",
+        "samples": 1248,
+        "blocked": {
+          "reference": 0,
+          "before": 555,
+          "confidence": 330,
+          "support": 410,
+          "adjacency": 503,
+          "face_edges": 503
+        }
+      }
+    }
+  },
+  "split-doorway-03-v1-p0-near-frontal-noon": {
+    "cells": {
+      "pillars": {
+        "pink center pillar": {
+          "reference_blocks": 8,
+          "arms": {
+            "before": {
+              "kept": 8,
+              "longest_vertical_run": 8
+            },
+            "confidence": {
+              "kept": 8,
+              "longest_vertical_run": 8
+            },
+            "support": {
+              "kept": 8,
+              "longest_vertical_run": 8
+            },
+            "adjacency": {
+              "kept": 8,
+              "longest_vertical_run": 8
+            },
+            "face_edges": {
+              "kept": 8,
+              "longest_vertical_run": 8
+            }
+          }
+        }
+      },
+      "front_gaps": {
+        "left opening": {
+          "reference_air": 24,
+          "filled": {
+            "before": 8,
+            "confidence": 2,
+            "support": 2,
+            "adjacency": 4,
+            "face_edges": 3
+          }
+        },
+        "right opening": {
+          "reference_air": 30,
+          "filled": {
+            "before": 10,
+            "confidence": 8,
+            "support": 7,
+            "adjacency": 8,
+            "face_edges": 7
+          }
+        }
+      }
+    },
+    "screenshot_windows": {
+      "pink center pillar": {
+        "kind": "pillar",
+        "reference_blocks": 16,
+        "retained": {
+          "reference": 16,
+          "before": 16,
+          "confidence": 16,
+          "support": 16,
+          "adjacency": 16,
+          "face_edges": 16
+        }
+      },
+      "left opening": {
+        "kind": "opening",
+        "samples": 750,
+        "blocked": {
+          "reference": 0,
+          "before": 472,
+          "confidence": 128,
+          "support": 190,
+          "adjacency": 190,
+          "face_edges": 182
+        }
+      },
+      "right opening": {
+        "kind": "opening",
+        "samples": 2356,
+        "blocked": {
+          "reference": 0,
+          "before": 1455,
+          "confidence": 1211,
+          "support": 1316,
+          "adjacency": 1316,
+          "face_edges": 1316
+        }
+      }
+    }
+  }
+}

@@ -1,0 +1,206 @@
+{
+  "repeated-arcade-01-v1-p0-near-frontal-noon": {
+    "pillars": {
+      "center support": [
+        270,
+        220,
+        289,
+        298
+      ]
+    },
+    "openings": {
+      "left doorway": [
+        142,
+        208,
+        191,
+        266
+      ],
+      "right doorway": [
+        314,
+        221,
+        411,
+        274
+      ]
+    },
+    "pillar_cells": {
+      "center support": [
+        1157,
+        146,
+        16,
+        1157,
+        148,
+        16
+      ]
+    },
+    "opening_cells": {
+      "left doorway": [
+        1153,
+        146,
+        16,
+        1156,
+        148,
+        16
+      ],
+      "right doorway": [
+        1158,
+        146,
+        16,
+        1161,
+        148,
+        16
+      ]
+    }
+  },
+  "split-doorway-03-v1-p0-near-frontal-noon": {
+    "pillars": {
+      "pink center pillar": [
+        326,
+        94,
+        356,
+        322
+      ]
+    },
+    "openings": {
+      "left opening": [
+        170,
+        222,
+        271,
+        253
+      ],
+      "right opening": [
+        423,
+        170,
+        547,
+        246
+      ]
+    },
+    "pillar_cells": {
+      "pink center pillar": [
+        7304,
+        146,
+        17,
+        7304,
+        153,
+        17
+      ]
+    },
+    "opening_cells": {
+      "left opening": [
+        7298,
+        146,
+        16,
+        7303,
+        149,
+        16
+      ],
+      "right opening": [
+        7307,
+        147,
+        16,
+        7312,
+        151,
+        16
+      ]
+    }
+  },
+  "paired-colonnades-01-v1-p0-near-frontal-noon": {
+    "pillars": {
+      "center post": [
+        327,
+        142,
+        343,
+        371
+      ]
+    },
+    "openings": {
+      "left narrow gap": [
+        289,
+        147,
+        308,
+        263
+      ],
+      "right narrow gap": [
+        356,
+        146,
+        384,
+        263
+      ]
+    },
+    "pillar_cells": {
+      "post 1": [
+        5760,
+        146,
+        16,
+        5760,
+        152,
+        16
+      ],
+      "post 2": [
+        5763,
+        146,
+        16,
+        5763,
+        152,
+        16
+      ],
+      "post 3": [
+        5766,
+        146,
+        16,
+        5766,
+        152,
+        16
+      ],
+      "post 4": [
+        5769,
+        146,
+        16,
+        5769,
+        152,
+        16
+      ],
+      "post 5": [
+        5772,
+        146,
+        16,
+        5772,
+        152,
+        16
+      ]
+    },
+    "opening_cells": {
+      "gap 1": [
+        5761,
+        147,
+        16,
+        5762,
+        152,
+        16
+      ],
+      "gap 2": [
+        5764,
+        147,
+        16,
+        5765,
+        152,
+        16
+      ],
+      "gap 3": [
+        5767,
+        147,
+        16,
+        5768,
+        152,
+        16
+      ],
+      "gap 4": [
+        5770,
+        147,
+        16,
+        5771,
+        152,
+        16
+      ]
+    }
+  }
+}

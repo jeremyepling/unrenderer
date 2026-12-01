@@ -1,0 +1,2126 @@
+[
+  {
+    "id": "columned-porch-01-v1-p0-near-frontal-noon",
+    "family": "columned-porch",
+    "split": "train",
+    "fit_family_overlap": true,
+    "visible": 373,
+    "registration": [
+      11909,
+      144,
+      20
+    ],
+    "before": {
+      "outputs": 751,
+      "correct": 203,
+      "correct_id": 9,
+      "own": 42,
+      "own_id": 8,
+      "reference_matched_adjacency": 267,
+      "extras": 548
+    },
+    "filtered": {
+      "confidence": {
+        "outputs": 601,
+        "correct": 187,
+        "correct_id": 9,
+        "own": 40,
+        "own_id": 8,
+        "extras": 414,
+        "reference_matched_adjacency": 238
+      },
+      "support": {
+        "outputs": 601,
+        "correct": 191,
+        "correct_id": 9,
+        "own": 40,
+        "own_id": 8,
+        "extras": 410,
+        "reference_matched_adjacency": 255
+      },
+      "adjacency": {
+        "outputs": 601,
+        "correct": 191,
+        "correct_id": 9,
+        "own": 39,
+        "own_id": 8,
+        "extras": 410,
+        "reference_matched_adjacency": 254
+      },
+      "local_face": {
+        "outputs": 601,
+        "correct": 192,
+        "correct_id": 9,
+        "own": 40,
+        "own_id": 8,
+        "extras": 409,
+        "reference_matched_adjacency": 257
+      }
+    }
+  },
+  {
+    "id": "courtyard-u-03-v1-p0-near-frontal-noon",
+    "family": "courtyard-u",
+    "split": "train",
+    "fit_family_overlap": true,
+    "visible": 471,
+    "registration": [
+      11904,
+      151,
+      16
+    ],
+    "before": {
+      "outputs": 693,
+      "correct": 303,
+      "correct_id": 38,
+      "own": 57,
+      "own_id": 12,
+      "reference_matched_adjacency": 515,
+      "extras": 390
+    },
+    "filtered": {
+      "confidence": {
+        "outputs": 555,
+        "correct": 252,
+        "correct_id": 35,
+        "own": 41,
+        "own_id": 10,
+        "extras": 303,
+        "reference_matched_adjacency": 406
+      },
+      "support": {
+        "outputs": 555,
+        "correct": 293,
+        "correct_id": 38,
+        "own": 56,
+        "own_id": 12,
+        "extras": 262,
+        "reference_matched_adjacency": 498
+      },
+      "adjacency": {
+        "outputs": 555,
+        "correct": 293,
+        "correct_id": 38,
+        "own": 56,
+        "own_id": 12,
+        "extras": 262,
+        "reference_matched_adjacency": 498
+      },
+      "local_face": {
+        "outputs": 555,
+        "correct": 294,
+        "correct_id": 38,
+        "own": 56,
+        "own_id": 12,
+        "extras": 261,
+        "reference_matched_adjacency": 500
+      }
+    }
+  },
+  {
+    "id": "cross-gable-00-v0-p0-near-frontal-noon",
+    "family": "cross-gable",
+    "split": "validation",
+    "fit_family_overlap": false,
+    "visible": 246,
+    "registration": [
+      395,
+      155,
+      13
+    ],
+    "before": {
+      "outputs": 395,
+      "correct": 89,
+      "correct_id": 4,
+      "own": 2,
+      "own_id": 0,
+      "reference_matched_adjacency": 117,
+      "extras": 306
+    },
+    "filtered": {
+      "confidence": {
+        "outputs": 316,
+        "correct": 82,
+        "correct_id": 4,
+        "own": 0,
+        "own_id": 0,
+        "extras": 234,
+        "reference_matched_adjacency": 106
+      },
+      "support": {
+        "outputs": 316,
+        "correct": 82,
+        "correct_id": 4,
+        "own": 2,
+        "own_id": 0,
+        "extras": 234,
+        "reference_matched_adjacency": 104
+      },
+      "adjacency": {
+        "outputs": 316,
+        "correct": 82,
+        "correct_id": 4,
+        "own": 2,
+        "own_id": 0,
+        "extras": 234,
+        "reference_matched_adjacency": 104
+      },
+      "local_face": {
+        "outputs": 316,
+        "correct": 82,
+        "correct_id": 4,
+        "own": 2,
+        "own_id": 0,
+        "extras": 234,
+        "reference_matched_adjacency": 104
+      }
+    }
+  },
+  {
+    "id": "deck-bridge-01-v1-p0-near-frontal-noon",
+    "family": "deck-bridge",
+    "split": "train",
+    "fit_family_overlap": true,
+    "visible": 135,
+    "registration": [
+      2684,
+      143,
+      9
+    ],
+    "before": {
+      "outputs": 484,
+      "correct": 65,
+      "correct_id": 15,
+      "own": 3,
+      "own_id": 1,
+      "reference_matched_adjacency": 98,
+      "extras": 419
+    },
+    "filtered": {
+      "confidence": {
+        "outputs": 388,
+        "correct": 52,
+        "correct_id": 15,
+        "own": 3,
+        "own_id": 1,
+        "extras": 336,
+        "reference_matched_adjacency": 74
+      },
+      "support": {
+        "outputs": 388,
+        "correct": 63,
+        "correct_id": 15,
+        "own": 3,
+        "own_id": 1,
+        "extras": 325,
+        "reference_matched_adjacency": 94
+      },
+      "adjacency": {
+        "outputs": 388,
+        "correct": 64,
+        "correct_id": 15,
+        "own": 3,
+        "own_id": 1,
+        "extras": 324,
+        "reference_matched_adjacency": 96
+      },
+      "local_face": {
+        "outputs": 388,
+        "correct": 64,
+        "correct_id": 15,
+        "own": 3,
+        "own_id": 1,
+        "extras": 324,
+        "reference_matched_adjacency": 96
+      }
+    }
+  },
+  {
+    "id": "deep-l-corner-03-v1-p0-near-frontal-noon",
+    "family": "deep-l-corner",
+    "split": "train",
+    "fit_family_overlap": true,
+    "visible": 207,
+    "registration": [
+      10372,
+      144,
+      9
+    ],
+    "before": {
+      "outputs": 481,
+      "correct": 168,
+      "correct_id": 78,
+      "own": 79,
+      "own_id": 38,
+      "reference_matched_adjacency": 262,
+      "extras": 313
+    },
+    "filtered": {
+      "confidence": {
+        "outputs": 385,
+        "correct": 134,
+        "correct_id": 62,
+        "own": 61,
+        "own_id": 30,
+        "extras": 251,
+        "reference_matched_adjacency": 189
+      },
+      "support": {
+        "outputs": 385,
+        "correct": 160,
+        "correct_id": 76,
+        "own": 78,
+        "own_id": 38,
+        "extras": 225,
+        "reference_matched_adjacency": 249
+      },
+      "adjacency": {
+        "outputs": 385,
+        "correct": 160,
+        "correct_id": 76,
+        "own": 78,
+        "own_id": 38,
+        "extras": 225,
+        "reference_matched_adjacency": 249
+      },
+      "local_face": {
+        "outputs": 385,
+        "correct": 160,
+        "correct_id": 76,
+        "own": 78,
+        "own_id": 38,
+        "extras": 225,
+        "reference_matched_adjacency": 249
+      }
+    }
+  },
+  {
+    "id": "hip-roof-01-v1-p0-near-frontal-noon",
+    "family": "hip-roof",
+    "split": "train",
+    "fit_family_overlap": false,
+    "visible": 230,
+    "registration": [
+      11906,
+      144,
+      13
+    ],
+    "before": {
+      "outputs": 557,
+      "correct": 116,
+      "correct_id": 18,
+      "own": 20,
+      "own_id": 3,
+      "reference_matched_adjacency": 176,
+      "extras": 441
+    },
+    "filtered": {
+      "confidence": {
+        "outputs": 446,
+        "correct": 96,
+        "correct_id": 11,
+        "own": 13,
+        "own_id": 0,
+        "extras": 350,
+        "reference_matched_adjacency": 138
+      },
+      "support": {
+        "outputs": 446,
+        "correct": 110,
+        "correct_id": 15,
+        "own": 19,
+        "own_id": 2,
+        "extras": 336,
+        "reference_matched_adjacency": 163
+      },
+      "adjacency": {
+        "outputs": 446,
+        "correct": 110,
+        "correct_id": 15,
+        "own": 18,
+        "own_id": 2,
+        "extras": 336,
+        "reference_matched_adjacency": 165
+      },
+      "local_face": {
+        "outputs": 446,
+        "correct": 111,
+        "correct_id": 16,
+        "own": 18,
+        "own_id": 2,
+        "extras": 335,
+        "reference_matched_adjacency": 167
+      }
+    }
+  },
+  {
+    "id": "hip-roof-03-v1-p0-near-frontal-noon",
+    "family": "hip-roof",
+    "split": "train",
+    "fit_family_overlap": false,
+    "visible": 395,
+    "registration": [
+      11904,
+      145,
+      15
+    ],
+    "before": {
+      "outputs": 852,
+      "correct": 166,
+      "correct_id": 23,
+      "own": 23,
+      "own_id": 1,
+      "reference_matched_adjacency": 185,
+      "extras": 686
+    },
+    "filtered": {
+      "confidence": {
+        "outputs": 682,
+        "correct": 149,
+        "correct_id": 8,
+        "own": 21,
+        "own_id": 0,
+        "extras": 533,
+        "reference_matched_adjacency": 167
+      },
+      "support": {
+        "outputs": 682,
+        "correct": 158,
+        "correct_id": 20,
+        "own": 21,
+        "own_id": 1,
+        "extras": 524,
+        "reference_matched_adjacency": 180
+      },
+      "adjacency": {
+        "outputs": 682,
+        "correct": 159,
+        "correct_id": 20,
+        "own": 21,
+        "own_id": 1,
+        "extras": 523,
+        "reference_matched_adjacency": 183
+      },
+      "local_face": {
+        "outputs": 682,
+        "correct": 159,
+        "correct_id": 22,
+        "own": 21,
+        "own_id": 1,
+        "extras": 523,
+        "reference_matched_adjacency": 177
+      }
+    }
+  },
+  {
+    "id": "lean-to-01-v1-p0-near-frontal-noon",
+    "family": "lean-to",
+    "split": "train",
+    "fit_family_overlap": true,
+    "visible": 277,
+    "registration": [
+      8833,
+      150,
+      16
+    ],
+    "before": {
+      "outputs": 794,
+      "correct": 177,
+      "correct_id": 70,
+      "own": 28,
+      "own_id": 10,
+      "reference_matched_adjacency": 231,
+      "extras": 617
+    },
+    "filtered": {
+      "confidence": {
+        "outputs": 636,
+        "correct": 159,
+        "correct_id": 57,
+        "own": 20,
+        "own_id": 4,
+        "extras": 477,
+        "reference_matched_adjacency": 192
+      },
+      "support": {
+        "outputs": 636,
+        "correct": 174,
+        "correct_id": 69,
+        "own": 28,
+        "own_id": 10,
+        "extras": 462,
+        "reference_matched_adjacency": 229
+      },
+      "adjacency": {
+        "outputs": 636,
+        "correct": 174,
+        "correct_id": 69,
+        "own": 28,
+        "own_id": 10,
+        "extras": 462,
+        "reference_matched_adjacency": 229
+      },
+      "local_face": {
+        "outputs": 636,
+        "correct": 175,
+        "correct_id": 70,
+        "own": 28,
+        "own_id": 10,
+        "extras": 461,
+        "reference_matched_adjacency": 230
+      }
+    }
+  },
+  {
+    "id": "lean-to-02-v1-p0-near-frontal-noon",
+    "family": "lean-to",
+    "split": "train",
+    "fit_family_overlap": true,
+    "visible": 331,
+    "registration": [
+      8837,
+      144,
+      16
+    ],
+    "before": {
+      "outputs": 905,
+      "correct": 179,
+      "correct_id": 3,
+      "own": 25,
+      "own_id": 2,
+      "reference_matched_adjacency": 226,
+      "extras": 726
+    },
+    "filtered": {
+      "confidence": {
+        "outputs": 724,
+        "correct": 125,
+        "correct_id": 3,
+        "own": 24,
+        "own_id": 2,
+        "extras": 599,
+        "reference_matched_adjacency": 135
+      },
+      "support": {
+        "outputs": 724,
+        "correct": 170,
+        "correct_id": 3,
+        "own": 25,
+        "own_id": 2,
+        "extras": 554,
+        "reference_matched_adjacency": 211
+      },
+      "adjacency": {
+        "outputs": 724,
+        "correct": 170,
+        "correct_id": 3,
+        "own": 25,
+        "own_id": 2,
+        "extras": 554,
+        "reference_matched_adjacency": 211
+      },
+      "local_face": {
+        "outputs": 724,
+        "correct": 169,
+        "correct_id": 3,
+        "own": 24,
+        "own_id": 2,
+        "extras": 555,
+        "reference_matched_adjacency": 210
+      }
+    }
+  },
+  {
+    "id": "offset-keep-01-v1-p0-near-frontal-noon",
+    "family": "offset-keep",
+    "split": "train",
+    "fit_family_overlap": true,
+    "visible": 293,
+    "registration": [
+      10375,
+      158,
+      14
+    ],
+    "before": {
+      "outputs": 638,
+      "correct": 184,
+      "correct_id": 72,
+      "own": 63,
+      "own_id": 24,
+      "reference_matched_adjacency": 254,
+      "extras": 454
+    },
+    "filtered": {
+      "confidence": {
+        "outputs": 511,
+        "correct": 128,
+        "correct_id": 38,
+        "own": 44,
+        "own_id": 14,
+        "extras": 383,
+        "reference_matched_adjacency": 155
+      },
+      "support": {
+        "outputs": 511,
+        "correct": 177,
+        "correct_id": 67,
+        "own": 62,
+        "own_id": 23,
+        "extras": 334,
+        "reference_matched_adjacency": 242
+      },
+      "adjacency": {
+        "outputs": 511,
+        "correct": 178,
+        "correct_id": 68,
+        "own": 62,
+        "own_id": 23,
+        "extras": 333,
+        "reference_matched_adjacency": 248
+      },
+      "local_face": {
+        "outputs": 511,
+        "correct": 176,
+        "correct_id": 68,
+        "own": 62,
+        "own_id": 23,
+        "extras": 335,
+        "reference_matched_adjacency": 241
+      }
+    }
+  },
+  {
+    "id": "offset-keep-02-v1-p0-near-frontal-noon",
+    "family": "offset-keep",
+    "split": "train",
+    "fit_family_overlap": true,
+    "visible": 323,
+    "registration": [
+      10382,
+      158,
+      10
+    ],
+    "before": {
+      "outputs": 708,
+      "correct": 156,
+      "correct_id": 39,
+      "own": 26,
+      "own_id": 10,
+      "reference_matched_adjacency": 224,
+      "extras": 552
+    },
+    "filtered": {
+      "confidence": {
+        "outputs": 567,
+        "correct": 139,
+        "correct_id": 30,
+        "own": 23,
+        "own_id": 8,
+        "extras": 428,
+        "reference_matched_adjacency": 200
+      },
+      "support": {
+        "outputs": 567,
+        "correct": 142,
+        "correct_id": 33,
+        "own": 22,
+        "own_id": 8,
+        "extras": 425,
+        "reference_matched_adjacency": 199
+      },
+      "adjacency": {
+        "outputs": 567,
+        "correct": 147,
+        "correct_id": 34,
+        "own": 23,
+        "own_id": 8,
+        "extras": 420,
+        "reference_matched_adjacency": 207
+      },
+      "local_face": {
+        "outputs": 567,
+        "correct": 147,
+        "correct_id": 35,
+        "own": 25,
+        "own_id": 9,
+        "extras": 420,
+        "reference_matched_adjacency": 208
+      }
+    }
+  },
+  {
+    "id": "offset-span-03-v1-p0-near-frontal-noon",
+    "family": "offset-span",
+    "split": "validation",
+    "fit_family_overlap": false,
+    "visible": 128,
+    "registration": [
+      8832,
+      144,
+      12
+    ],
+    "before": {
+      "outputs": 642,
+      "correct": 88,
+      "correct_id": 42,
+      "own": 0,
+      "own_id": 0,
+      "reference_matched_adjacency": 132,
+      "extras": 554
+    },
+    "filtered": {
+      "confidence": {
+        "outputs": 514,
+        "correct": 40,
+        "correct_id": 13,
+        "own": 0,
+        "own_id": 0,
+        "extras": 474,
+        "reference_matched_adjacency": 38
+      },
+      "support": {
+        "outputs": 514,
+        "correct": 85,
+        "correct_id": 41,
+        "own": 0,
+        "own_id": 0,
+        "extras": 429,
+        "reference_matched_adjacency": 127
+      },
+      "adjacency": {
+        "outputs": 514,
+        "correct": 86,
+        "correct_id": 41,
+        "own": 0,
+        "own_id": 0,
+        "extras": 428,
+        "reference_matched_adjacency": 128
+      },
+      "local_face": {
+        "outputs": 514,
+        "correct": 87,
+        "correct_id": 42,
+        "own": 0,
+        "own_id": 0,
+        "extras": 427,
+        "reference_matched_adjacency": 131
+      }
+    }
+  },
+  {
+    "id": "open-belfry-01-v1-p0-near-frontal-noon",
+    "family": "open-belfry",
+    "split": "validation",
+    "fit_family_overlap": false,
+    "visible": 381,
+    "registration": [
+      4228,
+      154,
+      16
+    ],
+    "before": {
+      "outputs": 590,
+      "correct": 189,
+      "correct_id": 15,
+      "own": 55,
+      "own_id": 9,
+      "reference_matched_adjacency": 255,
+      "extras": 401
+    },
+    "filtered": {
+      "confidence": {
+        "outputs": 472,
+        "correct": 158,
+        "correct_id": 15,
+        "own": 50,
+        "own_id": 9,
+        "extras": 314,
+        "reference_matched_adjacency": 192
+      },
+      "support": {
+        "outputs": 472,
+        "correct": 179,
+        "correct_id": 15,
+        "own": 54,
+        "own_id": 9,
+        "extras": 293,
+        "reference_matched_adjacency": 247
+      },
+      "adjacency": {
+        "outputs": 472,
+        "correct": 180,
+        "correct_id": 15,
+        "own": 55,
+        "own_id": 9,
+        "extras": 292,
+        "reference_matched_adjacency": 249
+      },
+      "local_face": {
+        "outputs": 472,
+        "correct": 180,
+        "correct_id": 15,
+        "own": 55,
+        "own_id": 9,
+        "extras": 292,
+        "reference_matched_adjacency": 249
+      }
+    }
+  },
+  {
+    "id": "open-belfry-03-v1-p0-near-frontal-noon",
+    "family": "open-belfry",
+    "split": "validation",
+    "fit_family_overlap": false,
+    "visible": 351,
+    "registration": [
+      4230,
+      156,
+      16
+    ],
+    "before": {
+      "outputs": 513,
+      "correct": 179,
+      "correct_id": 29,
+      "own": 68,
+      "own_id": 8,
+      "reference_matched_adjacency": 226,
+      "extras": 334
+    },
+    "filtered": {
+      "confidence": {
+        "outputs": 411,
+        "correct": 159,
+        "correct_id": 28,
+        "own": 56,
+        "own_id": 8,
+        "extras": 252,
+        "reference_matched_adjacency": 190
+      },
+      "support": {
+        "outputs": 411,
+        "correct": 161,
+        "correct_id": 28,
+        "own": 60,
+        "own_id": 8,
+        "extras": 250,
+        "reference_matched_adjacency": 209
+      },
+      "adjacency": {
+        "outputs": 411,
+        "correct": 162,
+        "correct_id": 28,
+        "own": 62,
+        "own_id": 8,
+        "extras": 249,
+        "reference_matched_adjacency": 209
+      },
+      "local_face": {
+        "outputs": 411,
+        "correct": 164,
+        "correct_id": 28,
+        "own": 63,
+        "own_id": 8,
+        "extras": 247,
+        "reference_matched_adjacency": 213
+      }
+    }
+  },
+  {
+    "id": "paired-colonnades-01-v1-p0-near-frontal-noon",
+    "family": "paired-colonnades",
+    "split": "train",
+    "fit_family_overlap": true,
+    "visible": 143,
+    "registration": [
+      5760,
+      151,
+      16
+    ],
+    "before": {
+      "outputs": 1003,
+      "correct": 91,
+      "correct_id": 0,
+      "own": 13,
+      "own_id": 0,
+      "reference_matched_adjacency": 91,
+      "extras": 912
+    },
+    "filtered": {
+      "confidence": {
+        "outputs": 803,
+        "correct": 76,
+        "correct_id": 0,
+        "own": 9,
+        "own_id": 0,
+        "extras": 727,
+        "reference_matched_adjacency": 76
+      },
+      "support": {
+        "outputs": 803,
+        "correct": 87,
+        "correct_id": 0,
+        "own": 11,
+        "own_id": 0,
+        "extras": 716,
+        "reference_matched_adjacency": 87
+      },
+      "adjacency": {
+        "outputs": 803,
+        "correct": 88,
+        "correct_id": 0,
+        "own": 12,
+        "own_id": 0,
+        "extras": 715,
+        "reference_matched_adjacency": 88
+      },
+      "local_face": {
+        "outputs": 803,
+        "correct": 89,
+        "correct_id": 0,
+        "own": 12,
+        "own_id": 0,
+        "extras": 714,
+        "reference_matched_adjacency": 89
+      }
+    }
+  },
+  {
+    "id": "paired-spires-00-v0-p0-near-frontal-noon",
+    "family": "paired-spires",
+    "split": "train",
+    "fit_family_overlap": true,
+    "visible": 370,
+    "registration": [
+      11134,
+      154,
+      11
+    ],
+    "before": {
+      "outputs": 736,
+      "correct": 221,
+      "correct_id": 1,
+      "own": 60,
+      "own_id": 0,
+      "reference_matched_adjacency": 276,
+      "extras": 515
+    },
+    "filtered": {
+      "confidence": {
+        "outputs": 589,
+        "correct": 171,
+        "correct_id": 0,
+        "own": 51,
+        "own_id": 0,
+        "extras": 418,
+        "reference_matched_adjacency": 190
+      },
+      "support": {
+        "outputs": 589,
+        "correct": 202,
+        "correct_id": 1,
+        "own": 55,
+        "own_id": 0,
+        "extras": 387,
+        "reference_matched_adjacency": 254
+      },
+      "adjacency": {
+        "outputs": 589,
+        "correct": 207,
+        "correct_id": 1,
+        "own": 56,
+        "own_id": 0,
+        "extras": 382,
+        "reference_matched_adjacency": 266
+      },
+      "local_face": {
+        "outputs": 589,
+        "correct": 206,
+        "correct_id": 1,
+        "own": 55,
+        "own_id": 0,
+        "extras": 383,
+        "reference_matched_adjacency": 258
+      }
+    }
+  },
+  {
+    "id": "paired-spires-01-v1-p0-near-frontal-noon",
+    "family": "paired-spires",
+    "split": "train",
+    "fit_family_overlap": true,
+    "visible": 594,
+    "registration": [
+      11917,
+      162,
+      14
+    ],
+    "before": {
+      "outputs": 1097,
+      "correct": 347,
+      "correct_id": 162,
+      "own": 50,
+      "own_id": 17,
+      "reference_matched_adjacency": 432,
+      "extras": 750
+    },
+    "filtered": {
+      "confidence": {
+        "outputs": 878,
+        "correct": 298,
+        "correct_id": 139,
+        "own": 42,
+        "own_id": 15,
+        "extras": 580,
+        "reference_matched_adjacency": 352
+      },
+      "support": {
+        "outputs": 878,
+        "correct": 320,
+        "correct_id": 155,
+        "own": 45,
+        "own_id": 14,
+        "extras": 558,
+        "reference_matched_adjacency": 411
+      },
+      "adjacency": {
+        "outputs": 878,
+        "correct": 321,
+        "correct_id": 157,
+        "own": 46,
+        "own_id": 16,
+        "extras": 557,
+        "reference_matched_adjacency": 417
+      },
+      "local_face": {
+        "outputs": 878,
+        "correct": 317,
+        "correct_id": 156,
+        "own": 44,
+        "own_id": 14,
+        "extras": 561,
+        "reference_matched_adjacency": 411
+      }
+    }
+  },
+  {
+    "id": "parallel-sheds-00-v0-p0-near-frontal-noon",
+    "family": "parallel-sheds",
+    "split": "train",
+    "fit_family_overlap": true,
+    "visible": 167,
+    "registration": [
+      8064,
+      155,
+      19
+    ],
+    "before": {
+      "outputs": 1021,
+      "correct": 70,
+      "correct_id": 1,
+      "own": 4,
+      "own_id": 0,
+      "reference_matched_adjacency": 81,
+      "extras": 951
+    },
+    "filtered": {
+      "confidence": {
+        "outputs": 817,
+        "correct": 60,
+        "correct_id": 1,
+        "own": 4,
+        "own_id": 0,
+        "extras": 757,
+        "reference_matched_adjacency": 70
+      },
+      "support": {
+        "outputs": 817,
+        "correct": 56,
+        "correct_id": 1,
+        "own": 4,
+        "own_id": 0,
+        "extras": 761,
+        "reference_matched_adjacency": 58
+      },
+      "adjacency": {
+        "outputs": 817,
+        "correct": 57,
+        "correct_id": 1,
+        "own": 4,
+        "own_id": 0,
+        "extras": 760,
+        "reference_matched_adjacency": 59
+      },
+      "local_face": {
+        "outputs": 817,
+        "correct": 60,
+        "correct_id": 1,
+        "own": 4,
+        "own_id": 0,
+        "extras": 757,
+        "reference_matched_adjacency": 64
+      }
+    }
+  },
+  {
+    "id": "pier-viaduct-01-v1-p0-near-frontal-noon",
+    "family": "pier-viaduct",
+    "split": "train",
+    "fit_family_overlap": true,
+    "visible": 285,
+    "registration": [
+      4223,
+      151,
+      16
+    ],
+    "before": {
+      "outputs": 355,
+      "correct": 191,
+      "correct_id": 0,
+      "own": 34,
+      "own_id": 0,
+      "reference_matched_adjacency": 316,
+      "extras": 164
+    },
+    "filtered": {
+      "confidence": {
+        "outputs": 284,
+        "correct": 157,
+        "correct_id": 0,
+        "own": 27,
+        "own_id": 0,
+        "extras": 127,
+        "reference_matched_adjacency": 236
+      },
+      "support": {
+        "outputs": 284,
+        "correct": 172,
+        "correct_id": 0,
+        "own": 28,
+        "own_id": 0,
+        "extras": 112,
+        "reference_matched_adjacency": 284
+      },
+      "adjacency": {
+        "outputs": 284,
+        "correct": 171,
+        "correct_id": 0,
+        "own": 28,
+        "own_id": 0,
+        "extras": 113,
+        "reference_matched_adjacency": 285
+      },
+      "local_face": {
+        "outputs": 284,
+        "correct": 172,
+        "correct_id": 0,
+        "own": 28,
+        "own_id": 0,
+        "extras": 112,
+        "reference_matched_adjacency": 284
+      }
+    }
+  },
+  {
+    "id": "pier-viaduct-03-v1-p0-near-frontal-noon",
+    "family": "pier-viaduct",
+    "split": "train",
+    "fit_family_overlap": true,
+    "visible": 264,
+    "registration": [
+      4228,
+      150,
+      16
+    ],
+    "before": {
+      "outputs": 508,
+      "correct": 224,
+      "correct_id": 63,
+      "own": 23,
+      "own_id": 5,
+      "reference_matched_adjacency": 380,
+      "extras": 284
+    },
+    "filtered": {
+      "confidence": {
+        "outputs": 407,
+        "correct": 183,
+        "correct_id": 43,
+        "own": 19,
+        "own_id": 4,
+        "extras": 224,
+        "reference_matched_adjacency": 293
+      },
+      "support": {
+        "outputs": 407,
+        "correct": 219,
+        "correct_id": 62,
+        "own": 21,
+        "own_id": 5,
+        "extras": 188,
+        "reference_matched_adjacency": 369
+      },
+      "adjacency": {
+        "outputs": 407,
+        "correct": 220,
+        "correct_id": 62,
+        "own": 22,
+        "own_id": 5,
+        "extras": 187,
+        "reference_matched_adjacency": 372
+      },
+      "local_face": {
+        "outputs": 407,
+        "correct": 219,
+        "correct_id": 62,
+        "own": 22,
+        "own_id": 5,
+        "extras": 188,
+        "reference_matched_adjacency": 371
+      }
+    }
+  },
+  {
+    "id": "projecting-oriel-01-v1-p0-near-frontal-noon",
+    "family": "projecting-oriel",
+    "split": "train",
+    "fit_family_overlap": true,
+    "visible": 87,
+    "registration": [
+      5759,
+      160,
+      19
+    ],
+    "before": {
+      "outputs": 683,
+      "correct": 62,
+      "correct_id": 8,
+      "own": 11,
+      "own_id": 2,
+      "reference_matched_adjacency": 90,
+      "extras": 621
+    },
+    "filtered": {
+      "confidence": {
+        "outputs": 547,
+        "correct": 55,
+        "correct_id": 7,
+        "own": 9,
+        "own_id": 1,
+        "extras": 492,
+        "reference_matched_adjacency": 82
+      },
+      "support": {
+        "outputs": 547,
+        "correct": 61,
+        "correct_id": 7,
+        "own": 11,
+        "own_id": 2,
+        "extras": 486,
+        "reference_matched_adjacency": 90
+      },
+      "adjacency": {
+        "outputs": 547,
+        "correct": 61,
+        "correct_id": 7,
+        "own": 11,
+        "own_id": 2,
+        "extras": 486,
+        "reference_matched_adjacency": 90
+      },
+      "local_face": {
+        "outputs": 547,
+        "correct": 61,
+        "correct_id": 7,
+        "own": 11,
+        "own_id": 2,
+        "extras": 486,
+        "reference_matched_adjacency": 90
+      }
+    }
+  },
+  {
+    "id": "recessed-bays-01-v1-p0-near-frontal-noon",
+    "family": "recessed-bays",
+    "split": "train",
+    "fit_family_overlap": true,
+    "visible": 146,
+    "registration": [
+      4236,
+      144,
+      18
+    ],
+    "before": {
+      "outputs": 559,
+      "correct": 87,
+      "correct_id": 46,
+      "own": 12,
+      "own_id": 7,
+      "reference_matched_adjacency": 112,
+      "extras": 472
+    },
+    "filtered": {
+      "confidence": {
+        "outputs": 448,
+        "correct": 65,
+        "correct_id": 41,
+        "own": 12,
+        "own_id": 7,
+        "extras": 383,
+        "reference_matched_adjacency": 78
+      },
+      "support": {
+        "outputs": 448,
+        "correct": 83,
+        "correct_id": 44,
+        "own": 11,
+        "own_id": 6,
+        "extras": 365,
+        "reference_matched_adjacency": 108
+      },
+      "adjacency": {
+        "outputs": 448,
+        "correct": 82,
+        "correct_id": 43,
+        "own": 11,
+        "own_id": 6,
+        "extras": 366,
+        "reference_matched_adjacency": 107
+      },
+      "local_face": {
+        "outputs": 448,
+        "correct": 83,
+        "correct_id": 44,
+        "own": 11,
+        "own_id": 6,
+        "extras": 365,
+        "reference_matched_adjacency": 108
+      }
+    }
+  },
+  {
+    "id": "recessed-bays-03-v1-p0-near-frontal-noon",
+    "family": "recessed-bays",
+    "split": "train",
+    "fit_family_overlap": true,
+    "visible": 211,
+    "registration": [
+      4242,
+      152,
+      16
+    ],
+    "before": {
+      "outputs": 413,
+      "correct": 174,
+      "correct_id": 99,
+      "own": 90,
+      "own_id": 61,
+      "reference_matched_adjacency": 255,
+      "extras": 239
+    },
+    "filtered": {
+      "confidence": {
+        "outputs": 331,
+        "correct": 140,
+        "correct_id": 85,
+        "own": 79,
+        "own_id": 56,
+        "extras": 191,
+        "reference_matched_adjacency": 196
+      },
+      "support": {
+        "outputs": 331,
+        "correct": 165,
+        "correct_id": 99,
+        "own": 88,
+        "own_id": 61,
+        "extras": 166,
+        "reference_matched_adjacency": 247
+      },
+      "adjacency": {
+        "outputs": 331,
+        "correct": 164,
+        "correct_id": 98,
+        "own": 87,
+        "own_id": 60,
+        "extras": 167,
+        "reference_matched_adjacency": 246
+      },
+      "local_face": {
+        "outputs": 331,
+        "correct": 165,
+        "correct_id": 99,
+        "own": 88,
+        "own_id": 61,
+        "extras": 166,
+        "reference_matched_adjacency": 247
+      }
+    }
+  },
+  {
+    "id": "recessed-loggia-03-v1-p0-near-frontal-noon",
+    "family": "recessed-loggia",
+    "split": "validation",
+    "fit_family_overlap": false,
+    "visible": 584,
+    "registration": [
+      10375,
+      150,
+      16
+    ],
+    "before": {
+      "outputs": 825,
+      "correct": 472,
+      "correct_id": 142,
+      "own": 98,
+      "own_id": 34,
+      "reference_matched_adjacency": 785,
+      "extras": 353
+    },
+    "filtered": {
+      "confidence": {
+        "outputs": 660,
+        "correct": 406,
+        "correct_id": 141,
+        "own": 85,
+        "own_id": 33,
+        "extras": 254,
+        "reference_matched_adjacency": 667
+      },
+      "support": {
+        "outputs": 660,
+        "correct": 441,
+        "correct_id": 136,
+        "own": 91,
+        "own_id": 33,
+        "extras": 219,
+        "reference_matched_adjacency": 728
+      },
+      "adjacency": {
+        "outputs": 660,
+        "correct": 442,
+        "correct_id": 137,
+        "own": 92,
+        "own_id": 34,
+        "extras": 218,
+        "reference_matched_adjacency": 731
+      },
+      "local_face": {
+        "outputs": 660,
+        "correct": 442,
+        "correct_id": 137,
+        "own": 91,
+        "own_id": 33,
+        "extras": 218,
+        "reference_matched_adjacency": 731
+      }
+    }
+  },
+  {
+    "id": "repeated-arcade-01-v1-p0-near-frontal-noon",
+    "family": "repeated-arcade",
+    "split": "train",
+    "fit_family_overlap": true,
+    "visible": 214,
+    "registration": [
+      1161,
+      144,
+      17
+    ],
+    "before": {
+      "outputs": 366,
+      "correct": 186,
+      "correct_id": 94,
+      "own": 83,
+      "own_id": 56,
+      "reference_matched_adjacency": 294,
+      "extras": 180
+    },
+    "filtered": {
+      "confidence": {
+        "outputs": 293,
+        "correct": 175,
+        "correct_id": 90,
+        "own": 77,
+        "own_id": 53,
+        "extras": 118,
+        "reference_matched_adjacency": 273
+      },
+      "support": {
+        "outputs": 293,
+        "correct": 180,
+        "correct_id": 94,
+        "own": 80,
+        "own_id": 56,
+        "extras": 113,
+        "reference_matched_adjacency": 282
+      },
+      "adjacency": {
+        "outputs": 293,
+        "correct": 180,
+        "correct_id": 94,
+        "own": 80,
+        "own_id": 56,
+        "extras": 113,
+        "reference_matched_adjacency": 282
+      },
+      "local_face": {
+        "outputs": 293,
+        "correct": 181,
+        "correct_id": 94,
+        "own": 81,
+        "own_id": 56,
+        "extras": 112,
+        "reference_matched_adjacency": 283
+      }
+    }
+  },
+  {
+    "id": "screen-wall-01-v1-p0-near-frontal-noon",
+    "family": "screen-wall",
+    "split": "train",
+    "fit_family_overlap": false,
+    "visible": 199,
+    "registration": [
+      5766,
+      144,
+      17
+    ],
+    "before": {
+      "outputs": 389,
+      "correct": 96,
+      "correct_id": 1,
+      "own": 36,
+      "own_id": 0,
+      "reference_matched_adjacency": 91,
+      "extras": 293
+    },
+    "filtered": {
+      "confidence": {
+        "outputs": 312,
+        "correct": 78,
+        "correct_id": 0,
+        "own": 30,
+        "own_id": 0,
+        "extras": 234,
+        "reference_matched_adjacency": 72
+      },
+      "support": {
+        "outputs": 312,
+        "correct": 85,
+        "correct_id": 1,
+        "own": 29,
+        "own_id": 0,
+        "extras": 227,
+        "reference_matched_adjacency": 80
+      },
+      "adjacency": {
+        "outputs": 312,
+        "correct": 84,
+        "correct_id": 1,
+        "own": 29,
+        "own_id": 0,
+        "extras": 228,
+        "reference_matched_adjacency": 78
+      },
+      "local_face": {
+        "outputs": 312,
+        "correct": 85,
+        "correct_id": 1,
+        "own": 29,
+        "own_id": 0,
+        "extras": 227,
+        "reference_matched_adjacency": 80
+      }
+    }
+  },
+  {
+    "id": "screen-wall-03-v1-p0-near-frontal-noon",
+    "family": "screen-wall",
+    "split": "train",
+    "fit_family_overlap": false,
+    "visible": 252,
+    "registration": [
+      5761,
+      151,
+      17
+    ],
+    "before": {
+      "outputs": 763,
+      "correct": 172,
+      "correct_id": 21,
+      "own": 63,
+      "own_id": 9,
+      "reference_matched_adjacency": 197,
+      "extras": 591
+    },
+    "filtered": {
+      "confidence": {
+        "outputs": 611,
+        "correct": 145,
+        "correct_id": 16,
+        "own": 49,
+        "own_id": 6,
+        "extras": 466,
+        "reference_matched_adjacency": 162
+      },
+      "support": {
+        "outputs": 611,
+        "correct": 153,
+        "correct_id": 21,
+        "own": 53,
+        "own_id": 9,
+        "extras": 458,
+        "reference_matched_adjacency": 169
+      },
+      "adjacency": {
+        "outputs": 611,
+        "correct": 156,
+        "correct_id": 21,
+        "own": 56,
+        "own_id": 9,
+        "extras": 455,
+        "reference_matched_adjacency": 175
+      },
+      "local_face": {
+        "outputs": 611,
+        "correct": 155,
+        "correct_id": 21,
+        "own": 54,
+        "own_id": 9,
+        "extras": 456,
+        "reference_matched_adjacency": 169
+      }
+    }
+  },
+  {
+    "id": "side-veranda-01-v1-p0-near-frontal-noon",
+    "family": "side-veranda",
+    "split": "train",
+    "fit_family_overlap": true,
+    "visible": 246,
+    "registration": [
+      2689,
+      152,
+      15
+    ],
+    "before": {
+      "outputs": 523,
+      "correct": 193,
+      "correct_id": 11,
+      "own": 100,
+      "own_id": 7,
+      "reference_matched_adjacency": 272,
+      "extras": 330
+    },
+    "filtered": {
+      "confidence": {
+        "outputs": 419,
+        "correct": 150,
+        "correct_id": 1,
+        "own": 81,
+        "own_id": 0,
+        "extras": 269,
+        "reference_matched_adjacency": 187
+      },
+      "support": {
+        "outputs": 419,
+        "correct": 187,
+        "correct_id": 11,
+        "own": 99,
+        "own_id": 7,
+        "extras": 232,
+        "reference_matched_adjacency": 264
+      },
+      "adjacency": {
+        "outputs": 419,
+        "correct": 187,
+        "correct_id": 11,
+        "own": 99,
+        "own_id": 7,
+        "extras": 232,
+        "reference_matched_adjacency": 264
+      },
+      "local_face": {
+        "outputs": 419,
+        "correct": 189,
+        "correct_id": 11,
+        "own": 99,
+        "own_id": 7,
+        "extras": 230,
+        "reference_matched_adjacency": 267
+      }
+    }
+  },
+  {
+    "id": "side-veranda-03-v1-p0-near-frontal-noon",
+    "family": "side-veranda",
+    "split": "train",
+    "fit_family_overlap": true,
+    "visible": 335,
+    "registration": [
+      2695,
+      144,
+      15
+    ],
+    "before": {
+      "outputs": 689,
+      "correct": 214,
+      "correct_id": 13,
+      "own": 28,
+      "own_id": 2,
+      "reference_matched_adjacency": 326,
+      "extras": 475
+    },
+    "filtered": {
+      "confidence": {
+        "outputs": 552,
+        "correct": 156,
+        "correct_id": 13,
+        "own": 21,
+        "own_id": 2,
+        "extras": 396,
+        "reference_matched_adjacency": 213
+      },
+      "support": {
+        "outputs": 552,
+        "correct": 201,
+        "correct_id": 12,
+        "own": 22,
+        "own_id": 2,
+        "extras": 351,
+        "reference_matched_adjacency": 306
+      },
+      "adjacency": {
+        "outputs": 552,
+        "correct": 201,
+        "correct_id": 12,
+        "own": 22,
+        "own_id": 2,
+        "extras": 351,
+        "reference_matched_adjacency": 306
+      },
+      "local_face": {
+        "outputs": 552,
+        "correct": 205,
+        "correct_id": 12,
+        "own": 25,
+        "own_id": 2,
+        "extras": 347,
+        "reference_matched_adjacency": 314
+      }
+    }
+  },
+  {
+    "id": "split-doorway-03-v1-p0-near-frontal-noon",
+    "family": "split-doorway",
+    "split": "validation",
+    "fit_family_overlap": false,
+    "visible": 237,
+    "registration": [
+      7296,
+      147,
+      11
+    ],
+    "before": {
+      "outputs": 472,
+      "correct": 200,
+      "correct_id": 30,
+      "own": 95,
+      "own_id": 13,
+      "reference_matched_adjacency": 293,
+      "extras": 272
+    },
+    "filtered": {
+      "confidence": {
+        "outputs": 378,
+        "correct": 179,
+        "correct_id": 30,
+        "own": 80,
+        "own_id": 13,
+        "extras": 199,
+        "reference_matched_adjacency": 256
+      },
+      "support": {
+        "outputs": 378,
+        "correct": 190,
+        "correct_id": 29,
+        "own": 88,
+        "own_id": 13,
+        "extras": 188,
+        "reference_matched_adjacency": 272
+      },
+      "adjacency": {
+        "outputs": 378,
+        "correct": 190,
+        "correct_id": 29,
+        "own": 89,
+        "own_id": 13,
+        "extras": 188,
+        "reference_matched_adjacency": 272
+      },
+      "local_face": {
+        "outputs": 378,
+        "correct": 190,
+        "correct_id": 29,
+        "own": 88,
+        "own_id": 13,
+        "extras": 188,
+        "reference_matched_adjacency": 272
+      }
+    }
+  },
+  {
+    "id": "stacked-balconies-01-v1-p0-near-frontal-noon",
+    "family": "stacked-balconies",
+    "split": "train",
+    "fit_family_overlap": true,
+    "visible": 239,
+    "registration": [
+      1153,
+      147,
+      18
+    ],
+    "before": {
+      "outputs": 758,
+      "correct": 180,
+      "correct_id": 0,
+      "own": 13,
+      "own_id": 0,
+      "reference_matched_adjacency": 266,
+      "extras": 578
+    },
+    "filtered": {
+      "confidence": {
+        "outputs": 607,
+        "correct": 130,
+        "correct_id": 0,
+        "own": 13,
+        "own_id": 0,
+        "extras": 477,
+        "reference_matched_adjacency": 182
+      },
+      "support": {
+        "outputs": 607,
+        "correct": 158,
+        "correct_id": 0,
+        "own": 13,
+        "own_id": 0,
+        "extras": 449,
+        "reference_matched_adjacency": 232
+      },
+      "adjacency": {
+        "outputs": 607,
+        "correct": 160,
+        "correct_id": 0,
+        "own": 13,
+        "own_id": 0,
+        "extras": 447,
+        "reference_matched_adjacency": 235
+      },
+      "local_face": {
+        "outputs": 607,
+        "correct": 158,
+        "correct_id": 0,
+        "own": 13,
+        "own_id": 0,
+        "extras": 449,
+        "reference_matched_adjacency": 232
+      }
+    }
+  },
+  {
+    "id": "staggered-pavilions-01-v1-p0-near-frontal-noon",
+    "family": "staggered-pavilions",
+    "split": "train",
+    "fit_family_overlap": false,
+    "visible": 390,
+    "registration": [
+      2688,
+      156,
+      15
+    ],
+    "before": {
+      "outputs": 690,
+      "correct": 208,
+      "correct_id": 47,
+      "own": 64,
+      "own_id": 12,
+      "reference_matched_adjacency": 309,
+      "extras": 482
+    },
+    "filtered": {
+      "confidence": {
+        "outputs": 552,
+        "correct": 142,
+        "correct_id": 28,
+        "own": 48,
+        "own_id": 11,
+        "extras": 410,
+        "reference_matched_adjacency": 181
+      },
+      "support": {
+        "outputs": 552,
+        "correct": 192,
+        "correct_id": 47,
+        "own": 63,
+        "own_id": 12,
+        "extras": 360,
+        "reference_matched_adjacency": 293
+      },
+      "adjacency": {
+        "outputs": 552,
+        "correct": 190,
+        "correct_id": 47,
+        "own": 63,
+        "own_id": 12,
+        "extras": 362,
+        "reference_matched_adjacency": 290
+      },
+      "local_face": {
+        "outputs": 552,
+        "correct": 190,
+        "correct_id": 47,
+        "own": 63,
+        "own_id": 12,
+        "extras": 362,
+        "reference_matched_adjacency": 293
+      }
+    }
+  },
+  {
+    "id": "staggered-windows-01-v1-p0-near-frontal-noon",
+    "family": "staggered-windows",
+    "split": "train",
+    "fit_family_overlap": true,
+    "visible": 187,
+    "registration": [
+      2695,
+      143,
+      15
+    ],
+    "before": {
+      "outputs": 394,
+      "correct": 122,
+      "correct_id": 46,
+      "own": 39,
+      "own_id": 15,
+      "reference_matched_adjacency": 186,
+      "extras": 272
+    },
+    "filtered": {
+      "confidence": {
+        "outputs": 316,
+        "correct": 105,
+        "correct_id": 41,
+        "own": 38,
+        "own_id": 14,
+        "extras": 211,
+        "reference_matched_adjacency": 148
+      },
+      "support": {
+        "outputs": 316,
+        "correct": 119,
+        "correct_id": 45,
+        "own": 39,
+        "own_id": 15,
+        "extras": 197,
+        "reference_matched_adjacency": 181
+      },
+      "adjacency": {
+        "outputs": 316,
+        "correct": 119,
+        "correct_id": 45,
+        "own": 39,
+        "own_id": 15,
+        "extras": 197,
+        "reference_matched_adjacency": 181
+      },
+      "local_face": {
+        "outputs": 316,
+        "correct": 119,
+        "correct_id": 45,
+        "own": 39,
+        "own_id": 15,
+        "extras": 197,
+        "reference_matched_adjacency": 181
+      }
+    }
+  },
+  {
+    "id": "staggered-windows-03-v1-p0-near-frontal-noon",
+    "family": "staggered-windows",
+    "split": "train",
+    "fit_family_overlap": true,
+    "visible": 258,
+    "registration": [
+      2705,
+      153,
+      16
+    ],
+    "before": {
+      "outputs": 434,
+      "correct": 165,
+      "correct_id": 52,
+      "own": 27,
+      "own_id": 11,
+      "reference_matched_adjacency": 271,
+      "extras": 269
+    },
+    "filtered": {
+      "confidence": {
+        "outputs": 348,
+        "correct": 122,
+        "correct_id": 49,
+        "own": 15,
+        "own_id": 11,
+        "extras": 226,
+        "reference_matched_adjacency": 188
+      },
+      "support": {
+        "outputs": 348,
+        "correct": 134,
+        "correct_id": 35,
+        "own": 24,
+        "own_id": 9,
+        "extras": 214,
+        "reference_matched_adjacency": 216
+      },
+      "adjacency": {
+        "outputs": 348,
+        "correct": 139,
+        "correct_id": 39,
+        "own": 24,
+        "own_id": 9,
+        "extras": 209,
+        "reference_matched_adjacency": 227
+      },
+      "local_face": {
+        "outputs": 348,
+        "correct": 133,
+        "correct_id": 33,
+        "own": 24,
+        "own_id": 9,
+        "extras": 215,
+        "reference_matched_adjacency": 211
+      }
+    }
+  },
+  {
+    "id": "tall-core-low-wings-01-v1-p0-near-frontal-noon",
+    "family": "tall-core-low-wings",
+    "split": "train",
+    "fit_family_overlap": true,
+    "visible": 227,
+    "registration": [
+      1158,
+      159,
+      17
+    ],
+    "before": {
+      "outputs": 398,
+      "correct": 147,
+      "correct_id": 102,
+      "own": 48,
+      "own_id": 29,
+      "reference_matched_adjacency": 198,
+      "extras": 251
+    },
+    "filtered": {
+      "confidence": {
+        "outputs": 319,
+        "correct": 145,
+        "correct_id": 102,
+        "own": 47,
+        "own_id": 29,
+        "extras": 174,
+        "reference_matched_adjacency": 194
+      },
+      "support": {
+        "outputs": 319,
+        "correct": 133,
+        "correct_id": 95,
+        "own": 38,
+        "own_id": 25,
+        "extras": 186,
+        "reference_matched_adjacency": 171
+      },
+      "adjacency": {
+        "outputs": 319,
+        "correct": 134,
+        "correct_id": 94,
+        "own": 40,
+        "own_id": 26,
+        "extras": 185,
+        "reference_matched_adjacency": 177
+      },
+      "local_face": {
+        "outputs": 319,
+        "correct": 130,
+        "correct_id": 92,
+        "own": 38,
+        "own_id": 26,
+        "extras": 189,
+        "reference_matched_adjacency": 172
+      }
+    }
+  },
+  {
+    "id": "yard-and-gateway-03-v1-p0-near-frontal-noon",
+    "family": "yard-and-gateway",
+    "split": "train",
+    "fit_family_overlap": true,
+    "visible": 311,
+    "registration": [
+      7295,
+      151,
+      5
+    ],
+    "before": {
+      "outputs": 789,
+      "correct": 150,
+      "correct_id": 5,
+      "own": 16,
+      "own_id": 3,
+      "reference_matched_adjacency": 197,
+      "extras": 639
+    },
+    "filtered": {
+      "confidence": {
+        "outputs": 632,
+        "correct": 115,
+        "correct_id": 3,
+        "own": 9,
+        "own_id": 2,
+        "extras": 517,
+        "reference_matched_adjacency": 137
+      },
+      "support": {
+        "outputs": 632,
+        "correct": 137,
+        "correct_id": 3,
+        "own": 13,
+        "own_id": 1,
+        "extras": 495,
+        "reference_matched_adjacency": 184
+      },
+      "adjacency": {
+        "outputs": 632,
+        "correct": 138,
+        "correct_id": 3,
+        "own": 13,
+        "own_id": 1,
+        "extras": 494,
+        "reference_matched_adjacency": 187
+      },
+      "local_face": {
+        "outputs": 632,
+        "correct": 137,
+        "correct_id": 4,
+        "own": 13,
+        "own_id": 2,
+        "extras": 495,
+        "reference_matched_adjacency": 183
+      }
+    }
+  }
+]
