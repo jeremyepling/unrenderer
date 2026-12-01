@@ -6,7 +6,7 @@
   "baseline_checkpoint_sha256": "be56fc5b7698c44c0f3e5329cb382dc513f45aa1ae8be92c106bfdb1a9709810",
   "source_checkpoint_sha256": "64794783a96493ebab27b5a8f170bc9615778e5cdd2b9c92ac099f6da2578c54",
   "filter_code_sha256": "dfe2d63850199b4ab90d80fe1ecb01b60d2dd4085d1cb98b2ca3f9e7f0f780d2",
-  "scorer_code_sha256": "065d329dd9fd9921568901826541f8a51fde2831ff84bcbb62566b5950cd1e5f",
+  "scorer_code_sha256": "1e2a423e9a5c0ef03d3bf5ba8363250442ff7cd3a485a6af8941ed379ec2ea62",
   "fit_manifest_sha256": "e9a61164ddc1024ca535bfb65849b75fe7f6fe95353e6db813e5dfd693986c75",
   "frame_count": 36,
   "fit_family_count": 24,
@@ -15,7 +15,7 @@
   "fit_family_disjoint_frames": 11,
   "registration_policy": "Every baseline and filtered output is scored under the saved wide_multiplier registration for that frame. No selector is re-registered. Filtered builds must be strict coordinate subsets with unchanged per-block metadata.",
   "output_policy": "Each filter retains exactly ceil(0.80 * natural wide_multiplier output count) coordinates per frame.",
-  "elapsed_label_scoring_seconds": 13.694097400002647,
+  "elapsed_label_scoring_seconds": 8.503240899997763,
   "groups": {
     "all": {
       "frames": 36,
@@ -808,7 +808,7 @@
       }
     }
   },
-  "full_scores_sha256": "3bbc6084945d771d02544cd063849a711f90eeca94242d087f857db2d2b51cf8",
+  "full_scores_sha256": "65ff2780765fc13028059fe331420c9466a53310d16e2dad50864c8953d230f8",
   "source": {
     "complete": true,
     "smoke_prefix": null,
@@ -879,5 +879,15 @@
       "builder": "22ba43df80c0d387bd0450257d966f1cbb39aec5a500badae6b2b4ad9d016412"
     },
     "replays_verified": 36
-  }
+  },
+  "command": "C:\\code\\minecraft\\minecraft-image-reconstruction\\runs\\front100-pretrained-pilot\\depth\\venv\\Scripts\\python.exe C:\\code\\minecraft\\unrenderer-worktrees\\product-neighbor-filter\\experiments\\product-neighbor-filter\\score_filter.py --root D:\\MinecraftDatasets\\visible-block-training-v1 --out C:\\code\\minecraft\\unrenderer\\runs\\product-neighbor-filter-36",
+  "python_executable": "C:\\code\\minecraft\\minecraft-image-reconstruction\\runs\\front100-pretrained-pilot\\depth\\venv\\Scripts\\python.exe",
+  "dataset_root": "D:\\MinecraftDatasets\\visible-block-training-v1",
+  "wide_multiplier_checkpoint_sha256": "64794783a96493ebab27b5a8f170bc9615778e5cdd2b9c92ac099f6da2578c54",
+  "native_rgb_reference_checkpoint_sha256": "be56fc5b7698c44c0f3e5329cb382dc513f45aa1ae8be92c106bfdb1a9709810",
+  "affine_calibration_sha256": "83df5b031a6940fbada27cf967ee63170b94f710977cdb665e1ca99d71981c33",
+  "chart_cache_receipt_sha256": "5000cca5489fc603881a89536403105fc8bbefde37f26cf569a722bc7db57bb4",
+  "filter_run_seconds": 2.113019600044936,
+  "source_generation_seconds": 19.07793110003695,
+  "source_device": "cpu"
 }
