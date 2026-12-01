@@ -1,0 +1,334 @@
+{
+  "audit_sha256": "e753ce6b917147194efd7b6c93229e569baa4ae4ef3c32934850f37baa4d000f",
+  "atlas": {
+    "metadata_sha256": "f33529ac90984827e82bf8720d8bd122e11f1386fb6c49a70379437a3c4c54a2",
+    "png_sha256": "49b477fbfe5f2171c2529e3ffe1722f09fee5a094de2b6b99831512b8601c950"
+  },
+  "panels": {
+    "development": {
+      "manifest_sha256": "9675952400e72361f7d10cf5732316dcf13dc6f60151903f5413aa78844cc69e",
+      "source_sha256": "21eebd28e59689e473fa6b0320b0b9c20c2ee706c351c567bdc8548dfb24fccf",
+      "grading_sha256": "263f47fbcbe4b7245b290e4364f49e0610cf1a2c50c7e5fa20669f6003f8fbfb",
+      "scopes": {
+        "coordinate": {
+          "positions": 1957,
+          "learned_exact_id": 324,
+          "atlas_exact_id": 58,
+          "atlas_truth_in_top_set": 64,
+          "atlas_winner_same_sprite_set": 64
+        },
+        "winning_patch": {
+          "positions": 163,
+          "learned_exact_id": 28,
+          "atlas_exact_id": 0,
+          "atlas_truth_in_top_set": 2,
+          "atlas_winner_same_sprite_set": 2
+        },
+        "verified_crop": {
+          "positions": 124,
+          "learned_exact_id": 28,
+          "atlas_exact_id": 0,
+          "atlas_truth_in_top_set": 0,
+          "atlas_winner_same_sprite_set": 0
+        },
+        "winning_patch_and_crop": {
+          "positions": 55,
+          "learned_exact_id": 6,
+          "atlas_exact_id": 0,
+          "atlas_truth_in_top_set": 0,
+          "atlas_winner_same_sprite_set": 0
+        }
+      },
+      "examples": {
+        "winning_patch": [
+          {
+            "frame": "screen-wall-07-v0-p0-near-frontal-afternoon",
+            "xyz": [
+              4996,
+              149,
+              6
+            ],
+            "truth": "minecraft:light_gray_concrete",
+            "atlas": "minecraft:observer",
+            "learned": "minecraft:tuff",
+            "tied_ids": 1,
+            "same_block_crop_fractions": [],
+            "atlas_winner_candidate_sprite_alpha": {
+              "minecraft:block/observer_back": 1.0,
+              "minecraft:block/observer_back_on": 1.0,
+              "minecraft:block/observer_front": 1.0,
+              "minecraft:block/observer_side": 1.0,
+              "minecraft:block/observer_top": 1.0
+            }
+          },
+          {
+            "frame": "screen-wall-07-v0-p0-near-frontal-afternoon",
+            "xyz": [
+              5000,
+              149,
+              6
+            ],
+            "truth": "minecraft:light_gray_concrete",
+            "atlas": "minecraft:observer",
+            "learned": "minecraft:tuff",
+            "tied_ids": 1,
+            "same_block_crop_fractions": [],
+            "atlas_winner_candidate_sprite_alpha": {
+              "minecraft:block/observer_back": 1.0,
+              "minecraft:block/observer_back_on": 1.0,
+              "minecraft:block/observer_front": 1.0,
+              "minecraft:block/observer_side": 1.0,
+              "minecraft:block/observer_top": 1.0
+            }
+          },
+          {
+            "frame": "screen-wall-07-v0-p0-near-frontal-afternoon",
+            "xyz": [
+              5000,
+              148,
+              6
+            ],
+            "truth": "minecraft:light_gray_concrete",
+            "atlas": "minecraft:observer",
+            "learned": "minecraft:tuff",
+            "tied_ids": 1,
+            "same_block_crop_fractions": [],
+            "atlas_winner_candidate_sprite_alpha": {
+              "minecraft:block/observer_back": 1.0,
+              "minecraft:block/observer_back_on": 1.0,
+              "minecraft:block/observer_front": 1.0,
+              "minecraft:block/observer_side": 1.0,
+              "minecraft:block/observer_top": 1.0
+            }
+          }
+        ],
+        "winning_patch_and_crop": [
+          {
+            "frame": "screen-wall-07-v0-p0-near-frontal-afternoon",
+            "xyz": [
+              5000,
+              145,
+              16
+            ],
+            "truth": "minecraft:blue_concrete",
+            "atlas": "minecraft:blue_carpet",
+            "learned": "minecraft:blue_concrete",
+            "tied_ids": 4,
+            "same_block_crop_fractions": [
+              0.525
+            ],
+            "atlas_winner_candidate_sprite_alpha": {
+              "minecraft:block/blue_wool": 1.0
+            }
+          },
+          {
+            "frame": "zigzag-wall-07-v0-p0-near-frontal-afternoon",
+            "xyz": [
+              389,
+              154,
+              12
+            ],
+            "truth": "minecraft:deepslate_tiles",
+            "atlas": "minecraft:cauldron",
+            "learned": "minecraft:deepslate_tiles",
+            "tied_ids": 5,
+            "same_block_crop_fractions": [
+              1.0
+            ],
+            "atlas_winner_candidate_sprite_alpha": {
+              "minecraft:block/cauldron_bottom": 0.328125,
+              "minecraft:block/cauldron_inner": 1.0,
+              "minecraft:block/cauldron_side": 1.0,
+              "minecraft:block/cauldron_top": 0.609375
+            }
+          },
+          {
+            "frame": "zigzag-wall-07-v0-p0-near-frontal-afternoon",
+            "xyz": [
+              394,
+              152,
+              17
+            ],
+            "truth": "minecraft:polished_deepslate",
+            "atlas": "minecraft:beetroots",
+            "learned": "minecraft:deepslate_tiles",
+            "tied_ids": 47,
+            "same_block_crop_fractions": [
+              1.0
+            ],
+            "atlas_winner_candidate_sprite_alpha": {
+              "minecraft:block/beetroots_stage0": 0.05859375,
+              "minecraft:block/beetroots_stage1": 0.1171875,
+              "minecraft:block/beetroots_stage2": 0.34375,
+              "minecraft:block/beetroots_stage3": 0.453125
+            }
+          }
+        ]
+      }
+    },
+    "secondary": {
+      "manifest_sha256": "e413583f535ea2d907784b5e52d40a354c2876486d2cfc51e8f57fc3439e459d",
+      "source_sha256": "ee922a584c360bdf52537a1c450d0195f666bf58558bfda9ef2a949f8fcbeb2e",
+      "grading_sha256": "43d14ff09d17b781e8e9d85541d448d8b71585620d1a04735467c681b3af9997",
+      "scopes": {
+        "coordinate": {
+          "positions": 1963,
+          "learned_exact_id": 295,
+          "atlas_exact_id": 22,
+          "atlas_truth_in_top_set": 26,
+          "atlas_winner_same_sprite_set": 26
+        },
+        "winning_patch": {
+          "positions": 298,
+          "learned_exact_id": 56,
+          "atlas_exact_id": 6,
+          "atlas_truth_in_top_set": 6,
+          "atlas_winner_same_sprite_set": 6
+        },
+        "verified_crop": {
+          "positions": 170,
+          "learned_exact_id": 33,
+          "atlas_exact_id": 4,
+          "atlas_truth_in_top_set": 4,
+          "atlas_winner_same_sprite_set": 4
+        },
+        "winning_patch_and_crop": {
+          "positions": 95,
+          "learned_exact_id": 19,
+          "atlas_exact_id": 2,
+          "atlas_truth_in_top_set": 2,
+          "atlas_winner_same_sprite_set": 2
+        }
+      },
+      "examples": {
+        "winning_patch": [
+          {
+            "frame": "split-doorway-07-v0-p0-near-frontal-afternoon",
+            "xyz": [
+              6539,
+              149,
+              10
+            ],
+            "truth": "minecraft:tuff_bricks",
+            "atlas": "minecraft:chiseled_tuff_bricks",
+            "learned": "minecraft:tuff",
+            "tied_ids": 1,
+            "same_block_crop_fractions": [
+              0.3018867924528302
+            ],
+            "atlas_winner_candidate_sprite_alpha": {
+              "minecraft:block/chiseled_tuff_bricks": 1.0,
+              "minecraft:block/chiseled_tuff_bricks_top": 1.0
+            }
+          },
+          {
+            "frame": "split-doorway-07-v0-p0-near-frontal-afternoon",
+            "xyz": [
+              6540,
+              149,
+              10
+            ],
+            "truth": "minecraft:tuff_bricks",
+            "atlas": "minecraft:pink_petals",
+            "learned": "minecraft:tuff",
+            "tied_ids": 3,
+            "same_block_crop_fractions": [
+              0.20689655172413793
+            ],
+            "atlas_winner_candidate_sprite_alpha": {
+              "minecraft:block/pink_petals": 0.40234375,
+              "minecraft:block/pink_petals_stem": 0.01171875
+            }
+          },
+          {
+            "frame": "split-doorway-07-v0-p0-near-frontal-afternoon",
+            "xyz": [
+              6540,
+              148,
+              10
+            ],
+            "truth": "minecraft:tuff_bricks",
+            "atlas": "minecraft:observer",
+            "learned": "minecraft:tuff",
+            "tied_ids": 1,
+            "same_block_crop_fractions": [
+              0.3684210526315789
+            ],
+            "atlas_winner_candidate_sprite_alpha": {
+              "minecraft:block/observer_back": 1.0,
+              "minecraft:block/observer_back_on": 1.0,
+              "minecraft:block/observer_front": 1.0,
+              "minecraft:block/observer_side": 1.0,
+              "minecraft:block/observer_top": 1.0
+            }
+          }
+        ],
+        "winning_patch_and_crop": [
+          {
+            "frame": "split-doorway-07-v0-p0-near-frontal-afternoon",
+            "xyz": [
+              6538,
+              148,
+              10
+            ],
+            "truth": "minecraft:tuff_bricks",
+            "atlas": "minecraft:beetroots",
+            "learned": "minecraft:tuff",
+            "tied_ids": 6,
+            "same_block_crop_fractions": [
+              0.8235294117647058
+            ],
+            "atlas_winner_candidate_sprite_alpha": {
+              "minecraft:block/beetroots_stage0": 0.05859375,
+              "minecraft:block/beetroots_stage1": 0.1171875,
+              "minecraft:block/beetroots_stage2": 0.34375,
+              "minecraft:block/beetroots_stage3": 0.453125
+            }
+          },
+          {
+            "frame": "split-doorway-07-v0-p0-near-frontal-afternoon",
+            "xyz": [
+              6539,
+              148,
+              10
+            ],
+            "truth": "minecraft:tuff_bricks",
+            "atlas": "minecraft:big_dripleaf",
+            "learned": "minecraft:tuff",
+            "tied_ids": 46,
+            "same_block_crop_fractions": [
+              0.8541666666666666
+            ],
+            "atlas_winner_candidate_sprite_alpha": {
+              "minecraft:block/big_dripleaf_side": 0.01171875,
+              "minecraft:block/big_dripleaf_stem": 0.328125,
+              "minecraft:block/big_dripleaf_tip": 0.15625,
+              "minecraft:block/big_dripleaf_top": 0.90625
+            }
+          },
+          {
+            "frame": "split-doorway-07-v0-p0-near-frontal-afternoon",
+            "xyz": [
+              6538,
+              147,
+              10
+            ],
+            "truth": "minecraft:tuff_bricks",
+            "atlas": "minecraft:beetroots",
+            "learned": "minecraft:tuff",
+            "tied_ids": 55,
+            "same_block_crop_fractions": [
+              1.0
+            ],
+            "atlas_winner_candidate_sprite_alpha": {
+              "minecraft:block/beetroots_stage0": 0.05859375,
+              "minecraft:block/beetroots_stage1": 0.1171875,
+              "minecraft:block/beetroots_stage2": 0.34375,
+              "minecraft:block/beetroots_stage3": 0.453125
+            }
+          }
+        ]
+      }
+    }
+  }
+}
