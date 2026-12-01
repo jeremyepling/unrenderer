@@ -1,0 +1,653 @@
+{
+  "run_id": "product-camera-texture-36",
+  "cohort_sha256": "3876be2ee915c9eb4f6a4cab25261be0d8b8aaa80d6b6f2582ed2940ad3b80f5",
+  "panel_sha256": "b4215818351ba4409f8f440ef33215f5a040a6156d3f43a022108f125a45f82e",
+  "cache_receipt_sha256": "5000cca5489fc603881a89536403105fc8bbefde37f26cf569a722bc7db57bb4",
+  "checkpoint_sha256": "64794783a96493ebab27b5a8f170bc9615778e5cdd2b9c92ac099f6da2578c54",
+  "native_rgb_checkpoint_sha256": "be56fc5b7698c44c0f3e5329cb382dc513f45aa1ae8be92c106bfdb1a9709810",
+  "affine_calibration_sha256": "83df5b031a6940fbada27cf967ee63170b94f710977cdb665e1ca99d71981c33",
+  "fit_manifest_sha256": "e9a61164ddc1024ca535bfb65849b75fe7f6fe95353e6db813e5dfd693986c75",
+  "fit_families": 24,
+  "frame_overlap": 0,
+  "family_overlap": 18,
+  "frame_counts": {
+    "all": 36,
+    "train": 30,
+    "validation": 6,
+    "fit_family_seen": 25,
+    "fit_family_disjoint": 11
+  },
+  "source_generation_seconds": 35.97257309994893,
+  "scoring_seconds": 42.94283890002407,
+  "device": "cpu",
+  "torch": "2.11.0+cu128",
+  "registration_policy": "Natural metrics use one independently overlap-maximizing integer translation per complete build. Camera common-shift rows use the affine arm translation. Photographed owner requires winning sampled patch owner at exact registered coordinate. Equal output count uses native-scale support then material confidence ranking for camera arms; native RGB uses all saved outputs and is shown only under its own registration.",
+  "arms": {
+    "ordinary": {
+      "wide_affine": {
+        "correct": 6048,
+        "missing": 4039,
+        "extras": 20190,
+        "correct_id": 1352,
+        "own": 1141,
+        "own_id": 318,
+        "visible": 10087,
+        "outputs": 26238,
+        "placement_f1": 0.3329938059187887,
+        "typed_f1": 0.07443909153475568
+      },
+      "wide_ruler": {
+        "correct": 5859,
+        "missing": 4228,
+        "extras": 16126,
+        "correct_id": 1321,
+        "own": 1317,
+        "own_id": 371,
+        "visible": 10087,
+        "outputs": 21985,
+        "placement_f1": 0.36536542778747816,
+        "typed_f1": 0.08237715140932901
+      },
+      "wide_multiplier": {
+        "correct": 6234,
+        "missing": 3853,
+        "extras": 16634,
+        "correct_id": 1399,
+        "own": 1498,
+        "own_id": 409,
+        "visible": 10087,
+        "outputs": 22868,
+        "placement_f1": 0.3783340919435594,
+        "typed_f1": 0.08490365650128964
+      }
+    },
+    "equal_output_count": {
+      "wide_affine": {
+        "correct": 5458,
+        "missing": 4629,
+        "extras": 15893,
+        "correct_id": 1244,
+        "own": 1078,
+        "own_id": 307,
+        "visible": 10087,
+        "outputs": 21351,
+        "placement_f1": 0.34722310579553406,
+        "typed_f1": 0.07913989439531777
+      },
+      "wide_ruler": {
+        "correct": 5784,
+        "missing": 4303,
+        "extras": 15567,
+        "correct_id": 1307,
+        "own": 1297,
+        "own_id": 366,
+        "visible": 10087,
+        "outputs": 21351,
+        "placement_f1": 0.3679623385711559,
+        "typed_f1": 0.08314778293784592
+      },
+      "wide_multiplier": {
+        "correct": 6087,
+        "missing": 4000,
+        "extras": 15264,
+        "correct_id": 1386,
+        "own": 1454,
+        "own_id": 406,
+        "visible": 10087,
+        "outputs": 21351,
+        "placement_f1": 0.38723837394236277,
+        "typed_f1": 0.08817354793561931
+      }
+    },
+    "affine_shift": {
+      "wide_affine": {
+        "correct": 6048,
+        "missing": 4039,
+        "extras": 20190,
+        "correct_id": 1352,
+        "own": 1141,
+        "own_id": 318,
+        "visible": 10087,
+        "outputs": 26238,
+        "placement_f1": 0.3329938059187887,
+        "typed_f1": 0.07443909153475568
+      },
+      "wide_ruler": {
+        "correct": 4763,
+        "missing": 5324,
+        "extras": 17222,
+        "correct_id": 1071,
+        "own": 747,
+        "own_id": 236,
+        "visible": 10087,
+        "outputs": 21985,
+        "placement_f1": 0.29701920678473437,
+        "typed_f1": 0.06678722873534547
+      },
+      "wide_multiplier": {
+        "correct": 5170,
+        "missing": 4917,
+        "extras": 17698,
+        "correct_id": 1159,
+        "own": 787,
+        "own_id": 232,
+        "visible": 10087,
+        "outputs": 22868,
+        "placement_f1": 0.3137611895008345,
+        "typed_f1": 0.07033834016082537
+      }
+    },
+    "equal_output_affine_shift": {
+      "wide_affine": {
+        "correct": 5458,
+        "missing": 4629,
+        "extras": 15893,
+        "correct_id": 1244,
+        "own": 1078,
+        "own_id": 307,
+        "visible": 10087,
+        "outputs": 21351,
+        "placement_f1": 0.34722310579553406,
+        "typed_f1": 0.07913989439531777
+      },
+      "wide_ruler": {
+        "correct": 4688,
+        "missing": 5399,
+        "extras": 16663,
+        "correct_id": 1058,
+        "own": 728,
+        "own_id": 231,
+        "visible": 10087,
+        "outputs": 21351,
+        "placement_f1": 0.2982378013868567,
+        "typed_f1": 0.0673070806030918
+      },
+      "wide_multiplier": {
+        "correct": 5033,
+        "missing": 5054,
+        "extras": 16318,
+        "correct_id": 1143,
+        "own": 769,
+        "own_id": 229,
+        "visible": 10087,
+        "outputs": 21351,
+        "placement_f1": 0.3201857624530823,
+        "typed_f1": 0.07271454927158216
+      }
+    },
+    "native_rgb_ordinary": {
+      "correct": 3154,
+      "missing": 6933,
+      "extras": 16465,
+      "correct_id": 548,
+      "own": 122,
+      "own_id": 40,
+      "visible": 10087,
+      "outputs": 19619,
+      "placement_f1": 0.21234767387059852,
+      "typed_f1": 0.03689490338652124
+    }
+  },
+  "by_group": {
+    "all": {
+      "frame_count": 36,
+      "families": 26,
+      "camera_ordinary": {
+        "wide_affine": {
+          "correct": 6048,
+          "missing": 4039,
+          "extras": 20190,
+          "correct_id": 1352,
+          "own": 1141,
+          "own_id": 318,
+          "visible": 10087,
+          "outputs": 26238,
+          "placement_f1": 0.3329938059187887,
+          "typed_f1": 0.07443909153475568
+        },
+        "wide_ruler": {
+          "correct": 5859,
+          "missing": 4228,
+          "extras": 16126,
+          "correct_id": 1321,
+          "own": 1317,
+          "own_id": 371,
+          "visible": 10087,
+          "outputs": 21985,
+          "placement_f1": 0.36536542778747816,
+          "typed_f1": 0.08237715140932901
+        },
+        "wide_multiplier": {
+          "correct": 6234,
+          "missing": 3853,
+          "extras": 16634,
+          "correct_id": 1399,
+          "own": 1498,
+          "own_id": 409,
+          "visible": 10087,
+          "outputs": 22868,
+          "placement_f1": 0.3783340919435594,
+          "typed_f1": 0.08490365650128964
+        }
+      },
+      "camera_equal_output": {
+        "wide_affine": {
+          "correct": 5458,
+          "missing": 4629,
+          "extras": 15893,
+          "correct_id": 1244,
+          "own": 1078,
+          "own_id": 307,
+          "visible": 10087,
+          "outputs": 21351,
+          "placement_f1": 0.34722310579553406,
+          "typed_f1": 0.07913989439531777
+        },
+        "wide_ruler": {
+          "correct": 5784,
+          "missing": 4303,
+          "extras": 15567,
+          "correct_id": 1307,
+          "own": 1297,
+          "own_id": 366,
+          "visible": 10087,
+          "outputs": 21351,
+          "placement_f1": 0.3679623385711559,
+          "typed_f1": 0.08314778293784592
+        },
+        "wide_multiplier": {
+          "correct": 6087,
+          "missing": 4000,
+          "extras": 15264,
+          "correct_id": 1386,
+          "own": 1454,
+          "own_id": 406,
+          "visible": 10087,
+          "outputs": 21351,
+          "placement_f1": 0.38723837394236277,
+          "typed_f1": 0.08817354793561931
+        }
+      },
+      "native_rgb_ordinary": {
+        "correct": 3154,
+        "missing": 6933,
+        "extras": 16465,
+        "correct_id": 548,
+        "own": 122,
+        "own_id": 40,
+        "visible": 10087,
+        "outputs": 19619,
+        "placement_f1": 0.21234767387059852,
+        "typed_f1": 0.03689490338652124
+      }
+    },
+    "train": {
+      "frame_count": 30,
+      "families": 21,
+      "camera_ordinary": {
+        "wide_affine": {
+          "correct": 4844,
+          "missing": 3316,
+          "extras": 17507,
+          "correct_id": 1118,
+          "own": 871,
+          "own_id": 258,
+          "visible": 8160,
+          "outputs": 22351,
+          "placement_f1": 0.31752482711153357,
+          "typed_f1": 0.07328504473796335
+        },
+        "wide_ruler": {
+          "correct": 4758,
+          "missing": 3402,
+          "extras": 13972,
+          "correct_id": 1057,
+          "own": 1033,
+          "own_id": 312,
+          "visible": 8160,
+          "outputs": 18730,
+          "placement_f1": 0.3538862030494608,
+          "typed_f1": 0.07861658609148382
+        },
+        "wide_multiplier": {
+          "correct": 5017,
+          "missing": 3143,
+          "extras": 14414,
+          "correct_id": 1137,
+          "own": 1180,
+          "own_id": 345,
+          "visible": 8160,
+          "outputs": 19431,
+          "placement_f1": 0.3636693124569606,
+          "typed_f1": 0.08241817984125258
+        }
+      },
+      "camera_equal_output": {
+        "wide_affine": {
+          "correct": 4374,
+          "missing": 3786,
+          "extras": 13740,
+          "correct_id": 1016,
+          "own": 818,
+          "own_id": 247,
+          "visible": 8160,
+          "outputs": 18114,
+          "placement_f1": 0.3329527289335465,
+          "typed_f1": 0.07733881403669027
+        },
+        "wide_ruler": {
+          "correct": 4687,
+          "missing": 3473,
+          "extras": 13427,
+          "correct_id": 1043,
+          "own": 1014,
+          "own_id": 307,
+          "visible": 8160,
+          "outputs": 18114,
+          "placement_f1": 0.356778564360204,
+          "typed_f1": 0.07939407779553932
+        },
+        "wide_multiplier": {
+          "correct": 4890,
+          "missing": 3270,
+          "extras": 13224,
+          "correct_id": 1125,
+          "own": 1142,
+          "own_id": 342,
+          "visible": 8160,
+          "outputs": 18114,
+          "placement_f1": 0.3722311029915506,
+          "typed_f1": 0.08563598995204384
+        }
+      },
+      "native_rgb_ordinary": {
+        "correct": 2691,
+        "missing": 5469,
+        "extras": 14046,
+        "correct_id": 507,
+        "own": 110,
+        "own_id": 37,
+        "visible": 8160,
+        "outputs": 16737,
+        "placement_f1": 0.21617062296662248,
+        "typed_f1": 0.04072779852994337
+      }
+    },
+    "validation": {
+      "frame_count": 6,
+      "families": 5,
+      "camera_ordinary": {
+        "wide_affine": {
+          "correct": 1204,
+          "missing": 723,
+          "extras": 2683,
+          "correct_id": 234,
+          "own": 270,
+          "own_id": 60,
+          "visible": 1927,
+          "outputs": 3887,
+          "placement_f1": 0.41417268661850704,
+          "typed_f1": 0.0804953560371517
+        },
+        "wide_ruler": {
+          "correct": 1101,
+          "missing": 826,
+          "extras": 2154,
+          "correct_id": 264,
+          "own": 284,
+          "own_id": 59,
+          "visible": 1927,
+          "outputs": 3255,
+          "placement_f1": 0.4249324585102277,
+          "typed_f1": 0.10189116171362408
+        },
+        "wide_multiplier": {
+          "correct": 1217,
+          "missing": 710,
+          "extras": 2220,
+          "correct_id": 262,
+          "own": 318,
+          "own_id": 64,
+          "visible": 1927,
+          "outputs": 3437,
+          "placement_f1": 0.45376584638329603,
+          "typed_f1": 0.0976882923191648
+        }
+      },
+      "camera_equal_output": {
+        "wide_affine": {
+          "correct": 1084,
+          "missing": 843,
+          "extras": 2153,
+          "correct_id": 228,
+          "own": 260,
+          "own_id": 60,
+          "visible": 1927,
+          "outputs": 3237,
+          "placement_f1": 0.4198295894655306,
+          "typed_f1": 0.08830364058869093
+        },
+        "wide_ruler": {
+          "correct": 1097,
+          "missing": 830,
+          "extras": 2140,
+          "correct_id": 264,
+          "own": 283,
+          "own_id": 59,
+          "visible": 1927,
+          "outputs": 3237,
+          "placement_f1": 0.42486444616576297,
+          "typed_f1": 0.10224632068164213
+        },
+        "wide_multiplier": {
+          "correct": 1197,
+          "missing": 730,
+          "extras": 2040,
+          "correct_id": 261,
+          "own": 312,
+          "own_id": 64,
+          "visible": 1927,
+          "outputs": 3237,
+          "placement_f1": 0.4635941130906274,
+          "typed_f1": 0.1010844306738962
+        }
+      },
+      "native_rgb_ordinary": {
+        "correct": 463,
+        "missing": 1464,
+        "extras": 2419,
+        "correct_id": 41,
+        "own": 12,
+        "own_id": 3,
+        "visible": 1927,
+        "outputs": 2882,
+        "placement_f1": 0.19255562487003536,
+        "typed_f1": 0.017051362029527967
+      }
+    },
+    "fit_family_seen": {
+      "frame_count": 25,
+      "families": 18,
+      "camera_ordinary": {
+        "wide_affine": {
+          "correct": 4110,
+          "missing": 2584,
+          "extras": 14147,
+          "correct_id": 1035,
+          "own": 767,
+          "own_id": 242,
+          "visible": 6694,
+          "outputs": 18257,
+          "placement_f1": 0.3294457135986534,
+          "typed_f1": 0.08296260670914993
+        },
+        "wide_ruler": {
+          "correct": 4085,
+          "missing": 2609,
+          "extras": 11621,
+          "correct_id": 966,
+          "own": 927,
+          "own_id": 296,
+          "visible": 6694,
+          "outputs": 15706,
+          "placement_f1": 0.36473214285714284,
+          "typed_f1": 0.08625
+        },
+        "wide_multiplier": {
+          "correct": 4259,
+          "missing": 2435,
+          "extras": 11921,
+          "correct_id": 1027,
+          "own": 974,
+          "own_id": 320,
+          "visible": 6694,
+          "outputs": 16180,
+          "placement_f1": 0.37238786395033663,
+          "typed_f1": 0.08979627524700533
+        }
+      },
+      "camera_equal_output": {
+        "wide_affine": {
+          "correct": 3749,
+          "missing": 2945,
+          "extras": 11468,
+          "correct_id": 943,
+          "own": 734,
+          "own_id": 233,
+          "visible": 6694,
+          "outputs": 15217,
+          "placement_f1": 0.34220254666605815,
+          "typed_f1": 0.08607548719821094
+        },
+        "wide_ruler": {
+          "correct": 4018,
+          "missing": 2676,
+          "extras": 11199,
+          "correct_id": 953,
+          "own": 908,
+          "own_id": 291,
+          "visible": 6694,
+          "outputs": 15217,
+          "placement_f1": 0.3667564237141162,
+          "typed_f1": 0.086988270731596
+        },
+        "wide_multiplier": {
+          "correct": 4160,
+          "missing": 2534,
+          "extras": 11057,
+          "correct_id": 1017,
+          "own": 951,
+          "own_id": 317,
+          "visible": 6694,
+          "outputs": 15217,
+          "placement_f1": 0.379717949888184,
+          "typed_f1": 0.09283008534526037
+        }
+      },
+      "native_rgb_ordinary": {
+        "correct": 2210,
+        "missing": 4484,
+        "extras": 11609,
+        "correct_id": 476,
+        "own": 106,
+        "own_id": 37,
+        "visible": 6694,
+        "outputs": 13819,
+        "placement_f1": 0.21547311461024715,
+        "typed_f1": 0.04640959391605323
+      }
+    },
+    "fit_family_disjoint": {
+      "frame_count": 11,
+      "families": 8,
+      "camera_ordinary": {
+        "wide_affine": {
+          "correct": 1938,
+          "missing": 1455,
+          "extras": 6043,
+          "correct_id": 317,
+          "own": 374,
+          "own_id": 76,
+          "visible": 3393,
+          "outputs": 7981,
+          "placement_f1": 0.34077721118340076,
+          "typed_f1": 0.055741164058378756
+        },
+        "wide_ruler": {
+          "correct": 1774,
+          "missing": 1619,
+          "extras": 4505,
+          "correct_id": 355,
+          "own": 390,
+          "own_id": 75,
+          "visible": 3393,
+          "outputs": 6279,
+          "placement_f1": 0.36683209263854427,
+          "typed_f1": 0.07340777502067825
+        },
+        "wide_multiplier": {
+          "correct": 1975,
+          "missing": 1418,
+          "extras": 4713,
+          "correct_id": 372,
+          "own": 524,
+          "own_id": 89,
+          "visible": 3393,
+          "outputs": 6688,
+          "placement_f1": 0.39182620771748833,
+          "typed_f1": 0.07380220216248388
+        }
+      },
+      "camera_equal_output": {
+        "wide_affine": {
+          "correct": 1709,
+          "missing": 1684,
+          "extras": 4425,
+          "correct_id": 301,
+          "own": 344,
+          "own_id": 74,
+          "visible": 3393,
+          "outputs": 6134,
+          "placement_f1": 0.3587698121129422,
+          "typed_f1": 0.06318883174136664
+        },
+        "wide_ruler": {
+          "correct": 1766,
+          "missing": 1627,
+          "extras": 4368,
+          "correct_id": 354,
+          "own": 389,
+          "own_id": 75,
+          "visible": 3393,
+          "outputs": 6134,
+          "placement_f1": 0.3707358035058255,
+          "typed_f1": 0.0743151044400126
+        },
+        "wide_multiplier": {
+          "correct": 1927,
+          "missing": 1466,
+          "extras": 4207,
+          "correct_id": 369,
+          "own": 503,
+          "own_id": 89,
+          "visible": 3393,
+          "outputs": 6134,
+          "placement_f1": 0.4045344809488821,
+          "typed_f1": 0.07746404954340295
+        }
+      },
+      "native_rgb_ordinary": {
+        "correct": 944,
+        "missing": 2449,
+        "extras": 4856,
+        "correct_id": 72,
+        "own": 16,
+        "own_id": 3,
+        "visible": 3393,
+        "outputs": 5800,
+        "placement_f1": 0.20537365386707276,
+        "typed_f1": 0.01566409224409877
+      }
+    }
+  }
+}

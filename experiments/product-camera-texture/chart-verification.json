@@ -1,0 +1,14 @@
+{
+  "complete": true,
+  "frames": 36,
+  "split_counts": {
+    "train": 30,
+    "validation": 6
+  },
+  "chart_count": 196,
+  "zero_chart_frames": 0,
+  "seconds": 493.55080389999785,
+  "cache_receipt_sha256": "5000cca5489fc603881a89536403105fc8bbefde37f26cf569a722bc7db57bb4",
+  "snapshot_sha256": "b4215818351ba4409f8f440ef33215f5a040a6156d3f43a022108f125a45f82e",
+  "cohort_sha256": "3876be2ee915c9eb4f6a4cab25261be0d8b8aaa80d6b6f2582ed2940ad3b80f5"
+}

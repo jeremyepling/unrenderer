@@ -1,0 +1,434 @@
+[
+  {
+    "id": "columned-porch-01-v1-p0-near-frontal-noon",
+    "truth": 586,
+    "rgb": {
+      "matches": 131,
+      "predicted": 923
+    },
+    "challenger": {
+      "matches": 267,
+      "predicted": 1280
+    }
+  },
+  {
+    "id": "courtyard-u-03-v1-p0-near-frontal-noon",
+    "truth": 844,
+    "rgb": {
+      "matches": 194,
+      "predicted": 1080
+    },
+    "challenger": {
+      "matches": 515,
+      "predicted": 1232
+    }
+  },
+  {
+    "id": "cross-gable-00-v0-p0-near-frontal-noon",
+    "truth": 308,
+    "rgb": {
+      "matches": 63,
+      "predicted": 887
+    },
+    "challenger": {
+      "matches": 117,
+      "predicted": 758
+    }
+  },
+  {
+    "id": "deck-bridge-01-v1-p0-near-frontal-noon",
+    "truth": 214,
+    "rgb": {
+      "matches": 79,
+      "predicted": 925
+    },
+    "challenger": {
+      "matches": 98,
+      "predicted": 834
+    }
+  },
+  {
+    "id": "deep-l-corner-03-v1-p0-near-frontal-noon",
+    "truth": 342,
+    "rgb": {
+      "matches": 132,
+      "predicted": 1242
+    },
+    "challenger": {
+      "matches": 262,
+      "predicted": 872
+    }
+  },
+  {
+    "id": "hip-roof-01-v1-p0-near-frontal-noon",
+    "truth": 314,
+    "rgb": {
+      "matches": 112,
+      "predicted": 1169
+    },
+    "challenger": {
+      "matches": 176,
+      "predicted": 1016
+    }
+  },
+  {
+    "id": "hip-roof-03-v1-p0-near-frontal-noon",
+    "truth": 577,
+    "rgb": {
+      "matches": 148,
+      "predicted": 1354
+    },
+    "challenger": {
+      "matches": 185,
+      "predicted": 1455
+    }
+  },
+  {
+    "id": "lean-to-01-v1-p0-near-frontal-noon",
+    "truth": 386,
+    "rgb": {
+      "matches": 148,
+      "predicted": 1977
+    },
+    "challenger": {
+      "matches": 231,
+      "predicted": 1353
+    }
+  },
+  {
+    "id": "lean-to-02-v1-p0-near-frontal-noon",
+    "truth": 462,
+    "rgb": {
+      "matches": 123,
+      "predicted": 1287
+    },
+    "challenger": {
+      "matches": 226,
+      "predicted": 1655
+    }
+  },
+  {
+    "id": "offset-keep-01-v1-p0-near-frontal-noon",
+    "truth": 416,
+    "rgb": {
+      "matches": 112,
+      "predicted": 794
+    },
+    "challenger": {
+      "matches": 254,
+      "predicted": 1117
+    }
+  },
+  {
+    "id": "offset-keep-02-v1-p0-near-frontal-noon",
+    "truth": 466,
+    "rgb": {
+      "matches": 134,
+      "predicted": 1109
+    },
+    "challenger": {
+      "matches": 224,
+      "predicted": 1249
+    }
+  },
+  {
+    "id": "offset-span-03-v1-p0-near-frontal-noon",
+    "truth": 183,
+    "rgb": {
+      "matches": 81,
+      "predicted": 1125
+    },
+    "challenger": {
+      "matches": 132,
+      "predicted": 1017
+    }
+  },
+  {
+    "id": "open-belfry-01-v1-p0-near-frontal-noon",
+    "truth": 562,
+    "rgb": {
+      "matches": 108,
+      "predicted": 1217
+    },
+    "challenger": {
+      "matches": 255,
+      "predicted": 958
+    }
+  },
+  {
+    "id": "open-belfry-03-v1-p0-near-frontal-noon",
+    "truth": 487,
+    "rgb": {
+      "matches": 78,
+      "predicted": 757
+    },
+    "challenger": {
+      "matches": 226,
+      "predicted": 885
+    }
+  },
+  {
+    "id": "paired-colonnades-01-v1-p0-near-frontal-noon",
+    "truth": 166,
+    "rgb": {
+      "matches": 78,
+      "predicted": 1594
+    },
+    "challenger": {
+      "matches": 91,
+      "predicted": 1483
+    }
+  },
+  {
+    "id": "paired-spires-00-v0-p0-near-frontal-noon",
+    "truth": 491,
+    "rgb": {
+      "matches": 96,
+      "predicted": 1042
+    },
+    "challenger": {
+      "matches": 276,
+      "predicted": 1222
+    }
+  },
+  {
+    "id": "paired-spires-01-v1-p0-near-frontal-noon",
+    "truth": 850,
+    "rgb": {
+      "matches": 159,
+      "predicted": 1426
+    },
+    "challenger": {
+      "matches": 432,
+      "predicted": 1752
+    }
+  },
+  {
+    "id": "parallel-sheds-00-v0-p0-near-frontal-noon",
+    "truth": 201,
+    "rgb": {
+      "matches": 70,
+      "predicted": 1626
+    },
+    "challenger": {
+      "matches": 81,
+      "predicted": 1786
+    }
+  },
+  {
+    "id": "pier-viaduct-01-v1-p0-near-frontal-noon",
+    "truth": 486,
+    "rgb": {
+      "matches": 110,
+      "predicted": 802
+    },
+    "challenger": {
+      "matches": 316,
+      "predicted": 638
+    }
+  },
+  {
+    "id": "pier-viaduct-03-v1-p0-near-frontal-noon",
+    "truth": 450,
+    "rgb": {
+      "matches": 114,
+      "predicted": 968
+    },
+    "challenger": {
+      "matches": 380,
+      "predicted": 880
+    }
+  },
+  {
+    "id": "projecting-oriel-01-v1-p0-near-frontal-noon",
+    "truth": 129,
+    "rgb": {
+      "matches": 58,
+      "predicted": 1604
+    },
+    "challenger": {
+      "matches": 90,
+      "predicted": 1152
+    }
+  },
+  {
+    "id": "recessed-bays-01-v1-p0-near-frontal-noon",
+    "truth": 219,
+    "rgb": {
+      "matches": 93,
+      "predicted": 917
+    },
+    "challenger": {
+      "matches": 112,
+      "predicted": 1005
+    }
+  },
+  {
+    "id": "recessed-bays-03-v1-p0-near-frontal-noon",
+    "truth": 316,
+    "rgb": {
+      "matches": 134,
+      "predicted": 902
+    },
+    "challenger": {
+      "matches": 255,
+      "predicted": 756
+    }
+  },
+  {
+    "id": "recessed-loggia-03-v1-p0-near-frontal-noon",
+    "truth": 1008,
+    "rgb": {
+      "matches": 139,
+      "predicted": 930
+    },
+    "challenger": {
+      "matches": 785,
+      "predicted": 1495
+    }
+  },
+  {
+    "id": "repeated-arcade-01-v1-p0-near-frontal-noon",
+    "truth": 334,
+    "rgb": {
+      "matches": 97,
+      "predicted": 960
+    },
+    "challenger": {
+      "matches": 294,
+      "predicted": 651
+    }
+  },
+  {
+    "id": "screen-wall-01-v1-p0-near-frontal-noon",
+    "truth": 254,
+    "rgb": {
+      "matches": 109,
+      "predicted": 1080
+    },
+    "challenger": {
+      "matches": 91,
+      "predicted": 789
+    }
+  },
+  {
+    "id": "screen-wall-03-v1-p0-near-frontal-noon",
+    "truth": 327,
+    "rgb": {
+      "matches": 146,
+      "predicted": 1196
+    },
+    "challenger": {
+      "matches": 197,
+      "predicted": 1470
+    }
+  },
+  {
+    "id": "side-veranda-01-v1-p0-near-frontal-noon",
+    "truth": 362,
+    "rgb": {
+      "matches": 142,
+      "predicted": 1050
+    },
+    "challenger": {
+      "matches": 272,
+      "predicted": 925
+    }
+  },
+  {
+    "id": "side-veranda-03-v1-p0-near-frontal-noon",
+    "truth": 516,
+    "rgb": {
+      "matches": 135,
+      "predicted": 968
+    },
+    "challenger": {
+      "matches": 326,
+      "predicted": 1194
+    }
+  },
+  {
+    "id": "split-doorway-03-v1-p0-near-frontal-noon",
+    "truth": 359,
+    "rgb": {
+      "matches": 97,
+      "predicted": 990
+    },
+    "challenger": {
+      "matches": 293,
+      "predicted": 867
+    }
+  },
+  {
+    "id": "stacked-balconies-01-v1-p0-near-frontal-noon",
+    "truth": 356,
+    "rgb": {
+      "matches": 122,
+      "predicted": 965
+    },
+    "challenger": {
+      "matches": 266,
+      "predicted": 1439
+    }
+  },
+  {
+    "id": "staggered-pavilions-01-v1-p0-near-frontal-noon",
+    "truth": 618,
+    "rgb": {
+      "matches": 138,
+      "predicted": 1138
+    },
+    "challenger": {
+      "matches": 309,
+      "predicted": 1253
+    }
+  },
+  {
+    "id": "staggered-windows-01-v1-p0-near-frontal-noon",
+    "truth": 279,
+    "rgb": {
+      "matches": 107,
+      "predicted": 1492
+    },
+    "challenger": {
+      "matches": 186,
+      "predicted": 707
+    }
+  },
+  {
+    "id": "staggered-windows-03-v1-p0-near-frontal-noon",
+    "truth": 419,
+    "rgb": {
+      "matches": 150,
+      "predicted": 877
+    },
+    "challenger": {
+      "matches": 271,
+      "predicted": 826
+    }
+  },
+  {
+    "id": "tall-core-low-wings-01-v1-p0-near-frontal-noon",
+    "truth": 331,
+    "rgb": {
+      "matches": 72,
+      "predicted": 529
+    },
+    "challenger": {
+      "matches": 198,
+      "predicted": 714
+    }
+  },
+  {
+    "id": "yard-and-gateway-03-v1-p0-near-frontal-noon",
+    "truth": 455,
+    "rgb": {
+      "matches": 122,
+      "predicted": 1187
+    },
+    "challenger": {
+      "matches": 197,
+      "predicted": 1323
+    }
+  }
+]
