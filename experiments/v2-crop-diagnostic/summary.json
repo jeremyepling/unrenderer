@@ -1,0 +1,499 @@
+{
+  "sample_sha256": "49fdbaa84bd86b8eae5d4e743999690c623b23153f59255cf828edb24c9782f3",
+  "code_sha256": "f5a9ee325647eff63392fd20e890768410838a300b67838fe292ed2150955a25",
+  "atlas": {
+    "metadata_sha256": "f33529ac90984827e82bf8720d8bd122e11f1386fb6c49a70379437a3c4c54a2",
+    "png_sha256": "49b477fbfe5f2171c2529e3ffe1722f09fee5a094de2b6b99831512b8601c950",
+    "client_sha256": "4508d006323f24fa02876310c192d739af56516eb259000ac50f0909a68c9a2d"
+  },
+  "hybrid_source_receipt_sha256": "8bc1c1f9f1f5888bcc88442aeb3777bb432536e1e016754606be5a1a2551fc43",
+  "device": "cpu",
+  "freeze_seconds": 14.656421500025317,
+  "wall_seconds": 27.017503199982457,
+  "eligibility": [
+    {
+      "tier": 0,
+      "shape": "full cubes",
+      "visible_block_observations": 19098,
+      "visible_face_observations": 21356,
+      "eligible_representatives": 15696,
+      "insufficient_first_hit_ownership": 2976,
+      "too_few_visible_native_pixels": 250,
+      "too_few_in_frame_uv_cells": 176,
+      "unique_eligible_blocks": 4098,
+      "sampled": 180
+    },
+    {
+      "tier": 1,
+      "shape": "doors and trapdoors",
+      "visible_block_observations": 50,
+      "visible_face_observations": 102,
+      "eligible_representatives": 26,
+      "insufficient_first_hit_ownership": 24,
+      "unique_eligible_blocks": 6,
+      "sampled": 6
+    },
+    {
+      "tier": 1,
+      "shape": "fences and gates",
+      "visible_block_observations": 326,
+      "visible_face_observations": 3414,
+      "eligible_representatives": 188,
+      "too_few_opaque_uv_cells": 28,
+      "insufficient_first_hit_ownership": 110,
+      "unique_eligible_blocks": 48,
+      "sampled": 40
+    },
+    {
+      "tier": 1,
+      "shape": "full cubes",
+      "visible_block_observations": 18432,
+      "visible_face_observations": 20500,
+      "eligible_representatives": 13964,
+      "insufficient_first_hit_ownership": 4032,
+      "too_few_visible_native_pixels": 260,
+      "too_few_in_frame_uv_cells": 176,
+      "unique_eligible_blocks": 3763,
+      "sampled": 70
+    },
+    {
+      "tier": 1,
+      "shape": "other partial shapes",
+      "visible_block_observations": 6,
+      "visible_face_observations": 30,
+      "insufficient_first_hit_ownership": 6
+    },
+    {
+      "tier": 1,
+      "shape": "slabs",
+      "visible_block_observations": 1360,
+      "visible_face_observations": 2356,
+      "eligible_representatives": 1192,
+      "insufficient_first_hit_ownership": 148,
+      "too_few_visible_native_pixels": 18,
+      "too_few_in_frame_uv_cells": 2,
+      "unique_eligible_blocks": 267,
+      "sampled": 54
+    },
+    {
+      "tier": 1,
+      "shape": "stairs",
+      "visible_block_observations": 98,
+      "visible_face_observations": 328,
+      "unresolved_uv_lock": 24,
+      "insufficient_first_hit_ownership": 34,
+      "eligible_representatives": 40,
+      "unique_eligible_blocks": 10,
+      "sampled": 10
+    },
+    {
+      "tier": 2,
+      "shape": "doors and trapdoors",
+      "visible_block_observations": 50,
+      "visible_face_observations": 96,
+      "eligible_representatives": 22,
+      "insufficient_first_hit_ownership": 28,
+      "unique_eligible_blocks": 6,
+      "sampled": 6
+    },
+    {
+      "tier": 2,
+      "shape": "fences and gates",
+      "visible_block_observations": 326,
+      "visible_face_observations": 3410,
+      "eligible_representatives": 184,
+      "insufficient_first_hit_ownership": 114,
+      "too_few_opaque_uv_cells": 28,
+      "unique_eligible_blocks": 47,
+      "sampled": 34
+    },
+    {
+      "tier": 2,
+      "shape": "full cubes",
+      "visible_block_observations": 18402,
+      "visible_face_observations": 20506,
+      "eligible_representatives": 13700,
+      "insufficient_first_hit_ownership": 4268,
+      "too_few_visible_native_pixels": 258,
+      "too_few_in_frame_uv_cells": 176,
+      "unique_eligible_blocks": 3713,
+      "sampled": 56
+    },
+    {
+      "tier": 2,
+      "shape": "other partial shapes",
+      "visible_block_observations": 262,
+      "visible_face_observations": 1058,
+      "eligible_representatives": 128,
+      "insufficient_first_hit_ownership": 132,
+      "too_few_visible_native_pixels": 2,
+      "unique_eligible_blocks": 33,
+      "sampled": 31
+    },
+    {
+      "tier": 2,
+      "shape": "slabs",
+      "visible_block_observations": 1360,
+      "visible_face_observations": 2350,
+      "eligible_representatives": 1192,
+      "insufficient_first_hit_ownership": 148,
+      "too_few_visible_native_pixels": 18,
+      "too_few_in_frame_uv_cells": 2,
+      "unique_eligible_blocks": 267,
+      "sampled": 43
+    },
+    {
+      "tier": 2,
+      "shape": "stairs",
+      "visible_block_observations": 98,
+      "visible_face_observations": 328,
+      "unresolved_uv_lock": 24,
+      "insufficient_first_hit_ownership": 34,
+      "eligible_representatives": 40,
+      "unique_eligible_blocks": 10,
+      "sampled": 10
+    }
+  ],
+  "totals": {
+    "all": {
+      "observations": 540,
+      "closed_catalog": 181,
+      "open_catalog": 540,
+      "closed_top1": 85,
+      "closed_top5": 155,
+      "open_top1": 126,
+      "open_top5": 192,
+      "closed_guard_top1": 94,
+      "closed_guard_top5": 158,
+      "open_guard_top1": 152,
+      "open_guard_top5": 252
+    },
+    "Full-cube construction": {
+      "observations": 180,
+      "closed_catalog": 58,
+      "open_catalog": 180,
+      "closed_top1": 32,
+      "closed_top5": 45,
+      "open_top1": 47,
+      "open_top5": 64,
+      "closed_guard_top1": 36,
+      "closed_guard_top5": 50,
+      "open_guard_top1": 62,
+      "open_guard_top5": 84
+    },
+    "Structural detail": {
+      "observations": 180,
+      "closed_catalog": 66,
+      "open_catalog": 180,
+      "closed_top1": 24,
+      "closed_top5": 58,
+      "open_top1": 27,
+      "open_top5": 52,
+      "closed_guard_top1": 27,
+      "closed_guard_top5": 56,
+      "open_guard_top1": 35,
+      "open_guard_top5": 72
+    },
+    "Decorative detail": {
+      "observations": 180,
+      "closed_catalog": 57,
+      "open_catalog": 180,
+      "closed_top1": 29,
+      "closed_top5": 52,
+      "open_top1": 52,
+      "open_top5": 76,
+      "closed_guard_top1": 31,
+      "closed_guard_top5": 52,
+      "open_guard_top1": 55,
+      "open_guard_top5": 96
+    },
+    "doors and trapdoors": {
+      "observations": 12,
+      "closed_catalog": 6,
+      "open_catalog": 12,
+      "closed_top1": 6,
+      "closed_top5": 6,
+      "open_top1": 11,
+      "open_top5": 11,
+      "closed_guard_top1": 6,
+      "closed_guard_top5": 6,
+      "open_guard_top1": 11,
+      "open_guard_top5": 11
+    },
+    "fences and gates": {
+      "observations": 74,
+      "closed_catalog": 38,
+      "open_catalog": 74,
+      "closed_top1": 29,
+      "closed_top5": 38,
+      "open_top1": 0,
+      "open_top5": 36,
+      "closed_guard_top1": 29,
+      "closed_guard_top5": 38,
+      "open_guard_top1": 0,
+      "open_guard_top5": 46
+    },
+    "full cubes": {
+      "observations": 306,
+      "closed_catalog": 93,
+      "open_catalog": 306,
+      "closed_top1": 50,
+      "closed_top5": 72,
+      "open_top1": 86,
+      "open_top5": 113,
+      "closed_guard_top1": 59,
+      "closed_guard_top5": 79,
+      "open_guard_top1": 110,
+      "open_guard_top5": 150
+    },
+    "other partial shapes": {
+      "observations": 31,
+      "closed_catalog": 0,
+      "open_catalog": 31,
+      "closed_top1": 0,
+      "closed_top5": 0,
+      "open_top1": 25,
+      "open_top5": 25,
+      "closed_guard_top1": 0,
+      "closed_guard_top5": 0,
+      "open_guard_top1": 27,
+      "open_guard_top5": 27
+    },
+    "slabs": {
+      "observations": 97,
+      "closed_catalog": 40,
+      "open_catalog": 97,
+      "closed_top1": 0,
+      "closed_top5": 37,
+      "open_top1": 4,
+      "open_top5": 7,
+      "closed_guard_top1": 0,
+      "closed_guard_top5": 33,
+      "open_guard_top1": 4,
+      "open_guard_top5": 18
+    },
+    "stairs": {
+      "observations": 20,
+      "closed_catalog": 4,
+      "open_catalog": 20,
+      "closed_top1": 0,
+      "closed_top5": 2,
+      "open_top1": 0,
+      "open_top5": 0,
+      "closed_guard_top1": 0,
+      "closed_guard_top5": 2,
+      "open_guard_top1": 0,
+      "open_guard_top5": 0
+    },
+    "cantilever-villa": {
+      "observations": 90,
+      "closed_catalog": 28,
+      "open_catalog": 90,
+      "closed_top1": 21,
+      "closed_top5": 24,
+      "open_top1": 23,
+      "open_top5": 37,
+      "closed_guard_top1": 21,
+      "closed_guard_top5": 26,
+      "open_guard_top1": 28,
+      "open_guard_top5": 55
+    },
+    "library": {
+      "observations": 90,
+      "closed_catalog": 49,
+      "open_catalog": 90,
+      "closed_top1": 8,
+      "closed_top5": 44,
+      "open_top1": 20,
+      "open_top5": 25,
+      "closed_guard_top1": 11,
+      "closed_guard_top5": 42,
+      "open_guard_top1": 21,
+      "open_guard_top5": 30
+    },
+    "loading-bay": {
+      "observations": 90,
+      "closed_catalog": 14,
+      "open_catalog": 90,
+      "closed_top1": 7,
+      "closed_top5": 13,
+      "open_top1": 19,
+      "open_top5": 31,
+      "closed_guard_top1": 8,
+      "closed_guard_top5": 10,
+      "open_guard_top1": 24,
+      "open_guard_top5": 47
+    },
+    "modern-loft": {
+      "observations": 90,
+      "closed_catalog": 41,
+      "open_catalog": 90,
+      "closed_top1": 19,
+      "closed_top5": 30,
+      "open_top1": 17,
+      "open_top5": 29,
+      "closed_guard_top1": 25,
+      "closed_guard_top5": 36,
+      "open_guard_top1": 26,
+      "open_guard_top5": 46
+    },
+    "sandstone-courtyard": {
+      "observations": 90,
+      "closed_catalog": 38,
+      "open_catalog": 90,
+      "closed_top1": 19,
+      "closed_top5": 33,
+      "open_top1": 25,
+      "open_top5": 33,
+      "closed_guard_top1": 18,
+      "closed_guard_top5": 33,
+      "open_guard_top1": 27,
+      "open_guard_top5": 33
+    },
+    "stables": {
+      "observations": 90,
+      "closed_catalog": 11,
+      "open_catalog": 90,
+      "closed_top1": 11,
+      "closed_top5": 11,
+      "open_top1": 22,
+      "open_top5": 37,
+      "closed_guard_top1": 11,
+      "closed_guard_top5": 11,
+      "open_guard_top1": 26,
+      "open_guard_top5": 41
+    }
+  },
+  "pairs": [
+    {
+      "scope": "chart_at_correct_coordinate",
+      "oracle": {
+        "observations": 26,
+        "closed_catalog": 7,
+        "open_catalog": 26,
+        "closed_top1": 4,
+        "closed_top5": 7,
+        "open_top1": 9,
+        "open_top5": 13,
+        "closed_guard_top1": 5,
+        "closed_guard_top5": 7,
+        "open_guard_top1": 10,
+        "open_guard_top5": 17
+      },
+      "source": {
+        "observations": 26,
+        "closed_catalog": 7,
+        "open_catalog": 26,
+        "closed_top1": 2,
+        "closed_top5": 4,
+        "open_top1": 1,
+        "open_top5": 1,
+        "closed_guard_top1": 2,
+        "closed_guard_top5": 3,
+        "open_guard_top1": 1,
+        "open_guard_top5": 1
+      }
+    },
+    {
+      "scope": "chart_with_75_percent_same_face",
+      "oracle": {
+        "observations": 0
+      },
+      "source": {
+        "observations": 0
+      }
+    }
+  ],
+  "scores_sha256": "9a8fecbf8f049df080b144f05598f9b9cd9a815af9765feac217cc3a77f6e36e",
+  "inventory": {
+    "visible_block_observations": 59868,
+    "visible_face_observations": 75834,
+    "eligible_representatives": 46372,
+    "insufficient_first_hit_ownership": 12054,
+    "too_few_visible_native_pixels": 806,
+    "too_few_in_frame_uv_cells": 532,
+    "unique_eligible_blocks": 12268,
+    "sampled": 540,
+    "too_few_opaque_uv_cells": 56,
+    "unresolved_uv_lock": 48
+  },
+  "sampled_frames": 107,
+  "sampled_material_ids": 68,
+  "independently_verified_sampled_pixels": 51327,
+  "examples": [
+    {
+      "id": "spruce-stables-t0-angle-opposite-afternoon",
+      "tier": 0,
+      "filename": "examples/spruce-stables-t0-angle-opposite-afternoon-recorded-face.png",
+      "material": "minecraft:podzol",
+      "shape": "full cubes",
+      "sha256": "573587825eb8ae39a8d1a1176687f27b63f2cb6a48ee1cb1c96631f4035dc5cb"
+    },
+    {
+      "id": "spruce-library-t1-review-afternoon",
+      "tier": 1,
+      "filename": "examples/spruce-library-t1-review-afternoon-recorded-face.png",
+      "material": "minecraft:stripped_spruce_log",
+      "shape": "full cubes",
+      "sha256": "19752312fbb582f70fe32263a74131f9295e0763de128c4945f84ba323c92d83"
+    },
+    {
+      "id": "quartz-modern-villa-t2-angle-opposite-noon",
+      "tier": 2,
+      "filename": "examples/quartz-modern-villa-t2-angle-opposite-noon-recorded-face.png",
+      "material": "minecraft:dandelion",
+      "shape": "other partial shapes",
+      "sha256": "71c59b3141eedb30ba0f44f9f3ae5cf7095c44b55052575b334cd38415355a8f"
+    }
+  ],
+  "top_one_changes": {
+    "closed to open": {
+      "all": {
+        "gained": 103,
+        "lost": 62,
+        "both_correct": 23
+      },
+      "shared": {
+        "gained": 0,
+        "lost": 62,
+        "both_correct": 23
+      }
+    },
+    "closed to closed_guard": {
+      "all": {
+        "gained": 13,
+        "lost": 4,
+        "both_correct": 81
+      },
+      "shared": {
+        "gained": 13,
+        "lost": 4,
+        "both_correct": 81
+      }
+    },
+    "open to open_guard": {
+      "all": {
+        "gained": 36,
+        "lost": 10,
+        "both_correct": 116
+      },
+      "shared": {
+        "gained": 3,
+        "lost": 1,
+        "both_correct": 22
+      }
+    },
+    "closed to open_guard": {
+      "all": {
+        "gained": 129,
+        "lost": 62,
+        "both_correct": 23
+      },
+      "shared": {
+        "gained": 2,
+        "lost": 62,
+        "both_correct": 23
+      }
+    }
+  }
+}
