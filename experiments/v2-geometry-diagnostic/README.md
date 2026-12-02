@@ -53,3 +53,13 @@ $script = './experiments/v2-geometry-diagnostic/geometry.py'
 The initial CPU-only full run stopped after 69 images when the archived CUDA build for spruce-stables-t2-angle-opposite-noon selected a different winning patch. The parent had 1,230 coordinates in both replays and the filtered roster had 984 in both. At local coordinate (-7, 5, 4), the spruce-plank winner shifted from pixel patch (159, 114) in the archive to (159, 113) on CPU. The incomplete run and witness-difference receipt are under the private all/ directory. The completed all-image comparison uses the archived prediction device to preserve strict source parity.
 
 The private directories hold per-frame receipts and decoded parent, filtered and, where enabled, texture builds. The compact receipt records the per-tier, shape, candidate-reach and stage totals. Each oracle row keeps the complete visible reference denominator. The fixed-run directories also contain the exact initial runner bytes used for their recorded script fingerprints.
+
+## Upright alignment sensitivity
+
+The additional scorer uses the saved all-image builds on the CPU. It adds four possible upright headings to the existing reference alignment and reproduces each translation-only row before reporting the alternate alignment. It performs no inference or decoding and does not change the source geometry or the primary scores.
+
+~~~powershell
+& $torch ./experiments/v2-geometry-diagnostic/yaw.py --root $data --validation datasets/realistic-v2/validation.json --geometry "$out/all-cuda" --out "$out/yaw-full"
+~~~
+
+The [full heading sensitivity result](YAW_FULL.md) reports all three tiers. The private yaw-full/scores.json receipt retains all four candidate shifts and their scores for each saved build.

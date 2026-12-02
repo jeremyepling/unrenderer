@@ -1,0 +1,580 @@
+{
+  "validation_sha256": "6487bd819bb9705133a01846f69f33dbb6262fcc89665f8e88044a2086349f1a",
+  "prior_geometry_scores_sha256": "0aa0a42e19ec8e1aa3421d042c61d654e5714a3d77d7d063c1c5852b6fbf3df1",
+  "scorer_sha256": "8c103940e0a80b3b76699a60fbd927c062d9768b0de9ccf21d190eb3bdc07f9e",
+  "device": "cpu",
+  "policy": "Choose the proper upright rotation and integer translation with maximal parent-coordinate overlap. Tie order is 0, +90, -90, 180 degrees, followed by the original lexicographic translation tie rule. Use that alignment for the unchanged filtered roster, IDs and pixel witnesses.",
+  "rotations": [
+    0,
+    90,
+    -90,
+    180
+  ],
+  "families": 6,
+  "images": 108,
+  "build_files_verified": 864,
+  "summary": {
+    "All tiers": {
+      "source": {
+        "translation": {
+          "correct": 14706,
+          "missing": 45162,
+          "extras": 114570,
+          "correct_id": 676,
+          "own": 58,
+          "own_id": 4,
+          "placement_f1": 0.15550057099352874,
+          "typed_f1": 0.007147993063486021,
+          "rotation_counts": {
+            "0": 108
+          },
+          "visible": 59868,
+          "output": 129276,
+          "parent_correct": 16170
+        },
+        "yaw": {
+          "correct": 22400,
+          "missing": 37468,
+          "extras": 106876,
+          "correct_id": 2159,
+          "own": 2329,
+          "own_id": 283,
+          "placement_f1": 0.2368565748847439,
+          "typed_f1": 0.02282916719536438,
+          "rotation_counts": {
+            "180": 94,
+            "90": 14
+          },
+          "visible": 59868,
+          "output": 129276,
+          "parent_correct": 25149
+        }
+      },
+      "recorded-camera": {
+        "translation": {
+          "correct": 21856,
+          "missing": 38012,
+          "extras": 107781,
+          "correct_id": 2113,
+          "own": 2699,
+          "own_id": 292,
+          "placement_f1": 0.23066409857259704,
+          "typed_f1": 0.022300203160866467,
+          "rotation_counts": {
+            "0": 108
+          },
+          "visible": 59868,
+          "output": 129637,
+          "parent_correct": 24702
+        },
+        "yaw": {
+          "correct": 21917,
+          "missing": 37951,
+          "extras": 107720,
+          "correct_id": 2121,
+          "own": 2692,
+          "own_id": 292,
+          "placement_f1": 0.23130788105854727,
+          "typed_f1": 0.022384633650827154,
+          "rotation_counts": {
+            "0": 103,
+            "-90": 2,
+            "90": 3
+          },
+          "visible": 59868,
+          "output": 129637,
+          "parent_correct": 24727
+        }
+      },
+      "recorded-camera-and-first-hit-depth": {
+        "translation": {
+          "correct": 46840,
+          "missing": 13028,
+          "extras": 52012,
+          "correct_id": 3836,
+          "own": 14660,
+          "own_id": 1323,
+          "placement_f1": 0.5902217741935484,
+          "typed_f1": 0.0483366935483871,
+          "rotation_counts": {
+            "0": 108
+          },
+          "visible": 59868,
+          "output": 98852,
+          "parent_correct": 50636
+        },
+        "yaw": {
+          "correct": 46840,
+          "missing": 13028,
+          "extras": 52012,
+          "correct_id": 3836,
+          "own": 14660,
+          "own_id": 1323,
+          "placement_f1": 0.5902217741935484,
+          "typed_f1": 0.0483366935483871,
+          "rotation_counts": {
+            "0": 108
+          },
+          "visible": 59868,
+          "output": 98852,
+          "parent_correct": 50636
+        }
+      },
+      "recorded-camera-and-owner-center": {
+        "translation": {
+          "correct": 52225,
+          "missing": 7643,
+          "extras": 35133,
+          "correct_id": 4781,
+          "own": 52171,
+          "own_id": 4780,
+          "placement_f1": 0.709453493268852,
+          "typed_f1": 0.06494776737804464,
+          "rotation_counts": {
+            "0": 108
+          },
+          "visible": 59868,
+          "output": 87358,
+          "parent_correct": 57357
+        },
+        "yaw": {
+          "correct": 52225,
+          "missing": 7643,
+          "extras": 35133,
+          "correct_id": 4781,
+          "own": 52171,
+          "own_id": 4780,
+          "placement_f1": 0.709453493268852,
+          "typed_f1": 0.06494776737804464,
+          "rotation_counts": {
+            "0": 108
+          },
+          "visible": 59868,
+          "output": 87358,
+          "parent_correct": 57357
+        }
+      }
+    },
+    "Full-cube construction": {
+      "source": {
+        "translation": {
+          "correct": 4716,
+          "missing": 14382,
+          "extras": 36885,
+          "correct_id": 242,
+          "own": 13,
+          "own_id": 2,
+          "placement_f1": 0.15538970987989917,
+          "typed_f1": 0.00797377222030017,
+          "rotation_counts": {
+            "0": 36
+          },
+          "visible": 19098,
+          "output": 41601,
+          "parent_correct": 5107
+        },
+        "yaw": {
+          "correct": 7164,
+          "missing": 11934,
+          "extras": 34437,
+          "correct_id": 782,
+          "own": 854,
+          "own_id": 131,
+          "placement_f1": 0.2360500172984728,
+          "typed_f1": 0.02576648709204435,
+          "rotation_counts": {
+            "180": 30,
+            "90": 6
+          },
+          "visible": 19098,
+          "output": 41601,
+          "parent_correct": 7958
+        }
+      },
+      "recorded-camera": {
+        "translation": {
+          "correct": 7096,
+          "missing": 12002,
+          "extras": 34756,
+          "correct_id": 755,
+          "own": 1045,
+          "own_id": 140,
+          "placement_f1": 0.23284659557013945,
+          "typed_f1": 0.024774405250205085,
+          "rotation_counts": {
+            "0": 36
+          },
+          "visible": 19098,
+          "output": 41852,
+          "parent_correct": 7878
+        },
+        "yaw": {
+          "correct": 7116,
+          "missing": 11982,
+          "extras": 34736,
+          "correct_id": 774,
+          "own": 1044,
+          "own_id": 140,
+          "placement_f1": 0.2335028712059065,
+          "typed_f1": 0.025397867104183756,
+          "rotation_counts": {
+            "0": 34,
+            "-90": 2
+          },
+          "visible": 19098,
+          "output": 41852,
+          "parent_correct": 7893
+        }
+      },
+      "recorded-camera-and-first-hit-depth": {
+        "translation": {
+          "correct": 15062,
+          "missing": 4036,
+          "extras": 17476,
+          "correct_id": 1408,
+          "own": 4797,
+          "own_id": 535,
+          "placement_f1": 0.5833914323340306,
+          "typed_f1": 0.05453559532109381,
+          "rotation_counts": {
+            "0": 36
+          },
+          "visible": 19098,
+          "output": 32538,
+          "parent_correct": 16207
+        },
+        "yaw": {
+          "correct": 15062,
+          "missing": 4036,
+          "extras": 17476,
+          "correct_id": 1408,
+          "own": 4797,
+          "own_id": 535,
+          "placement_f1": 0.5833914323340306,
+          "typed_f1": 0.05453559532109381,
+          "rotation_counts": {
+            "0": 36
+          },
+          "visible": 19098,
+          "output": 32538,
+          "parent_correct": 16207
+        }
+      },
+      "recorded-camera-and-owner-center": {
+        "translation": {
+          "correct": 16704,
+          "missing": 2394,
+          "extras": 11783,
+          "correct_id": 1725,
+          "own": 16693,
+          "own_id": 1724,
+          "placement_f1": 0.7020699800357255,
+          "typed_f1": 0.07250183881475254,
+          "rotation_counts": {
+            "0": 36
+          },
+          "visible": 19098,
+          "output": 28487,
+          "parent_correct": 18268
+        },
+        "yaw": {
+          "correct": 16704,
+          "missing": 2394,
+          "extras": 11783,
+          "correct_id": 1725,
+          "own": 16693,
+          "own_id": 1724,
+          "placement_f1": 0.7020699800357255,
+          "typed_f1": 0.07250183881475254,
+          "rotation_counts": {
+            "0": 36
+          },
+          "visible": 19098,
+          "output": 28487,
+          "parent_correct": 18268
+        }
+      }
+    },
+    "Structural detail": {
+      "source": {
+        "translation": {
+          "correct": 4944,
+          "missing": 15328,
+          "extras": 38315,
+          "correct_id": 202,
+          "own": 20,
+          "own_id": 1,
+          "placement_f1": 0.15564055343060867,
+          "typed_f1": 0.006359100281752216,
+          "rotation_counts": {
+            "0": 36
+          },
+          "visible": 20272,
+          "output": 43259,
+          "parent_correct": 5474
+        },
+        "yaw": {
+          "correct": 7575,
+          "missing": 12697,
+          "extras": 35684,
+          "correct_id": 721,
+          "own": 805,
+          "own_id": 103,
+          "placement_f1": 0.23846626056570808,
+          "typed_f1": 0.022697580708630434,
+          "rotation_counts": {
+            "180": 32,
+            "90": 4
+          },
+          "visible": 20272,
+          "output": 43259,
+          "parent_correct": 8526
+        }
+      },
+      "recorded-camera": {
+        "translation": {
+          "correct": 7300,
+          "missing": 12972,
+          "extras": 36124,
+          "correct_id": 718,
+          "own": 908,
+          "own_id": 96,
+          "placement_f1": 0.22921376538558152,
+          "typed_f1": 0.022544586787239387,
+          "rotation_counts": {
+            "0": 36
+          },
+          "visible": 20272,
+          "output": 43424,
+          "parent_correct": 8330
+        },
+        "yaw": {
+          "correct": 7300,
+          "missing": 12972,
+          "extras": 36124,
+          "correct_id": 718,
+          "own": 908,
+          "own_id": 96,
+          "placement_f1": 0.22921376538558152,
+          "typed_f1": 0.022544586787239387,
+          "rotation_counts": {
+            "0": 36
+          },
+          "visible": 20272,
+          "output": 43424,
+          "parent_correct": 8330
+        }
+      },
+      "recorded-camera-and-first-hit-depth": {
+        "translation": {
+          "correct": 15847,
+          "missing": 4425,
+          "extras": 16848,
+          "correct_id": 1252,
+          "own": 4925,
+          "own_id": 395,
+          "placement_f1": 0.5983725716011856,
+          "typed_f1": 0.04727471822077898,
+          "rotation_counts": {
+            "0": 36
+          },
+          "visible": 20272,
+          "output": 32695,
+          "parent_correct": 17177
+        },
+        "yaw": {
+          "correct": 15847,
+          "missing": 4425,
+          "extras": 16848,
+          "correct_id": 1252,
+          "own": 4925,
+          "own_id": 395,
+          "placement_f1": 0.5983725716011856,
+          "typed_f1": 0.04727471822077898,
+          "rotation_counts": {
+            "0": 36
+          },
+          "visible": 20272,
+          "output": 32695,
+          "parent_correct": 17177
+        }
+      },
+      "recorded-camera-and-owner-center": {
+        "translation": {
+          "correct": 17645,
+          "missing": 2627,
+          "extras": 11580,
+          "correct_id": 1583,
+          "own": 17617,
+          "own_id": 1583,
+          "placement_f1": 0.7129725033840435,
+          "typed_f1": 0.0639634725336889,
+          "rotation_counts": {
+            "0": 36
+          },
+          "visible": 20272,
+          "output": 29225,
+          "parent_correct": 19418
+        },
+        "yaw": {
+          "correct": 17645,
+          "missing": 2627,
+          "extras": 11580,
+          "correct_id": 1583,
+          "own": 17617,
+          "own_id": 1583,
+          "placement_f1": 0.7129725033840435,
+          "typed_f1": 0.0639634725336889,
+          "rotation_counts": {
+            "0": 36
+          },
+          "visible": 20272,
+          "output": 29225,
+          "parent_correct": 19418
+        }
+      }
+    },
+    "Decorative detail": {
+      "source": {
+        "translation": {
+          "correct": 5046,
+          "missing": 15452,
+          "extras": 39370,
+          "correct_id": 232,
+          "own": 25,
+          "own_id": 1,
+          "placement_f1": 0.1554672335705703,
+          "typed_f1": 0.007147918784853807,
+          "rotation_counts": {
+            "0": 36
+          },
+          "visible": 20498,
+          "output": 44416,
+          "parent_correct": 5589
+        },
+        "yaw": {
+          "correct": 7661,
+          "missing": 12837,
+          "extras": 36755,
+          "correct_id": 656,
+          "own": 670,
+          "own_id": 49,
+          "placement_f1": 0.23603536987398713,
+          "typed_f1": 0.020211356564069385,
+          "rotation_counts": {
+            "180": 32,
+            "90": 4
+          },
+          "visible": 20498,
+          "output": 44416,
+          "parent_correct": 8665
+        }
+      },
+      "recorded-camera": {
+        "translation": {
+          "correct": 7460,
+          "missing": 13038,
+          "extras": 36901,
+          "correct_id": 640,
+          "own": 746,
+          "own_id": 56,
+          "placement_f1": 0.23003746588754068,
+          "typed_f1": 0.01973511771689357,
+          "rotation_counts": {
+            "0": 36
+          },
+          "visible": 20498,
+          "output": 44361,
+          "parent_correct": 8494
+        },
+        "yaw": {
+          "correct": 7501,
+          "missing": 12997,
+          "extras": 36860,
+          "correct_id": 629,
+          "own": 740,
+          "own_id": 56,
+          "placement_f1": 0.23130174686627916,
+          "typed_f1": 0.01939592038113446,
+          "rotation_counts": {
+            "0": 33,
+            "90": 3
+          },
+          "visible": 20498,
+          "output": 44361,
+          "parent_correct": 8504
+        }
+      },
+      "recorded-camera-and-first-hit-depth": {
+        "translation": {
+          "correct": 15931,
+          "missing": 4567,
+          "extras": 17688,
+          "correct_id": 1176,
+          "own": 4938,
+          "own_id": 393,
+          "placement_f1": 0.5887613873644142,
+          "typed_f1": 0.04346138921226232,
+          "rotation_counts": {
+            "0": 36
+          },
+          "visible": 20498,
+          "output": 33619,
+          "parent_correct": 17252
+        },
+        "yaw": {
+          "correct": 15931,
+          "missing": 4567,
+          "extras": 17688,
+          "correct_id": 1176,
+          "own": 4938,
+          "own_id": 393,
+          "placement_f1": 0.5887613873644142,
+          "typed_f1": 0.04346138921226232,
+          "rotation_counts": {
+            "0": 36
+          },
+          "visible": 20498,
+          "output": 33619,
+          "parent_correct": 17252
+        }
+      },
+      "recorded-camera-and-owner-center": {
+        "translation": {
+          "correct": 17876,
+          "missing": 2622,
+          "extras": 11770,
+          "correct_id": 1473,
+          "own": 17861,
+          "own_id": 1473,
+          "placement_f1": 0.7129865985960434,
+          "typed_f1": 0.058750797702616465,
+          "rotation_counts": {
+            "0": 36
+          },
+          "visible": 20498,
+          "output": 29646,
+          "parent_correct": 19671
+        },
+        "yaw": {
+          "correct": 17876,
+          "missing": 2622,
+          "extras": 11770,
+          "correct_id": 1473,
+          "own": 17861,
+          "own_id": 1473,
+          "placement_f1": 0.7129865985960434,
+          "typed_f1": 0.058750797702616465,
+          "rotation_counts": {
+            "0": 36
+          },
+          "visible": 20498,
+          "output": 29646,
+          "parent_correct": 19671
+        }
+      }
+    }
+  },
+  "seconds": 21.15767380001489,
+  "per_image_scores_sha256": "37abd8b20166f6bd9f94dd94933c28ffdee22df700959745fa3362737dbdcdca"
+}
