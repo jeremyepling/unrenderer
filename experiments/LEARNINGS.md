@@ -1,6 +1,32 @@
 # What we have learned
 
+## Current dataset priority: realistic V2
+
+Jeremy selected realistic V2 as the primary development population. [Pilot report](https://unrenderer-training-review.vercel.app/realistic-v2-pilot/) and `experiment/realistic-v2-pilot` record the first native RGB fit: 288 train views/16 families, 108 validation views/six disjoint families, with full-block, structural-detail and decorative-detail tiers kept separate. All tiers of each family remain together. Do not return to the old synthetic corpus as the default without a concrete control or regression reason.
+
+On identical V2 validation frames, the latest product RGB checkpoint versus its V2-trained same-architecture counterpart improves photographed placement **62→405**, photographed placement plus exact ID **8→143**, and extras **89,912→65,160**. Tier results (photographed placement / photographed ID / extras) are full **21→131 / 4→46 / 29,703→21,596**; structural **23→133 / 2→52 / 29,773→21,275**; decorative **18→141 / 2→45 / 30,436→22,289**. Six fixed paired examples are source-hash-selected. CPU/CUDA checks agree, and the corrected shape-report replay preserves all 468 decoded-build fingerprints.
+
+**Decision:** retain V2 epoch 10 (`e81952fc…`) as the RGB-only experimental comparator. No production or hybrid promotion. All 143 photographed exact-ID hits are full cubes, while 3,936 partial-shape targets have zero. About 73% of output blocks are extras. Sandstone courtyard regresses in coordinate-plus-ID because its vocabulary coverage worsens. Vocabulary, data, shuffle and update budget differ (1,920→2,880); shared-vocabulary photographed exact IDs still improve 0→27. High confidence in these fixed comparisons, limited generalization confidence from six layouts. Eighteen controlled exposures per layout are not independent samples.
+
+The old hybrid's 800 photographed exact IDs on 10,087 V1 targets remain historical context, not a matched baseline: different images, preprocessing, assembly and registration. The RGB-only fit was initially too narrow for the requested latest-approach comparison; the complete hybrid was subsequently rerun as described below. Increasing native training from epoch 5 to 10 gained 72 photographed exact IDs and added 22,423 extras, so longer fitting alone is not an established answer. Checkpoint hashes, vocabulary limits, model-shape audit, training exposure and runtime are in the linked report and `DATA_REVIEW.md`.
+
 This is the decision log, not a replacement for run receipts. See [STATUS.md](STATUS.md) for the workstream/experiment/branch map and current execution status. **Coverage is partial:** this initial sweep assesses the findings below; the [generated document index](EXPERIMENT_INDEX.md) lists historical reports whose conclusions have not all been reassessed. Do not interpret an indexed report as an endorsed conclusion. Main and experiment branches differ; adoption requires an explicit implementation revision.
+
+## Latest camera/texture approach actually replayed on V2
+
+[Issue 3](https://github.com/jeremyepling/unrenderer/issues/3) � [Frozen replay and hashes](realistic-v2-pilot/HYBRID_RUN.md) � [Independent audit](realistic-v2-pilot/HYBRID_REVIEW.md) � [Results](realistic-v2-pilot/HYBRID_RESULTS.md).
+
+The latest approach was a hybrid, not a replacement RGB checkpoint: camera/depth/normal evidence, source texture grids, support/adjacency selection, then pattern/chroma with qualified additional faces. Frozen old weights were replayed on all 108 V2 validation images (six families). Baseline / grayscale challenger / same-crop broad-atlas photographed exact IDs are **5 / 6 / 1**, all with **58 photographed positions and 114,570 extras** under the historical parent-translation rule. V2-trained RGB gets **143 exact photographed IDs, 405 photographed positions and 65,160 extras**. No new training occurred for the hybrid replay.
+
+The historical closed baseline by full / structural / decorative scene tier gets photographed positions **13 / 20 / 25**, photographed exact IDs **1 / 1 / 3**, and extras **36,885 / 38,315 / 39,370**. The grayscale rule adds one structural-tier hit and reduces overall coordinate-plus-ID 1,022 to 1,016. All strict exact-ID successes are full cubes; partial shapes have zero out of 3,936 targets. States are not predicted.
+
+[Alignment sensitivity](realistic-v2-pilot/alignment-sensitivity.md) gives the filtered hybrid the same independent overlap-maximizing rule as RGB: **54 photographed positions, 11 exact photographed IDs, 114,356 extras**. Thus the gap versus V2-trained RGB remains. The saved old RGB control on the same V2 images has **62 / 8 / 89,912**: the independently aligned hybrid gains three exact photographed IDs but loses eight photographed positions and adds 24,444 extras. Raw coordinate overlaps and exact IDs can improve while owner-backed quality and extras deteriorate; do not use those raw counts alone as evidence of a better build.
+
+Measured source failure: **119,513/129,276 outputs (92.45%)** use patch fallback; only **2/1,178** admitted alternate witnesses correspond to their registered block. The broad atlas covers every V2 target ID but reduces coordinate-plus-ID to 273 and strict exact-ID to one. This is a reduced-beam same-crop matcher, not an exhaustive all-face test. The 57-ID cap is real but is not the only failing mechanism.
+
+**Decision:** retain V2 RGB as a stronger experimental control; do not promote the transferred hybrid, grayscale rule or broad control. Prioritize a small V2 geometry/correspondence intervention to distinguish camera/depth from block association and determine which training target is useful. Neither pipeline is production-ready. Do not infer that a V2-trained hybrid would lose, that RGB architecture is inherently better, or that the task is unlearnable: training populations differ and only six independent validation layouts were tested.
+
+Confidence is high in these decoded comparisons: all 432 hybrid builds and 108 witness files checked, 54 frame/arm scores independently reproduced, source-only boundary audited, historical parent and material decisions reproduced on one archived canary. The canary uses cached old charts and does not establish old-panel-wide fresh-chart parity. No specific causal domain-shift explanation has been isolated. Existing crop and material findings retain their original conditional scope; this is stronger evidence that their old-data improvements do not by themselves establish whole-build transfer to V2.
 
 ## How to read confidence
 

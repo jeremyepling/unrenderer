@@ -1,0 +1,6948 @@
+{
+  "validation_manifest_sha256": "6487bd819bb9705133a01846f69f33dbb6262fcc89665f8e88044a2086349f1a",
+  "source_receipt_sha256": "8bc1c1f9f1f5888bcc88442aeb3777bb432536e1e016754606be5a1a2551fc43",
+  "historical_scores_sha256": "1fb65caeab3f9b73be2d82f63eba0f4aafcd3a6ae54f88bd9bff3d103e22f36c",
+  "native_control_scores_sha256": "cf5a3462482965e278a46d4e044bc7365ef38cbc2cbedd6ab32a45af82c18d5f",
+  "scorer_sha256": {
+    "evaluate.py": "d3e560384c5ccc7ba9894c7201cbce025e5ef0f97091615b8c107b083021483a",
+    "hybrid_grade.py": "c006acd1d723d5ede1d65fccc22898c5c98a8a4c659bec626a56f1e0cfabec1d"
+  },
+  "registration": "Maximize exact coordinate overlap, breaking ties lexicographically. Only the saved filtered hybrid build's translation changes.",
+  "elapsed_seconds": 5.331500800035428,
+  "summary": {
+    "All tiers": {
+      "frames": 108,
+      "families": 6,
+      "shifts_changed": 50,
+      "arms": {
+        "Hybrid extra faces, multiplier-parent translation": {
+          "correct": 14706,
+          "missing": 45162,
+          "extras": 114570,
+          "correct_id": 1022,
+          "own": 58,
+          "own_id": 5,
+          "placement_f1": 0.15550057099352874,
+          "typed_f1": 0.01080658122911644,
+          "visible": 59868,
+          "output": 129276,
+          "out_of_vocabulary": 35990
+        },
+        "Hybrid extra faces, independently registered": {
+          "correct": 14920,
+          "missing": 44948,
+          "extras": 114356,
+          "correct_id": 1118,
+          "own": 54,
+          "own_id": 11,
+          "placement_f1": 0.15776339720001692,
+          "typed_f1": 0.011821680835765343,
+          "visible": 59868,
+          "output": 129276,
+          "out_of_vocabulary": 35990
+        },
+        "V1 product RGB reader": {
+          "correct": 14078,
+          "missing": 45790,
+          "extras": 89912,
+          "correct_id": 532,
+          "own": 62,
+          "own_id": 8,
+          "placement_f1": 0.17183170794224267,
+          "typed_f1": 0.006493427235777319,
+          "visible": 59868,
+          "output": 103990,
+          "out_of_vocabulary": 35990
+        },
+        "V2 native-detail reader, epoch 10": {
+          "correct": 24164,
+          "missing": 35704,
+          "extras": 65160,
+          "correct_id": 7025,
+          "own": 405,
+          "own_id": 143,
+          "placement_f1": 0.32393157810070244,
+          "typed_f1": 0.09417395034586305,
+          "visible": 59868,
+          "output": 89324,
+          "out_of_vocabulary": 17618
+        }
+      }
+    },
+    "Full-cube construction": {
+      "frames": 36,
+      "families": 6,
+      "shifts_changed": 12,
+      "arms": {
+        "Hybrid extra faces, multiplier-parent translation": {
+          "correct": 4716,
+          "missing": 14382,
+          "extras": 36885,
+          "correct_id": 351,
+          "own": 13,
+          "own_id": 1,
+          "placement_f1": 0.15538970987989917,
+          "typed_f1": 0.011565264666633717,
+          "visible": 19098,
+          "output": 41601,
+          "out_of_vocabulary": 11044
+        },
+        "Hybrid extra faces, independently registered": {
+          "correct": 4742,
+          "missing": 14356,
+          "extras": 36859,
+          "correct_id": 345,
+          "own": 10,
+          "own_id": 1,
+          "placement_f1": 0.15624639615150168,
+          "typed_f1": 0.011367567834725449,
+          "visible": 19098,
+          "output": 41601,
+          "out_of_vocabulary": 11044
+        },
+        "V1 product RGB reader": {
+          "correct": 4398,
+          "missing": 14700,
+          "extras": 29703,
+          "correct_id": 219,
+          "own": 21,
+          "own_id": 4,
+          "placement_f1": 0.16534145378672532,
+          "typed_f1": 0.008233237466869677,
+          "visible": 19098,
+          "output": 34101,
+          "out_of_vocabulary": 11044
+        },
+        "V2 native-detail reader, epoch 10": {
+          "correct": 7502,
+          "missing": 11596,
+          "extras": 21596,
+          "correct_id": 2375,
+          "own": 131,
+          "own_id": 46,
+          "placement_f1": 0.3113121420864802,
+          "typed_f1": 0.09855589675491742,
+          "visible": 19098,
+          "output": 29098,
+          "out_of_vocabulary": 5956
+        }
+      }
+    },
+    "Structural detail": {
+      "frames": 36,
+      "families": 6,
+      "shifts_changed": 19,
+      "arms": {
+        "Hybrid extra faces, multiplier-parent translation": {
+          "correct": 4944,
+          "missing": 15328,
+          "extras": 38315,
+          "correct_id": 263,
+          "own": 20,
+          "own_id": 1,
+          "placement_f1": 0.15564055343060867,
+          "typed_f1": 0.008279422644063528,
+          "visible": 20272,
+          "output": 43259,
+          "out_of_vocabulary": 12338
+        },
+        "Hybrid extra faces, independently registered": {
+          "correct": 5060,
+          "missing": 15212,
+          "extras": 38199,
+          "correct_id": 364,
+          "own": 19,
+          "own_id": 1,
+          "placement_f1": 0.1592923139884466,
+          "typed_f1": 0.011458972784939635,
+          "visible": 20272,
+          "output": 43259,
+          "out_of_vocabulary": 12338
+        },
+        "V1 product RGB reader": {
+          "correct": 4749,
+          "missing": 15523,
+          "extras": 29773,
+          "correct_id": 160,
+          "own": 23,
+          "own_id": 2,
+          "placement_f1": 0.17334014673139395,
+          "typed_f1": 0.005840055480527065,
+          "visible": 20272,
+          "output": 34522,
+          "out_of_vocabulary": 12338
+        },
+        "V2 native-detail reader, epoch 10": {
+          "correct": 8172,
+          "missing": 12100,
+          "extras": 21275,
+          "correct_id": 2376,
+          "own": 133,
+          "own_id": 52,
+          "placement_f1": 0.3287274482592168,
+          "typed_f1": 0.09557714354673263,
+          "visible": 20272,
+          "output": 29447,
+          "out_of_vocabulary": 5854
+        }
+      }
+    },
+    "Decorative detail": {
+      "frames": 36,
+      "families": 6,
+      "shifts_changed": 19,
+      "arms": {
+        "Hybrid extra faces, multiplier-parent translation": {
+          "correct": 5046,
+          "missing": 15452,
+          "extras": 39370,
+          "correct_id": 408,
+          "own": 25,
+          "own_id": 3,
+          "placement_f1": 0.1554672335705703,
+          "typed_f1": 0.012570477863018764,
+          "visible": 20498,
+          "output": 44416,
+          "out_of_vocabulary": 12608
+        },
+        "Hybrid extra faces, independently registered": {
+          "correct": 5118,
+          "missing": 15380,
+          "extras": 39298,
+          "correct_id": 409,
+          "own": 25,
+          "own_id": 9,
+          "placement_f1": 0.15768555319345595,
+          "typed_f1": 0.012601287857781064,
+          "visible": 20498,
+          "output": 44416,
+          "out_of_vocabulary": 12608
+        },
+        "V1 product RGB reader": {
+          "correct": 4931,
+          "missing": 15567,
+          "extras": 30436,
+          "correct_id": 153,
+          "own": 18,
+          "own_id": 2,
+          "placement_f1": 0.17653271278976104,
+          "typed_f1": 0.005477490378591247,
+          "visible": 20498,
+          "output": 35367,
+          "out_of_vocabulary": 12608
+        },
+        "V2 native-detail reader, epoch 10": {
+          "correct": 8490,
+          "missing": 12008,
+          "extras": 22289,
+          "correct_id": 2274,
+          "own": 141,
+          "own_id": 45,
+          "placement_f1": 0.3311426175478285,
+          "typed_f1": 0.08869473643153851,
+          "visible": 20498,
+          "output": 30779,
+          "out_of_vocabulary": 5808
+        }
+      }
+    }
+  },
+  "frames": [
+    {
+      "id": "quartz-modern-villa-t0-review-noon",
+      "tier": 0,
+      "family": "cantilever-villa",
+      "build_sha256": "28b6b23ef054df971658dcd0f6ad8adecbb1e6378eefded5a0d17a1167532b5a",
+      "parent_shift": [
+        4979,
+        69,
+        3
+      ],
+      "independent_shift": [
+        4978,
+        69,
+        3
+      ],
+      "arms": {
+        "Hybrid extra faces, multiplier-parent translation": {
+          "visible": 835,
+          "output": 762,
+          "correct": 181,
+          "correct_id": 7,
+          "own": 0,
+          "own_id": 0,
+          "missing": 654,
+          "extras": 581,
+          "out_of_vocabulary": 657
+        },
+        "Hybrid extra faces, independently registered": {
+          "visible": 835,
+          "output": 762,
+          "correct": 181,
+          "correct_id": 6,
+          "own": 0,
+          "own_id": 0,
+          "missing": 654,
+          "extras": 581,
+          "out_of_vocabulary": 657
+        },
+        "V1 product RGB reader": {
+          "visible": 835,
+          "output": 702,
+          "correct": 189,
+          "correct_id": 1,
+          "own": 2,
+          "own_id": 0,
+          "missing": 646,
+          "extras": 513,
+          "out_of_vocabulary": 657
+        },
+        "V2 native-detail reader, epoch 10": {
+          "visible": 835,
+          "output": 661,
+          "correct": 273,
+          "correct_id": 133,
+          "own": 4,
+          "own_id": 3,
+          "missing": 562,
+          "extras": 388,
+          "out_of_vocabulary": 377
+        }
+      }
+    },
+    {
+      "id": "quartz-modern-villa-t0-review-morning",
+      "tier": 0,
+      "family": "cantilever-villa",
+      "build_sha256": "3a50948c206be43356ab178efd6373e5eb04d96d57b813cc70c1b7e945c526db",
+      "parent_shift": [
+        4980,
+        69,
+        2
+      ],
+      "independent_shift": [
+        4980,
+        69,
+        2
+      ],
+      "arms": {
+        "Hybrid extra faces, multiplier-parent translation": {
+          "visible": 835,
+          "output": 733,
+          "correct": 178,
+          "correct_id": 3,
+          "own": 0,
+          "own_id": 0,
+          "missing": 657,
+          "extras": 555,
+          "out_of_vocabulary": 657
+        },
+        "Hybrid extra faces, independently registered": {
+          "visible": 835,
+          "output": 733,
+          "correct": 178,
+          "correct_id": 3,
+          "own": 0,
+          "own_id": 0,
+          "missing": 657,
+          "extras": 555,
+          "out_of_vocabulary": 657
+        },
+        "V1 product RGB reader": {
+          "visible": 835,
+          "output": 660,
+          "correct": 181,
+          "correct_id": 11,
+          "own": 2,
+          "own_id": 0,
+          "missing": 654,
+          "extras": 479,
+          "out_of_vocabulary": 657
+        },
+        "V2 native-detail reader, epoch 10": {
+          "visible": 835,
+          "output": 682,
+          "correct": 268,
+          "correct_id": 124,
+          "own": 4,
+          "own_id": 2,
+          "missing": 567,
+          "extras": 414,
+          "out_of_vocabulary": 377
+        }
+      }
+    },
+    {
+      "id": "quartz-modern-villa-t0-angle-front-noon",
+      "tier": 0,
+      "family": "cantilever-villa",
+      "build_sha256": "4e9ccb357785e6d3b11305b16af15961d8c45da1cbc0f0e518675e53fa669a1b",
+      "parent_shift": [
+        5009,
+        65,
+        23
+      ],
+      "independent_shift": [
+        5009,
+        65,
+        23
+      ],
+      "arms": {
+        "Hybrid extra faces, multiplier-parent translation": {
+          "visible": 714,
+          "output": 963,
+          "correct": 178,
+          "correct_id": 0,
+          "own": 2,
+          "own_id": 0,
+          "missing": 536,
+          "extras": 785,
+          "out_of_vocabulary": 608
+        },
+        "Hybrid extra faces, independently registered": {
+          "visible": 714,
+          "output": 963,
+          "correct": 178,
+          "correct_id": 0,
+          "own": 2,
+          "own_id": 0,
+          "missing": 536,
+          "extras": 785,
+          "out_of_vocabulary": 608
+        },
+        "V1 product RGB reader": {
+          "visible": 714,
+          "output": 733,
+          "correct": 176,
+          "correct_id": 0,
+          "own": 1,
+          "own_id": 0,
+          "missing": 538,
+          "extras": 557,
+          "out_of_vocabulary": 608
+        },
+        "V2 native-detail reader, epoch 10": {
+          "visible": 714,
+          "output": 712,
+          "correct": 299,
+          "correct_id": 159,
+          "own": 5,
+          "own_id": 4,
+          "missing": 415,
+          "extras": 413,
+          "out_of_vocabulary": 329
+        }
+      }
+    },
+    {
+      "id": "quartz-modern-villa-t0-angle-front-morning",
+      "tier": 0,
+      "family": "cantilever-villa",
+      "build_sha256": "781162b9d8291d254fe70769d4f64f28e2afdc5d837f4289da7fa29fb9fb4b77",
+      "parent_shift": [
+        5010,
+        65,
+        23
+      ],
+      "independent_shift": [
+        5010,
+        65,
+        23
+      ],
+      "arms": {
+        "Hybrid extra faces, multiplier-parent translation": {
+          "visible": 714,
+          "output": 928,
+          "correct": 169,
+          "correct_id": 2,
+          "own": 0,
+          "own_id": 0,
+          "missing": 545,
+          "extras": 759,
+          "out_of_vocabulary": 608
+        },
+        "Hybrid extra faces, independently registered": {
+          "visible": 714,
+          "output": 928,
+          "correct": 169,
+          "correct_id": 2,
+          "own": 0,
+          "own_id": 0,
+          "missing": 545,
+          "extras": 759,
+          "out_of_vocabulary": 608
+        },
+        "V1 product RGB reader": {
+          "visible": 714,
+          "output": 709,
+          "correct": 173,
+          "correct_id": 15,
+          "own": 5,
+          "own_id": 3,
+          "missing": 541,
+          "extras": 536,
+          "out_of_vocabulary": 608
+        },
+        "V2 native-detail reader, epoch 10": {
+          "visible": 714,
+          "output": 685,
+          "correct": 287,
+          "correct_id": 146,
+          "own": 4,
+          "own_id": 3,
+          "missing": 427,
+          "extras": 398,
+          "out_of_vocabulary": 329
+        }
+      }
+    },
+    {
+      "id": "quartz-modern-villa-t0-angle-opposite-noon",
+      "tier": 0,
+      "family": "cantilever-villa",
+      "build_sha256": "644287f33867d49479139dffa9b653f0a990f0529b74b1a3baa5dc062b6ae713",
+      "parent_shift": [
+        5008,
+        65,
+        15
+      ],
+      "independent_shift": [
+        5008,
+        65,
+        15
+      ],
+      "arms": {
+        "Hybrid extra faces, multiplier-parent translation": {
+          "visible": 764,
+          "output": 1288,
+          "correct": 190,
+          "correct_id": 2,
+          "own": 0,
+          "own_id": 0,
+          "missing": 574,
+          "extras": 1098,
+          "out_of_vocabulary": 639
+        },
+        "Hybrid extra faces, independently registered": {
+          "visible": 764,
+          "output": 1288,
+          "correct": 190,
+          "correct_id": 2,
+          "own": 0,
+          "own_id": 0,
+          "missing": 574,
+          "extras": 1098,
+          "out_of_vocabulary": 639
+        },
+        "V1 product RGB reader": {
+          "visible": 764,
+          "output": 704,
+          "correct": 145,
+          "correct_id": 2,
+          "own": 0,
+          "own_id": 0,
+          "missing": 619,
+          "extras": 559,
+          "out_of_vocabulary": 639
+        },
+        "V2 native-detail reader, epoch 10": {
+          "visible": 764,
+          "output": 702,
+          "correct": 283,
+          "correct_id": 144,
+          "own": 3,
+          "own_id": 0,
+          "missing": 481,
+          "extras": 419,
+          "out_of_vocabulary": 333
+        }
+      }
+    },
+    {
+      "id": "quartz-modern-villa-t0-angle-opposite-morning",
+      "tier": 0,
+      "family": "cantilever-villa",
+      "build_sha256": "fe5d566bb05f738f3199d3ace71c4cab8d380709890694d9766e3f0e6c8b95f9",
+      "parent_shift": [
+        5013,
+        65,
+        14
+      ],
+      "independent_shift": [
+        5011,
+        65,
+        14
+      ],
+      "arms": {
+        "Hybrid extra faces, multiplier-parent translation": {
+          "visible": 764,
+          "output": 1206,
+          "correct": 163,
+          "correct_id": 5,
+          "own": 0,
+          "own_id": 0,
+          "missing": 601,
+          "extras": 1043,
+          "out_of_vocabulary": 639
+        },
+        "Hybrid extra faces, independently registered": {
+          "visible": 764,
+          "output": 1206,
+          "correct": 163,
+          "correct_id": 0,
+          "own": 1,
+          "own_id": 0,
+          "missing": 601,
+          "extras": 1043,
+          "out_of_vocabulary": 639
+        },
+        "V1 product RGB reader": {
+          "visible": 764,
+          "output": 658,
+          "correct": 133,
+          "correct_id": 2,
+          "own": 1,
+          "own_id": 0,
+          "missing": 631,
+          "extras": 525,
+          "out_of_vocabulary": 639
+        },
+        "V2 native-detail reader, epoch 10": {
+          "visible": 764,
+          "output": 668,
+          "correct": 275,
+          "correct_id": 133,
+          "own": 1,
+          "own_id": 0,
+          "missing": 489,
+          "extras": 393,
+          "out_of_vocabulary": 333
+        }
+      }
+    },
+    {
+      "id": "quartz-modern-villa-t1-review-noon",
+      "tier": 1,
+      "family": "cantilever-villa",
+      "build_sha256": "b32ae8143e34fedee7d0ddf4208719c58918f6e43b705c9b52a78468a52fb96c",
+      "parent_shift": [
+        5367,
+        69,
+        3
+      ],
+      "independent_shift": [
+        5367,
+        69,
+        3
+      ],
+      "arms": {
+        "Hybrid extra faces, multiplier-parent translation": {
+          "visible": 854,
+          "output": 765,
+          "correct": 194,
+          "correct_id": 9,
+          "own": 2,
+          "own_id": 0,
+          "missing": 660,
+          "extras": 571,
+          "out_of_vocabulary": 668
+        },
+        "Hybrid extra faces, independently registered": {
+          "visible": 854,
+          "output": 765,
+          "correct": 194,
+          "correct_id": 9,
+          "own": 2,
+          "own_id": 0,
+          "missing": 660,
+          "extras": 571,
+          "out_of_vocabulary": 668
+        },
+        "V1 product RGB reader": {
+          "visible": 854,
+          "output": 702,
+          "correct": 188,
+          "correct_id": 1,
+          "own": 3,
+          "own_id": 0,
+          "missing": 666,
+          "extras": 514,
+          "out_of_vocabulary": 668
+        },
+        "V2 native-detail reader, epoch 10": {
+          "visible": 854,
+          "output": 658,
+          "correct": 280,
+          "correct_id": 139,
+          "own": 5,
+          "own_id": 3,
+          "missing": 574,
+          "extras": 378,
+          "out_of_vocabulary": 339
+        }
+      }
+    },
+    {
+      "id": "quartz-modern-villa-t1-review-morning",
+      "tier": 1,
+      "family": "cantilever-villa",
+      "build_sha256": "ca2513e23248e978e8e3b6ee831253b0802fd49b34c70d7980df0b20d52924a4",
+      "parent_shift": [
+        5368,
+        69,
+        1
+      ],
+      "independent_shift": [
+        5368,
+        69,
+        1
+      ],
+      "arms": {
+        "Hybrid extra faces, multiplier-parent translation": {
+          "visible": 854,
+          "output": 778,
+          "correct": 205,
+          "correct_id": 2,
+          "own": 2,
+          "own_id": 0,
+          "missing": 649,
+          "extras": 573,
+          "out_of_vocabulary": 668
+        },
+        "Hybrid extra faces, independently registered": {
+          "visible": 854,
+          "output": 778,
+          "correct": 205,
+          "correct_id": 2,
+          "own": 2,
+          "own_id": 0,
+          "missing": 649,
+          "extras": 573,
+          "out_of_vocabulary": 668
+        },
+        "V1 product RGB reader": {
+          "visible": 854,
+          "output": 665,
+          "correct": 190,
+          "correct_id": 12,
+          "own": 2,
+          "own_id": 0,
+          "missing": 664,
+          "extras": 475,
+          "out_of_vocabulary": 668
+        },
+        "V2 native-detail reader, epoch 10": {
+          "visible": 854,
+          "output": 643,
+          "correct": 266,
+          "correct_id": 128,
+          "own": 6,
+          "own_id": 3,
+          "missing": 588,
+          "extras": 377,
+          "out_of_vocabulary": 339
+        }
+      }
+    },
+    {
+      "id": "quartz-modern-villa-t1-angle-front-noon",
+      "tier": 1,
+      "family": "cantilever-villa",
+      "build_sha256": "aac06b784c243b462a376be431eba84032a93078efa7df808615d878f00ffd4b",
+      "parent_shift": [
+        5394,
+        64,
+        23
+      ],
+      "independent_shift": [
+        5393,
+        65,
+        22
+      ],
+      "arms": {
+        "Hybrid extra faces, multiplier-parent translation": {
+          "visible": 752,
+          "output": 976,
+          "correct": 172,
+          "correct_id": 15,
+          "own": 0,
+          "own_id": 0,
+          "missing": 580,
+          "extras": 804,
+          "out_of_vocabulary": 636
+        },
+        "Hybrid extra faces, independently registered": {
+          "visible": 752,
+          "output": 976,
+          "correct": 175,
+          "correct_id": 11,
+          "own": 0,
+          "own_id": 0,
+          "missing": 577,
+          "extras": 801,
+          "out_of_vocabulary": 636
+        },
+        "V1 product RGB reader": {
+          "visible": 752,
+          "output": 733,
+          "correct": 180,
+          "correct_id": 0,
+          "own": 2,
+          "own_id": 0,
+          "missing": 572,
+          "extras": 553,
+          "out_of_vocabulary": 636
+        },
+        "V2 native-detail reader, epoch 10": {
+          "visible": 752,
+          "output": 716,
+          "correct": 303,
+          "correct_id": 153,
+          "own": 8,
+          "own_id": 7,
+          "missing": 449,
+          "extras": 413,
+          "out_of_vocabulary": 298
+        }
+      }
+    },
+    {
+      "id": "quartz-modern-villa-t1-angle-front-morning",
+      "tier": 1,
+      "family": "cantilever-villa",
+      "build_sha256": "8d08e88f8589405b0be0d8dca76dc42c80bc340df00f8c7c5d6fcb11fc4609ce",
+      "parent_shift": [
+        5394,
+        64,
+        23
+      ],
+      "independent_shift": [
+        5395,
+        64,
+        23
+      ],
+      "arms": {
+        "Hybrid extra faces, multiplier-parent translation": {
+          "visible": 752,
+          "output": 924,
+          "correct": 160,
+          "correct_id": 3,
+          "own": 0,
+          "own_id": 0,
+          "missing": 592,
+          "extras": 764,
+          "out_of_vocabulary": 636
+        },
+        "Hybrid extra faces, independently registered": {
+          "visible": 752,
+          "output": 924,
+          "correct": 162,
+          "correct_id": 5,
+          "own": 0,
+          "own_id": 0,
+          "missing": 590,
+          "extras": 762,
+          "out_of_vocabulary": 636
+        },
+        "V1 product RGB reader": {
+          "visible": 752,
+          "output": 709,
+          "correct": 178,
+          "correct_id": 10,
+          "own": 2,
+          "own_id": 0,
+          "missing": 574,
+          "extras": 531,
+          "out_of_vocabulary": 636
+        },
+        "V2 native-detail reader, epoch 10": {
+          "visible": 752,
+          "output": 691,
+          "correct": 294,
+          "correct_id": 151,
+          "own": 4,
+          "own_id": 3,
+          "missing": 458,
+          "extras": 397,
+          "out_of_vocabulary": 298
+        }
+      }
+    },
+    {
+      "id": "quartz-modern-villa-t1-angle-opposite-noon",
+      "tier": 1,
+      "family": "cantilever-villa",
+      "build_sha256": "eb019116cb28f35f1fb1559d16831cbc6552578925eacf5f95c1a99cb7c38ca7",
+      "parent_shift": [
+        5391,
+        65,
+        14
+      ],
+      "independent_shift": [
+        5391,
+        65,
+        14
+      ],
+      "arms": {
+        "Hybrid extra faces, multiplier-parent translation": {
+          "visible": 813,
+          "output": 1337,
+          "correct": 199,
+          "correct_id": 1,
+          "own": 2,
+          "own_id": 0,
+          "missing": 614,
+          "extras": 1138,
+          "out_of_vocabulary": 678
+        },
+        "Hybrid extra faces, independently registered": {
+          "visible": 813,
+          "output": 1337,
+          "correct": 199,
+          "correct_id": 1,
+          "own": 2,
+          "own_id": 0,
+          "missing": 614,
+          "extras": 1138,
+          "out_of_vocabulary": 678
+        },
+        "V1 product RGB reader": {
+          "visible": 813,
+          "output": 699,
+          "correct": 151,
+          "correct_id": 1,
+          "own": 0,
+          "own_id": 0,
+          "missing": 662,
+          "extras": 548,
+          "out_of_vocabulary": 678
+        },
+        "V2 native-detail reader, epoch 10": {
+          "visible": 813,
+          "output": 711,
+          "correct": 297,
+          "correct_id": 145,
+          "own": 3,
+          "own_id": 0,
+          "missing": 516,
+          "extras": 414,
+          "out_of_vocabulary": 313
+        }
+      }
+    },
+    {
+      "id": "quartz-modern-villa-t1-angle-opposite-morning",
+      "tier": 1,
+      "family": "cantilever-villa",
+      "build_sha256": "0834d52ee500fc72258435c8260952a39c489e0b5749c528ceb00b845e67a9ab",
+      "parent_shift": [
+        5392,
+        65,
+        14
+      ],
+      "independent_shift": [
+        5392,
+        65,
+        14
+      ],
+      "arms": {
+        "Hybrid extra faces, multiplier-parent translation": {
+          "visible": 813,
+          "output": 1223,
+          "correct": 176,
+          "correct_id": 1,
+          "own": 0,
+          "own_id": 0,
+          "missing": 637,
+          "extras": 1047,
+          "out_of_vocabulary": 678
+        },
+        "Hybrid extra faces, independently registered": {
+          "visible": 813,
+          "output": 1223,
+          "correct": 176,
+          "correct_id": 1,
+          "own": 0,
+          "own_id": 0,
+          "missing": 637,
+          "extras": 1047,
+          "out_of_vocabulary": 678
+        },
+        "V1 product RGB reader": {
+          "visible": 813,
+          "output": 663,
+          "correct": 146,
+          "correct_id": 5,
+          "own": 2,
+          "own_id": 1,
+          "missing": 667,
+          "extras": 517,
+          "out_of_vocabulary": 678
+        },
+        "V2 native-detail reader, epoch 10": {
+          "visible": 813,
+          "output": 685,
+          "correct": 290,
+          "correct_id": 135,
+          "own": 2,
+          "own_id": 0,
+          "missing": 523,
+          "extras": 395,
+          "out_of_vocabulary": 313
+        }
+      }
+    },
+    {
+      "id": "quartz-modern-villa-t2-review-noon",
+      "tier": 2,
+      "family": "cantilever-villa",
+      "build_sha256": "6c81ae3dce5e2ab3896719780ea005f2f1394471532d8a2f86ad7d75d9b0b876",
+      "parent_shift": [
+        5751,
+        69,
+        3
+      ],
+      "independent_shift": [
+        5745,
+        69,
+        2
+      ],
+      "arms": {
+        "Hybrid extra faces, multiplier-parent translation": {
+          "visible": 865,
+          "output": 780,
+          "correct": 190,
+          "correct_id": 13,
+          "own": 0,
+          "own_id": 0,
+          "missing": 675,
+          "extras": 590,
+          "out_of_vocabulary": 678
+        },
+        "Hybrid extra faces, independently registered": {
+          "visible": 865,
+          "output": 780,
+          "correct": 198,
+          "correct_id": 17,
+          "own": 2,
+          "own_id": 2,
+          "missing": 667,
+          "extras": 582,
+          "out_of_vocabulary": 678
+        },
+        "V1 product RGB reader": {
+          "visible": 865,
+          "output": 738,
+          "correct": 204,
+          "correct_id": 1,
+          "own": 2,
+          "own_id": 0,
+          "missing": 661,
+          "extras": 534,
+          "out_of_vocabulary": 678
+        },
+        "V2 native-detail reader, epoch 10": {
+          "visible": 865,
+          "output": 707,
+          "correct": 283,
+          "correct_id": 136,
+          "own": 7,
+          "own_id": 7,
+          "missing": 582,
+          "extras": 424,
+          "out_of_vocabulary": 339
+        }
+      }
+    },
+    {
+      "id": "quartz-modern-villa-t2-review-morning",
+      "tier": 2,
+      "family": "cantilever-villa",
+      "build_sha256": "d91e1f5386cc1a820d3fba39c1783e02f5130336b1560fac2c2f8df760bae200",
+      "parent_shift": [
+        5749,
+        69,
+        1
+      ],
+      "independent_shift": [
+        5749,
+        69,
+        1
+      ],
+      "arms": {
+        "Hybrid extra faces, multiplier-parent translation": {
+          "visible": 865,
+          "output": 820,
+          "correct": 204,
+          "correct_id": 1,
+          "own": 2,
+          "own_id": 0,
+          "missing": 661,
+          "extras": 616,
+          "out_of_vocabulary": 678
+        },
+        "Hybrid extra faces, independently registered": {
+          "visible": 865,
+          "output": 820,
+          "correct": 204,
+          "correct_id": 1,
+          "own": 2,
+          "own_id": 0,
+          "missing": 661,
+          "extras": 616,
+          "out_of_vocabulary": 678
+        },
+        "V1 product RGB reader": {
+          "visible": 865,
+          "output": 724,
+          "correct": 201,
+          "correct_id": 3,
+          "own": 4,
+          "own_id": 0,
+          "missing": 664,
+          "extras": 523,
+          "out_of_vocabulary": 678
+        },
+        "V2 native-detail reader, epoch 10": {
+          "visible": 865,
+          "output": 680,
+          "correct": 269,
+          "correct_id": 125,
+          "own": 3,
+          "own_id": 1,
+          "missing": 596,
+          "extras": 411,
+          "out_of_vocabulary": 339
+        }
+      }
+    },
+    {
+      "id": "quartz-modern-villa-t2-angle-front-noon",
+      "tier": 2,
+      "family": "cantilever-villa",
+      "build_sha256": "04b8e8760a17ae3b34f9393420c1ae485b7395ba0eab4e15c274767ad1168ba3",
+      "parent_shift": [
+        5779,
+        65,
+        22
+      ],
+      "independent_shift": [
+        5777,
+        65,
+        22
+      ],
+      "arms": {
+        "Hybrid extra faces, multiplier-parent translation": {
+          "visible": 764,
+          "output": 978,
+          "correct": 189,
+          "correct_id": 22,
+          "own": 0,
+          "own_id": 0,
+          "missing": 575,
+          "extras": 789,
+          "out_of_vocabulary": 647
+        },
+        "Hybrid extra faces, independently registered": {
+          "visible": 764,
+          "output": 978,
+          "correct": 191,
+          "correct_id": 18,
+          "own": 1,
+          "own_id": 1,
+          "missing": 573,
+          "extras": 787,
+          "out_of_vocabulary": 647
+        },
+        "V1 product RGB reader": {
+          "visible": 764,
+          "output": 777,
+          "correct": 188,
+          "correct_id": 0,
+          "own": 0,
+          "own_id": 0,
+          "missing": 576,
+          "extras": 589,
+          "out_of_vocabulary": 647
+        },
+        "V2 native-detail reader, epoch 10": {
+          "visible": 764,
+          "output": 773,
+          "correct": 321,
+          "correct_id": 149,
+          "own": 7,
+          "own_id": 3,
+          "missing": 443,
+          "extras": 452,
+          "out_of_vocabulary": 298
+        }
+      }
+    },
+    {
+      "id": "quartz-modern-villa-t2-angle-front-morning",
+      "tier": 2,
+      "family": "cantilever-villa",
+      "build_sha256": "980cfa9b7c5276487a2b9f7c177198d79f302f49b8953f2999ed2d571d8ecde0",
+      "parent_shift": [
+        5743,
+        71,
+        2
+      ],
+      "independent_shift": [
+        5742,
+        71,
+        2
+      ],
+      "arms": {
+        "Hybrid extra faces, multiplier-parent translation": {
+          "visible": 764,
+          "output": 928,
+          "correct": 187,
+          "correct_id": 9,
+          "own": 0,
+          "own_id": 0,
+          "missing": 577,
+          "extras": 741,
+          "out_of_vocabulary": 647
+        },
+        "Hybrid extra faces, independently registered": {
+          "visible": 764,
+          "output": 928,
+          "correct": 187,
+          "correct_id": 10,
+          "own": 0,
+          "own_id": 0,
+          "missing": 577,
+          "extras": 741,
+          "out_of_vocabulary": 647
+        },
+        "V1 product RGB reader": {
+          "visible": 764,
+          "output": 767,
+          "correct": 188,
+          "correct_id": 1,
+          "own": 3,
+          "own_id": 1,
+          "missing": 576,
+          "extras": 579,
+          "out_of_vocabulary": 647
+        },
+        "V2 native-detail reader, epoch 10": {
+          "visible": 764,
+          "output": 744,
+          "correct": 309,
+          "correct_id": 139,
+          "own": 2,
+          "own_id": 2,
+          "missing": 455,
+          "extras": 435,
+          "out_of_vocabulary": 298
+        }
+      }
+    },
+    {
+      "id": "quartz-modern-villa-t2-angle-opposite-noon",
+      "tier": 2,
+      "family": "cantilever-villa",
+      "build_sha256": "0b77442cd5cda903f625fb2a9a716df8f7231226e8e4291a724f1f93b1b825ee",
+      "parent_shift": [
+        5776,
+        65,
+        15
+      ],
+      "independent_shift": [
+        5776,
+        65,
+        15
+      ],
+      "arms": {
+        "Hybrid extra faces, multiplier-parent translation": {
+          "visible": 821,
+          "output": 1287,
+          "correct": 203,
+          "correct_id": 7,
+          "own": 1,
+          "own_id": 0,
+          "missing": 618,
+          "extras": 1084,
+          "out_of_vocabulary": 685
+        },
+        "Hybrid extra faces, independently registered": {
+          "visible": 821,
+          "output": 1287,
+          "correct": 203,
+          "correct_id": 7,
+          "own": 1,
+          "own_id": 0,
+          "missing": 618,
+          "extras": 1084,
+          "out_of_vocabulary": 685
+        },
+        "V1 product RGB reader": {
+          "visible": 821,
+          "output": 710,
+          "correct": 161,
+          "correct_id": 0,
+          "own": 0,
+          "own_id": 0,
+          "missing": 660,
+          "extras": 549,
+          "out_of_vocabulary": 685
+        },
+        "V2 native-detail reader, epoch 10": {
+          "visible": 821,
+          "output": 747,
+          "correct": 300,
+          "correct_id": 158,
+          "own": 1,
+          "own_id": 0,
+          "missing": 521,
+          "extras": 447,
+          "out_of_vocabulary": 313
+        }
+      }
+    },
+    {
+      "id": "quartz-modern-villa-t2-angle-opposite-morning",
+      "tier": 2,
+      "family": "cantilever-villa",
+      "build_sha256": "a823c495f90c6455254642f7f0bf41572a4eb61daa105cbb8d6d0aa2185de020",
+      "parent_shift": [
+        5777,
+        65,
+        15
+      ],
+      "independent_shift": [
+        5777,
+        65,
+        15
+      ],
+      "arms": {
+        "Hybrid extra faces, multiplier-parent translation": {
+          "visible": 821,
+          "output": 1273,
+          "correct": 200,
+          "correct_id": 4,
+          "own": 0,
+          "own_id": 0,
+          "missing": 621,
+          "extras": 1073,
+          "out_of_vocabulary": 685
+        },
+        "Hybrid extra faces, independently registered": {
+          "visible": 821,
+          "output": 1273,
+          "correct": 200,
+          "correct_id": 4,
+          "own": 0,
+          "own_id": 0,
+          "missing": 621,
+          "extras": 1073,
+          "out_of_vocabulary": 685
+        },
+        "V1 product RGB reader": {
+          "visible": 821,
+          "output": 697,
+          "correct": 161,
+          "correct_id": 0,
+          "own": 1,
+          "own_id": 0,
+          "missing": 660,
+          "extras": 536,
+          "out_of_vocabulary": 685
+        },
+        "V2 native-detail reader, epoch 10": {
+          "visible": 821,
+          "output": 734,
+          "correct": 297,
+          "correct_id": 131,
+          "own": 2,
+          "own_id": 0,
+          "missing": 524,
+          "extras": 437,
+          "out_of_vocabulary": 313
+        }
+      }
+    },
+    {
+      "id": "brick-freight-warehouse-t0-review-noon",
+      "tier": 0,
+      "family": "loading-bay",
+      "build_sha256": "903ee38724971c1aca169daa32ff28d12ac28fe71ee713f54c5584abf06e5bd6",
+      "parent_shift": [
+        8425,
+        70,
+        -4
+      ],
+      "independent_shift": [
+        8424,
+        70,
+        -4
+      ],
+      "arms": {
+        "Hybrid extra faces, multiplier-parent translation": {
+          "visible": 822,
+          "output": 1372,
+          "correct": 196,
+          "correct_id": 22,
+          "own": 0,
+          "own_id": 0,
+          "missing": 626,
+          "extras": 1176,
+          "out_of_vocabulary": 509
+        },
+        "Hybrid extra faces, independently registered": {
+          "visible": 822,
+          "output": 1372,
+          "correct": 197,
+          "correct_id": 20,
+          "own": 1,
+          "own_id": 0,
+          "missing": 625,
+          "extras": 1175,
+          "out_of_vocabulary": 509
+        },
+        "V1 product RGB reader": {
+          "visible": 822,
+          "output": 622,
+          "correct": 136,
+          "correct_id": 3,
+          "own": 0,
+          "own_id": 0,
+          "missing": 686,
+          "extras": 486,
+          "out_of_vocabulary": 509
+        },
+        "V2 native-detail reader, epoch 10": {
+          "visible": 822,
+          "output": 814,
+          "correct": 282,
+          "correct_id": 134,
+          "own": 4,
+          "own_id": 2,
+          "missing": 540,
+          "extras": 532,
+          "out_of_vocabulary": 0
+        }
+      }
+    },
+    {
+      "id": "brick-freight-warehouse-t0-review-morning",
+      "tier": 0,
+      "family": "loading-bay",
+      "build_sha256": "23b025ce4e31c2e016fca72d9266089827d6535f56004118f08715820a5a62a5",
+      "parent_shift": [
+        8429,
+        70,
+        -8
+      ],
+      "independent_shift": [
+        8428,
+        70,
+        -8
+      ],
+      "arms": {
+        "Hybrid extra faces, multiplier-parent translation": {
+          "visible": 822,
+          "output": 1353,
+          "correct": 200,
+          "correct_id": 24,
+          "own": 0,
+          "own_id": 0,
+          "missing": 622,
+          "extras": 1153,
+          "out_of_vocabulary": 509
+        },
+        "Hybrid extra faces, independently registered": {
+          "visible": 822,
+          "output": 1353,
+          "correct": 200,
+          "correct_id": 18,
+          "own": 0,
+          "own_id": 0,
+          "missing": 622,
+          "extras": 1153,
+          "out_of_vocabulary": 509
+        },
+        "V1 product RGB reader": {
+          "visible": 822,
+          "output": 618,
+          "correct": 143,
+          "correct_id": 5,
+          "own": 0,
+          "own_id": 0,
+          "missing": 679,
+          "extras": 475,
+          "out_of_vocabulary": 509
+        },
+        "V2 native-detail reader, epoch 10": {
+          "visible": 822,
+          "output": 806,
+          "correct": 269,
+          "correct_id": 123,
+          "own": 2,
+          "own_id": 1,
+          "missing": 553,
+          "extras": 537,
+          "out_of_vocabulary": 0
+        }
+      }
+    },
+    {
+      "id": "brick-freight-warehouse-t0-angle-front-noon",
+      "tier": 0,
+      "family": "loading-bay",
+      "build_sha256": "15b7fd5d5ffbaa75eb1941b27ae1a0fecc6b3414157664c2d1c24ee36a121467",
+      "parent_shift": [
+        8469,
+        65,
+        23
+      ],
+      "independent_shift": [
+        8469,
+        65,
+        23
+      ],
+      "arms": {
+        "Hybrid extra faces, multiplier-parent translation": {
+          "visible": 806,
+          "output": 1792,
+          "correct": 245,
+          "correct_id": 27,
+          "own": 1,
+          "own_id": 0,
+          "missing": 561,
+          "extras": 1547,
+          "out_of_vocabulary": 465
+        },
+        "Hybrid extra faces, independently registered": {
+          "visible": 806,
+          "output": 1792,
+          "correct": 245,
+          "correct_id": 27,
+          "own": 1,
+          "own_id": 0,
+          "missing": 561,
+          "extras": 1547,
+          "out_of_vocabulary": 465
+        },
+        "V1 product RGB reader": {
+          "visible": 806,
+          "output": 671,
+          "correct": 145,
+          "correct_id": 3,
+          "own": 0,
+          "own_id": 0,
+          "missing": 661,
+          "extras": 526,
+          "out_of_vocabulary": 465
+        },
+        "V2 native-detail reader, epoch 10": {
+          "visible": 806,
+          "output": 845,
+          "correct": 302,
+          "correct_id": 154,
+          "own": 9,
+          "own_id": 5,
+          "missing": 504,
+          "extras": 543,
+          "out_of_vocabulary": 0
+        }
+      }
+    },
+    {
+      "id": "brick-freight-warehouse-t0-angle-front-morning",
+      "tier": 0,
+      "family": "loading-bay",
+      "build_sha256": "fb8ad76a651a20c16bf7ed8c509786d6d1d51fffdecaa560f89d747e7a52f98f",
+      "parent_shift": [
+        8469,
+        65,
+        24
+      ],
+      "independent_shift": [
+        8469,
+        65,
+        24
+      ],
+      "arms": {
+        "Hybrid extra faces, multiplier-parent translation": {
+          "visible": 806,
+          "output": 1771,
+          "correct": 215,
+          "correct_id": 17,
+          "own": 1,
+          "own_id": 1,
+          "missing": 591,
+          "extras": 1556,
+          "out_of_vocabulary": 465
+        },
+        "Hybrid extra faces, independently registered": {
+          "visible": 806,
+          "output": 1771,
+          "correct": 215,
+          "correct_id": 17,
+          "own": 1,
+          "own_id": 1,
+          "missing": 591,
+          "extras": 1556,
+          "out_of_vocabulary": 465
+        },
+        "V1 product RGB reader": {
+          "visible": 806,
+          "output": 679,
+          "correct": 154,
+          "correct_id": 3,
+          "own": 0,
+          "own_id": 0,
+          "missing": 652,
+          "extras": 525,
+          "out_of_vocabulary": 465
+        },
+        "V2 native-detail reader, epoch 10": {
+          "visible": 806,
+          "output": 755,
+          "correct": 290,
+          "correct_id": 141,
+          "own": 5,
+          "own_id": 1,
+          "missing": 516,
+          "extras": 465,
+          "out_of_vocabulary": 0
+        }
+      }
+    },
+    {
+      "id": "brick-freight-warehouse-t0-angle-opposite-noon",
+      "tier": 0,
+      "family": "loading-bay",
+      "build_sha256": "02b03988f35b8c81146b25612edf73b86cea36aca65109e05756ea3b1863f594",
+      "parent_shift": [
+        8469,
+        65,
+        13
+      ],
+      "independent_shift": [
+        8471,
+        65,
+        13
+      ],
+      "arms": {
+        "Hybrid extra faces, multiplier-parent translation": {
+          "visible": 842,
+          "output": 2047,
+          "correct": 201,
+          "correct_id": 6,
+          "own": 1,
+          "own_id": 0,
+          "missing": 641,
+          "extras": 1846,
+          "out_of_vocabulary": 488
+        },
+        "Hybrid extra faces, independently registered": {
+          "visible": 842,
+          "output": 2047,
+          "correct": 205,
+          "correct_id": 8,
+          "own": 0,
+          "own_id": 0,
+          "missing": 637,
+          "extras": 1842,
+          "out_of_vocabulary": 488
+        },
+        "V1 product RGB reader": {
+          "visible": 842,
+          "output": 671,
+          "correct": 136,
+          "correct_id": 10,
+          "own": 1,
+          "own_id": 0,
+          "missing": 706,
+          "extras": 535,
+          "out_of_vocabulary": 488
+        },
+        "V2 native-detail reader, epoch 10": {
+          "visible": 842,
+          "output": 798,
+          "correct": 286,
+          "correct_id": 140,
+          "own": 0,
+          "own_id": 0,
+          "missing": 556,
+          "extras": 512,
+          "out_of_vocabulary": 0
+        }
+      }
+    },
+    {
+      "id": "brick-freight-warehouse-t0-angle-opposite-morning",
+      "tier": 0,
+      "family": "loading-bay",
+      "build_sha256": "2504db4e0a15c0ed711ea09cc4abb8287a5eb7653c00fcadfa13b411484cd190",
+      "parent_shift": [
+        8469,
+        65,
+        13
+      ],
+      "independent_shift": [
+        8469,
+        65,
+        13
+      ],
+      "arms": {
+        "Hybrid extra faces, multiplier-parent translation": {
+          "visible": 842,
+          "output": 2023,
+          "correct": 174,
+          "correct_id": 6,
+          "own": 1,
+          "own_id": 0,
+          "missing": 668,
+          "extras": 1849,
+          "out_of_vocabulary": 488
+        },
+        "Hybrid extra faces, independently registered": {
+          "visible": 842,
+          "output": 2023,
+          "correct": 174,
+          "correct_id": 6,
+          "own": 1,
+          "own_id": 0,
+          "missing": 668,
+          "extras": 1849,
+          "out_of_vocabulary": 488
+        },
+        "V1 product RGB reader": {
+          "visible": 842,
+          "output": 688,
+          "correct": 139,
+          "correct_id": 6,
+          "own": 0,
+          "own_id": 0,
+          "missing": 703,
+          "extras": 549,
+          "out_of_vocabulary": 488
+        },
+        "V2 native-detail reader, epoch 10": {
+          "visible": 842,
+          "output": 714,
+          "correct": 279,
+          "correct_id": 137,
+          "own": 0,
+          "own_id": 0,
+          "missing": 563,
+          "extras": 435,
+          "out_of_vocabulary": 0
+        }
+      }
+    },
+    {
+      "id": "brick-freight-warehouse-t1-review-noon",
+      "tier": 1,
+      "family": "loading-bay",
+      "build_sha256": "7bfc3e14233cebd65a92a9f3475616883042e3dd87a59ab1804e9cefbb1e7418",
+      "parent_shift": [
+        8810,
+        70,
+        -3
+      ],
+      "independent_shift": [
+        8810,
+        70,
+        -3
+      ],
+      "arms": {
+        "Hybrid extra faces, multiplier-parent translation": {
+          "visible": 855,
+          "output": 1360,
+          "correct": 203,
+          "correct_id": 28,
+          "own": 2,
+          "own_id": 1,
+          "missing": 652,
+          "extras": 1157,
+          "out_of_vocabulary": 559
+        },
+        "Hybrid extra faces, independently registered": {
+          "visible": 855,
+          "output": 1360,
+          "correct": 203,
+          "correct_id": 28,
+          "own": 2,
+          "own_id": 1,
+          "missing": 652,
+          "extras": 1157,
+          "out_of_vocabulary": 559
+        },
+        "V1 product RGB reader": {
+          "visible": 855,
+          "output": 616,
+          "correct": 148,
+          "correct_id": 3,
+          "own": 0,
+          "own_id": 0,
+          "missing": 707,
+          "extras": 468,
+          "out_of_vocabulary": 559
+        },
+        "V2 native-detail reader, epoch 10": {
+          "visible": 855,
+          "output": 788,
+          "correct": 292,
+          "correct_id": 132,
+          "own": 4,
+          "own_id": 3,
+          "missing": 563,
+          "extras": 496,
+          "out_of_vocabulary": 0
+        }
+      }
+    },
+    {
+      "id": "brick-freight-warehouse-t1-review-morning",
+      "tier": 1,
+      "family": "loading-bay",
+      "build_sha256": "737af826962f5f4d872458476fd90c5eeba2b35f05a058d3756b46a095a52d6b",
+      "parent_shift": [
+        8811,
+        70,
+        -8
+      ],
+      "independent_shift": [
+        8812,
+        70,
+        -8
+      ],
+      "arms": {
+        "Hybrid extra faces, multiplier-parent translation": {
+          "visible": 855,
+          "output": 1392,
+          "correct": 225,
+          "correct_id": 18,
+          "own": 0,
+          "own_id": 0,
+          "missing": 630,
+          "extras": 1167,
+          "out_of_vocabulary": 559
+        },
+        "Hybrid extra faces, independently registered": {
+          "visible": 855,
+          "output": 1392,
+          "correct": 226,
+          "correct_id": 18,
+          "own": 0,
+          "own_id": 0,
+          "missing": 629,
+          "extras": 1166,
+          "out_of_vocabulary": 559
+        },
+        "V1 product RGB reader": {
+          "visible": 855,
+          "output": 610,
+          "correct": 144,
+          "correct_id": 4,
+          "own": 0,
+          "own_id": 0,
+          "missing": 711,
+          "extras": 466,
+          "out_of_vocabulary": 559
+        },
+        "V2 native-detail reader, epoch 10": {
+          "visible": 855,
+          "output": 791,
+          "correct": 291,
+          "correct_id": 124,
+          "own": 3,
+          "own_id": 3,
+          "missing": 564,
+          "extras": 500,
+          "out_of_vocabulary": 0
+        }
+      }
+    },
+    {
+      "id": "brick-freight-warehouse-t1-angle-front-noon",
+      "tier": 1,
+      "family": "loading-bay",
+      "build_sha256": "bc99e0d6abcbab5f99e09e3f86907b8a53163594407fcac1781976f2fcb1c0f1",
+      "parent_shift": [
+        8854,
+        65,
+        23
+      ],
+      "independent_shift": [
+        8854,
+        65,
+        23
+      ],
+      "arms": {
+        "Hybrid extra faces, multiplier-parent translation": {
+          "visible": 820,
+          "output": 1739,
+          "correct": 241,
+          "correct_id": 21,
+          "own": 1,
+          "own_id": 0,
+          "missing": 579,
+          "extras": 1498,
+          "out_of_vocabulary": 517
+        },
+        "Hybrid extra faces, independently registered": {
+          "visible": 820,
+          "output": 1739,
+          "correct": 241,
+          "correct_id": 21,
+          "own": 1,
+          "own_id": 0,
+          "missing": 579,
+          "extras": 1498,
+          "out_of_vocabulary": 517
+        },
+        "V1 product RGB reader": {
+          "visible": 820,
+          "output": 689,
+          "correct": 158,
+          "correct_id": 5,
+          "own": 0,
+          "own_id": 0,
+          "missing": 662,
+          "extras": 531,
+          "out_of_vocabulary": 517
+        },
+        "V2 native-detail reader, epoch 10": {
+          "visible": 820,
+          "output": 849,
+          "correct": 307,
+          "correct_id": 143,
+          "own": 6,
+          "own_id": 1,
+          "missing": 513,
+          "extras": 542,
+          "out_of_vocabulary": 0
+        }
+      }
+    },
+    {
+      "id": "brick-freight-warehouse-t1-angle-front-morning",
+      "tier": 1,
+      "family": "loading-bay",
+      "build_sha256": "2e445816853fa1eedf6212269a7744f0362c2f3e463bf2aa3820bba88d7e394b",
+      "parent_shift": [
+        8853,
+        65,
+        24
+      ],
+      "independent_shift": [
+        8853,
+        65,
+        24
+      ],
+      "arms": {
+        "Hybrid extra faces, multiplier-parent translation": {
+          "visible": 820,
+          "output": 1737,
+          "correct": 227,
+          "correct_id": 19,
+          "own": 1,
+          "own_id": 0,
+          "missing": 593,
+          "extras": 1510,
+          "out_of_vocabulary": 517
+        },
+        "Hybrid extra faces, independently registered": {
+          "visible": 820,
+          "output": 1737,
+          "correct": 227,
+          "correct_id": 19,
+          "own": 1,
+          "own_id": 0,
+          "missing": 593,
+          "extras": 1510,
+          "out_of_vocabulary": 517
+        },
+        "V1 product RGB reader": {
+          "visible": 820,
+          "output": 679,
+          "correct": 156,
+          "correct_id": 1,
+          "own": 0,
+          "own_id": 0,
+          "missing": 664,
+          "extras": 523,
+          "out_of_vocabulary": 517
+        },
+        "V2 native-detail reader, epoch 10": {
+          "visible": 820,
+          "output": 772,
+          "correct": 298,
+          "correct_id": 142,
+          "own": 9,
+          "own_id": 5,
+          "missing": 522,
+          "extras": 474,
+          "out_of_vocabulary": 0
+        }
+      }
+    },
+    {
+      "id": "brick-freight-warehouse-t1-angle-opposite-noon",
+      "tier": 1,
+      "family": "loading-bay",
+      "build_sha256": "f05e8c999ee971f9fa2d5b03089fae2ace6cae8aa95b844640a539a9e83b7228",
+      "parent_shift": [
+        8794,
+        71,
+        20
+      ],
+      "independent_shift": [
+        8793,
+        71,
+        20
+      ],
+      "arms": {
+        "Hybrid extra faces, multiplier-parent translation": {
+          "visible": 861,
+          "output": 2045,
+          "correct": 209,
+          "correct_id": 7,
+          "own": 1,
+          "own_id": 0,
+          "missing": 652,
+          "extras": 1836,
+          "out_of_vocabulary": 546
+        },
+        "Hybrid extra faces, independently registered": {
+          "visible": 861,
+          "output": 2045,
+          "correct": 210,
+          "correct_id": 4,
+          "own": 1,
+          "own_id": 0,
+          "missing": 651,
+          "extras": 1835,
+          "out_of_vocabulary": 546
+        },
+        "V1 product RGB reader": {
+          "visible": 861,
+          "output": 662,
+          "correct": 140,
+          "correct_id": 11,
+          "own": 1,
+          "own_id": 0,
+          "missing": 721,
+          "extras": 522,
+          "out_of_vocabulary": 546
+        },
+        "V2 native-detail reader, epoch 10": {
+          "visible": 861,
+          "output": 817,
+          "correct": 291,
+          "correct_id": 140,
+          "own": 0,
+          "own_id": 0,
+          "missing": 570,
+          "extras": 526,
+          "out_of_vocabulary": 0
+        }
+      }
+    },
+    {
+      "id": "brick-freight-warehouse-t1-angle-opposite-morning",
+      "tier": 1,
+      "family": "loading-bay",
+      "build_sha256": "57872d2b689ea3c5f2232d656f44db8b9f57b788d16109ea1a64c279bfb9300f",
+      "parent_shift": [
+        8852,
+        65,
+        13
+      ],
+      "independent_shift": [
+        8852,
+        65,
+        13
+      ],
+      "arms": {
+        "Hybrid extra faces, multiplier-parent translation": {
+          "visible": 861,
+          "output": 1920,
+          "correct": 212,
+          "correct_id": 3,
+          "own": 1,
+          "own_id": 0,
+          "missing": 649,
+          "extras": 1708,
+          "out_of_vocabulary": 546
+        },
+        "Hybrid extra faces, independently registered": {
+          "visible": 861,
+          "output": 1920,
+          "correct": 212,
+          "correct_id": 3,
+          "own": 1,
+          "own_id": 0,
+          "missing": 649,
+          "extras": 1708,
+          "out_of_vocabulary": 546
+        },
+        "V1 product RGB reader": {
+          "visible": 861,
+          "output": 682,
+          "correct": 144,
+          "correct_id": 6,
+          "own": 0,
+          "own_id": 0,
+          "missing": 717,
+          "extras": 538,
+          "out_of_vocabulary": 546
+        },
+        "V2 native-detail reader, epoch 10": {
+          "visible": 861,
+          "output": 736,
+          "correct": 285,
+          "correct_id": 135,
+          "own": 0,
+          "own_id": 0,
+          "missing": 576,
+          "extras": 451,
+          "out_of_vocabulary": 0
+        }
+      }
+    },
+    {
+      "id": "brick-freight-warehouse-t2-review-noon",
+      "tier": 2,
+      "family": "loading-bay",
+      "build_sha256": "b8c20aff7d87b7c6db11ac10424c99690859b914aff59471197cebbdb49aaa92",
+      "parent_shift": [
+        9197,
+        69,
+        -3
+      ],
+      "independent_shift": [
+        9197,
+        69,
+        -3
+      ],
+      "arms": {
+        "Hybrid extra faces, multiplier-parent translation": {
+          "visible": 870,
+          "output": 1328,
+          "correct": 197,
+          "correct_id": 28,
+          "own": 0,
+          "own_id": 0,
+          "missing": 673,
+          "extras": 1131,
+          "out_of_vocabulary": 574
+        },
+        "Hybrid extra faces, independently registered": {
+          "visible": 870,
+          "output": 1328,
+          "correct": 197,
+          "correct_id": 28,
+          "own": 0,
+          "own_id": 0,
+          "missing": 673,
+          "extras": 1131,
+          "out_of_vocabulary": 574
+        },
+        "V1 product RGB reader": {
+          "visible": 870,
+          "output": 624,
+          "correct": 163,
+          "correct_id": 1,
+          "own": 0,
+          "own_id": 0,
+          "missing": 707,
+          "extras": 461,
+          "out_of_vocabulary": 574
+        },
+        "V2 native-detail reader, epoch 10": {
+          "visible": 870,
+          "output": 812,
+          "correct": 305,
+          "correct_id": 131,
+          "own": 2,
+          "own_id": 2,
+          "missing": 565,
+          "extras": 507,
+          "out_of_vocabulary": 0
+        }
+      }
+    },
+    {
+      "id": "brick-freight-warehouse-t2-review-morning",
+      "tier": 2,
+      "family": "loading-bay",
+      "build_sha256": "fa0405338d75cb02794dc7ab40a4be8f9ff5c896149032ee47ddf4937080f5b8",
+      "parent_shift": [
+        9195,
+        70,
+        -7
+      ],
+      "independent_shift": [
+        9195,
+        70,
+        -7
+      ],
+      "arms": {
+        "Hybrid extra faces, multiplier-parent translation": {
+          "visible": 870,
+          "output": 1409,
+          "correct": 225,
+          "correct_id": 12,
+          "own": 1,
+          "own_id": 0,
+          "missing": 645,
+          "extras": 1184,
+          "out_of_vocabulary": 574
+        },
+        "Hybrid extra faces, independently registered": {
+          "visible": 870,
+          "output": 1409,
+          "correct": 225,
+          "correct_id": 12,
+          "own": 1,
+          "own_id": 0,
+          "missing": 645,
+          "extras": 1184,
+          "out_of_vocabulary": 574
+        },
+        "V1 product RGB reader": {
+          "visible": 870,
+          "output": 629,
+          "correct": 158,
+          "correct_id": 2,
+          "own": 0,
+          "own_id": 0,
+          "missing": 712,
+          "extras": 471,
+          "out_of_vocabulary": 574
+        },
+        "V2 native-detail reader, epoch 10": {
+          "visible": 870,
+          "output": 782,
+          "correct": 298,
+          "correct_id": 122,
+          "own": 8,
+          "own_id": 5,
+          "missing": 572,
+          "extras": 484,
+          "out_of_vocabulary": 0
+        }
+      }
+    },
+    {
+      "id": "brick-freight-warehouse-t2-angle-front-noon",
+      "tier": 2,
+      "family": "loading-bay",
+      "build_sha256": "deee360c61af29c560ef8aeca9a51efbc0be494f7d12e1cc2dc25de162ad56e2",
+      "parent_shift": [
+        9236,
+        65,
+        24
+      ],
+      "independent_shift": [
+        9236,
+        65,
+        24
+      ],
+      "arms": {
+        "Hybrid extra faces, multiplier-parent translation": {
+          "visible": 833,
+          "output": 1747,
+          "correct": 218,
+          "correct_id": 8,
+          "own": 2,
+          "own_id": 1,
+          "missing": 615,
+          "extras": 1529,
+          "out_of_vocabulary": 530
+        },
+        "Hybrid extra faces, independently registered": {
+          "visible": 833,
+          "output": 1747,
+          "correct": 218,
+          "correct_id": 8,
+          "own": 2,
+          "own_id": 1,
+          "missing": 615,
+          "extras": 1529,
+          "out_of_vocabulary": 530
+        },
+        "V1 product RGB reader": {
+          "visible": 833,
+          "output": 706,
+          "correct": 168,
+          "correct_id": 6,
+          "own": 0,
+          "own_id": 0,
+          "missing": 665,
+          "extras": 538,
+          "out_of_vocabulary": 530
+        },
+        "V2 native-detail reader, epoch 10": {
+          "visible": 833,
+          "output": 861,
+          "correct": 323,
+          "correct_id": 145,
+          "own": 10,
+          "own_id": 2,
+          "missing": 510,
+          "extras": 538,
+          "out_of_vocabulary": 0
+        }
+      }
+    },
+    {
+      "id": "brick-freight-warehouse-t2-angle-front-morning",
+      "tier": 2,
+      "family": "loading-bay",
+      "build_sha256": "47ea26b646ea8d0f4168e82e783e51bac78c5663499bdfb2617c773fb15d47f4",
+      "parent_shift": [
+        9190,
+        72,
+        -5
+      ],
+      "independent_shift": [
+        9190,
+        72,
+        -5
+      ],
+      "arms": {
+        "Hybrid extra faces, multiplier-parent translation": {
+          "visible": 833,
+          "output": 1735,
+          "correct": 226,
+          "correct_id": 23,
+          "own": 0,
+          "own_id": 0,
+          "missing": 607,
+          "extras": 1509,
+          "out_of_vocabulary": 530
+        },
+        "Hybrid extra faces, independently registered": {
+          "visible": 833,
+          "output": 1735,
+          "correct": 226,
+          "correct_id": 23,
+          "own": 0,
+          "own_id": 0,
+          "missing": 607,
+          "extras": 1509,
+          "out_of_vocabulary": 530
+        },
+        "V1 product RGB reader": {
+          "visible": 833,
+          "output": 716,
+          "correct": 162,
+          "correct_id": 4,
+          "own": 0,
+          "own_id": 0,
+          "missing": 671,
+          "extras": 554,
+          "out_of_vocabulary": 530
+        },
+        "V2 native-detail reader, epoch 10": {
+          "visible": 833,
+          "output": 793,
+          "correct": 311,
+          "correct_id": 142,
+          "own": 3,
+          "own_id": 0,
+          "missing": 522,
+          "extras": 482,
+          "out_of_vocabulary": 0
+        }
+      }
+    },
+    {
+      "id": "brick-freight-warehouse-t2-angle-opposite-noon",
+      "tier": 2,
+      "family": "loading-bay",
+      "build_sha256": "9a7d54ed5622a4821e99771b9c79cb370dd820ffcde3586ca1b46d4ee8272f0a",
+      "parent_shift": [
+        9237,
+        65,
+        13
+      ],
+      "independent_shift": [
+        9236,
+        65,
+        13
+      ],
+      "arms": {
+        "Hybrid extra faces, multiplier-parent translation": {
+          "visible": 868,
+          "output": 1984,
+          "correct": 203,
+          "correct_id": 7,
+          "own": 1,
+          "own_id": 0,
+          "missing": 665,
+          "extras": 1781,
+          "out_of_vocabulary": 553
+        },
+        "Hybrid extra faces, independently registered": {
+          "visible": 868,
+          "output": 1984,
+          "correct": 204,
+          "correct_id": 6,
+          "own": 2,
+          "own_id": 1,
+          "missing": 664,
+          "extras": 1780,
+          "out_of_vocabulary": 553
+        },
+        "V1 product RGB reader": {
+          "visible": 868,
+          "output": 687,
+          "correct": 142,
+          "correct_id": 12,
+          "own": 1,
+          "own_id": 0,
+          "missing": 726,
+          "extras": 545,
+          "out_of_vocabulary": 553
+        },
+        "V2 native-detail reader, epoch 10": {
+          "visible": 868,
+          "output": 826,
+          "correct": 295,
+          "correct_id": 136,
+          "own": 1,
+          "own_id": 0,
+          "missing": 573,
+          "extras": 531,
+          "out_of_vocabulary": 0
+        }
+      }
+    },
+    {
+      "id": "brick-freight-warehouse-t2-angle-opposite-morning",
+      "tier": 2,
+      "family": "loading-bay",
+      "build_sha256": "62393ab21cfc0de3d0c38ca23b8573723493fe6a2f82343cf629ac26a71263e7",
+      "parent_shift": [
+        9236,
+        65,
+        11
+      ],
+      "independent_shift": [
+        9237,
+        65,
+        11
+      ],
+      "arms": {
+        "Hybrid extra faces, multiplier-parent translation": {
+          "visible": 868,
+          "output": 1971,
+          "correct": 185,
+          "correct_id": 3,
+          "own": 3,
+          "own_id": 0,
+          "missing": 683,
+          "extras": 1786,
+          "out_of_vocabulary": 553
+        },
+        "Hybrid extra faces, independently registered": {
+          "visible": 868,
+          "output": 1971,
+          "correct": 188,
+          "correct_id": 5,
+          "own": 3,
+          "own_id": 2,
+          "missing": 680,
+          "extras": 1783,
+          "out_of_vocabulary": 553
+        },
+        "V1 product RGB reader": {
+          "visible": 868,
+          "output": 699,
+          "correct": 144,
+          "correct_id": 4,
+          "own": 0,
+          "own_id": 0,
+          "missing": 724,
+          "extras": 555,
+          "out_of_vocabulary": 553
+        },
+        "V2 native-detail reader, epoch 10": {
+          "visible": 868,
+          "output": 772,
+          "correct": 286,
+          "correct_id": 129,
+          "own": 1,
+          "own_id": 0,
+          "missing": 582,
+          "extras": 486,
+          "out_of_vocabulary": 0
+        }
+      }
+    },
+    {
+      "id": "sandstone-courtyard-home-t0-review-noon",
+      "tier": 0,
+      "family": "sandstone-courtyard",
+      "build_sha256": "34ecb44d909cdd4cb48fd542ba5f67e35b2ff23384341e1719dde637d7e4e6fd",
+      "parent_shift": [
+        13045,
+        70,
+        40
+      ],
+      "independent_shift": [
+        13045,
+        70,
+        40
+      ],
+      "arms": {
+        "Hybrid extra faces, multiplier-parent translation": {
+          "visible": 615,
+          "output": 757,
+          "correct": 120,
+          "correct_id": 5,
+          "own": 0,
+          "own_id": 0,
+          "missing": 495,
+          "extras": 637,
+          "out_of_vocabulary": 130
+        },
+        "Hybrid extra faces, independently registered": {
+          "visible": 615,
+          "output": 757,
+          "correct": 120,
+          "correct_id": 5,
+          "own": 0,
+          "own_id": 0,
+          "missing": 495,
+          "extras": 637,
+          "out_of_vocabulary": 130
+        },
+        "V1 product RGB reader": {
+          "visible": 615,
+          "output": 703,
+          "correct": 140,
+          "correct_id": 14,
+          "own": 2,
+          "own_id": 0,
+          "missing": 475,
+          "extras": 563,
+          "out_of_vocabulary": 130
+        },
+        "V2 native-detail reader, epoch 10": {
+          "visible": 615,
+          "output": 695,
+          "correct": 176,
+          "correct_id": 3,
+          "own": 0,
+          "own_id": 0,
+          "missing": 439,
+          "extras": 519,
+          "out_of_vocabulary": 450
+        }
+      }
+    },
+    {
+      "id": "sandstone-courtyard-home-t0-review-afternoon",
+      "tier": 0,
+      "family": "sandstone-courtyard",
+      "build_sha256": "82b9f9ecf3ada41d3173cfe272d9768685eab975d31a02d1aa6576be6f21cc89",
+      "parent_shift": [
+        13045,
+        70,
+        39
+      ],
+      "independent_shift": [
+        13045,
+        70,
+        37
+      ],
+      "arms": {
+        "Hybrid extra faces, multiplier-parent translation": {
+          "visible": 615,
+          "output": 785,
+          "correct": 111,
+          "correct_id": 3,
+          "own": 0,
+          "own_id": 0,
+          "missing": 504,
+          "extras": 674,
+          "out_of_vocabulary": 130
+        },
+        "Hybrid extra faces, independently registered": {
+          "visible": 615,
+          "output": 785,
+          "correct": 111,
+          "correct_id": 7,
+          "own": 0,
+          "own_id": 0,
+          "missing": 504,
+          "extras": 674,
+          "out_of_vocabulary": 130
+        },
+        "V1 product RGB reader": {
+          "visible": 615,
+          "output": 707,
+          "correct": 136,
+          "correct_id": 13,
+          "own": 0,
+          "own_id": 0,
+          "missing": 479,
+          "extras": 571,
+          "out_of_vocabulary": 130
+        },
+        "V2 native-detail reader, epoch 10": {
+          "visible": 615,
+          "output": 678,
+          "correct": 171,
+          "correct_id": 3,
+          "own": 2,
+          "own_id": 0,
+          "missing": 444,
+          "extras": 507,
+          "out_of_vocabulary": 450
+        }
+      }
+    },
+    {
+      "id": "sandstone-courtyard-home-t0-angle-front-noon",
+      "tier": 0,
+      "family": "sandstone-courtyard",
+      "build_sha256": "8dddaee3c6989d0292ef6067ad57b65b714b6262f26d8b299e634fb3266beecb",
+      "parent_shift": [
+        13034,
+        71,
+        -2
+      ],
+      "independent_shift": [
+        13033,
+        71,
+        -2
+      ],
+      "arms": {
+        "Hybrid extra faces, multiplier-parent translation": {
+          "visible": 611,
+          "output": 1052,
+          "correct": 134,
+          "correct_id": 7,
+          "own": 0,
+          "own_id": 0,
+          "missing": 477,
+          "extras": 918,
+          "out_of_vocabulary": 99
+        },
+        "Hybrid extra faces, independently registered": {
+          "visible": 611,
+          "output": 1052,
+          "correct": 134,
+          "correct_id": 7,
+          "own": 0,
+          "own_id": 0,
+          "missing": 477,
+          "extras": 918,
+          "out_of_vocabulary": 99
+        },
+        "V1 product RGB reader": {
+          "visible": 611,
+          "output": 719,
+          "correct": 119,
+          "correct_id": 7,
+          "own": 1,
+          "own_id": 1,
+          "missing": 492,
+          "extras": 600,
+          "out_of_vocabulary": 99
+        },
+        "V2 native-detail reader, epoch 10": {
+          "visible": 611,
+          "output": 654,
+          "correct": 160,
+          "correct_id": 5,
+          "own": 1,
+          "own_id": 1,
+          "missing": 451,
+          "extras": 494,
+          "out_of_vocabulary": 495
+        }
+      }
+    },
+    {
+      "id": "sandstone-courtyard-home-t0-angle-front-afternoon",
+      "tier": 0,
+      "family": "sandstone-courtyard",
+      "build_sha256": "bc006974e2fb684c0f1899f894ce37270293a948c993a3aea344e3f9f4c6a5af",
+      "parent_shift": [
+        13035,
+        73,
+        -1
+      ],
+      "independent_shift": [
+        13035,
+        73,
+        -1
+      ],
+      "arms": {
+        "Hybrid extra faces, multiplier-parent translation": {
+          "visible": 611,
+          "output": 1076,
+          "correct": 128,
+          "correct_id": 5,
+          "own": 0,
+          "own_id": 0,
+          "missing": 483,
+          "extras": 948,
+          "out_of_vocabulary": 99
+        },
+        "Hybrid extra faces, independently registered": {
+          "visible": 611,
+          "output": 1076,
+          "correct": 128,
+          "correct_id": 5,
+          "own": 0,
+          "own_id": 0,
+          "missing": 483,
+          "extras": 948,
+          "out_of_vocabulary": 99
+        },
+        "V1 product RGB reader": {
+          "visible": 611,
+          "output": 725,
+          "correct": 118,
+          "correct_id": 4,
+          "own": 0,
+          "own_id": 0,
+          "missing": 493,
+          "extras": 607,
+          "out_of_vocabulary": 99
+        },
+        "V2 native-detail reader, epoch 10": {
+          "visible": 611,
+          "output": 630,
+          "correct": 154,
+          "correct_id": 4,
+          "own": 2,
+          "own_id": 2,
+          "missing": 457,
+          "extras": 476,
+          "out_of_vocabulary": 495
+        }
+      }
+    },
+    {
+      "id": "sandstone-courtyard-home-t0-angle-opposite-noon",
+      "tier": 0,
+      "family": "sandstone-courtyard",
+      "build_sha256": "07becc71b1e4828b86f1046bb85586572f75ec1e17125d62d29a874e5f0c129e",
+      "parent_shift": [
+        13049,
+        66,
+        26
+      ],
+      "independent_shift": [
+        13049,
+        66,
+        26
+      ],
+      "arms": {
+        "Hybrid extra faces, multiplier-parent translation": {
+          "visible": 710,
+          "output": 1036,
+          "correct": 137,
+          "correct_id": 10,
+          "own": 0,
+          "own_id": 0,
+          "missing": 573,
+          "extras": 899,
+          "out_of_vocabulary": 139
+        },
+        "Hybrid extra faces, independently registered": {
+          "visible": 710,
+          "output": 1036,
+          "correct": 137,
+          "correct_id": 10,
+          "own": 0,
+          "own_id": 0,
+          "missing": 573,
+          "extras": 899,
+          "out_of_vocabulary": 139
+        },
+        "V1 product RGB reader": {
+          "visible": 710,
+          "output": 665,
+          "correct": 97,
+          "correct_id": 10,
+          "own": 0,
+          "own_id": 0,
+          "missing": 613,
+          "extras": 568,
+          "out_of_vocabulary": 139
+        },
+        "V2 native-detail reader, epoch 10": {
+          "visible": 710,
+          "output": 704,
+          "correct": 214,
+          "correct_id": 4,
+          "own": 1,
+          "own_id": 0,
+          "missing": 496,
+          "extras": 490,
+          "out_of_vocabulary": 561
+        }
+      }
+    },
+    {
+      "id": "sandstone-courtyard-home-t0-angle-opposite-afternoon",
+      "tier": 0,
+      "family": "sandstone-courtyard",
+      "build_sha256": "e45b3622120628a07d80e84ff68712574f3733153c64a0b8338ac95286993037",
+      "parent_shift": [
+        13049,
+        66,
+        30
+      ],
+      "independent_shift": [
+        13049,
+        66,
+        30
+      ],
+      "arms": {
+        "Hybrid extra faces, multiplier-parent translation": {
+          "visible": 710,
+          "output": 1074,
+          "correct": 149,
+          "correct_id": 35,
+          "own": 0,
+          "own_id": 0,
+          "missing": 561,
+          "extras": 925,
+          "out_of_vocabulary": 139
+        },
+        "Hybrid extra faces, independently registered": {
+          "visible": 710,
+          "output": 1074,
+          "correct": 149,
+          "correct_id": 35,
+          "own": 0,
+          "own_id": 0,
+          "missing": 561,
+          "extras": 925,
+          "out_of_vocabulary": 139
+        },
+        "V1 product RGB reader": {
+          "visible": 710,
+          "output": 669,
+          "correct": 94,
+          "correct_id": 14,
+          "own": 0,
+          "own_id": 0,
+          "missing": 616,
+          "extras": 575,
+          "out_of_vocabulary": 139
+        },
+        "V2 native-detail reader, epoch 10": {
+          "visible": 710,
+          "output": 662,
+          "correct": 197,
+          "correct_id": 1,
+          "own": 2,
+          "own_id": 0,
+          "missing": 513,
+          "extras": 465,
+          "out_of_vocabulary": 561
+        }
+      }
+    },
+    {
+      "id": "sandstone-courtyard-home-t1-review-noon",
+      "tier": 1,
+      "family": "sandstone-courtyard",
+      "build_sha256": "1202d75ed483ff46f16103c860d8a730e9319b0b3d566e05dd5bc5f9fb4be516",
+      "parent_shift": [
+        13430,
+        70,
+        37
+      ],
+      "independent_shift": [
+        13430,
+        70,
+        37
+      ],
+      "arms": {
+        "Hybrid extra faces, multiplier-parent translation": {
+          "visible": 651,
+          "output": 797,
+          "correct": 122,
+          "correct_id": 3,
+          "own": 0,
+          "own_id": 0,
+          "missing": 529,
+          "extras": 675,
+          "out_of_vocabulary": 180
+        },
+        "Hybrid extra faces, independently registered": {
+          "visible": 651,
+          "output": 797,
+          "correct": 122,
+          "correct_id": 3,
+          "own": 0,
+          "own_id": 0,
+          "missing": 529,
+          "extras": 675,
+          "out_of_vocabulary": 180
+        },
+        "V1 product RGB reader": {
+          "visible": 651,
+          "output": 706,
+          "correct": 156,
+          "correct_id": 11,
+          "own": 3,
+          "own_id": 1,
+          "missing": 495,
+          "extras": 550,
+          "out_of_vocabulary": 180
+        },
+        "V2 native-detail reader, epoch 10": {
+          "visible": 651,
+          "output": 670,
+          "correct": 202,
+          "correct_id": 2,
+          "own": 2,
+          "own_id": 0,
+          "missing": 449,
+          "extras": 468,
+          "out_of_vocabulary": 444
+        }
+      }
+    },
+    {
+      "id": "sandstone-courtyard-home-t1-review-afternoon",
+      "tier": 1,
+      "family": "sandstone-courtyard",
+      "build_sha256": "18de5c8d06f3be01606c0e1c4655e7401aac48c78d32201f46bab5d821a59c25",
+      "parent_shift": [
+        13430,
+        70,
+        37
+      ],
+      "independent_shift": [
+        13430,
+        70,
+        37
+      ],
+      "arms": {
+        "Hybrid extra faces, multiplier-parent translation": {
+          "visible": 651,
+          "output": 800,
+          "correct": 114,
+          "correct_id": 0,
+          "own": 0,
+          "own_id": 0,
+          "missing": 537,
+          "extras": 686,
+          "out_of_vocabulary": 180
+        },
+        "Hybrid extra faces, independently registered": {
+          "visible": 651,
+          "output": 800,
+          "correct": 114,
+          "correct_id": 0,
+          "own": 0,
+          "own_id": 0,
+          "missing": 537,
+          "extras": 686,
+          "out_of_vocabulary": 180
+        },
+        "V1 product RGB reader": {
+          "visible": 651,
+          "output": 695,
+          "correct": 149,
+          "correct_id": 9,
+          "own": 0,
+          "own_id": 0,
+          "missing": 502,
+          "extras": 546,
+          "out_of_vocabulary": 180
+        },
+        "V2 native-detail reader, epoch 10": {
+          "visible": 651,
+          "output": 656,
+          "correct": 199,
+          "correct_id": 1,
+          "own": 0,
+          "own_id": 0,
+          "missing": 452,
+          "extras": 457,
+          "out_of_vocabulary": 444
+        }
+      }
+    },
+    {
+      "id": "sandstone-courtyard-home-t1-angle-front-noon",
+      "tier": 1,
+      "family": "sandstone-courtyard",
+      "build_sha256": "15248c2613b067d51277167f06accdb1ab5df780c72fbf15653b5e4766e39ceb",
+      "parent_shift": [
+        13419,
+        72,
+        2
+      ],
+      "independent_shift": [
+        13419,
+        72,
+        2
+      ],
+      "arms": {
+        "Hybrid extra faces, multiplier-parent translation": {
+          "visible": 681,
+          "output": 1156,
+          "correct": 155,
+          "correct_id": 1,
+          "own": 0,
+          "own_id": 0,
+          "missing": 526,
+          "extras": 1001,
+          "out_of_vocabulary": 183
+        },
+        "Hybrid extra faces, independently registered": {
+          "visible": 681,
+          "output": 1156,
+          "correct": 155,
+          "correct_id": 1,
+          "own": 0,
+          "own_id": 0,
+          "missing": 526,
+          "extras": 1001,
+          "out_of_vocabulary": 183
+        },
+        "V1 product RGB reader": {
+          "visible": 681,
+          "output": 740,
+          "correct": 138,
+          "correct_id": 4,
+          "own": 0,
+          "own_id": 0,
+          "missing": 543,
+          "extras": 602,
+          "out_of_vocabulary": 183
+        },
+        "V2 native-detail reader, epoch 10": {
+          "visible": 681,
+          "output": 633,
+          "correct": 198,
+          "correct_id": 7,
+          "own": 3,
+          "own_id": 2,
+          "missing": 483,
+          "extras": 435,
+          "out_of_vocabulary": 478
+        }
+      }
+    },
+    {
+      "id": "sandstone-courtyard-home-t1-angle-front-afternoon",
+      "tier": 1,
+      "family": "sandstone-courtyard",
+      "build_sha256": "0ce8d7d8bb9db0faafcfc6f9d044ea9f2d219b8a131401f9afdd09912c09a056",
+      "parent_shift": [
+        13420,
+        72,
+        1
+      ],
+      "independent_shift": [
+        13420,
+        72,
+        1
+      ],
+      "arms": {
+        "Hybrid extra faces, multiplier-parent translation": {
+          "visible": 681,
+          "output": 1189,
+          "correct": 170,
+          "correct_id": 1,
+          "own": 0,
+          "own_id": 0,
+          "missing": 511,
+          "extras": 1019,
+          "out_of_vocabulary": 183
+        },
+        "Hybrid extra faces, independently registered": {
+          "visible": 681,
+          "output": 1189,
+          "correct": 170,
+          "correct_id": 1,
+          "own": 0,
+          "own_id": 0,
+          "missing": 511,
+          "extras": 1019,
+          "out_of_vocabulary": 183
+        },
+        "V1 product RGB reader": {
+          "visible": 681,
+          "output": 735,
+          "correct": 143,
+          "correct_id": 5,
+          "own": 0,
+          "own_id": 0,
+          "missing": 538,
+          "extras": 592,
+          "out_of_vocabulary": 183
+        },
+        "V2 native-detail reader, epoch 10": {
+          "visible": 681,
+          "output": 609,
+          "correct": 195,
+          "correct_id": 5,
+          "own": 2,
+          "own_id": 1,
+          "missing": 486,
+          "extras": 414,
+          "out_of_vocabulary": 478
+        }
+      }
+    },
+    {
+      "id": "sandstone-courtyard-home-t1-angle-opposite-noon",
+      "tier": 1,
+      "family": "sandstone-courtyard",
+      "build_sha256": "9ac1a28a3b11e7a09a069f4791ecd7a457aa4a6008ce637dd9cfe8b5023f2a17",
+      "parent_shift": [
+        13433,
+        65,
+        30
+      ],
+      "independent_shift": [
+        13433,
+        66,
+        30
+      ],
+      "arms": {
+        "Hybrid extra faces, multiplier-parent translation": {
+          "visible": 764,
+          "output": 1132,
+          "correct": 138,
+          "correct_id": 2,
+          "own": 0,
+          "own_id": 0,
+          "missing": 626,
+          "extras": 994,
+          "out_of_vocabulary": 210
+        },
+        "Hybrid extra faces, independently registered": {
+          "visible": 764,
+          "output": 1132,
+          "correct": 146,
+          "correct_id": 28,
+          "own": 0,
+          "own_id": 0,
+          "missing": 618,
+          "extras": 986,
+          "out_of_vocabulary": 210
+        },
+        "V1 product RGB reader": {
+          "visible": 764,
+          "output": 673,
+          "correct": 111,
+          "correct_id": 14,
+          "own": 0,
+          "own_id": 0,
+          "missing": 653,
+          "extras": 562,
+          "out_of_vocabulary": 210
+        },
+        "V2 native-detail reader, epoch 10": {
+          "visible": 764,
+          "output": 677,
+          "correct": 225,
+          "correct_id": 6,
+          "own": 2,
+          "own_id": 0,
+          "missing": 539,
+          "extras": 452,
+          "out_of_vocabulary": 540
+        }
+      }
+    },
+    {
+      "id": "sandstone-courtyard-home-t1-angle-opposite-afternoon",
+      "tier": 1,
+      "family": "sandstone-courtyard",
+      "build_sha256": "551fe462f466dd4966f92a38f0bf4a743062202ffa352848648a24e097062a67",
+      "parent_shift": [
+        13435,
+        65,
+        30
+      ],
+      "independent_shift": [
+        13433,
+        66,
+        31
+      ],
+      "arms": {
+        "Hybrid extra faces, multiplier-parent translation": {
+          "visible": 764,
+          "output": 1125,
+          "correct": 131,
+          "correct_id": 0,
+          "own": 0,
+          "own_id": 0,
+          "missing": 633,
+          "extras": 994,
+          "out_of_vocabulary": 210
+        },
+        "Hybrid extra faces, independently registered": {
+          "visible": 764,
+          "output": 1125,
+          "correct": 142,
+          "correct_id": 36,
+          "own": 0,
+          "own_id": 0,
+          "missing": 622,
+          "extras": 983,
+          "out_of_vocabulary": 210
+        },
+        "V1 product RGB reader": {
+          "visible": 764,
+          "output": 676,
+          "correct": 113,
+          "correct_id": 12,
+          "own": 0,
+          "own_id": 0,
+          "missing": 651,
+          "extras": 563,
+          "out_of_vocabulary": 210
+        },
+        "V2 native-detail reader, epoch 10": {
+          "visible": 764,
+          "output": 652,
+          "correct": 214,
+          "correct_id": 3,
+          "own": 3,
+          "own_id": 0,
+          "missing": 550,
+          "extras": 438,
+          "out_of_vocabulary": 540
+        }
+      }
+    },
+    {
+      "id": "sandstone-courtyard-home-t2-review-noon",
+      "tier": 2,
+      "family": "sandstone-courtyard",
+      "build_sha256": "6c4a9ea7aaafe065d5b7654b8f0cfd129cfd6015d7a5c030ec8f54bfc79b2cf3",
+      "parent_shift": [
+        13814,
+        70,
+        40
+      ],
+      "independent_shift": [
+        13815,
+        70,
+        38
+      ],
+      "arms": {
+        "Hybrid extra faces, multiplier-parent translation": {
+          "visible": 651,
+          "output": 788,
+          "correct": 115,
+          "correct_id": 2,
+          "own": 0,
+          "own_id": 0,
+          "missing": 536,
+          "extras": 673,
+          "out_of_vocabulary": 195
+        },
+        "Hybrid extra faces, independently registered": {
+          "visible": 651,
+          "output": 788,
+          "correct": 121,
+          "correct_id": 3,
+          "own": 0,
+          "own_id": 0,
+          "missing": 530,
+          "extras": 667,
+          "out_of_vocabulary": 195
+        },
+        "V1 product RGB reader": {
+          "visible": 651,
+          "output": 733,
+          "correct": 154,
+          "correct_id": 8,
+          "own": 2,
+          "own_id": 1,
+          "missing": 497,
+          "extras": 579,
+          "out_of_vocabulary": 195
+        },
+        "V2 native-detail reader, epoch 10": {
+          "visible": 651,
+          "output": 755,
+          "correct": 210,
+          "correct_id": 0,
+          "own": 2,
+          "own_id": 0,
+          "missing": 441,
+          "extras": 545,
+          "out_of_vocabulary": 429
+        }
+      }
+    },
+    {
+      "id": "sandstone-courtyard-home-t2-review-afternoon",
+      "tier": 2,
+      "family": "sandstone-courtyard",
+      "build_sha256": "d208ecb9277a8456783a392b87b758c32987d10ad12cb19ea9d86acc12f4f617",
+      "parent_shift": [
+        13811,
+        70,
+        44
+      ],
+      "independent_shift": [
+        13811,
+        70,
+        42
+      ],
+      "arms": {
+        "Hybrid extra faces, multiplier-parent translation": {
+          "visible": 651,
+          "output": 894,
+          "correct": 108,
+          "correct_id": 3,
+          "own": 0,
+          "own_id": 0,
+          "missing": 543,
+          "extras": 786,
+          "out_of_vocabulary": 195
+        },
+        "Hybrid extra faces, independently registered": {
+          "visible": 651,
+          "output": 894,
+          "correct": 109,
+          "correct_id": 6,
+          "own": 0,
+          "own_id": 0,
+          "missing": 542,
+          "extras": 785,
+          "out_of_vocabulary": 195
+        },
+        "V1 product RGB reader": {
+          "visible": 651,
+          "output": 724,
+          "correct": 149,
+          "correct_id": 5,
+          "own": 0,
+          "own_id": 0,
+          "missing": 502,
+          "extras": 575,
+          "out_of_vocabulary": 195
+        },
+        "V2 native-detail reader, epoch 10": {
+          "visible": 651,
+          "output": 732,
+          "correct": 209,
+          "correct_id": 1,
+          "own": 2,
+          "own_id": 0,
+          "missing": 442,
+          "extras": 523,
+          "out_of_vocabulary": 429
+        }
+      }
+    },
+    {
+      "id": "sandstone-courtyard-home-t2-angle-front-noon",
+      "tier": 2,
+      "family": "sandstone-courtyard",
+      "build_sha256": "3105056f1d2a24d35e2336a07c1a2731e64bcd34e8804f5f4dd81fbb9f208e43",
+      "parent_shift": [
+        13801,
+        71,
+        2
+      ],
+      "independent_shift": [
+        13800,
+        71,
+        2
+      ],
+      "arms": {
+        "Hybrid extra faces, multiplier-parent translation": {
+          "visible": 689,
+          "output": 1192,
+          "correct": 139,
+          "correct_id": 6,
+          "own": 1,
+          "own_id": 1,
+          "missing": 550,
+          "extras": 1053,
+          "out_of_vocabulary": 197
+        },
+        "Hybrid extra faces, independently registered": {
+          "visible": 689,
+          "output": 1192,
+          "correct": 143,
+          "correct_id": 9,
+          "own": 1,
+          "own_id": 1,
+          "missing": 546,
+          "extras": 1049,
+          "out_of_vocabulary": 197
+        },
+        "V1 product RGB reader": {
+          "visible": 689,
+          "output": 758,
+          "correct": 143,
+          "correct_id": 2,
+          "own": 1,
+          "own_id": 0,
+          "missing": 546,
+          "extras": 615,
+          "out_of_vocabulary": 197
+        },
+        "V2 native-detail reader, epoch 10": {
+          "visible": 689,
+          "output": 681,
+          "correct": 226,
+          "correct_id": 5,
+          "own": 2,
+          "own_id": 2,
+          "missing": 463,
+          "extras": 455,
+          "out_of_vocabulary": 472
+        }
+      }
+    },
+    {
+      "id": "sandstone-courtyard-home-t2-angle-front-afternoon",
+      "tier": 2,
+      "family": "sandstone-courtyard",
+      "build_sha256": "6728c07d65f34842c3c4cd1f824fb9b850eb18f03e3352a745016ce32b71f638",
+      "parent_shift": [
+        13801,
+        72,
+        3
+      ],
+      "independent_shift": [
+        13803,
+        72,
+        2
+      ],
+      "arms": {
+        "Hybrid extra faces, multiplier-parent translation": {
+          "visible": 689,
+          "output": 1193,
+          "correct": 156,
+          "correct_id": 2,
+          "own": 2,
+          "own_id": 0,
+          "missing": 533,
+          "extras": 1037,
+          "out_of_vocabulary": 197
+        },
+        "Hybrid extra faces, independently registered": {
+          "visible": 689,
+          "output": 1193,
+          "correct": 164,
+          "correct_id": 3,
+          "own": 1,
+          "own_id": 0,
+          "missing": 525,
+          "extras": 1029,
+          "out_of_vocabulary": 197
+        },
+        "V1 product RGB reader": {
+          "visible": 689,
+          "output": 759,
+          "correct": 144,
+          "correct_id": 2,
+          "own": 0,
+          "own_id": 0,
+          "missing": 545,
+          "extras": 615,
+          "out_of_vocabulary": 197
+        },
+        "V2 native-detail reader, epoch 10": {
+          "visible": 689,
+          "output": 668,
+          "correct": 219,
+          "correct_id": 3,
+          "own": 2,
+          "own_id": 0,
+          "missing": 470,
+          "extras": 449,
+          "out_of_vocabulary": 472
+        }
+      }
+    },
+    {
+      "id": "sandstone-courtyard-home-t2-angle-opposite-noon",
+      "tier": 2,
+      "family": "sandstone-courtyard",
+      "build_sha256": "afb34da4bfdf6b420ae070ddfd161fbd62196d585a5be34d5e5aa11cfb3e7bc5",
+      "parent_shift": [
+        13819,
+        65,
+        35
+      ],
+      "independent_shift": [
+        13819,
+        65,
+        34
+      ],
+      "arms": {
+        "Hybrid extra faces, multiplier-parent translation": {
+          "visible": 768,
+          "output": 1384,
+          "correct": 151,
+          "correct_id": 28,
+          "own": 0,
+          "own_id": 0,
+          "missing": 617,
+          "extras": 1233,
+          "out_of_vocabulary": 221
+        },
+        "Hybrid extra faces, independently registered": {
+          "visible": 768,
+          "output": 1384,
+          "correct": 154,
+          "correct_id": 24,
+          "own": 0,
+          "own_id": 0,
+          "missing": 614,
+          "extras": 1230,
+          "out_of_vocabulary": 221
+        },
+        "V1 product RGB reader": {
+          "visible": 768,
+          "output": 688,
+          "correct": 115,
+          "correct_id": 11,
+          "own": 0,
+          "own_id": 0,
+          "missing": 653,
+          "extras": 573,
+          "out_of_vocabulary": 221
+        },
+        "V2 native-detail reader, epoch 10": {
+          "visible": 768,
+          "output": 695,
+          "correct": 226,
+          "correct_id": 5,
+          "own": 3,
+          "own_id": 0,
+          "missing": 542,
+          "extras": 469,
+          "out_of_vocabulary": 533
+        }
+      }
+    },
+    {
+      "id": "sandstone-courtyard-home-t2-angle-opposite-afternoon",
+      "tier": 2,
+      "family": "sandstone-courtyard",
+      "build_sha256": "7c2b3f200645027714703c2571df8739f43acedd7b798d114d4918cd282ea7f0",
+      "parent_shift": [
+        13818,
+        65,
+        34
+      ],
+      "independent_shift": [
+        13818,
+        65,
+        33
+      ],
+      "arms": {
+        "Hybrid extra faces, multiplier-parent translation": {
+          "visible": 768,
+          "output": 1448,
+          "correct": 159,
+          "correct_id": 35,
+          "own": 0,
+          "own_id": 0,
+          "missing": 609,
+          "extras": 1289,
+          "out_of_vocabulary": 221
+        },
+        "Hybrid extra faces, independently registered": {
+          "visible": 768,
+          "output": 1448,
+          "correct": 160,
+          "correct_id": 28,
+          "own": 0,
+          "own_id": 0,
+          "missing": 608,
+          "extras": 1288,
+          "out_of_vocabulary": 221
+        },
+        "V1 product RGB reader": {
+          "visible": 768,
+          "output": 687,
+          "correct": 111,
+          "correct_id": 10,
+          "own": 0,
+          "own_id": 0,
+          "missing": 657,
+          "extras": 576,
+          "out_of_vocabulary": 221
+        },
+        "V2 native-detail reader, epoch 10": {
+          "visible": 768,
+          "output": 690,
+          "correct": 221,
+          "correct_id": 3,
+          "own": 4,
+          "own_id": 0,
+          "missing": 547,
+          "extras": 469,
+          "out_of_vocabulary": 533
+        }
+      }
+    },
+    {
+      "id": "spruce-stables-t0-review-noon",
+      "tier": 0,
+      "family": "stables",
+      "build_sha256": "8cfd5d8431e5a06fea72e1a2e2f6e7d1ac7e50227706f2aab667f5e19655bd0f",
+      "parent_shift": [
+        19984,
+        64,
+        20
+      ],
+      "independent_shift": [
+        19983,
+        64,
+        20
+      ],
+      "arms": {
+        "Hybrid extra faces, multiplier-parent translation": {
+          "visible": 547,
+          "output": 984,
+          "correct": 136,
+          "correct_id": 16,
+          "own": 1,
+          "own_id": 0,
+          "missing": 411,
+          "extras": 848,
+          "out_of_vocabulary": 371
+        },
+        "Hybrid extra faces, independently registered": {
+          "visible": 547,
+          "output": 984,
+          "correct": 136,
+          "correct_id": 17,
+          "own": 0,
+          "own_id": 0,
+          "missing": 411,
+          "extras": 848,
+          "out_of_vocabulary": 371
+        },
+        "V1 product RGB reader": {
+          "visible": 547,
+          "output": 1125,
+          "correct": 171,
+          "correct_id": 0,
+          "own": 0,
+          "own_id": 0,
+          "missing": 376,
+          "extras": 954,
+          "out_of_vocabulary": 371
+        },
+        "V2 native-detail reader, epoch 10": {
+          "visible": 547,
+          "output": 1096,
+          "correct": 233,
+          "correct_id": 79,
+          "own": 8,
+          "own_id": 4,
+          "missing": 314,
+          "extras": 863,
+          "out_of_vocabulary": 0
+        }
+      }
+    },
+    {
+      "id": "spruce-stables-t0-review-afternoon",
+      "tier": 0,
+      "family": "stables",
+      "build_sha256": "17c5738b653182f16f05e12fe1aa198229a575e5e27907e21e3a7dbef45ae1c1",
+      "parent_shift": [
+        19984,
+        64,
+        20
+      ],
+      "independent_shift": [
+        19984,
+        64,
+        20
+      ],
+      "arms": {
+        "Hybrid extra faces, multiplier-parent translation": {
+          "visible": 547,
+          "output": 967,
+          "correct": 138,
+          "correct_id": 18,
+          "own": 1,
+          "own_id": 0,
+          "missing": 409,
+          "extras": 829,
+          "out_of_vocabulary": 371
+        },
+        "Hybrid extra faces, independently registered": {
+          "visible": 547,
+          "output": 967,
+          "correct": 138,
+          "correct_id": 18,
+          "own": 1,
+          "own_id": 0,
+          "missing": 409,
+          "extras": 829,
+          "out_of_vocabulary": 371
+        },
+        "V1 product RGB reader": {
+          "visible": 547,
+          "output": 1129,
+          "correct": 169,
+          "correct_id": 0,
+          "own": 0,
+          "own_id": 0,
+          "missing": 378,
+          "extras": 960,
+          "out_of_vocabulary": 371
+        },
+        "V2 native-detail reader, epoch 10": {
+          "visible": 547,
+          "output": 1086,
+          "correct": 221,
+          "correct_id": 75,
+          "own": 3,
+          "own_id": 0,
+          "missing": 326,
+          "extras": 865,
+          "out_of_vocabulary": 0
+        }
+      }
+    },
+    {
+      "id": "spruce-stables-t0-angle-front-noon",
+      "tier": 0,
+      "family": "stables",
+      "build_sha256": "94ca9cd1a1daa7e5ab0192cbba625f8d319ab2cbf8427f244966b88dd0d30497",
+      "parent_shift": [
+        19982,
+        65,
+        21
+      ],
+      "independent_shift": [
+        19982,
+        65,
+        21
+      ],
+      "arms": {
+        "Hybrid extra faces, multiplier-parent translation": {
+          "visible": 531,
+          "output": 961,
+          "correct": 176,
+          "correct_id": 36,
+          "own": 0,
+          "own_id": 0,
+          "missing": 355,
+          "extras": 785,
+          "out_of_vocabulary": 322
+        },
+        "Hybrid extra faces, independently registered": {
+          "visible": 531,
+          "output": 961,
+          "correct": 176,
+          "correct_id": 36,
+          "own": 0,
+          "own_id": 0,
+          "missing": 355,
+          "extras": 785,
+          "out_of_vocabulary": 322
+        },
+        "V1 product RGB reader": {
+          "visible": 531,
+          "output": 1014,
+          "correct": 160,
+          "correct_id": 0,
+          "own": 0,
+          "own_id": 0,
+          "missing": 371,
+          "extras": 854,
+          "out_of_vocabulary": 322
+        },
+        "V2 native-detail reader, epoch 10": {
+          "visible": 531,
+          "output": 1069,
+          "correct": 261,
+          "correct_id": 99,
+          "own": 2,
+          "own_id": 0,
+          "missing": 270,
+          "extras": 808,
+          "out_of_vocabulary": 0
+        }
+      }
+    },
+    {
+      "id": "spruce-stables-t0-angle-front-afternoon",
+      "tier": 0,
+      "family": "stables",
+      "build_sha256": "eabb60427722b731f089705b22a36d259d6c1e6c8aadbb41aeaa4549ab30b9c6",
+      "parent_shift": [
+        19982,
+        65,
+        21
+      ],
+      "independent_shift": [
+        19982,
+        65,
+        21
+      ],
+      "arms": {
+        "Hybrid extra faces, multiplier-parent translation": {
+          "visible": 531,
+          "output": 953,
+          "correct": 177,
+          "correct_id": 37,
+          "own": 0,
+          "own_id": 0,
+          "missing": 354,
+          "extras": 776,
+          "out_of_vocabulary": 322
+        },
+        "Hybrid extra faces, independently registered": {
+          "visible": 531,
+          "output": 953,
+          "correct": 177,
+          "correct_id": 37,
+          "own": 0,
+          "own_id": 0,
+          "missing": 354,
+          "extras": 776,
+          "out_of_vocabulary": 322
+        },
+        "V1 product RGB reader": {
+          "visible": 531,
+          "output": 1006,
+          "correct": 160,
+          "correct_id": 0,
+          "own": 0,
+          "own_id": 0,
+          "missing": 371,
+          "extras": 846,
+          "out_of_vocabulary": 322
+        },
+        "V2 native-detail reader, epoch 10": {
+          "visible": 531,
+          "output": 1019,
+          "correct": 261,
+          "correct_id": 98,
+          "own": 1,
+          "own_id": 0,
+          "missing": 270,
+          "extras": 758,
+          "out_of_vocabulary": 0
+        }
+      }
+    },
+    {
+      "id": "spruce-stables-t0-angle-opposite-noon",
+      "tier": 0,
+      "family": "stables",
+      "build_sha256": "909c82e1e266aec8a56b89d47eb72e65172dd1b8b93fdab9d85bf7a3603592eb",
+      "parent_shift": [
+        19989,
+        65,
+        24
+      ],
+      "independent_shift": [
+        19989,
+        65,
+        24
+      ],
+      "arms": {
+        "Hybrid extra faces, multiplier-parent translation": {
+          "visible": 651,
+          "output": 951,
+          "correct": 111,
+          "correct_id": 12,
+          "own": 0,
+          "own_id": 0,
+          "missing": 540,
+          "extras": 840,
+          "out_of_vocabulary": 408
+        },
+        "Hybrid extra faces, independently registered": {
+          "visible": 651,
+          "output": 951,
+          "correct": 111,
+          "correct_id": 12,
+          "own": 0,
+          "own_id": 0,
+          "missing": 540,
+          "extras": 840,
+          "out_of_vocabulary": 408
+        },
+        "V1 product RGB reader": {
+          "visible": 651,
+          "output": 937,
+          "correct": 155,
+          "correct_id": 9,
+          "own": 1,
+          "own_id": 0,
+          "missing": 496,
+          "extras": 782,
+          "out_of_vocabulary": 408
+        },
+        "V2 native-detail reader, epoch 10": {
+          "visible": 651,
+          "output": 911,
+          "correct": 236,
+          "correct_id": 80,
+          "own": 1,
+          "own_id": 0,
+          "missing": 415,
+          "extras": 675,
+          "out_of_vocabulary": 0
+        }
+      }
+    },
+    {
+      "id": "spruce-stables-t0-angle-opposite-afternoon",
+      "tier": 0,
+      "family": "stables",
+      "build_sha256": "0780b3de172faab2f1a237dc7043b04fc1e45e605d75e19f264fd1ed0ab5e84a",
+      "parent_shift": [
+        19989,
+        65,
+        25
+      ],
+      "independent_shift": [
+        19989,
+        65,
+        25
+      ],
+      "arms": {
+        "Hybrid extra faces, multiplier-parent translation": {
+          "visible": 651,
+          "output": 1002,
+          "correct": 107,
+          "correct_id": 14,
+          "own": 0,
+          "own_id": 0,
+          "missing": 544,
+          "extras": 895,
+          "out_of_vocabulary": 408
+        },
+        "Hybrid extra faces, independently registered": {
+          "visible": 651,
+          "output": 1002,
+          "correct": 107,
+          "correct_id": 14,
+          "own": 0,
+          "own_id": 0,
+          "missing": 544,
+          "extras": 895,
+          "out_of_vocabulary": 408
+        },
+        "V1 product RGB reader": {
+          "visible": 651,
+          "output": 932,
+          "correct": 146,
+          "correct_id": 9,
+          "own": 0,
+          "own_id": 0,
+          "missing": 505,
+          "extras": 786,
+          "out_of_vocabulary": 408
+        },
+        "V2 native-detail reader, epoch 10": {
+          "visible": 651,
+          "output": 889,
+          "correct": 230,
+          "correct_id": 81,
+          "own": 0,
+          "own_id": 0,
+          "missing": 421,
+          "extras": 659,
+          "out_of_vocabulary": 0
+        }
+      }
+    },
+    {
+      "id": "spruce-stables-t1-review-noon",
+      "tier": 1,
+      "family": "stables",
+      "build_sha256": "00f3d965f1fad07516f5f2c7351b94c08e5faf218f5ba8450c2e69463ea069a6",
+      "parent_shift": [
+        20369,
+        65,
+        19
+      ],
+      "independent_shift": [
+        20369,
+        65,
+        19
+      ],
+      "arms": {
+        "Hybrid extra faces, multiplier-parent translation": {
+          "visible": 574,
+          "output": 951,
+          "correct": 144,
+          "correct_id": 10,
+          "own": 2,
+          "own_id": 0,
+          "missing": 430,
+          "extras": 807,
+          "out_of_vocabulary": 412
+        },
+        "Hybrid extra faces, independently registered": {
+          "visible": 574,
+          "output": 951,
+          "correct": 144,
+          "correct_id": 10,
+          "own": 2,
+          "own_id": 0,
+          "missing": 430,
+          "extras": 807,
+          "out_of_vocabulary": 412
+        },
+        "V1 product RGB reader": {
+          "visible": 574,
+          "output": 1075,
+          "correct": 175,
+          "correct_id": 0,
+          "own": 0,
+          "own_id": 0,
+          "missing": 399,
+          "extras": 900,
+          "out_of_vocabulary": 412
+        },
+        "V2 native-detail reader, epoch 10": {
+          "visible": 574,
+          "output": 1066,
+          "correct": 249,
+          "correct_id": 81,
+          "own": 7,
+          "own_id": 3,
+          "missing": 325,
+          "extras": 817,
+          "out_of_vocabulary": 0
+        }
+      }
+    },
+    {
+      "id": "spruce-stables-t1-review-afternoon",
+      "tier": 1,
+      "family": "stables",
+      "build_sha256": "14b189e529478ad239e2c1874116699516f725b1e71146af2f626d86c8b51d97",
+      "parent_shift": [
+        20375,
+        63,
+        19
+      ],
+      "independent_shift": [
+        20370,
+        64,
+        19
+      ],
+      "arms": {
+        "Hybrid extra faces, multiplier-parent translation": {
+          "visible": 574,
+          "output": 936,
+          "correct": 139,
+          "correct_id": 13,
+          "own": 0,
+          "own_id": 0,
+          "missing": 435,
+          "extras": 797,
+          "out_of_vocabulary": 412
+        },
+        "Hybrid extra faces, independently registered": {
+          "visible": 574,
+          "output": 936,
+          "correct": 143,
+          "correct_id": 13,
+          "own": 1,
+          "own_id": 0,
+          "missing": 431,
+          "extras": 793,
+          "out_of_vocabulary": 412
+        },
+        "V1 product RGB reader": {
+          "visible": 574,
+          "output": 1067,
+          "correct": 173,
+          "correct_id": 0,
+          "own": 0,
+          "own_id": 0,
+          "missing": 401,
+          "extras": 894,
+          "out_of_vocabulary": 412
+        },
+        "V2 native-detail reader, epoch 10": {
+          "visible": 574,
+          "output": 1053,
+          "correct": 241,
+          "correct_id": 76,
+          "own": 6,
+          "own_id": 4,
+          "missing": 333,
+          "extras": 812,
+          "out_of_vocabulary": 0
+        }
+      }
+    },
+    {
+      "id": "spruce-stables-t1-angle-front-noon",
+      "tier": 1,
+      "family": "stables",
+      "build_sha256": "8c2c8132c5e326a6533ada1a9687b1f39b7c0068025cf11b93bf47e7cfb9a38f",
+      "parent_shift": [
+        20366,
+        65,
+        21
+      ],
+      "independent_shift": [
+        20366,
+        65,
+        21
+      ],
+      "arms": {
+        "Hybrid extra faces, multiplier-parent translation": {
+          "visible": 560,
+          "output": 922,
+          "correct": 177,
+          "correct_id": 17,
+          "own": 0,
+          "own_id": 0,
+          "missing": 383,
+          "extras": 745,
+          "out_of_vocabulary": 376
+        },
+        "Hybrid extra faces, independently registered": {
+          "visible": 560,
+          "output": 922,
+          "correct": 177,
+          "correct_id": 17,
+          "own": 0,
+          "own_id": 0,
+          "missing": 383,
+          "extras": 745,
+          "out_of_vocabulary": 376
+        },
+        "V1 product RGB reader": {
+          "visible": 560,
+          "output": 1020,
+          "correct": 174,
+          "correct_id": 0,
+          "own": 1,
+          "own_id": 0,
+          "missing": 386,
+          "extras": 846,
+          "out_of_vocabulary": 376
+        },
+        "V2 native-detail reader, epoch 10": {
+          "visible": 560,
+          "output": 1062,
+          "correct": 267,
+          "correct_id": 90,
+          "own": 0,
+          "own_id": 0,
+          "missing": 293,
+          "extras": 795,
+          "out_of_vocabulary": 0
+        }
+      }
+    },
+    {
+      "id": "spruce-stables-t1-angle-front-afternoon",
+      "tier": 1,
+      "family": "stables",
+      "build_sha256": "44aba009bf8d16074b7850805a4ec89b5748e6a6a13066b37a4cb44307cf865a",
+      "parent_shift": [
+        20366,
+        65,
+        21
+      ],
+      "independent_shift": [
+        20366,
+        65,
+        21
+      ],
+      "arms": {
+        "Hybrid extra faces, multiplier-parent translation": {
+          "visible": 560,
+          "output": 921,
+          "correct": 174,
+          "correct_id": 16,
+          "own": 0,
+          "own_id": 0,
+          "missing": 386,
+          "extras": 747,
+          "out_of_vocabulary": 376
+        },
+        "Hybrid extra faces, independently registered": {
+          "visible": 560,
+          "output": 921,
+          "correct": 174,
+          "correct_id": 16,
+          "own": 0,
+          "own_id": 0,
+          "missing": 386,
+          "extras": 747,
+          "out_of_vocabulary": 376
+        },
+        "V1 product RGB reader": {
+          "visible": 560,
+          "output": 1008,
+          "correct": 168,
+          "correct_id": 0,
+          "own": 1,
+          "own_id": 0,
+          "missing": 392,
+          "extras": 840,
+          "out_of_vocabulary": 376
+        },
+        "V2 native-detail reader, epoch 10": {
+          "visible": 560,
+          "output": 1031,
+          "correct": 268,
+          "correct_id": 91,
+          "own": 0,
+          "own_id": 0,
+          "missing": 292,
+          "extras": 763,
+          "out_of_vocabulary": 0
+        }
+      }
+    },
+    {
+      "id": "spruce-stables-t1-angle-opposite-noon",
+      "tier": 1,
+      "family": "stables",
+      "build_sha256": "7b798c17392772ee7861b01c4413e75080c07e08645190936210bae6f5d047bf",
+      "parent_shift": [
+        20373,
+        65,
+        26
+      ],
+      "independent_shift": [
+        20374,
+        65,
+        22
+      ],
+      "arms": {
+        "Hybrid extra faces, multiplier-parent translation": {
+          "visible": 671,
+          "output": 947,
+          "correct": 101,
+          "correct_id": 8,
+          "own": 0,
+          "own_id": 0,
+          "missing": 570,
+          "extras": 846,
+          "out_of_vocabulary": 459
+        },
+        "Hybrid extra faces, independently registered": {
+          "visible": 671,
+          "output": 947,
+          "correct": 107,
+          "correct_id": 17,
+          "own": 0,
+          "own_id": 0,
+          "missing": 564,
+          "extras": 840,
+          "out_of_vocabulary": 459
+        },
+        "V1 product RGB reader": {
+          "visible": 671,
+          "output": 937,
+          "correct": 164,
+          "correct_id": 9,
+          "own": 1,
+          "own_id": 0,
+          "missing": 507,
+          "extras": 773,
+          "out_of_vocabulary": 459
+        },
+        "V2 native-detail reader, epoch 10": {
+          "visible": 671,
+          "output": 916,
+          "correct": 251,
+          "correct_id": 76,
+          "own": 2,
+          "own_id": 0,
+          "missing": 420,
+          "extras": 665,
+          "out_of_vocabulary": 0
+        }
+      }
+    },
+    {
+      "id": "spruce-stables-t1-angle-opposite-afternoon",
+      "tier": 1,
+      "family": "stables",
+      "build_sha256": "3724a1dde0af4e611ce2c859fbc816f3d516f73b4107755d052280e2f8cc0158",
+      "parent_shift": [
+        20373,
+        65,
+        26
+      ],
+      "independent_shift": [
+        20374,
+        65,
+        24
+      ],
+      "arms": {
+        "Hybrid extra faces, multiplier-parent translation": {
+          "visible": 671,
+          "output": 968,
+          "correct": 101,
+          "correct_id": 15,
+          "own": 0,
+          "own_id": 0,
+          "missing": 570,
+          "extras": 867,
+          "out_of_vocabulary": 459
+        },
+        "Hybrid extra faces, independently registered": {
+          "visible": 671,
+          "output": 968,
+          "correct": 112,
+          "correct_id": 19,
+          "own": 0,
+          "own_id": 0,
+          "missing": 559,
+          "extras": 856,
+          "out_of_vocabulary": 459
+        },
+        "V1 product RGB reader": {
+          "visible": 671,
+          "output": 919,
+          "correct": 157,
+          "correct_id": 9,
+          "own": 1,
+          "own_id": 0,
+          "missing": 514,
+          "extras": 762,
+          "out_of_vocabulary": 459
+        },
+        "V2 native-detail reader, epoch 10": {
+          "visible": 671,
+          "output": 896,
+          "correct": 245,
+          "correct_id": 76,
+          "own": 0,
+          "own_id": 0,
+          "missing": 426,
+          "extras": 651,
+          "out_of_vocabulary": 0
+        }
+      }
+    },
+    {
+      "id": "spruce-stables-t2-review-noon",
+      "tier": 2,
+      "family": "stables",
+      "build_sha256": "fd432791e98579f8636a94f694fe8d21d0fd1c871d458325c363d46c4bfdaf59",
+      "parent_shift": [
+        20754,
+        64,
+        19
+      ],
+      "independent_shift": [
+        20754,
+        64,
+        19
+      ],
+      "arms": {
+        "Hybrid extra faces, multiplier-parent translation": {
+          "visible": 581,
+          "output": 972,
+          "correct": 143,
+          "correct_id": 23,
+          "own": 2,
+          "own_id": 1,
+          "missing": 438,
+          "extras": 829,
+          "out_of_vocabulary": 418
+        },
+        "Hybrid extra faces, independently registered": {
+          "visible": 581,
+          "output": 972,
+          "correct": 143,
+          "correct_id": 23,
+          "own": 2,
+          "own_id": 1,
+          "missing": 438,
+          "extras": 829,
+          "out_of_vocabulary": 418
+        },
+        "V1 product RGB reader": {
+          "visible": 581,
+          "output": 1109,
+          "correct": 179,
+          "correct_id": 0,
+          "own": 0,
+          "own_id": 0,
+          "missing": 402,
+          "extras": 930,
+          "out_of_vocabulary": 418
+        },
+        "V2 native-detail reader, epoch 10": {
+          "visible": 581,
+          "output": 1125,
+          "correct": 263,
+          "correct_id": 77,
+          "own": 6,
+          "own_id": 1,
+          "missing": 318,
+          "extras": 862,
+          "out_of_vocabulary": 0
+        }
+      }
+    },
+    {
+      "id": "spruce-stables-t2-review-afternoon",
+      "tier": 2,
+      "family": "stables",
+      "build_sha256": "da74fd5111fa8230cd4c808956298ab0800c45bdeacda96aed1ad2e832c21ba3",
+      "parent_shift": [
+        20754,
+        64,
+        19
+      ],
+      "independent_shift": [
+        20754,
+        64,
+        19
+      ],
+      "arms": {
+        "Hybrid extra faces, multiplier-parent translation": {
+          "visible": 581,
+          "output": 961,
+          "correct": 143,
+          "correct_id": 7,
+          "own": 2,
+          "own_id": 0,
+          "missing": 438,
+          "extras": 818,
+          "out_of_vocabulary": 418
+        },
+        "Hybrid extra faces, independently registered": {
+          "visible": 581,
+          "output": 961,
+          "correct": 143,
+          "correct_id": 7,
+          "own": 2,
+          "own_id": 0,
+          "missing": 438,
+          "extras": 818,
+          "out_of_vocabulary": 418
+        },
+        "V1 product RGB reader": {
+          "visible": 581,
+          "output": 1106,
+          "correct": 179,
+          "correct_id": 0,
+          "own": 0,
+          "own_id": 0,
+          "missing": 402,
+          "extras": 927,
+          "out_of_vocabulary": 418
+        },
+        "V2 native-detail reader, epoch 10": {
+          "visible": 581,
+          "output": 1094,
+          "correct": 253,
+          "correct_id": 70,
+          "own": 5,
+          "own_id": 2,
+          "missing": 328,
+          "extras": 841,
+          "out_of_vocabulary": 0
+        }
+      }
+    },
+    {
+      "id": "spruce-stables-t2-angle-front-noon",
+      "tier": 2,
+      "family": "stables",
+      "build_sha256": "1518f0bea85dc74ac2f273746f2cd7be00042da202a73659a8d687217c9ba859",
+      "parent_shift": [
+        20749,
+        65,
+        21
+      ],
+      "independent_shift": [
+        20749,
+        65,
+        21
+      ],
+      "arms": {
+        "Hybrid extra faces, multiplier-parent translation": {
+          "visible": 569,
+          "output": 923,
+          "correct": 173,
+          "correct_id": 18,
+          "own": 0,
+          "own_id": 0,
+          "missing": 396,
+          "extras": 750,
+          "out_of_vocabulary": 384
+        },
+        "Hybrid extra faces, independently registered": {
+          "visible": 569,
+          "output": 923,
+          "correct": 173,
+          "correct_id": 18,
+          "own": 0,
+          "own_id": 0,
+          "missing": 396,
+          "extras": 750,
+          "out_of_vocabulary": 384
+        },
+        "V1 product RGB reader": {
+          "visible": 569,
+          "output": 1062,
+          "correct": 178,
+          "correct_id": 0,
+          "own": 0,
+          "own_id": 0,
+          "missing": 391,
+          "extras": 884,
+          "out_of_vocabulary": 384
+        },
+        "V2 native-detail reader, epoch 10": {
+          "visible": 569,
+          "output": 1121,
+          "correct": 298,
+          "correct_id": 80,
+          "own": 2,
+          "own_id": 1,
+          "missing": 271,
+          "extras": 823,
+          "out_of_vocabulary": 0
+        }
+      }
+    },
+    {
+      "id": "spruce-stables-t2-angle-front-afternoon",
+      "tier": 2,
+      "family": "stables",
+      "build_sha256": "b8eacd6ce3a072e716ab47e813bcf16c757a782e0e6ad11edf6f15f0e12fc880",
+      "parent_shift": [
+        20749,
+        65,
+        21
+      ],
+      "independent_shift": [
+        20749,
+        65,
+        21
+      ],
+      "arms": {
+        "Hybrid extra faces, multiplier-parent translation": {
+          "visible": 569,
+          "output": 881,
+          "correct": 175,
+          "correct_id": 17,
+          "own": 0,
+          "own_id": 0,
+          "missing": 394,
+          "extras": 706,
+          "out_of_vocabulary": 384
+        },
+        "Hybrid extra faces, independently registered": {
+          "visible": 569,
+          "output": 881,
+          "correct": 175,
+          "correct_id": 17,
+          "own": 0,
+          "own_id": 0,
+          "missing": 394,
+          "extras": 706,
+          "out_of_vocabulary": 384
+        },
+        "V1 product RGB reader": {
+          "visible": 569,
+          "output": 1064,
+          "correct": 180,
+          "correct_id": 0,
+          "own": 0,
+          "own_id": 0,
+          "missing": 389,
+          "extras": 884,
+          "out_of_vocabulary": 384
+        },
+        "V2 native-detail reader, epoch 10": {
+          "visible": 569,
+          "output": 1086,
+          "correct": 292,
+          "correct_id": 82,
+          "own": 2,
+          "own_id": 1,
+          "missing": 277,
+          "extras": 794,
+          "out_of_vocabulary": 0
+        }
+      }
+    },
+    {
+      "id": "spruce-stables-t2-angle-opposite-noon",
+      "tier": 2,
+      "family": "stables",
+      "build_sha256": "6dfc535e7aa41a7af9b141cfda6fcfbb17df28dd4d23258f9f3710c6e6bb0f1b",
+      "parent_shift": [
+        20758,
+        65,
+        25
+      ],
+      "independent_shift": [
+        20758,
+        65,
+        24
+      ],
+      "arms": {
+        "Hybrid extra faces, multiplier-parent translation": {
+          "visible": 679,
+          "output": 984,
+          "correct": 110,
+          "correct_id": 14,
+          "own": 0,
+          "own_id": 0,
+          "missing": 569,
+          "extras": 874,
+          "out_of_vocabulary": 466
+        },
+        "Hybrid extra faces, independently registered": {
+          "visible": 679,
+          "output": 984,
+          "correct": 116,
+          "correct_id": 17,
+          "own": 0,
+          "own_id": 0,
+          "missing": 563,
+          "extras": 868,
+          "out_of_vocabulary": 466
+        },
+        "V1 product RGB reader": {
+          "visible": 679,
+          "output": 965,
+          "correct": 172,
+          "correct_id": 9,
+          "own": 1,
+          "own_id": 0,
+          "missing": 507,
+          "extras": 793,
+          "out_of_vocabulary": 466
+        },
+        "V2 native-detail reader, epoch 10": {
+          "visible": 679,
+          "output": 938,
+          "correct": 261,
+          "correct_id": 63,
+          "own": 1,
+          "own_id": 0,
+          "missing": 418,
+          "extras": 677,
+          "out_of_vocabulary": 0
+        }
+      }
+    },
+    {
+      "id": "spruce-stables-t2-angle-opposite-afternoon",
+      "tier": 2,
+      "family": "stables",
+      "build_sha256": "a7a47930617bed47d8befb5a9ea5fa2a8a9d0adc7a9e6b3873d652a17c7a625c",
+      "parent_shift": [
+        20758,
+        65,
+        24
+      ],
+      "independent_shift": [
+        20758,
+        65,
+        24
+      ],
+      "arms": {
+        "Hybrid extra faces, multiplier-parent translation": {
+          "visible": 679,
+          "output": 1011,
+          "correct": 121,
+          "correct_id": 25,
+          "own": 0,
+          "own_id": 0,
+          "missing": 558,
+          "extras": 890,
+          "out_of_vocabulary": 466
+        },
+        "Hybrid extra faces, independently registered": {
+          "visible": 679,
+          "output": 1011,
+          "correct": 121,
+          "correct_id": 25,
+          "own": 0,
+          "own_id": 0,
+          "missing": 558,
+          "extras": 890,
+          "out_of_vocabulary": 466
+        },
+        "V1 product RGB reader": {
+          "visible": 679,
+          "output": 962,
+          "correct": 173,
+          "correct_id": 9,
+          "own": 1,
+          "own_id": 0,
+          "missing": 506,
+          "extras": 789,
+          "out_of_vocabulary": 466
+        },
+        "V2 native-detail reader, epoch 10": {
+          "visible": 679,
+          "output": 908,
+          "correct": 259,
+          "correct_id": 58,
+          "own": 0,
+          "own_id": 0,
+          "missing": 420,
+          "extras": 649,
+          "out_of_vocabulary": 0
+        }
+      }
+    },
+    {
+      "id": "spruce-library-t0-review-noon",
+      "tier": 0,
+      "family": "library",
+      "build_sha256": "a9b2c21ac090081498fdd08117b48d7b90efdf64fddf36a151c3950dbacb4e5c",
+      "parent_shift": [
+        22294,
+        66,
+        23
+      ],
+      "independent_shift": [
+        22294,
+        66,
+        23
+      ],
+      "arms": {
+        "Hybrid extra faces, multiplier-parent translation": {
+          "visible": 172,
+          "output": 1025,
+          "correct": 66,
+          "correct_id": 5,
+          "own": 0,
+          "own_id": 0,
+          "missing": 106,
+          "extras": 959,
+          "out_of_vocabulary": 106
+        },
+        "Hybrid extra faces, independently registered": {
+          "visible": 172,
+          "output": 1025,
+          "correct": 66,
+          "correct_id": 5,
+          "own": 0,
+          "own_id": 0,
+          "missing": 106,
+          "extras": 959,
+          "out_of_vocabulary": 106
+        },
+        "V1 product RGB reader": {
+          "visible": 172,
+          "output": 1574,
+          "correct": 82,
+          "correct_id": 15,
+          "own": 0,
+          "own_id": 0,
+          "missing": 90,
+          "extras": 1492,
+          "out_of_vocabulary": 106
+        },
+        "V2 native-detail reader, epoch 10": {
+          "visible": 172,
+          "output": 859,
+          "correct": 136,
+          "correct_id": 38,
+          "own": 15,
+          "own_id": 8,
+          "missing": 36,
+          "extras": 723,
+          "out_of_vocabulary": 0
+        }
+      }
+    },
+    {
+      "id": "spruce-library-t0-review-afternoon",
+      "tier": 0,
+      "family": "library",
+      "build_sha256": "b4be94e8ea905cf23404fe9187f48b0c75360e0abb7999604e23954c08b894ca",
+      "parent_shift": [
+        22294,
+        66,
+        22
+      ],
+      "independent_shift": [
+        22294,
+        66,
+        22
+      ],
+      "arms": {
+        "Hybrid extra faces, multiplier-parent translation": {
+          "visible": 172,
+          "output": 1048,
+          "correct": 67,
+          "correct_id": 8,
+          "own": 0,
+          "own_id": 0,
+          "missing": 105,
+          "extras": 981,
+          "out_of_vocabulary": 106
+        },
+        "Hybrid extra faces, independently registered": {
+          "visible": 172,
+          "output": 1048,
+          "correct": 67,
+          "correct_id": 8,
+          "own": 0,
+          "own_id": 0,
+          "missing": 105,
+          "extras": 981,
+          "out_of_vocabulary": 106
+        },
+        "V1 product RGB reader": {
+          "visible": 172,
+          "output": 1558,
+          "correct": 79,
+          "correct_id": 15,
+          "own": 0,
+          "own_id": 0,
+          "missing": 93,
+          "extras": 1479,
+          "out_of_vocabulary": 106
+        },
+        "V2 native-detail reader, epoch 10": {
+          "visible": 172,
+          "output": 833,
+          "correct": 137,
+          "correct_id": 29,
+          "own": 14,
+          "own_id": 3,
+          "missing": 35,
+          "extras": 696,
+          "out_of_vocabulary": 0
+        }
+      }
+    },
+    {
+      "id": "spruce-library-t0-pan-left-noon",
+      "tier": 0,
+      "family": "library",
+      "build_sha256": "2092d3fad6ee49ca59fb29628a32d750a663247c2ea2d21bf78b31ae330d81ef",
+      "parent_shift": [
+        22306,
+        62,
+        17
+      ],
+      "independent_shift": [
+        22291,
+        67,
+        23
+      ],
+      "arms": {
+        "Hybrid extra faces, multiplier-parent translation": {
+          "visible": 192,
+          "output": 1177,
+          "correct": 61,
+          "correct_id": 9,
+          "own": 2,
+          "own_id": 0,
+          "missing": 131,
+          "extras": 1116,
+          "out_of_vocabulary": 105
+        },
+        "Hybrid extra faces, independently registered": {
+          "visible": 192,
+          "output": 1177,
+          "correct": 65,
+          "correct_id": 10,
+          "own": 0,
+          "own_id": 0,
+          "missing": 127,
+          "extras": 1112,
+          "out_of_vocabulary": 105
+        },
+        "V1 product RGB reader": {
+          "visible": 192,
+          "output": 1566,
+          "correct": 77,
+          "correct_id": 0,
+          "own": 1,
+          "own_id": 0,
+          "missing": 115,
+          "extras": 1489,
+          "out_of_vocabulary": 105
+        },
+        "V2 native-detail reader, epoch 10": {
+          "visible": 192,
+          "output": 907,
+          "correct": 143,
+          "correct_id": 33,
+          "own": 6,
+          "own_id": 3,
+          "missing": 49,
+          "extras": 764,
+          "out_of_vocabulary": 0
+        }
+      }
+    },
+    {
+      "id": "spruce-library-t0-pan-left-afternoon",
+      "tier": 0,
+      "family": "library",
+      "build_sha256": "4dbc14161f5e2345126b4a5835ec0e8524ceb422b0be69309a47c5c6275cd2db",
+      "parent_shift": [
+        22291,
+        67,
+        23
+      ],
+      "independent_shift": [
+        22291,
+        67,
+        23
+      ],
+      "arms": {
+        "Hybrid extra faces, multiplier-parent translation": {
+          "visible": 192,
+          "output": 1173,
+          "correct": 63,
+          "correct_id": 10,
+          "own": 0,
+          "own_id": 0,
+          "missing": 129,
+          "extras": 1110,
+          "out_of_vocabulary": 105
+        },
+        "Hybrid extra faces, independently registered": {
+          "visible": 192,
+          "output": 1173,
+          "correct": 63,
+          "correct_id": 10,
+          "own": 0,
+          "own_id": 0,
+          "missing": 129,
+          "extras": 1110,
+          "out_of_vocabulary": 105
+        },
+        "V1 product RGB reader": {
+          "visible": 192,
+          "output": 1556,
+          "correct": 78,
+          "correct_id": 19,
+          "own": 0,
+          "own_id": 0,
+          "missing": 114,
+          "extras": 1478,
+          "out_of_vocabulary": 105
+        },
+        "V2 native-detail reader, epoch 10": {
+          "visible": 192,
+          "output": 903,
+          "correct": 147,
+          "correct_id": 35,
+          "own": 5,
+          "own_id": 2,
+          "missing": 45,
+          "extras": 756,
+          "out_of_vocabulary": 0
+        }
+      }
+    },
+    {
+      "id": "spruce-library-t0-pan-right-noon",
+      "tier": 0,
+      "family": "library",
+      "build_sha256": "d0779b0629bf2cc83599fec8fd5b73d3b83386392d45d88d351e0f40d3df281c",
+      "parent_shift": [
+        22298,
+        66,
+        27
+      ],
+      "independent_shift": [
+        22298,
+        66,
+        27
+      ],
+      "arms": {
+        "Hybrid extra faces, multiplier-parent translation": {
+          "visible": 166,
+          "output": 1296,
+          "correct": 77,
+          "correct_id": 0,
+          "own": 1,
+          "own_id": 0,
+          "missing": 89,
+          "extras": 1219,
+          "out_of_vocabulary": 96
+        },
+        "Hybrid extra faces, independently registered": {
+          "visible": 166,
+          "output": 1296,
+          "correct": 77,
+          "correct_id": 0,
+          "own": 1,
+          "own_id": 0,
+          "missing": 89,
+          "extras": 1219,
+          "out_of_vocabulary": 96
+        },
+        "V1 product RGB reader": {
+          "visible": 166,
+          "output": 1498,
+          "correct": 89,
+          "correct_id": 14,
+          "own": 0,
+          "own_id": 0,
+          "missing": 77,
+          "extras": 1409,
+          "out_of_vocabulary": 96
+        },
+        "V2 native-detail reader, epoch 10": {
+          "visible": 166,
+          "output": 746,
+          "correct": 136,
+          "correct_id": 14,
+          "own": 2,
+          "own_id": 1,
+          "missing": 30,
+          "extras": 610,
+          "out_of_vocabulary": 0
+        }
+      }
+    },
+    {
+      "id": "spruce-library-t0-pan-right-afternoon",
+      "tier": 0,
+      "family": "library",
+      "build_sha256": "a46dafbfc8d8f5228e0d300940d4e8f53090bfe48d552c7df91b3798904bb23c",
+      "parent_shift": [
+        22298,
+        66,
+        27
+      ],
+      "independent_shift": [
+        22298,
+        66,
+        27
+      ],
+      "arms": {
+        "Hybrid extra faces, multiplier-parent translation": {
+          "visible": 166,
+          "output": 1297,
+          "correct": 77,
+          "correct_id": 0,
+          "own": 1,
+          "own_id": 0,
+          "missing": 89,
+          "extras": 1220,
+          "out_of_vocabulary": 96
+        },
+        "Hybrid extra faces, independently registered": {
+          "visible": 166,
+          "output": 1297,
+          "correct": 77,
+          "correct_id": 0,
+          "own": 1,
+          "own_id": 0,
+          "missing": 89,
+          "extras": 1220,
+          "out_of_vocabulary": 96
+        },
+        "V1 product RGB reader": {
+          "visible": 166,
+          "output": 1491,
+          "correct": 90,
+          "correct_id": 15,
+          "own": 0,
+          "own_id": 0,
+          "missing": 76,
+          "extras": 1401,
+          "out_of_vocabulary": 96
+        },
+        "V2 native-detail reader, epoch 10": {
+          "visible": 166,
+          "output": 742,
+          "correct": 134,
+          "correct_id": 14,
+          "own": 2,
+          "own_id": 1,
+          "missing": 32,
+          "extras": 608,
+          "out_of_vocabulary": 0
+        }
+      }
+    },
+    {
+      "id": "spruce-library-t1-review-noon",
+      "tier": 1,
+      "family": "library",
+      "build_sha256": "e6364d750b0ef70b191dffd216aa63ebae1cc424b3abf9e2fb64b0219fb3c4c8",
+      "parent_shift": [
+        22668,
+        65,
+        25
+      ],
+      "independent_shift": [
+        22676,
+        58,
+        30
+      ],
+      "arms": {
+        "Hybrid extra faces, multiplier-parent translation": {
+          "visible": 201,
+          "output": 1078,
+          "correct": 61,
+          "correct_id": 3,
+          "own": 0,
+          "own_id": 0,
+          "missing": 140,
+          "extras": 1017,
+          "out_of_vocabulary": 114
+        },
+        "Hybrid extra faces, independently registered": {
+          "visible": 201,
+          "output": 1078,
+          "correct": 69,
+          "correct_id": 11,
+          "own": 0,
+          "own_id": 0,
+          "missing": 132,
+          "extras": 1009,
+          "out_of_vocabulary": 114
+        },
+        "V1 product RGB reader": {
+          "visible": 201,
+          "output": 1650,
+          "correct": 94,
+          "correct_id": 1,
+          "own": 0,
+          "own_id": 0,
+          "missing": 107,
+          "extras": 1556,
+          "out_of_vocabulary": 114
+        },
+        "V2 native-detail reader, epoch 10": {
+          "visible": 201,
+          "output": 953,
+          "correct": 164,
+          "correct_id": 33,
+          "own": 13,
+          "own_id": 3,
+          "missing": 37,
+          "extras": 789,
+          "out_of_vocabulary": 1
+        }
+      }
+    },
+    {
+      "id": "spruce-library-t1-review-afternoon",
+      "tier": 1,
+      "family": "library",
+      "build_sha256": "01663eaa2fa0d4162e11e5e78b6d0b15672ce490fa97b1c46e92cd24d3012467",
+      "parent_shift": [
+        22666,
+        65,
+        26
+      ],
+      "independent_shift": [
+        22678,
+        68,
+        23
+      ],
+      "arms": {
+        "Hybrid extra faces, multiplier-parent translation": {
+          "visible": 201,
+          "output": 1075,
+          "correct": 65,
+          "correct_id": 1,
+          "own": 1,
+          "own_id": 0,
+          "missing": 136,
+          "extras": 1010,
+          "out_of_vocabulary": 114
+        },
+        "Hybrid extra faces, independently registered": {
+          "visible": 201,
+          "output": 1075,
+          "correct": 70,
+          "correct_id": 23,
+          "own": 0,
+          "own_id": 0,
+          "missing": 131,
+          "extras": 1005,
+          "out_of_vocabulary": 114
+        },
+        "V1 product RGB reader": {
+          "visible": 201,
+          "output": 1639,
+          "correct": 91,
+          "correct_id": 1,
+          "own": 0,
+          "own_id": 0,
+          "missing": 110,
+          "extras": 1548,
+          "out_of_vocabulary": 114
+        },
+        "V2 native-detail reader, epoch 10": {
+          "visible": 201,
+          "output": 914,
+          "correct": 166,
+          "correct_id": 33,
+          "own": 15,
+          "own_id": 4,
+          "missing": 35,
+          "extras": 748,
+          "out_of_vocabulary": 1
+        }
+      }
+    },
+    {
+      "id": "spruce-library-t1-pan-left-noon",
+      "tier": 1,
+      "family": "library",
+      "build_sha256": "475f93ece3e03d5c678b98d3d71ba6517f7b454e37ad1afe89b8a745f7dba5d6",
+      "parent_shift": [
+        22676,
+        68,
+        22
+      ],
+      "independent_shift": [
+        22676,
+        68,
+        22
+      ],
+      "arms": {
+        "Hybrid extra faces, multiplier-parent translation": {
+          "visible": 221,
+          "output": 1329,
+          "correct": 77,
+          "correct_id": 24,
+          "own": 0,
+          "own_id": 0,
+          "missing": 144,
+          "extras": 1252,
+          "out_of_vocabulary": 114
+        },
+        "Hybrid extra faces, independently registered": {
+          "visible": 221,
+          "output": 1329,
+          "correct": 77,
+          "correct_id": 24,
+          "own": 0,
+          "own_id": 0,
+          "missing": 144,
+          "extras": 1252,
+          "out_of_vocabulary": 114
+        },
+        "V1 product RGB reader": {
+          "visible": 221,
+          "output": 1603,
+          "correct": 83,
+          "correct_id": 0,
+          "own": 1,
+          "own_id": 0,
+          "missing": 138,
+          "extras": 1520,
+          "out_of_vocabulary": 114
+        },
+        "V2 native-detail reader, epoch 10": {
+          "visible": 221,
+          "output": 916,
+          "correct": 161,
+          "correct_id": 35,
+          "own": 6,
+          "own_id": 3,
+          "missing": 60,
+          "extras": 755,
+          "out_of_vocabulary": 1
+        }
+      }
+    },
+    {
+      "id": "spruce-library-t1-pan-left-afternoon",
+      "tier": 1,
+      "family": "library",
+      "build_sha256": "588d286a24e997314487fb08b19dba9e9a3db687021d907bcf2b0588d5fd1dda",
+      "parent_shift": [
+        22676,
+        68,
+        23
+      ],
+      "independent_shift": [
+        22676,
+        68,
+        22
+      ],
+      "arms": {
+        "Hybrid extra faces, multiplier-parent translation": {
+          "visible": 221,
+          "output": 1322,
+          "correct": 69,
+          "correct_id": 22,
+          "own": 0,
+          "own_id": 0,
+          "missing": 152,
+          "extras": 1253,
+          "out_of_vocabulary": 114
+        },
+        "Hybrid extra faces, independently registered": {
+          "visible": 221,
+          "output": 1322,
+          "correct": 78,
+          "correct_id": 23,
+          "own": 0,
+          "own_id": 0,
+          "missing": 143,
+          "extras": 1244,
+          "out_of_vocabulary": 114
+        },
+        "V1 product RGB reader": {
+          "visible": 221,
+          "output": 1606,
+          "correct": 84,
+          "correct_id": 0,
+          "own": 1,
+          "own_id": 0,
+          "missing": 137,
+          "extras": 1522,
+          "out_of_vocabulary": 114
+        },
+        "V2 native-detail reader, epoch 10": {
+          "visible": 221,
+          "output": 924,
+          "correct": 165,
+          "correct_id": 36,
+          "own": 8,
+          "own_id": 2,
+          "missing": 56,
+          "extras": 759,
+          "out_of_vocabulary": 1
+        }
+      }
+    },
+    {
+      "id": "spruce-library-t1-pan-right-noon",
+      "tier": 1,
+      "family": "library",
+      "build_sha256": "a337b01afc67fdfc303741697da376d8ffe5d8e30375386ed80ab9155520ba08",
+      "parent_shift": [
+        22671,
+        66,
+        27
+      ],
+      "independent_shift": [
+        22670,
+        66,
+        27
+      ],
+      "arms": {
+        "Hybrid extra faces, multiplier-parent translation": {
+          "visible": 193,
+          "output": 1460,
+          "correct": 74,
+          "correct_id": 0,
+          "own": 1,
+          "own_id": 0,
+          "missing": 119,
+          "extras": 1386,
+          "out_of_vocabulary": 104
+        },
+        "Hybrid extra faces, independently registered": {
+          "visible": 193,
+          "output": 1460,
+          "correct": 79,
+          "correct_id": 0,
+          "own": 0,
+          "own_id": 0,
+          "missing": 114,
+          "extras": 1381,
+          "out_of_vocabulary": 104
+        },
+        "V1 product RGB reader": {
+          "visible": 193,
+          "output": 1538,
+          "correct": 98,
+          "correct_id": 12,
+          "own": 0,
+          "own_id": 0,
+          "missing": 95,
+          "extras": 1440,
+          "out_of_vocabulary": 104
+        },
+        "V2 native-detail reader, epoch 10": {
+          "visible": 193,
+          "output": 815,
+          "correct": 169,
+          "correct_id": 21,
+          "own": 1,
+          "own_id": 1,
+          "missing": 24,
+          "extras": 646,
+          "out_of_vocabulary": 1
+        }
+      }
+    },
+    {
+      "id": "spruce-library-t1-pan-right-afternoon",
+      "tier": 1,
+      "family": "library",
+      "build_sha256": "98b6c2daef139048ea6681d82bf749b64d49600107f01620ed8e11ba0207908f",
+      "parent_shift": [
+        22671,
+        66,
+        27
+      ],
+      "independent_shift": [
+        22670,
+        66,
+        27
+      ],
+      "arms": {
+        "Hybrid extra faces, multiplier-parent translation": {
+          "visible": 193,
+          "output": 1463,
+          "correct": 74,
+          "correct_id": 0,
+          "own": 1,
+          "own_id": 0,
+          "missing": 119,
+          "extras": 1389,
+          "out_of_vocabulary": 104
+        },
+        "Hybrid extra faces, independently registered": {
+          "visible": 193,
+          "output": 1463,
+          "correct": 78,
+          "correct_id": 0,
+          "own": 0,
+          "own_id": 0,
+          "missing": 115,
+          "extras": 1385,
+          "out_of_vocabulary": 104
+        },
+        "V1 product RGB reader": {
+          "visible": 193,
+          "output": 1525,
+          "correct": 98,
+          "correct_id": 13,
+          "own": 0,
+          "own_id": 0,
+          "missing": 95,
+          "extras": 1427,
+          "out_of_vocabulary": 104
+        },
+        "V2 native-detail reader, epoch 10": {
+          "visible": 193,
+          "output": 816,
+          "correct": 169,
+          "correct_id": 22,
+          "own": 2,
+          "own_id": 1,
+          "missing": 24,
+          "extras": 647,
+          "out_of_vocabulary": 1
+        }
+      }
+    },
+    {
+      "id": "spruce-library-t2-review-noon",
+      "tier": 2,
+      "family": "library",
+      "build_sha256": "bb6da647b6d3e7942447d02ff545e9c5cb54430aba57ac6e54bd87f4a965f6ff",
+      "parent_shift": [
+        23062,
+        68,
+        23
+      ],
+      "independent_shift": [
+        23062,
+        68,
+        23
+      ],
+      "arms": {
+        "Hybrid extra faces, multiplier-parent translation": {
+          "visible": 203,
+          "output": 1145,
+          "correct": 78,
+          "correct_id": 22,
+          "own": 0,
+          "own_id": 0,
+          "missing": 125,
+          "extras": 1067,
+          "out_of_vocabulary": 116
+        },
+        "Hybrid extra faces, independently registered": {
+          "visible": 203,
+          "output": 1145,
+          "correct": 78,
+          "correct_id": 22,
+          "own": 0,
+          "own_id": 0,
+          "missing": 125,
+          "extras": 1067,
+          "out_of_vocabulary": 116
+        },
+        "V1 product RGB reader": {
+          "visible": 203,
+          "output": 1654,
+          "correct": 94,
+          "correct_id": 1,
+          "own": 0,
+          "own_id": 0,
+          "missing": 109,
+          "extras": 1560,
+          "out_of_vocabulary": 116
+        },
+        "V2 native-detail reader, epoch 10": {
+          "visible": 203,
+          "output": 979,
+          "correct": 164,
+          "correct_id": 32,
+          "own": 15,
+          "own_id": 4,
+          "missing": 39,
+          "extras": 815,
+          "out_of_vocabulary": 2
+        }
+      }
+    },
+    {
+      "id": "spruce-library-t2-review-afternoon",
+      "tier": 2,
+      "family": "library",
+      "build_sha256": "ada32041de84ebb8e2ae736152a08f3cf70b3a234d8af7a83f596bed846dd06b",
+      "parent_shift": [
+        23062,
+        68,
+        23
+      ],
+      "independent_shift": [
+        23062,
+        68,
+        23
+      ],
+      "arms": {
+        "Hybrid extra faces, multiplier-parent translation": {
+          "visible": 203,
+          "output": 1200,
+          "correct": 79,
+          "correct_id": 22,
+          "own": 0,
+          "own_id": 0,
+          "missing": 124,
+          "extras": 1121,
+          "out_of_vocabulary": 116
+        },
+        "Hybrid extra faces, independently registered": {
+          "visible": 203,
+          "output": 1200,
+          "correct": 79,
+          "correct_id": 22,
+          "own": 0,
+          "own_id": 0,
+          "missing": 124,
+          "extras": 1121,
+          "out_of_vocabulary": 116
+        },
+        "V1 product RGB reader": {
+          "visible": 203,
+          "output": 1649,
+          "correct": 92,
+          "correct_id": 1,
+          "own": 0,
+          "own_id": 0,
+          "missing": 111,
+          "extras": 1557,
+          "out_of_vocabulary": 116
+        },
+        "V2 native-detail reader, epoch 10": {
+          "visible": 203,
+          "output": 943,
+          "correct": 167,
+          "correct_id": 34,
+          "own": 16,
+          "own_id": 5,
+          "missing": 36,
+          "extras": 776,
+          "out_of_vocabulary": 2
+        }
+      }
+    },
+    {
+      "id": "spruce-library-t2-pan-left-noon",
+      "tier": 2,
+      "family": "library",
+      "build_sha256": "66f09a3acf0065c7d7ebdc3802c6c2fa21d2a5a8403ef07955d01917631e3e20",
+      "parent_shift": [
+        23059,
+        68,
+        22
+      ],
+      "independent_shift": [
+        23059,
+        68,
+        22
+      ],
+      "arms": {
+        "Hybrid extra faces, multiplier-parent translation": {
+          "visible": 223,
+          "output": 1317,
+          "correct": 85,
+          "correct_id": 23,
+          "own": 0,
+          "own_id": 0,
+          "missing": 138,
+          "extras": 1232,
+          "out_of_vocabulary": 116
+        },
+        "Hybrid extra faces, independently registered": {
+          "visible": 223,
+          "output": 1317,
+          "correct": 85,
+          "correct_id": 23,
+          "own": 0,
+          "own_id": 0,
+          "missing": 138,
+          "extras": 1232,
+          "out_of_vocabulary": 116
+        },
+        "V1 product RGB reader": {
+          "visible": 223,
+          "output": 1625,
+          "correct": 85,
+          "correct_id": 12,
+          "own": 0,
+          "own_id": 0,
+          "missing": 138,
+          "extras": 1540,
+          "out_of_vocabulary": 116
+        },
+        "V2 native-detail reader, epoch 10": {
+          "visible": 223,
+          "output": 931,
+          "correct": 163,
+          "correct_id": 33,
+          "own": 9,
+          "own_id": 4,
+          "missing": 60,
+          "extras": 768,
+          "out_of_vocabulary": 2
+        }
+      }
+    },
+    {
+      "id": "spruce-library-t2-pan-left-afternoon",
+      "tier": 2,
+      "family": "library",
+      "build_sha256": "49c1cb7774b13458f25a1e17f459a2151f26e6724099624495c8d00f5650a8e6",
+      "parent_shift": [
+        23059,
+        68,
+        22
+      ],
+      "independent_shift": [
+        23059,
+        68,
+        22
+      ],
+      "arms": {
+        "Hybrid extra faces, multiplier-parent translation": {
+          "visible": 223,
+          "output": 1306,
+          "correct": 80,
+          "correct_id": 23,
+          "own": 0,
+          "own_id": 0,
+          "missing": 143,
+          "extras": 1226,
+          "out_of_vocabulary": 116
+        },
+        "Hybrid extra faces, independently registered": {
+          "visible": 223,
+          "output": 1306,
+          "correct": 80,
+          "correct_id": 23,
+          "own": 0,
+          "own_id": 0,
+          "missing": 143,
+          "extras": 1226,
+          "out_of_vocabulary": 116
+        },
+        "V1 product RGB reader": {
+          "visible": 223,
+          "output": 1632,
+          "correct": 84,
+          "correct_id": 12,
+          "own": 0,
+          "own_id": 0,
+          "missing": 139,
+          "extras": 1548,
+          "out_of_vocabulary": 116
+        },
+        "V2 native-detail reader, epoch 10": {
+          "visible": 223,
+          "output": 936,
+          "correct": 168,
+          "correct_id": 34,
+          "own": 7,
+          "own_id": 3,
+          "missing": 55,
+          "extras": 768,
+          "out_of_vocabulary": 2
+        }
+      }
+    },
+    {
+      "id": "spruce-library-t2-pan-right-noon",
+      "tier": 2,
+      "family": "library",
+      "build_sha256": "5e4662b102c44d75b907855ccb49d23d23f791c1793bc0e80be6fc455170a7bc",
+      "parent_shift": [
+        23055,
+        66,
+        27
+      ],
+      "independent_shift": [
+        23053,
+        66,
+        27
+      ],
+      "arms": {
+        "Hybrid extra faces, multiplier-parent translation": {
+          "visible": 194,
+          "output": 1484,
+          "correct": 78,
+          "correct_id": 0,
+          "own": 1,
+          "own_id": 0,
+          "missing": 116,
+          "extras": 1406,
+          "out_of_vocabulary": 105
+        },
+        "Hybrid extra faces, independently registered": {
+          "visible": 194,
+          "output": 1484,
+          "correct": 78,
+          "correct_id": 0,
+          "own": 0,
+          "own_id": 0,
+          "missing": 116,
+          "extras": 1406,
+          "out_of_vocabulary": 105
+        },
+        "V1 product RGB reader": {
+          "visible": 194,
+          "output": 1545,
+          "correct": 99,
+          "correct_id": 17,
+          "own": 0,
+          "own_id": 0,
+          "missing": 95,
+          "extras": 1446,
+          "out_of_vocabulary": 105
+        },
+        "V2 native-detail reader, epoch 10": {
+          "visible": 194,
+          "output": 846,
+          "correct": 169,
+          "correct_id": 17,
+          "own": 0,
+          "own_id": 0,
+          "missing": 25,
+          "extras": 677,
+          "out_of_vocabulary": 1
+        }
+      }
+    },
+    {
+      "id": "spruce-library-t2-pan-right-afternoon",
+      "tier": 2,
+      "family": "library",
+      "build_sha256": "6e29fd9a448e361a4c76ff301fb0f996a7ab190ce94e8b660bf106084a3ecbbf",
+      "parent_shift": [
+        23055,
+        66,
+        27
+      ],
+      "independent_shift": [
+        23054,
+        66,
+        27
+      ],
+      "arms": {
+        "Hybrid extra faces, multiplier-parent translation": {
+          "visible": 194,
+          "output": 1501,
+          "correct": 78,
+          "correct_id": 0,
+          "own": 1,
+          "own_id": 0,
+          "missing": 116,
+          "extras": 1423,
+          "out_of_vocabulary": 105
+        },
+        "Hybrid extra faces, independently registered": {
+          "visible": 194,
+          "output": 1501,
+          "correct": 79,
+          "correct_id": 0,
+          "own": 0,
+          "own_id": 0,
+          "missing": 115,
+          "extras": 1422,
+          "out_of_vocabulary": 105
+        },
+        "V1 product RGB reader": {
+          "visible": 194,
+          "output": 1541,
+          "correct": 98,
+          "correct_id": 17,
+          "own": 0,
+          "own_id": 0,
+          "missing": 96,
+          "extras": 1443,
+          "out_of_vocabulary": 105
+        },
+        "V2 native-detail reader, epoch 10": {
+          "visible": 194,
+          "output": 842,
+          "correct": 170,
+          "correct_id": 18,
+          "own": 0,
+          "own_id": 0,
+          "missing": 24,
+          "extras": 672,
+          "out_of_vocabulary": 1
+        }
+      }
+    },
+    {
+      "id": "quartz-modern-loft-t0-review-noon",
+      "tier": 0,
+      "family": "modern-loft",
+      "build_sha256": "73508d18177830922688c8598f8ef3b32ca63928ef3160b2adefdff1bef78ef3",
+      "parent_shift": [
+        33782,
+        79,
+        29
+      ],
+      "independent_shift": [
+        33782,
+        79,
+        29
+      ],
+      "arms": {
+        "Hybrid extra faces, multiplier-parent translation": {
+          "visible": 193,
+          "output": 1076,
+          "correct": 75,
+          "correct_id": 0,
+          "own": 0,
+          "own_id": 0,
+          "missing": 118,
+          "extras": 1001,
+          "out_of_vocabulary": 135
+        },
+        "Hybrid extra faces, independently registered": {
+          "visible": 193,
+          "output": 1076,
+          "correct": 75,
+          "correct_id": 0,
+          "own": 0,
+          "own_id": 0,
+          "missing": 118,
+          "extras": 1001,
+          "out_of_vocabulary": 135
+        },
+        "V1 product RGB reader": {
+          "visible": 193,
+          "output": 1127,
+          "correct": 68,
+          "correct_id": 0,
+          "own": 1,
+          "own_id": 0,
+          "missing": 125,
+          "extras": 1059,
+          "out_of_vocabulary": 135
+        },
+        "V2 native-detail reader, epoch 10": {
+          "visible": 193,
+          "output": 875,
+          "correct": 124,
+          "correct_id": 0,
+          "own": 4,
+          "own_id": 0,
+          "missing": 69,
+          "extras": 751,
+          "out_of_vocabulary": 143
+        }
+      }
+    },
+    {
+      "id": "quartz-modern-loft-t0-review-afternoon",
+      "tier": 0,
+      "family": "modern-loft",
+      "build_sha256": "6d6e18be28335c77dd8747d73cb3cbf8976fe9decc55d589e0dc68ce2966a145",
+      "parent_shift": [
+        33782,
+        79,
+        29
+      ],
+      "independent_shift": [
+        33782,
+        79,
+        29
+      ],
+      "arms": {
+        "Hybrid extra faces, multiplier-parent translation": {
+          "visible": 193,
+          "output": 1049,
+          "correct": 72,
+          "correct_id": 0,
+          "own": 0,
+          "own_id": 0,
+          "missing": 121,
+          "extras": 977,
+          "out_of_vocabulary": 135
+        },
+        "Hybrid extra faces, independently registered": {
+          "visible": 193,
+          "output": 1049,
+          "correct": 72,
+          "correct_id": 0,
+          "own": 0,
+          "own_id": 0,
+          "missing": 121,
+          "extras": 977,
+          "out_of_vocabulary": 135
+        },
+        "V1 product RGB reader": {
+          "visible": 193,
+          "output": 1127,
+          "correct": 68,
+          "correct_id": 0,
+          "own": 1,
+          "own_id": 0,
+          "missing": 125,
+          "extras": 1059,
+          "out_of_vocabulary": 135
+        },
+        "V2 native-detail reader, epoch 10": {
+          "visible": 193,
+          "output": 891,
+          "correct": 126,
+          "correct_id": 2,
+          "own": 5,
+          "own_id": 0,
+          "missing": 67,
+          "extras": 765,
+          "out_of_vocabulary": 143
+        }
+      }
+    },
+    {
+      "id": "quartz-modern-loft-t0-pan-left-noon",
+      "tier": 0,
+      "family": "modern-loft",
+      "build_sha256": "2a8c737754b4fd492ad43c3d801ff0cb591185a6a14f672032f078b1e49b4755",
+      "parent_shift": [
+        33782,
+        81,
+        35
+      ],
+      "independent_shift": [
+        33782,
+        81,
+        35
+      ],
+      "arms": {
+        "Hybrid extra faces, multiplier-parent translation": {
+          "visible": 198,
+          "output": 1141,
+          "correct": 68,
+          "correct_id": 0,
+          "own": 0,
+          "own_id": 0,
+          "missing": 130,
+          "extras": 1073,
+          "out_of_vocabulary": 136
+        },
+        "Hybrid extra faces, independently registered": {
+          "visible": 198,
+          "output": 1141,
+          "correct": 68,
+          "correct_id": 0,
+          "own": 0,
+          "own_id": 0,
+          "missing": 130,
+          "extras": 1073,
+          "out_of_vocabulary": 136
+        },
+        "V1 product RGB reader": {
+          "visible": 198,
+          "output": 1049,
+          "correct": 55,
+          "correct_id": 0,
+          "own": 0,
+          "own_id": 0,
+          "missing": 143,
+          "extras": 994,
+          "out_of_vocabulary": 136
+        },
+        "V2 native-detail reader, epoch 10": {
+          "visible": 198,
+          "output": 915,
+          "correct": 116,
+          "correct_id": 3,
+          "own": 3,
+          "own_id": 0,
+          "missing": 82,
+          "extras": 799,
+          "out_of_vocabulary": 153
+        }
+      }
+    },
+    {
+      "id": "quartz-modern-loft-t0-pan-left-afternoon",
+      "tier": 0,
+      "family": "modern-loft",
+      "build_sha256": "13372388232b60172274d0b20ffa4545d4d830423f6965e979e99b415d9ddec7",
+      "parent_shift": [
+        33782,
+        81,
+        35
+      ],
+      "independent_shift": [
+        33781,
+        81,
+        35
+      ],
+      "arms": {
+        "Hybrid extra faces, multiplier-parent translation": {
+          "visible": 198,
+          "output": 1131,
+          "correct": 67,
+          "correct_id": 0,
+          "own": 0,
+          "own_id": 0,
+          "missing": 131,
+          "extras": 1064,
+          "out_of_vocabulary": 136
+        },
+        "Hybrid extra faces, independently registered": {
+          "visible": 198,
+          "output": 1131,
+          "correct": 67,
+          "correct_id": 0,
+          "own": 0,
+          "own_id": 0,
+          "missing": 131,
+          "extras": 1064,
+          "out_of_vocabulary": 136
+        },
+        "V1 product RGB reader": {
+          "visible": 198,
+          "output": 1061,
+          "correct": 56,
+          "correct_id": 0,
+          "own": 2,
+          "own_id": 0,
+          "missing": 142,
+          "extras": 1005,
+          "out_of_vocabulary": 136
+        },
+        "V2 native-detail reader, epoch 10": {
+          "visible": 198,
+          "output": 909,
+          "correct": 116,
+          "correct_id": 2,
+          "own": 3,
+          "own_id": 0,
+          "missing": 82,
+          "extras": 793,
+          "out_of_vocabulary": 153
+        }
+      }
+    },
+    {
+      "id": "quartz-modern-loft-t0-pan-right-noon",
+      "tier": 0,
+      "family": "modern-loft",
+      "build_sha256": "167d7d9660586870103c3b88b0b3b9ee9e208e0a0bc07e3c9dffcd59a428bda1",
+      "parent_shift": [
+        33790,
+        61,
+        31
+      ],
+      "independent_shift": [
+        33772,
+        72,
+        23
+      ],
+      "arms": {
+        "Hybrid extra faces, multiplier-parent translation": {
+          "visible": 180,
+          "output": 1156,
+          "correct": 54,
+          "correct_id": 0,
+          "own": 1,
+          "own_id": 0,
+          "missing": 126,
+          "extras": 1102,
+          "out_of_vocabulary": 109
+        },
+        "Hybrid extra faces, independently registered": {
+          "visible": 180,
+          "output": 1156,
+          "correct": 62,
+          "correct_id": 0,
+          "own": 0,
+          "own_id": 0,
+          "missing": 118,
+          "extras": 1094,
+          "out_of_vocabulary": 109
+        },
+        "V1 product RGB reader": {
+          "visible": 180,
+          "output": 1024,
+          "correct": 71,
+          "correct_id": 0,
+          "own": 0,
+          "own_id": 0,
+          "missing": 109,
+          "extras": 953,
+          "out_of_vocabulary": 109
+        },
+        "V2 native-detail reader, epoch 10": {
+          "visible": 180,
+          "output": 794,
+          "correct": 138,
+          "correct_id": 2,
+          "own": 4,
+          "own_id": 0,
+          "missing": 42,
+          "extras": 656,
+          "out_of_vocabulary": 137
+        }
+      }
+    },
+    {
+      "id": "quartz-modern-loft-t0-pan-right-afternoon",
+      "tier": 0,
+      "family": "modern-loft",
+      "build_sha256": "23651142663cad75d2ffb6e0b581b7f8a728c68ec5a59f9362771592cff84982",
+      "parent_shift": [
+        33771,
+        72,
+        32
+      ],
+      "independent_shift": [
+        33773,
+        72,
+        21
+      ],
+      "arms": {
+        "Hybrid extra faces, multiplier-parent translation": {
+          "visible": 180,
+          "output": 1196,
+          "correct": 55,
+          "correct_id": 0,
+          "own": 0,
+          "own_id": 0,
+          "missing": 125,
+          "extras": 1141,
+          "out_of_vocabulary": 109
+        },
+        "Hybrid extra faces, independently registered": {
+          "visible": 180,
+          "output": 1196,
+          "correct": 64,
+          "correct_id": 0,
+          "own": 0,
+          "own_id": 0,
+          "missing": 116,
+          "extras": 1132,
+          "out_of_vocabulary": 109
+        },
+        "V1 product RGB reader": {
+          "visible": 180,
+          "output": 1024,
+          "correct": 70,
+          "correct_id": 0,
+          "own": 0,
+          "own_id": 0,
+          "missing": 110,
+          "extras": 954,
+          "out_of_vocabulary": 109
+        },
+        "V2 native-detail reader, epoch 10": {
+          "visible": 180,
+          "output": 789,
+          "correct": 142,
+          "correct_id": 3,
+          "own": 4,
+          "own_id": 0,
+          "missing": 38,
+          "extras": 647,
+          "out_of_vocabulary": 137
+        }
+      }
+    },
+    {
+      "id": "quartz-modern-loft-t1-review-noon",
+      "tier": 1,
+      "family": "modern-loft",
+      "build_sha256": "19cf76e8370310e43088b1f0a24612c95b4ec5203e0079c918acc7112ebee133",
+      "parent_shift": [
+        34171,
+        79,
+        31
+      ],
+      "independent_shift": [
+        34159,
+        80,
+        30
+      ],
+      "arms": {
+        "Hybrid extra faces, multiplier-parent translation": {
+          "visible": 225,
+          "output": 1184,
+          "correct": 66,
+          "correct_id": 0,
+          "own": 1,
+          "own_id": 0,
+          "missing": 159,
+          "extras": 1118,
+          "out_of_vocabulary": 146
+        },
+        "Hybrid extra faces, independently registered": {
+          "visible": 225,
+          "output": 1184,
+          "correct": 75,
+          "correct_id": 0,
+          "own": 1,
+          "own_id": 0,
+          "missing": 150,
+          "extras": 1109,
+          "out_of_vocabulary": 146
+        },
+        "V1 product RGB reader": {
+          "visible": 225,
+          "output": 1155,
+          "correct": 82,
+          "correct_id": 0,
+          "own": 1,
+          "own_id": 0,
+          "missing": 143,
+          "extras": 1073,
+          "out_of_vocabulary": 146
+        },
+        "V2 native-detail reader, epoch 10": {
+          "visible": 225,
+          "output": 909,
+          "correct": 152,
+          "correct_id": 1,
+          "own": 1,
+          "own_id": 0,
+          "missing": 73,
+          "extras": 757,
+          "out_of_vocabulary": 170
+        }
+      }
+    },
+    {
+      "id": "quartz-modern-loft-t1-review-afternoon",
+      "tier": 1,
+      "family": "modern-loft",
+      "build_sha256": "9e5767c4f3286dd72fe014c83b9aca040e35e6b56d20a032da651868ef48a205",
+      "parent_shift": [
+        34175,
+        77,
+        33
+      ],
+      "independent_shift": [
+        34159,
+        80,
+        30
+      ],
+      "arms": {
+        "Hybrid extra faces, multiplier-parent translation": {
+          "visible": 225,
+          "output": 1219,
+          "correct": 64,
+          "correct_id": 0,
+          "own": 0,
+          "own_id": 0,
+          "missing": 161,
+          "extras": 1155,
+          "out_of_vocabulary": 146
+        },
+        "Hybrid extra faces, independently registered": {
+          "visible": 225,
+          "output": 1219,
+          "correct": 77,
+          "correct_id": 0,
+          "own": 1,
+          "own_id": 0,
+          "missing": 148,
+          "extras": 1142,
+          "out_of_vocabulary": 146
+        },
+        "V1 product RGB reader": {
+          "visible": 225,
+          "output": 1151,
+          "correct": 81,
+          "correct_id": 0,
+          "own": 1,
+          "own_id": 0,
+          "missing": 144,
+          "extras": 1070,
+          "out_of_vocabulary": 146
+        },
+        "V2 native-detail reader, epoch 10": {
+          "visible": 225,
+          "output": 902,
+          "correct": 153,
+          "correct_id": 2,
+          "own": 1,
+          "own_id": 0,
+          "missing": 72,
+          "extras": 749,
+          "out_of_vocabulary": 170
+        }
+      }
+    },
+    {
+      "id": "quartz-modern-loft-t1-pan-left-noon",
+      "tier": 1,
+      "family": "modern-loft",
+      "build_sha256": "eb646817ae6a97f31241d6c71792d2eb863bc89a972228c1fa29b9099c828686",
+      "parent_shift": [
+        34167,
+        81,
+        36
+      ],
+      "independent_shift": [
+        34166,
+        81,
+        36
+      ],
+      "arms": {
+        "Hybrid extra faces, multiplier-parent translation": {
+          "visible": 230,
+          "output": 1236,
+          "correct": 78,
+          "correct_id": 0,
+          "own": 0,
+          "own_id": 0,
+          "missing": 152,
+          "extras": 1158,
+          "out_of_vocabulary": 147
+        },
+        "Hybrid extra faces, independently registered": {
+          "visible": 230,
+          "output": 1236,
+          "correct": 85,
+          "correct_id": 0,
+          "own": 1,
+          "own_id": 0,
+          "missing": 145,
+          "extras": 1151,
+          "out_of_vocabulary": 147
+        },
+        "V1 product RGB reader": {
+          "visible": 230,
+          "output": 1102,
+          "correct": 74,
+          "correct_id": 0,
+          "own": 0,
+          "own_id": 0,
+          "missing": 156,
+          "extras": 1028,
+          "out_of_vocabulary": 147
+        },
+        "V2 native-detail reader, epoch 10": {
+          "visible": 230,
+          "output": 878,
+          "correct": 144,
+          "correct_id": 4,
+          "own": 2,
+          "own_id": 0,
+          "missing": 86,
+          "extras": 734,
+          "out_of_vocabulary": 180
+        }
+      }
+    },
+    {
+      "id": "quartz-modern-loft-t1-pan-left-afternoon",
+      "tier": 1,
+      "family": "modern-loft",
+      "build_sha256": "267a7f50395f364cf4a32f89932d3cc20e820cfb6b5fa37df05d07259d5141a4",
+      "parent_shift": [
+        34166,
+        81,
+        36
+      ],
+      "independent_shift": [
+        34166,
+        81,
+        36
+      ],
+      "arms": {
+        "Hybrid extra faces, multiplier-parent translation": {
+          "visible": 230,
+          "output": 1253,
+          "correct": 84,
+          "correct_id": 0,
+          "own": 0,
+          "own_id": 0,
+          "missing": 146,
+          "extras": 1169,
+          "out_of_vocabulary": 147
+        },
+        "Hybrid extra faces, independently registered": {
+          "visible": 230,
+          "output": 1253,
+          "correct": 84,
+          "correct_id": 0,
+          "own": 0,
+          "own_id": 0,
+          "missing": 146,
+          "extras": 1169,
+          "out_of_vocabulary": 147
+        },
+        "V1 product RGB reader": {
+          "visible": 230,
+          "output": 1115,
+          "correct": 75,
+          "correct_id": 0,
+          "own": 0,
+          "own_id": 0,
+          "missing": 155,
+          "extras": 1040,
+          "out_of_vocabulary": 147
+        },
+        "V2 native-detail reader, epoch 10": {
+          "visible": 230,
+          "output": 883,
+          "correct": 144,
+          "correct_id": 1,
+          "own": 4,
+          "own_id": 0,
+          "missing": 86,
+          "extras": 739,
+          "out_of_vocabulary": 180
+        }
+      }
+    },
+    {
+      "id": "quartz-modern-loft-t1-pan-right-noon",
+      "tier": 1,
+      "family": "modern-loft",
+      "build_sha256": "b95503b71ea68d59867f8cdbfb7efb3139615e092920e68bef5bc6f6896582cd",
+      "parent_shift": [
+        34166,
+        82,
+        22
+      ],
+      "independent_shift": [
+        34152,
+        83,
+        24
+      ],
+      "arms": {
+        "Hybrid extra faces, multiplier-parent translation": {
+          "visible": 210,
+          "output": 1267,
+          "correct": 72,
+          "correct_id": 0,
+          "own": 1,
+          "own_id": 0,
+          "missing": 138,
+          "extras": 1195,
+          "out_of_vocabulary": 120
+        },
+        "Hybrid extra faces, independently registered": {
+          "visible": 210,
+          "output": 1267,
+          "correct": 74,
+          "correct_id": 0,
+          "own": 0,
+          "own_id": 0,
+          "missing": 136,
+          "extras": 1193,
+          "out_of_vocabulary": 120
+        },
+        "V1 product RGB reader": {
+          "visible": 210,
+          "output": 1041,
+          "correct": 72,
+          "correct_id": 1,
+          "own": 0,
+          "own_id": 0,
+          "missing": 138,
+          "extras": 969,
+          "out_of_vocabulary": 120
+        },
+        "V2 native-detail reader, epoch 10": {
+          "visible": 210,
+          "output": 889,
+          "correct": 167,
+          "correct_id": 3,
+          "own": 1,
+          "own_id": 0,
+          "missing": 43,
+          "extras": 722,
+          "out_of_vocabulary": 162
+        }
+      }
+    },
+    {
+      "id": "quartz-modern-loft-t1-pan-right-afternoon",
+      "tier": 1,
+      "family": "modern-loft",
+      "build_sha256": "ed1d8859e9f06a66cafbc3a7734918d40b6748e88e3469685c091c0c15fc6b83",
+      "parent_shift": [
+        34168,
+        82,
+        22
+      ],
+      "independent_shift": [
+        34169,
+        82,
+        22
+      ],
+      "arms": {
+        "Hybrid extra faces, multiplier-parent translation": {
+          "visible": 210,
+          "output": 1333,
+          "correct": 71,
+          "correct_id": 0,
+          "own": 1,
+          "own_id": 0,
+          "missing": 139,
+          "extras": 1262,
+          "out_of_vocabulary": 120
+        },
+        "Hybrid extra faces, independently registered": {
+          "visible": 210,
+          "output": 1333,
+          "correct": 78,
+          "correct_id": 0,
+          "own": 1,
+          "own_id": 0,
+          "missing": 132,
+          "extras": 1255,
+          "out_of_vocabulary": 120
+        },
+        "V1 product RGB reader": {
+          "visible": 210,
+          "output": 1037,
+          "correct": 73,
+          "correct_id": 0,
+          "own": 0,
+          "own_id": 0,
+          "missing": 137,
+          "extras": 964,
+          "out_of_vocabulary": 120
+        },
+        "V2 native-detail reader, epoch 10": {
+          "visible": 210,
+          "output": 870,
+          "correct": 170,
+          "correct_id": 4,
+          "own": 2,
+          "own_id": 0,
+          "missing": 40,
+          "extras": 700,
+          "out_of_vocabulary": 162
+        }
+      }
+    },
+    {
+      "id": "quartz-modern-loft-t2-review-noon",
+      "tier": 2,
+      "family": "modern-loft",
+      "build_sha256": "e0959fb5cceef7fc20c730b20c8a1079d18aff3def3cf170470357949c956bb0",
+      "parent_shift": [
+        34555,
+        79,
+        31
+      ],
+      "independent_shift": [
+        34542,
+        80,
+        31
+      ],
+      "arms": {
+        "Hybrid extra faces, multiplier-parent translation": {
+          "visible": 227,
+          "output": 1224,
+          "correct": 68,
+          "correct_id": 1,
+          "own": 1,
+          "own_id": 0,
+          "missing": 159,
+          "extras": 1156,
+          "out_of_vocabulary": 148
+        },
+        "Hybrid extra faces, independently registered": {
+          "visible": 227,
+          "output": 1224,
+          "correct": 75,
+          "correct_id": 0,
+          "own": 0,
+          "own_id": 0,
+          "missing": 152,
+          "extras": 1149,
+          "out_of_vocabulary": 148
+        },
+        "V1 product RGB reader": {
+          "visible": 227,
+          "output": 1159,
+          "correct": 82,
+          "correct_id": 0,
+          "own": 1,
+          "own_id": 0,
+          "missing": 145,
+          "extras": 1077,
+          "out_of_vocabulary": 148
+        },
+        "V2 native-detail reader, epoch 10": {
+          "visible": 227,
+          "output": 953,
+          "correct": 156,
+          "correct_id": 2,
+          "own": 2,
+          "own_id": 0,
+          "missing": 71,
+          "extras": 797,
+          "out_of_vocabulary": 171
+        }
+      }
+    },
+    {
+      "id": "quartz-modern-loft-t2-review-afternoon",
+      "tier": 2,
+      "family": "modern-loft",
+      "build_sha256": "1b08f233602839b75d2b869dcf33b8e72d6096194b2f03a5ddb3ebd4027642af",
+      "parent_shift": [
+        34554,
+        79,
+        31
+      ],
+      "independent_shift": [
+        34543,
+        80,
+        30
+      ],
+      "arms": {
+        "Hybrid extra faces, multiplier-parent translation": {
+          "visible": 227,
+          "output": 1232,
+          "correct": 64,
+          "correct_id": 0,
+          "own": 1,
+          "own_id": 0,
+          "missing": 163,
+          "extras": 1168,
+          "out_of_vocabulary": 148
+        },
+        "Hybrid extra faces, independently registered": {
+          "visible": 227,
+          "output": 1232,
+          "correct": 76,
+          "correct_id": 0,
+          "own": 1,
+          "own_id": 0,
+          "missing": 151,
+          "extras": 1156,
+          "out_of_vocabulary": 148
+        },
+        "V1 product RGB reader": {
+          "visible": 227,
+          "output": 1153,
+          "correct": 80,
+          "correct_id": 0,
+          "own": 1,
+          "own_id": 0,
+          "missing": 147,
+          "extras": 1073,
+          "out_of_vocabulary": 148
+        },
+        "V2 native-detail reader, epoch 10": {
+          "visible": 227,
+          "output": 949,
+          "correct": 157,
+          "correct_id": 2,
+          "own": 1,
+          "own_id": 0,
+          "missing": 70,
+          "extras": 792,
+          "out_of_vocabulary": 171
+        }
+      }
+    },
+    {
+      "id": "quartz-modern-loft-t2-pan-left-noon",
+      "tier": 2,
+      "family": "modern-loft",
+      "build_sha256": "12af4615c1927c81c857af6cb4afa9f1409a1202d7a9e5c06721048360ba3b1d",
+      "parent_shift": [
+        34550,
+        81,
+        36
+      ],
+      "independent_shift": [
+        34549,
+        81,
+        36
+      ],
+      "arms": {
+        "Hybrid extra faces, multiplier-parent translation": {
+          "visible": 232,
+          "output": 1271,
+          "correct": 86,
+          "correct_id": 0,
+          "own": 1,
+          "own_id": 0,
+          "missing": 146,
+          "extras": 1185,
+          "out_of_vocabulary": 149
+        },
+        "Hybrid extra faces, independently registered": {
+          "visible": 232,
+          "output": 1271,
+          "correct": 86,
+          "correct_id": 0,
+          "own": 1,
+          "own_id": 0,
+          "missing": 146,
+          "extras": 1185,
+          "out_of_vocabulary": 149
+        },
+        "V1 product RGB reader": {
+          "visible": 232,
+          "output": 1104,
+          "correct": 74,
+          "correct_id": 0,
+          "own": 0,
+          "own_id": 0,
+          "missing": 158,
+          "extras": 1030,
+          "out_of_vocabulary": 149
+        },
+        "V2 native-detail reader, epoch 10": {
+          "visible": 232,
+          "output": 894,
+          "correct": 146,
+          "correct_id": 3,
+          "own": 6,
+          "own_id": 0,
+          "missing": 86,
+          "extras": 748,
+          "out_of_vocabulary": 181
+        }
+      }
+    },
+    {
+      "id": "quartz-modern-loft-t2-pan-left-afternoon",
+      "tier": 2,
+      "family": "modern-loft",
+      "build_sha256": "c59c809da0bbcd40cac3588cb9558357a0b5647d970c1be20a35ee5c54c44ccc",
+      "parent_shift": [
+        34548,
+        81,
+        36
+      ],
+      "independent_shift": [
+        34548,
+        81,
+        36
+      ],
+      "arms": {
+        "Hybrid extra faces, multiplier-parent translation": {
+          "visible": 232,
+          "output": 1256,
+          "correct": 85,
+          "correct_id": 0,
+          "own": 1,
+          "own_id": 0,
+          "missing": 147,
+          "extras": 1171,
+          "out_of_vocabulary": 149
+        },
+        "Hybrid extra faces, independently registered": {
+          "visible": 232,
+          "output": 1256,
+          "correct": 85,
+          "correct_id": 0,
+          "own": 1,
+          "own_id": 0,
+          "missing": 147,
+          "extras": 1171,
+          "out_of_vocabulary": 149
+        },
+        "V1 product RGB reader": {
+          "visible": 232,
+          "output": 1119,
+          "correct": 76,
+          "correct_id": 0,
+          "own": 0,
+          "own_id": 0,
+          "missing": 156,
+          "extras": 1043,
+          "out_of_vocabulary": 149
+        },
+        "V2 native-detail reader, epoch 10": {
+          "visible": 232,
+          "output": 903,
+          "correct": 149,
+          "correct_id": 1,
+          "own": 4,
+          "own_id": 0,
+          "missing": 83,
+          "extras": 754,
+          "out_of_vocabulary": 181
+        }
+      }
+    },
+    {
+      "id": "quartz-modern-loft-t2-pan-right-noon",
+      "tier": 2,
+      "family": "modern-loft",
+      "build_sha256": "3a97b0413df10ee1ee5f9e282be8a7bb4ec0acb9e6a1190abdd2146954956392",
+      "parent_shift": [
+        34552,
+        82,
+        22
+      ],
+      "independent_shift": [
+        34553,
+        82,
+        22
+      ],
+      "arms": {
+        "Hybrid extra faces, multiplier-parent translation": {
+          "visible": 212,
+          "output": 1265,
+          "correct": 74,
+          "correct_id": 0,
+          "own": 1,
+          "own_id": 0,
+          "missing": 138,
+          "extras": 1191,
+          "out_of_vocabulary": 122
+        },
+        "Hybrid extra faces, independently registered": {
+          "visible": 212,
+          "output": 1265,
+          "correct": 78,
+          "correct_id": 0,
+          "own": 1,
+          "own_id": 0,
+          "missing": 134,
+          "extras": 1187,
+          "out_of_vocabulary": 122
+        },
+        "V1 product RGB reader": {
+          "visible": 212,
+          "output": 1048,
+          "correct": 75,
+          "correct_id": 2,
+          "own": 0,
+          "own_id": 0,
+          "missing": 137,
+          "extras": 973,
+          "out_of_vocabulary": 122
+        },
+        "V2 native-detail reader, epoch 10": {
+          "visible": 212,
+          "output": 948,
+          "correct": 173,
+          "correct_id": 5,
+          "own": 2,
+          "own_id": 0,
+          "missing": 39,
+          "extras": 775,
+          "out_of_vocabulary": 163
+        }
+      }
+    },
+    {
+      "id": "quartz-modern-loft-t2-pan-right-afternoon",
+      "tier": 2,
+      "family": "modern-loft",
+      "build_sha256": "27c3888efcbeaf794e36c4a8275a96c6c0b3f52ec81acfb81c904360391ef75d",
+      "parent_shift": [
+        34552,
+        82,
+        22
+      ],
+      "independent_shift": [
+        34553,
+        82,
+        22
+      ],
+      "arms": {
+        "Hybrid extra faces, multiplier-parent translation": {
+          "visible": 212,
+          "output": 1344,
+          "correct": 71,
+          "correct_id": 0,
+          "own": 1,
+          "own_id": 0,
+          "missing": 141,
+          "extras": 1273,
+          "out_of_vocabulary": 122
+        },
+        "Hybrid extra faces, independently registered": {
+          "visible": 212,
+          "output": 1344,
+          "correct": 76,
+          "correct_id": 0,
+          "own": 1,
+          "own_id": 0,
+          "missing": 136,
+          "extras": 1268,
+          "out_of_vocabulary": 122
+        },
+        "V1 product RGB reader": {
+          "visible": 212,
+          "output": 1047,
+          "correct": 75,
+          "correct_id": 1,
+          "own": 0,
+          "own_id": 0,
+          "missing": 137,
+          "extras": 972,
+          "out_of_vocabulary": 122
+        },
+        "V2 native-detail reader, epoch 10": {
+          "visible": 212,
+          "output": 931,
+          "correct": 174,
+          "correct_id": 3,
+          "own": 1,
+          "own_id": 0,
+          "missing": 38,
+          "extras": 757,
+          "out_of_vocabulary": 163
+        }
+      }
+    }
+  ]
+}

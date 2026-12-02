@@ -1,0 +1,12 @@
+{
+  "scope": "RGB-only experimental comparator for realistic V2; not production or hybrid promotion",
+  "checkpoint": "C:/code/minecraft/unrenderer/runs/realistic-v2-pilot/20261201/native-detail/reader.pt",
+  "sha256": "e81952fc5f6208ac8540f7f986eada43ec4b812b6cb25e664e12a90a58c61856",
+  "architecture_version": 2,
+  "epochs": 10,
+  "optimizer_steps": 2880,
+  "train_manifest_sha256": "ca1c40ed89e16e62e0188166912d49d62f04394f91f4d740a167d6517af3753e",
+  "validation_manifest_sha256": "6487bd819bb9705133a01846f69f33dbb6262fcc89665f8e88044a2086349f1a",
+  "comparison_baseline_sha256": "be56fc5b7698c44c0f3e5329cb382dc513f45aa1ae8be92c106bfdb1a9709810",
+  "hugging_face_release": null
+}

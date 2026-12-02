@@ -4,6 +4,8 @@ Recover the visible blocks in one Minecraft screenshot, in their correct positio
 
 ## Training order and decision points
 
+The current pilot-data priority is the [realistic V2 dataset](datasets/realistic-v2/README.md), selected for builds people would actually submit. Report full-block, structural-detail and decorative-detail scene tiers separately. Compare with the latest relevant model/pipeline results from V1, clearly identifying dataset and method changes; do not automatically restart from the original bootstrap pilot.
+
 | Stage | Deliverable | Evidence required to proceed |
 | --- | --- | --- |
 | 0. Connect the data | Read a frozen producer frame by ID and hash, identify first-visible owners, fit a tiny reader, run RGB-only prediction, decode and score relative block placements. | Run the complete path offline from a standalone RGB file. The bootstrap in this branch exercises this stage. |

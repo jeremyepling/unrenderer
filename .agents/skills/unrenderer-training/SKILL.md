@@ -31,6 +31,10 @@ The local Python process performs fitting and per-image scoring. Wait on that pr
 
 ## Analysis
 
+For a new dataset pilot, identify the latest relevant saved model and pipeline from their linked receipts. Do not silently restart from the first bootstrap model. Keep an RGB-only comparison separate from a hybrid pipeline comparison. When Jeremy accepts historical results on a different dataset, show them as clearly labeled context alongside the new cohort; do not manufacture a matched improvement delta. Realistic V2 is the current pilot-data priority in PROJECT_PLAN.md, with the three scene tiers reported separately.
+
+When asked to test the latest approach, reproduce the complete relevant experimental pipeline, including its geometry, crop, atlas and assembly policies. A newer fit of an older component is an auxiliary control, not a substitute for that comparison. Identify the last supported reference and unpromoted challengers from receipts before launching. If an upstream stage must be regenerated on new images, include that work and its resource estimate; do not silently replace it with a cheaper component-only comparison.
+
 Delegate interpretation to `training_report_reviewer` using GPT-6.2 Sol with medium reasoning when there is a decision to make. Pass the receipt, score JSON, loss curve and fixed review panels. Separate training-set memorization from held-out-family performance. Check position-plus-ID F1, photographed ownership, misses and extras. Give one evidence-based recommendation and identify what the results leave unresolved.
 
 ### Make experiment decisions explicit

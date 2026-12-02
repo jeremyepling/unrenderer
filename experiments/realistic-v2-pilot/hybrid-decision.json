@@ -1,0 +1,14 @@
+{
+  "decision": "Do not promote the transferred hybrid, grayscale rule or broad-atlas control on V2.",
+  "reason": "Retain the V2-trained RGB reader as a stronger experimental control, not a production solution. Test the geometry and image-to-block correspondence bottleneck before another material-rule round or broad training scale-up.",
+  "findings": [
+    "The latest camera/texture baseline finds 58 correctly photographed positions and 5 with the exact ID, with 114,570 extras. Its grayscale challenger changes the exact-ID count to 6, with geometry and extras unchanged. The V2-trained RGB control gets 405 / 143 / 65,160 on the same 59,868 visible targets.",
+    "Alignment does not explain the gap. Giving the filtered hybrid its own overlap-maximizing translation, as the RGB control receives, produces 54 photographed positions, 11 with exact IDs and 114,356 extras. Reference-assisted registration is evaluation only.",
+    "The saved old RGB model on these same V2 images gets 62 photographed positions, 8 with exact IDs and 89,912 extras. The independently aligned hybrid gains three photographed exact IDs but loses eight photographed positions and adds 24,444 extras.",
+    "92.45% of hybrid output blocks use patch fallback because no admitted chart crop was available. Only two of 1,178 admitted alternate witnesses correspond to the registered reference block. These measured failures do not yet isolate camera/depth error from crop or block-association error.",
+    "Broad catalog coverage alone does not solve this: the 1,191-ID control covers all V2 target IDs but gets only one photographed exact-ID match and 273 coordinate-plus-ID matches, versus 5 and 1,022 for the closed baseline. This tests a reduced retrieval beam and patch fallback, not exhaustive all-face matching.",
+    "All photographed exact-ID hits are full cubes. None of the 3,936 partial-shape targets has a photographed exact-ID success in these comparisons; block state recognition remains unmeasured.",
+    "The hybrid uses frozen old-data weights; the V2 RGB control was trained on V2. This does not establish that the RGB architecture is superior to a V2-trained hybrid or that the reconstruction task is unlearnable. Six held-out layouts limit generalization conclusions."
+  ],
+  "next_test": "Use saved V2 evidence for small geometry/correspondence oracle substitutions before selecting a V2 camera/geometry training objective. Keep material policies fixed while determining whether better geometry can survive assembly."
+}

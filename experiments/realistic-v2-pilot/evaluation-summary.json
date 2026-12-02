@@ -1,0 +1,2591 @@
+{
+  "code_commit": "1650902fa02fef3a2e79436d7c1964f4f7495b47",
+  "evaluator_sha256": "d3e560384c5ccc7ba9894c7201cbce025e5ef0f97091615b8c107b083021483a",
+  "torch": "2.11.0+cu128",
+  "numpy": "2.2.6",
+  "device": "cuda",
+  "device_name": "NVIDIA GeForce RTX 4080",
+  "cuda": "12.8",
+  "tf32": false,
+  "registration": "Maximum exact coordinate overlap, lexicographically smallest translation on ties",
+  "verification": {
+    "V1 product RGB reader": [
+      {
+        "id": "quartz-modern-villa-t0-angle-front-noon",
+        "cpu_predictor_exact": true,
+        "legacy_registration_exact": true,
+        "cpu_build_sha256": "336612c0e730dc42d9f6ca432d64ff8aadf4564dc82ba0f2094e4dc1b4c28364",
+        "device_build_sha256": "ba27712ca12a38ba4d35fb1799f3944614a13ea8d8ade2bbb6fdf9f3cc0ad64f",
+        "cpu_only_blocks": 0,
+        "device_only_blocks": 0
+      },
+      {
+        "id": "sandstone-courtyard-home-t1-review-noon",
+        "cpu_predictor_exact": true,
+        "legacy_registration_exact": true,
+        "cpu_build_sha256": "12d2ac9a1eeb21d355dd354941a750849ba8617323997a18476a5b8fbb31ed2c",
+        "device_build_sha256": "1f52cc55ae0c4192a5ac47a9e07fa7c5dd2bb9b263ef2e926bdd48d1b2d2dcf4",
+        "cpu_only_blocks": 0,
+        "device_only_blocks": 0
+      },
+      {
+        "id": "spruce-stables-t2-review-afternoon",
+        "cpu_predictor_exact": true,
+        "legacy_registration_exact": true,
+        "cpu_build_sha256": "371c19f40980e923feb8c9508084b9bda1d022637d9f32a62108ec1539b4f98e",
+        "device_build_sha256": "2255fe5774f710ae471d52bc86d56c4d9bef648c87ba63318dbb274f7e2ffbd2",
+        "cpu_only_blocks": 0,
+        "device_only_blocks": 0
+      }
+    ],
+    "V2 native-detail reader, epoch 10": [
+      {
+        "id": "quartz-modern-villa-t0-angle-front-noon",
+        "cpu_predictor_exact": true,
+        "legacy_registration_exact": true,
+        "cpu_build_sha256": "43aab4e1f5300f50710ea786e54e63d3e946e9d9bfc05f687cd9c44fd732b0ab",
+        "device_build_sha256": "e9f1766ab535e271257acc3c2955fabdb431cb457089b6080956e0f513eda814",
+        "cpu_only_blocks": 0,
+        "device_only_blocks": 0
+      },
+      {
+        "id": "sandstone-courtyard-home-t1-review-noon",
+        "cpu_predictor_exact": true,
+        "legacy_registration_exact": true,
+        "cpu_build_sha256": "fff029991209904c41ec1057815a7ea9c3aaf34bff53647471675f217d76de2f",
+        "device_build_sha256": "fe7ccdb8320c0511a9837f2730d3bed3e9688eee35439726a15f22ee12ed8825",
+        "cpu_only_blocks": 0,
+        "device_only_blocks": 0
+      },
+      {
+        "id": "spruce-stables-t2-review-afternoon",
+        "cpu_predictor_exact": true,
+        "legacy_registration_exact": true,
+        "cpu_build_sha256": "74f9eacfa8ca1a48815b26670372c0723d95b1cf113cadc1d43bc88d42313d98",
+        "device_build_sha256": "b9dd30d78f7621f4b4686eb3cfeb3464b7323aab0b5b309e9a47010bd3c914d6",
+        "cpu_only_blocks": 0,
+        "device_only_blocks": 0
+      }
+    ]
+  },
+  "historical_v1": {
+    "V1 product RGB reader": {
+      "visible": 10087,
+      "frames": 36,
+      "correct": 3154,
+      "correct_id": 548,
+      "own_id": 40,
+      "extras": 16465,
+      "report": "https://github.com/jeremyepling/unrenderer/blob/9309a7c/experiments/product-camera-texture/README.md"
+    },
+    "V1 camera, adjacency, pattern/color and additional photographed faces": {
+      "visible": 10087,
+      "frames": 36,
+      "correct": 5847,
+      "correct_id": 2876,
+      "own_id": 800,
+      "extras": 12464,
+      "report": "https://github.com/jeremyepling/unrenderer/blob/b5fd9f1/experiments/product-pattern-and-openings/README.md"
+    }
+  },
+  "shape_audit": {
+    "vanilla_client_sha256": "4508d006323f24fa02876310c192d739af56516eb259000ac50f0909a68c9a2d",
+    "full_model_ids": [
+      "chiseled_bookshelf",
+      "flowering_azalea_leaves",
+      "glass"
+    ],
+    "partial_model_ids": [
+      "allium",
+      "anvil",
+      "azalea",
+      "azure_bluet",
+      "cornflower",
+      "dandelion",
+      "enchanting_table",
+      "lantern",
+      "lectern",
+      "pink_tulip",
+      "poppy",
+      "potted_azalea_bush",
+      "potted_azure_bluet",
+      "potted_bamboo",
+      "potted_brown_mushroom",
+      "potted_cherry_sapling",
+      "potted_dandelion",
+      "potted_dead_bush",
+      "potted_fern",
+      "potted_mangrove_propagule",
+      "potted_poppy",
+      "short_grass",
+      "vine"
+    ]
+  },
+  "shared_vocabulary": [
+    "minecraft:andesite",
+    "minecraft:birch_planks",
+    "minecraft:bricks",
+    "minecraft:cherry_planks",
+    "minecraft:cherry_slab",
+    "minecraft:cherry_stairs",
+    "minecraft:cherry_trapdoor",
+    "minecraft:dark_oak_planks",
+    "minecraft:deepslate_bricks",
+    "minecraft:deepslate_tiles",
+    "minecraft:green_terracotta",
+    "minecraft:mangrove_door",
+    "minecraft:mangrove_planks",
+    "minecraft:mangrove_slab",
+    "minecraft:mangrove_stairs",
+    "minecraft:mangrove_trapdoor",
+    "minecraft:mossy_stone_bricks",
+    "minecraft:oak_fence",
+    "minecraft:oak_fence_gate",
+    "minecraft:oak_planks",
+    "minecraft:oak_slab",
+    "minecraft:oak_stairs",
+    "minecraft:oak_trapdoor",
+    "minecraft:polished_tuff",
+    "minecraft:smooth_stone",
+    "minecraft:spruce_door",
+    "minecraft:spruce_planks",
+    "minecraft:spruce_slab",
+    "minecraft:spruce_stairs",
+    "minecraft:spruce_trapdoor",
+    "minecraft:stone",
+    "minecraft:stone_bricks",
+    "minecraft:tuff_bricks"
+  ],
+  "evaluation_wall_seconds": 59.12997989996802,
+  "raw_scores_sha256": "cf5a3462482965e278a46d4e044bc7365ef38cbc2cbedd6ab32a45af82c18d5f",
+  "prior_raw_scores_sha256": "0414e37a4a39cef6896a0262f4cd0bd616973d1a329c10aba1df41936cf7e582",
+  "prediction_replay": {
+    "builds_compared": 468,
+    "fingerprints_exact": true,
+    "primary_counts_exact": true,
+    "saved_build_hashes_verified": true
+  },
+  "checkpoints": {
+    "V1 product RGB reader": {
+      "sha256": "be56fc5b7698c44c0f3e5329cb382dc513f45aa1ae8be92c106bfdb1a9709810",
+      "input_size": [
+        360,
+        225
+      ],
+      "architecture_version": 2,
+      "epoch": 40,
+      "seed": 17,
+      "shuffle_seed": 17,
+      "optimizer_updates": 1920,
+      "training_snapshot_sha256": "e9a61164ddc1024ca535bfb65849b75fe7f6fe95353e6db813e5dfd693986c75",
+      "filename": "baseline.pt",
+      "vocabulary_count": 57
+    },
+    "V2 native-detail reader, epoch 10": {
+      "sha256": "e81952fc5f6208ac8540f7f986eada43ec4b812b6cb25e664e12a90a58c61856",
+      "input_size": [
+        360,
+        225
+      ],
+      "architecture_version": 2,
+      "epoch": 10,
+      "seed": 17,
+      "shuffle_seed": null,
+      "optimizer_updates": 2880,
+      "training_snapshot_sha256": "ca1c40ed89e16e62e0188166912d49d62f04394f91f4d740a167d6517af3753e",
+      "filename": "reader.pt",
+      "vocabulary_count": 126
+    },
+    "V2 native-detail reader, epoch 1": {
+      "sha256": "2a0730fd5fc5145657192d84ba78c3b697c545a25eb03dc2e6acc35b82c0a3d9",
+      "input_size": [
+        360,
+        225
+      ],
+      "architecture_version": 2,
+      "epoch": 1,
+      "seed": 17,
+      "shuffle_seed": null,
+      "optimizer_updates": 288,
+      "training_snapshot_sha256": "ca1c40ed89e16e62e0188166912d49d62f04394f91f4d740a167d6517af3753e",
+      "filename": "reader.epoch-1.pt",
+      "vocabulary_count": 126
+    },
+    "V2 native-detail reader, epoch 5": {
+      "sha256": "a3b68700880defb630198da5d715e71a4d78931ebbf199070ebf38268e6b61b2",
+      "input_size": [
+        360,
+        225
+      ],
+      "architecture_version": 2,
+      "epoch": 5,
+      "seed": 17,
+      "shuffle_seed": null,
+      "optimizer_updates": 1440,
+      "training_snapshot_sha256": "ca1c40ed89e16e62e0188166912d49d62f04394f91f4d740a167d6517af3753e",
+      "filename": "reader.epoch-5.pt",
+      "vocabulary_count": 126
+    }
+  },
+  "validation": {
+    "snapshot_sha256": "6487bd819bb9705133a01846f69f33dbb6262fcc89665f8e88044a2086349f1a",
+    "examples": [
+      "quartz-modern-villa-t0-angle-front-noon",
+      "sandstone-courtyard-home-t0-angle-front-noon",
+      "sandstone-courtyard-home-t1-review-noon",
+      "spruce-stables-t1-angle-front-afternoon",
+      "spruce-stables-t2-review-afternoon",
+      "spruce-library-t2-pan-right-afternoon"
+    ],
+    "summary": {
+      "All tiers": {
+        "frames": 108,
+        "families": 6,
+        "arms": {
+          "V1 product RGB reader": {
+            "correct": 14078,
+            "missing": 45790,
+            "extras": 89912,
+            "correct_id": 532,
+            "own": 62,
+            "own_id": 8,
+            "placement_f1": 0.17183170794224267,
+            "typed_f1": 0.006493427235777319,
+            "shapes": {
+              "full cubes": {
+                "visible": 55932,
+                "correct": 13024,
+                "correct_id": 532,
+                "own": 60,
+                "own_id": 8,
+                "missing": 42908,
+                "out_of_vocabulary": 32782,
+                "extras": 53513
+              },
+              "slabs": {
+                "visible": 2720,
+                "correct": 614,
+                "correct_id": 0,
+                "own": 2,
+                "own_id": 0,
+                "missing": 2106,
+                "out_of_vocabulary": 2372
+              },
+              "stairs": {
+                "visible": 196,
+                "correct": 73,
+                "correct_id": 0,
+                "own": 0,
+                "own_id": 0,
+                "missing": 123,
+                "out_of_vocabulary": 104
+              },
+              "doors and trapdoors": {
+                "visible": 100,
+                "correct": 60,
+                "correct_id": 0,
+                "own": 0,
+                "own_id": 0,
+                "missing": 40,
+                "out_of_vocabulary": 52
+              },
+              "fences and gates": {
+                "visible": 652,
+                "correct": 214,
+                "correct_id": 0,
+                "own": 0,
+                "own_id": 0,
+                "missing": 438,
+                "out_of_vocabulary": 412,
+                "extras": 11
+              },
+              "panes and thin blocks": {},
+              "other partial shapes": {
+                "visible": 268,
+                "correct": 93,
+                "correct_id": 0,
+                "own": 0,
+                "own_id": 0,
+                "missing": 175,
+                "out_of_vocabulary": 268
+              },
+              "unresolved": {
+                "extras": 36388
+              }
+            },
+            "shared_vocabulary": {
+              "visible": 11662,
+              "correct": 2746,
+              "correct_id": 308,
+              "own_id": 0
+            },
+            "visible": 59868,
+            "output": 103990,
+            "empty": 0,
+            "out_of_vocabulary": 35990,
+            "inference_seconds": 8.88012620009249
+          },
+          "V2 native-detail reader, epoch 10": {
+            "correct": 24164,
+            "missing": 35704,
+            "extras": 65160,
+            "correct_id": 7025,
+            "own": 405,
+            "own_id": 143,
+            "placement_f1": 0.32393157810070244,
+            "typed_f1": 0.09417395034586305,
+            "shapes": {
+              "full cubes": {
+                "visible": 55932,
+                "correct": 22506,
+                "correct_id": 7017,
+                "own": 377,
+                "own_id": 143,
+                "missing": 33426,
+                "out_of_vocabulary": 17128,
+                "extras": 50622
+              },
+              "slabs": {
+                "visible": 2720,
+                "correct": 854,
+                "correct_id": 6,
+                "own": 7,
+                "own_id": 0,
+                "missing": 1866,
+                "out_of_vocabulary": 172
+              },
+              "stairs": {
+                "extras": 10582,
+                "visible": 196,
+                "correct": 152,
+                "correct_id": 0,
+                "own": 8,
+                "own_id": 0,
+                "missing": 44,
+                "out_of_vocabulary": 104
+              },
+              "doors and trapdoors": {
+                "visible": 100,
+                "correct": 86,
+                "correct_id": 0,
+                "own": 1,
+                "own_id": 0,
+                "missing": 14,
+                "out_of_vocabulary": 48,
+                "extras": 2
+              },
+              "fences and gates": {
+                "visible": 652,
+                "correct": 424,
+                "correct_id": 2,
+                "own": 3,
+                "own_id": 0,
+                "missing": 228,
+                "out_of_vocabulary": 156,
+                "extras": 59
+              },
+              "panes and thin blocks": {},
+              "other partial shapes": {
+                "visible": 268,
+                "correct": 142,
+                "correct_id": 0,
+                "own": 9,
+                "own_id": 0,
+                "missing": 126,
+                "out_of_vocabulary": 10,
+                "extras": 25
+              },
+              "unresolved": {
+                "extras": 3870
+              }
+            },
+            "shared_vocabulary": {
+              "visible": 11662,
+              "correct": 4634,
+              "correct_id": 708,
+              "own_id": 27
+            },
+            "visible": 59868,
+            "output": 89324,
+            "empty": 0,
+            "out_of_vocabulary": 17618,
+            "inference_seconds": 9.45892489986727
+          }
+        },
+        "paired": {
+          "V1 product RGB reader → V2 native-detail reader, epoch 10": {
+            "gains": {
+              "placement": 15917,
+              "position_and_id": 6978,
+              "photographed_position_and_id": 143,
+              "extras_added": 50803
+            },
+            "losses": {
+              "placement": 5831,
+              "position_and_id": 485,
+              "photographed_position_and_id": 8,
+              "extras_removed": 75555
+            },
+            "shapes": {
+              "full cubes": {
+                "placement_gained": 15002,
+                "placement_lost": 5520,
+                "position_and_id_gained": 6970,
+                "position_and_id_lost": 485,
+                "photographed_position_and_id_gained": 143,
+                "photographed_position_and_id_lost": 8
+              },
+              "slabs": {
+                "placement_gained": 437,
+                "placement_lost": 197,
+                "position_and_id_gained": 6
+              },
+              "stairs": {
+                "placement_gained": 95,
+                "placement_lost": 16
+              },
+              "doors and trapdoors": {
+                "placement_gained": 30,
+                "placement_lost": 4
+              },
+              "fences and gates": {
+                "placement_gained": 271,
+                "placement_lost": 61,
+                "position_and_id_gained": 2
+              },
+              "panes and thin blocks": {},
+              "other partial shapes": {
+                "placement_gained": 82,
+                "placement_lost": 33
+              },
+              "unresolved": {}
+            }
+          }
+        },
+        "intermediate": {
+          "V2 native-detail reader, epoch 1": {
+            "correct": 9316,
+            "missing": 50552,
+            "extras": 16897,
+            "correct_id": 1400,
+            "own": 136,
+            "own_id": 2,
+            "placement_f1": 0.21644729963638898,
+            "typed_f1": 0.03252750316562308,
+            "shapes": {
+              "full cubes": {
+                "visible": 55932,
+                "correct": 8456,
+                "correct_id": 1400,
+                "own": 126,
+                "own_id": 2,
+                "missing": 47476,
+                "out_of_vocabulary": 17128,
+                "extras": 16155
+              },
+              "slabs": {
+                "visible": 2720,
+                "correct": 375,
+                "correct_id": 0,
+                "own": 4,
+                "own_id": 0,
+                "missing": 2345,
+                "out_of_vocabulary": 172
+              },
+              "stairs": {
+                "visible": 196,
+                "correct": 63,
+                "correct_id": 0,
+                "own": 0,
+                "own_id": 0,
+                "missing": 133,
+                "out_of_vocabulary": 104,
+                "extras": 742
+              },
+              "doors and trapdoors": {
+                "visible": 100,
+                "correct": 50,
+                "correct_id": 0,
+                "own": 0,
+                "own_id": 0,
+                "missing": 50,
+                "out_of_vocabulary": 48
+              },
+              "fences and gates": {
+                "visible": 652,
+                "correct": 270,
+                "correct_id": 0,
+                "own": 4,
+                "own_id": 0,
+                "missing": 382,
+                "out_of_vocabulary": 156
+              },
+              "panes and thin blocks": {},
+              "other partial shapes": {
+                "visible": 268,
+                "correct": 102,
+                "correct_id": 0,
+                "own": 2,
+                "own_id": 0,
+                "missing": 166,
+                "out_of_vocabulary": 10
+              },
+              "unresolved": {}
+            },
+            "shared_vocabulary": {
+              "visible": 11662,
+              "correct": 1511,
+              "correct_id": 0,
+              "own_id": 0
+            },
+            "visible": 59868,
+            "output": 26213,
+            "empty": 0,
+            "out_of_vocabulary": 17618,
+            "inference_seconds": 8.392255400074646
+          },
+          "V2 native-detail reader, epoch 5": {
+            "correct": 19048,
+            "missing": 40820,
+            "extras": 42737,
+            "correct_id": 4846,
+            "own": 359,
+            "own_id": 71,
+            "placement_f1": 0.31315298430782634,
+            "typed_f1": 0.07966922311821328,
+            "shapes": {
+              "full cubes": {
+                "visible": 55932,
+                "correct": 17508,
+                "correct_id": 4825,
+                "own": 329,
+                "own_id": 69,
+                "missing": 38424,
+                "out_of_vocabulary": 17128,
+                "extras": 41367
+              },
+              "slabs": {
+                "visible": 2720,
+                "correct": 626,
+                "correct_id": 21,
+                "own": 9,
+                "own_id": 2,
+                "missing": 2094,
+                "out_of_vocabulary": 172
+              },
+              "stairs": {
+                "visible": 196,
+                "correct": 171,
+                "correct_id": 0,
+                "own": 7,
+                "own_id": 0,
+                "missing": 25,
+                "out_of_vocabulary": 104,
+                "extras": 593
+              },
+              "doors and trapdoors": {
+                "visible": 100,
+                "correct": 82,
+                "correct_id": 0,
+                "own": 3,
+                "own_id": 0,
+                "missing": 18,
+                "out_of_vocabulary": 48
+              },
+              "fences and gates": {
+                "visible": 652,
+                "correct": 515,
+                "correct_id": 0,
+                "own": 5,
+                "own_id": 0,
+                "missing": 137,
+                "out_of_vocabulary": 156
+              },
+              "panes and thin blocks": {},
+              "other partial shapes": {
+                "visible": 268,
+                "correct": 146,
+                "correct_id": 0,
+                "own": 6,
+                "own_id": 0,
+                "missing": 122,
+                "out_of_vocabulary": 10
+              },
+              "unresolved": {
+                "extras": 777
+              }
+            },
+            "shared_vocabulary": {
+              "visible": 11662,
+              "correct": 3699,
+              "correct_id": 716,
+              "own_id": 24
+            },
+            "visible": 59868,
+            "output": 61785,
+            "empty": 0,
+            "out_of_vocabulary": 17618,
+            "inference_seconds": 9.023430999892298
+          }
+        }
+      },
+      "Full-cube construction": {
+        "frames": 36,
+        "families": 6,
+        "arms": {
+          "V1 product RGB reader": {
+            "correct": 4398,
+            "missing": 14700,
+            "extras": 29703,
+            "correct_id": 219,
+            "own": 21,
+            "own_id": 4,
+            "placement_f1": 0.16534145378672532,
+            "typed_f1": 0.008233237466869677,
+            "shapes": {
+              "full cubes": {
+                "visible": 19098,
+                "correct": 4398,
+                "correct_id": 219,
+                "own": 21,
+                "own_id": 4,
+                "missing": 14700,
+                "out_of_vocabulary": 11044,
+                "extras": 17787
+              },
+              "slabs": {},
+              "stairs": {},
+              "doors and trapdoors": {},
+              "fences and gates": {
+                "extras": 3
+              },
+              "panes and thin blocks": {},
+              "other partial shapes": {},
+              "unresolved": {
+                "extras": 11913
+              }
+            },
+            "shared_vocabulary": {
+              "visible": 3950,
+              "correct": 877,
+              "correct_id": 126,
+              "own_id": 0
+            },
+            "visible": 19098,
+            "output": 34101,
+            "empty": 0,
+            "out_of_vocabulary": 11044,
+            "inference_seconds": 3.0151567999855615
+          },
+          "V2 native-detail reader, epoch 10": {
+            "correct": 7502,
+            "missing": 11596,
+            "extras": 21596,
+            "correct_id": 2375,
+            "own": 131,
+            "own_id": 46,
+            "placement_f1": 0.3113121420864802,
+            "typed_f1": 0.09855589675491742,
+            "shapes": {
+              "full cubes": {
+                "visible": 19098,
+                "correct": 7502,
+                "correct_id": 2375,
+                "own": 131,
+                "own_id": 46,
+                "missing": 11596,
+                "out_of_vocabulary": 5956,
+                "extras": 16746
+              },
+              "slabs": {},
+              "stairs": {
+                "extras": 3539
+              },
+              "doors and trapdoors": {},
+              "fences and gates": {
+                "extras": 15
+              },
+              "panes and thin blocks": {},
+              "other partial shapes": {
+                "extras": 6
+              },
+              "unresolved": {
+                "extras": 1290
+              }
+            },
+            "shared_vocabulary": {
+              "visible": 3950,
+              "correct": 1480,
+              "correct_id": 271,
+              "own_id": 9
+            },
+            "visible": 19098,
+            "output": 29098,
+            "empty": 0,
+            "out_of_vocabulary": 5956,
+            "inference_seconds": 3.0845105999032967
+          }
+        },
+        "paired": {
+          "V1 product RGB reader → V2 native-detail reader, epoch 10": {
+            "gains": {
+              "placement": 5029,
+              "position_and_id": 2354,
+              "photographed_position_and_id": 46,
+              "extras_added": 17146
+            },
+            "losses": {
+              "placement": 1925,
+              "position_and_id": 198,
+              "photographed_position_and_id": 4,
+              "extras_removed": 25253
+            },
+            "shapes": {
+              "full cubes": {
+                "placement_gained": 5029,
+                "placement_lost": 1925,
+                "position_and_id_gained": 2354,
+                "position_and_id_lost": 198,
+                "photographed_position_and_id_gained": 46,
+                "photographed_position_and_id_lost": 4
+              },
+              "slabs": {},
+              "stairs": {},
+              "doors and trapdoors": {},
+              "fences and gates": {},
+              "panes and thin blocks": {},
+              "other partial shapes": {},
+              "unresolved": {}
+            }
+          }
+        },
+        "intermediate": {
+          "V2 native-detail reader, epoch 1": {
+            "correct": 2715,
+            "missing": 16383,
+            "extras": 5295,
+            "correct_id": 437,
+            "own": 32,
+            "own_id": 0,
+            "placement_f1": 0.20030987162461267,
+            "typed_f1": 0.03224140475136491,
+            "shapes": {
+              "full cubes": {
+                "visible": 19098,
+                "correct": 2715,
+                "correct_id": 437,
+                "own": 32,
+                "own_id": 0,
+                "missing": 16383,
+                "out_of_vocabulary": 5956,
+                "extras": 5057
+              },
+              "slabs": {},
+              "stairs": {
+                "extras": 238
+              },
+              "doors and trapdoors": {},
+              "fences and gates": {},
+              "panes and thin blocks": {},
+              "other partial shapes": {},
+              "unresolved": {}
+            },
+            "shared_vocabulary": {
+              "visible": 3950,
+              "correct": 466,
+              "correct_id": 0,
+              "own_id": 0
+            },
+            "visible": 19098,
+            "output": 8010,
+            "empty": 0,
+            "out_of_vocabulary": 5956,
+            "inference_seconds": 2.835330699919723
+          },
+          "V2 native-detail reader, epoch 5": {
+            "correct": 5821,
+            "missing": 13277,
+            "extras": 14478,
+            "correct_id": 1641,
+            "own": 108,
+            "own_id": 26,
+            "placement_f1": 0.2955047338629845,
+            "typed_f1": 0.08330583546970581,
+            "shapes": {
+              "full cubes": {
+                "visible": 19098,
+                "correct": 5821,
+                "correct_id": 1641,
+                "own": 108,
+                "own_id": 26,
+                "missing": 13277,
+                "out_of_vocabulary": 5956,
+                "extras": 14032
+              },
+              "slabs": {},
+              "stairs": {
+                "extras": 259
+              },
+              "doors and trapdoors": {},
+              "fences and gates": {},
+              "panes and thin blocks": {},
+              "other partial shapes": {},
+              "unresolved": {
+                "extras": 187
+              }
+            },
+            "shared_vocabulary": {
+              "visible": 3950,
+              "correct": 1199,
+              "correct_id": 266,
+              "own_id": 7
+            },
+            "visible": 19098,
+            "output": 20299,
+            "empty": 0,
+            "out_of_vocabulary": 5956,
+            "inference_seconds": 2.9391034999862313
+          }
+        }
+      },
+      "Structural detail": {
+        "frames": 36,
+        "families": 6,
+        "arms": {
+          "V1 product RGB reader": {
+            "correct": 4749,
+            "missing": 15523,
+            "extras": 29773,
+            "correct_id": 160,
+            "own": 23,
+            "own_id": 2,
+            "placement_f1": 0.17334014673139395,
+            "typed_f1": 0.005840055480527065,
+            "shapes": {
+              "full cubes": {
+                "visible": 18432,
+                "correct": 4264,
+                "correct_id": 160,
+                "own": 22,
+                "own_id": 2,
+                "missing": 14168,
+                "out_of_vocabulary": 10862,
+                "extras": 17672
+              },
+              "slabs": {
+                "visible": 1360,
+                "correct": 308,
+                "correct_id": 0,
+                "own": 1,
+                "own_id": 0,
+                "missing": 1052,
+                "out_of_vocabulary": 1186
+              },
+              "stairs": {
+                "visible": 98,
+                "correct": 36,
+                "correct_id": 0,
+                "own": 0,
+                "own_id": 0,
+                "missing": 62,
+                "out_of_vocabulary": 52
+              },
+              "doors and trapdoors": {
+                "visible": 50,
+                "correct": 30,
+                "correct_id": 0,
+                "own": 0,
+                "own_id": 0,
+                "missing": 20,
+                "out_of_vocabulary": 26
+              },
+              "fences and gates": {
+                "visible": 326,
+                "correct": 109,
+                "correct_id": 0,
+                "own": 0,
+                "own_id": 0,
+                "missing": 217,
+                "out_of_vocabulary": 206,
+                "extras": 3
+              },
+              "panes and thin blocks": {},
+              "other partial shapes": {
+                "visible": 6,
+                "correct": 2,
+                "correct_id": 0,
+                "own": 0,
+                "own_id": 0,
+                "missing": 4,
+                "out_of_vocabulary": 6
+              },
+              "unresolved": {
+                "extras": 12098
+              }
+            },
+            "shared_vocabulary": {
+              "visible": 3850,
+              "correct": 938,
+              "correct_id": 75,
+              "own_id": 0
+            },
+            "visible": 20272,
+            "output": 34522,
+            "empty": 0,
+            "out_of_vocabulary": 12338,
+            "inference_seconds": 2.9455821000155993
+          },
+          "V2 native-detail reader, epoch 10": {
+            "correct": 8172,
+            "missing": 12100,
+            "extras": 21275,
+            "correct_id": 2376,
+            "own": 133,
+            "own_id": 52,
+            "placement_f1": 0.3287274482592168,
+            "typed_f1": 0.09557714354673263,
+            "shapes": {
+              "full cubes": {
+                "visible": 18432,
+                "correct": 7422,
+                "correct_id": 2371,
+                "own": 122,
+                "own_id": 52,
+                "missing": 11010,
+                "out_of_vocabulary": 5614,
+                "extras": 16603
+              },
+              "slabs": {
+                "visible": 1360,
+                "correct": 425,
+                "correct_id": 3,
+                "own": 3,
+                "own_id": 0,
+                "missing": 935,
+                "out_of_vocabulary": 86
+              },
+              "stairs": {
+                "visible": 98,
+                "correct": 77,
+                "correct_id": 0,
+                "own": 4,
+                "own_id": 0,
+                "missing": 21,
+                "out_of_vocabulary": 52,
+                "extras": 3425
+              },
+              "doors and trapdoors": {
+                "visible": 50,
+                "correct": 41,
+                "correct_id": 0,
+                "own": 1,
+                "own_id": 0,
+                "missing": 9,
+                "out_of_vocabulary": 24,
+                "extras": 1
+              },
+              "fences and gates": {
+                "visible": 326,
+                "correct": 201,
+                "correct_id": 2,
+                "own": 3,
+                "own_id": 0,
+                "missing": 125,
+                "out_of_vocabulary": 78,
+                "extras": 32
+              },
+              "panes and thin blocks": {},
+              "other partial shapes": {
+                "extras": 9,
+                "visible": 6,
+                "correct": 6,
+                "correct_id": 0,
+                "own": 0,
+                "own_id": 0,
+                "missing": 0,
+                "out_of_vocabulary": 0
+              },
+              "unresolved": {
+                "extras": 1205
+              }
+            },
+            "shared_vocabulary": {
+              "visible": 3850,
+              "correct": 1581,
+              "correct_id": 227,
+              "own_id": 8
+            },
+            "visible": 20272,
+            "output": 29447,
+            "empty": 0,
+            "out_of_vocabulary": 5854,
+            "inference_seconds": 3.1879161998513155
+          }
+        },
+        "paired": {
+          "V1 product RGB reader → V2 native-detail reader, epoch 10": {
+            "gains": {
+              "placement": 5347,
+              "position_and_id": 2366,
+              "photographed_position_and_id": 52,
+              "extras_added": 16594
+            },
+            "losses": {
+              "placement": 1924,
+              "position_and_id": 150,
+              "photographed_position_and_id": 2,
+              "extras_removed": 25092
+            },
+            "shapes": {
+              "full cubes": {
+                "placement_gained": 4941,
+                "placement_lost": 1783,
+                "position_and_id_gained": 2361,
+                "position_and_id_lost": 150,
+                "photographed_position_and_id_gained": 52,
+                "photographed_position_and_id_lost": 2
+              },
+              "slabs": {
+                "placement_gained": 212,
+                "placement_lost": 95,
+                "position_and_id_gained": 3
+              },
+              "stairs": {
+                "placement_gained": 52,
+                "placement_lost": 11
+              },
+              "doors and trapdoors": {
+                "placement_gained": 13,
+                "placement_lost": 2
+              },
+              "fences and gates": {
+                "placement_gained": 125,
+                "placement_lost": 33,
+                "position_and_id_gained": 2
+              },
+              "panes and thin blocks": {},
+              "other partial shapes": {
+                "placement_gained": 4
+              },
+              "unresolved": {}
+            }
+          }
+        },
+        "intermediate": {
+          "V2 native-detail reader, epoch 1": {
+            "correct": 3084,
+            "missing": 17188,
+            "extras": 5334,
+            "correct_id": 477,
+            "own": 46,
+            "own_id": 1,
+            "placement_f1": 0.2149878006273963,
+            "typed_f1": 0.033252004182642035,
+            "shapes": {
+              "full cubes": {
+                "visible": 18432,
+                "correct": 2726,
+                "correct_id": 477,
+                "own": 42,
+                "own_id": 1,
+                "missing": 15706,
+                "out_of_vocabulary": 5614,
+                "extras": 5097
+              },
+              "slabs": {
+                "visible": 1360,
+                "correct": 170,
+                "correct_id": 0,
+                "own": 2,
+                "own_id": 0,
+                "missing": 1190,
+                "out_of_vocabulary": 86
+              },
+              "stairs": {
+                "visible": 98,
+                "correct": 34,
+                "correct_id": 0,
+                "own": 0,
+                "own_id": 0,
+                "missing": 64,
+                "out_of_vocabulary": 52,
+                "extras": 237
+              },
+              "doors and trapdoors": {
+                "visible": 50,
+                "correct": 32,
+                "correct_id": 0,
+                "own": 0,
+                "own_id": 0,
+                "missing": 18,
+                "out_of_vocabulary": 24
+              },
+              "fences and gates": {
+                "visible": 326,
+                "correct": 118,
+                "correct_id": 0,
+                "own": 2,
+                "own_id": 0,
+                "missing": 208,
+                "out_of_vocabulary": 78
+              },
+              "panes and thin blocks": {},
+              "other partial shapes": {
+                "visible": 6,
+                "correct": 4,
+                "correct_id": 0,
+                "own": 0,
+                "own_id": 0,
+                "missing": 2,
+                "out_of_vocabulary": 0
+              },
+              "unresolved": {}
+            },
+            "shared_vocabulary": {
+              "visible": 3850,
+              "correct": 499,
+              "correct_id": 0,
+              "own_id": 0
+            },
+            "visible": 20272,
+            "output": 8418,
+            "empty": 0,
+            "out_of_vocabulary": 5854,
+            "inference_seconds": 2.8353882001829334
+          },
+          "V2 native-detail reader, epoch 5": {
+            "correct": 6452,
+            "missing": 13820,
+            "extras": 13856,
+            "correct_id": 1599,
+            "own": 123,
+            "own_id": 29,
+            "placement_f1": 0.3179891572203056,
+            "typed_f1": 0.07880729423361262,
+            "shapes": {
+              "full cubes": {
+                "visible": 18432,
+                "correct": 5771,
+                "correct_id": 1593,
+                "own": 109,
+                "own_id": 29,
+                "missing": 12661,
+                "out_of_vocabulary": 5614,
+                "extras": 13456
+              },
+              "slabs": {
+                "visible": 1360,
+                "correct": 294,
+                "correct_id": 6,
+                "own": 5,
+                "own_id": 0,
+                "missing": 1066,
+                "out_of_vocabulary": 86
+              },
+              "stairs": {
+                "visible": 98,
+                "correct": 88,
+                "correct_id": 0,
+                "own": 3,
+                "own_id": 0,
+                "missing": 10,
+                "out_of_vocabulary": 52,
+                "extras": 168
+              },
+              "doors and trapdoors": {
+                "visible": 50,
+                "correct": 38,
+                "correct_id": 0,
+                "own": 2,
+                "own_id": 0,
+                "missing": 12,
+                "out_of_vocabulary": 24
+              },
+              "fences and gates": {
+                "visible": 326,
+                "correct": 257,
+                "correct_id": 0,
+                "own": 4,
+                "own_id": 0,
+                "missing": 69,
+                "out_of_vocabulary": 78
+              },
+              "panes and thin blocks": {},
+              "other partial shapes": {
+                "visible": 6,
+                "correct": 4,
+                "correct_id": 0,
+                "own": 0,
+                "own_id": 0,
+                "missing": 2,
+                "out_of_vocabulary": 0
+              },
+              "unresolved": {
+                "extras": 232
+              }
+            },
+            "shared_vocabulary": {
+              "visible": 3850,
+              "correct": 1286,
+              "correct_id": 240,
+              "own_id": 11
+            },
+            "visible": 20272,
+            "output": 20308,
+            "empty": 0,
+            "out_of_vocabulary": 5854,
+            "inference_seconds": 3.2094705998897552
+          }
+        }
+      },
+      "Decorative detail": {
+        "frames": 36,
+        "families": 6,
+        "arms": {
+          "V1 product RGB reader": {
+            "correct": 4931,
+            "missing": 15567,
+            "extras": 30436,
+            "correct_id": 153,
+            "own": 18,
+            "own_id": 2,
+            "placement_f1": 0.17653271278976104,
+            "typed_f1": 0.005477490378591247,
+            "shapes": {
+              "full cubes": {
+                "visible": 18402,
+                "correct": 4362,
+                "correct_id": 153,
+                "own": 17,
+                "own_id": 2,
+                "missing": 14040,
+                "out_of_vocabulary": 10876,
+                "extras": 18054
+              },
+              "slabs": {
+                "visible": 1360,
+                "correct": 306,
+                "correct_id": 0,
+                "own": 1,
+                "own_id": 0,
+                "missing": 1054,
+                "out_of_vocabulary": 1186
+              },
+              "stairs": {
+                "visible": 98,
+                "correct": 37,
+                "correct_id": 0,
+                "own": 0,
+                "own_id": 0,
+                "missing": 61,
+                "out_of_vocabulary": 52
+              },
+              "doors and trapdoors": {
+                "visible": 50,
+                "correct": 30,
+                "correct_id": 0,
+                "own": 0,
+                "own_id": 0,
+                "missing": 20,
+                "out_of_vocabulary": 26
+              },
+              "fences and gates": {
+                "visible": 326,
+                "correct": 105,
+                "correct_id": 0,
+                "own": 0,
+                "own_id": 0,
+                "missing": 221,
+                "out_of_vocabulary": 206,
+                "extras": 5
+              },
+              "panes and thin blocks": {},
+              "other partial shapes": {
+                "visible": 262,
+                "correct": 91,
+                "correct_id": 0,
+                "own": 0,
+                "own_id": 0,
+                "missing": 171,
+                "out_of_vocabulary": 262
+              },
+              "unresolved": {
+                "extras": 12377
+              }
+            },
+            "shared_vocabulary": {
+              "visible": 3862,
+              "correct": 931,
+              "correct_id": 107,
+              "own_id": 0
+            },
+            "visible": 20498,
+            "output": 35367,
+            "empty": 0,
+            "out_of_vocabulary": 12608,
+            "inference_seconds": 2.91938730009133
+          },
+          "V2 native-detail reader, epoch 10": {
+            "correct": 8490,
+            "missing": 12008,
+            "extras": 22289,
+            "correct_id": 2274,
+            "own": 141,
+            "own_id": 45,
+            "placement_f1": 0.3311426175478285,
+            "typed_f1": 0.08869473643153851,
+            "shapes": {
+              "full cubes": {
+                "visible": 18402,
+                "correct": 7582,
+                "correct_id": 2271,
+                "own": 124,
+                "own_id": 45,
+                "missing": 10820,
+                "out_of_vocabulary": 5558,
+                "extras": 17273
+              },
+              "slabs": {
+                "visible": 1360,
+                "correct": 429,
+                "correct_id": 3,
+                "own": 4,
+                "own_id": 0,
+                "missing": 931,
+                "out_of_vocabulary": 86
+              },
+              "stairs": {
+                "visible": 98,
+                "correct": 75,
+                "correct_id": 0,
+                "own": 4,
+                "own_id": 0,
+                "missing": 23,
+                "out_of_vocabulary": 52,
+                "extras": 3618
+              },
+              "doors and trapdoors": {
+                "visible": 50,
+                "correct": 45,
+                "correct_id": 0,
+                "own": 0,
+                "own_id": 0,
+                "missing": 5,
+                "out_of_vocabulary": 24,
+                "extras": 1
+              },
+              "fences and gates": {
+                "visible": 326,
+                "correct": 223,
+                "correct_id": 0,
+                "own": 0,
+                "own_id": 0,
+                "missing": 103,
+                "out_of_vocabulary": 78,
+                "extras": 12
+              },
+              "panes and thin blocks": {},
+              "other partial shapes": {
+                "visible": 262,
+                "correct": 136,
+                "correct_id": 0,
+                "own": 9,
+                "own_id": 0,
+                "missing": 126,
+                "out_of_vocabulary": 10,
+                "extras": 10
+              },
+              "unresolved": {
+                "extras": 1375
+              }
+            },
+            "shared_vocabulary": {
+              "visible": 3862,
+              "correct": 1573,
+              "correct_id": 210,
+              "own_id": 10
+            },
+            "visible": 20498,
+            "output": 30779,
+            "empty": 0,
+            "out_of_vocabulary": 5808,
+            "inference_seconds": 3.186498100112658
+          }
+        },
+        "paired": {
+          "V1 product RGB reader → V2 native-detail reader, epoch 10": {
+            "gains": {
+              "placement": 5541,
+              "position_and_id": 2258,
+              "photographed_position_and_id": 45,
+              "extras_added": 17063
+            },
+            "losses": {
+              "placement": 1982,
+              "position_and_id": 137,
+              "photographed_position_and_id": 2,
+              "extras_removed": 25210
+            },
+            "shapes": {
+              "full cubes": {
+                "placement_gained": 5032,
+                "placement_lost": 1812,
+                "position_and_id_gained": 2255,
+                "position_and_id_lost": 137,
+                "photographed_position_and_id_gained": 45,
+                "photographed_position_and_id_lost": 2
+              },
+              "slabs": {
+                "placement_gained": 225,
+                "placement_lost": 102,
+                "position_and_id_gained": 3
+              },
+              "stairs": {
+                "placement_gained": 43,
+                "placement_lost": 5
+              },
+              "doors and trapdoors": {
+                "placement_gained": 17,
+                "placement_lost": 2
+              },
+              "fences and gates": {
+                "placement_gained": 146,
+                "placement_lost": 28
+              },
+              "panes and thin blocks": {},
+              "other partial shapes": {
+                "placement_gained": 78,
+                "placement_lost": 33
+              },
+              "unresolved": {}
+            }
+          }
+        },
+        "intermediate": {
+          "V2 native-detail reader, epoch 1": {
+            "correct": 3517,
+            "missing": 16981,
+            "extras": 6268,
+            "correct_id": 486,
+            "own": 58,
+            "own_id": 1,
+            "placement_f1": 0.23227553412805865,
+            "typed_f1": 0.032097216259947825,
+            "shapes": {
+              "full cubes": {
+                "visible": 18402,
+                "correct": 3015,
+                "correct_id": 486,
+                "own": 52,
+                "own_id": 1,
+                "missing": 15387,
+                "out_of_vocabulary": 5558,
+                "extras": 6001
+              },
+              "slabs": {
+                "visible": 1360,
+                "correct": 205,
+                "correct_id": 0,
+                "own": 2,
+                "own_id": 0,
+                "missing": 1155,
+                "out_of_vocabulary": 86
+              },
+              "stairs": {
+                "visible": 98,
+                "correct": 29,
+                "correct_id": 0,
+                "own": 0,
+                "own_id": 0,
+                "missing": 69,
+                "out_of_vocabulary": 52,
+                "extras": 267
+              },
+              "doors and trapdoors": {
+                "visible": 50,
+                "correct": 18,
+                "correct_id": 0,
+                "own": 0,
+                "own_id": 0,
+                "missing": 32,
+                "out_of_vocabulary": 24
+              },
+              "fences and gates": {
+                "visible": 326,
+                "correct": 152,
+                "correct_id": 0,
+                "own": 2,
+                "own_id": 0,
+                "missing": 174,
+                "out_of_vocabulary": 78
+              },
+              "panes and thin blocks": {},
+              "other partial shapes": {
+                "visible": 262,
+                "correct": 98,
+                "correct_id": 0,
+                "own": 2,
+                "own_id": 0,
+                "missing": 164,
+                "out_of_vocabulary": 10
+              },
+              "unresolved": {}
+            },
+            "shared_vocabulary": {
+              "visible": 3862,
+              "correct": 546,
+              "correct_id": 0,
+              "own_id": 0
+            },
+            "visible": 20498,
+            "output": 9785,
+            "empty": 0,
+            "out_of_vocabulary": 5808,
+            "inference_seconds": 2.7215364999719895
+          },
+          "V2 native-detail reader, epoch 5": {
+            "correct": 6775,
+            "missing": 13723,
+            "extras": 14403,
+            "correct_id": 1606,
+            "own": 128,
+            "own_id": 16,
+            "placement_f1": 0.32512717151358095,
+            "typed_f1": 0.07707073615510125,
+            "shapes": {
+              "full cubes": {
+                "visible": 18402,
+                "correct": 5916,
+                "correct_id": 1591,
+                "own": 112,
+                "own_id": 14,
+                "missing": 12486,
+                "out_of_vocabulary": 5558,
+                "extras": 13879
+              },
+              "slabs": {
+                "visible": 1360,
+                "correct": 332,
+                "correct_id": 15,
+                "own": 4,
+                "own_id": 2,
+                "missing": 1028,
+                "out_of_vocabulary": 86
+              },
+              "stairs": {
+                "visible": 98,
+                "correct": 83,
+                "correct_id": 0,
+                "own": 4,
+                "own_id": 0,
+                "missing": 15,
+                "out_of_vocabulary": 52,
+                "extras": 166
+              },
+              "doors and trapdoors": {
+                "visible": 50,
+                "correct": 44,
+                "correct_id": 0,
+                "own": 1,
+                "own_id": 0,
+                "missing": 6,
+                "out_of_vocabulary": 24
+              },
+              "fences and gates": {
+                "visible": 326,
+                "correct": 258,
+                "correct_id": 0,
+                "own": 1,
+                "own_id": 0,
+                "missing": 68,
+                "out_of_vocabulary": 78
+              },
+              "panes and thin blocks": {},
+              "other partial shapes": {
+                "visible": 262,
+                "correct": 142,
+                "correct_id": 0,
+                "own": 6,
+                "own_id": 0,
+                "missing": 120,
+                "out_of_vocabulary": 10
+              },
+              "unresolved": {
+                "extras": 358
+              }
+            },
+            "shared_vocabulary": {
+              "visible": 3862,
+              "correct": 1214,
+              "correct_id": 210,
+              "own_id": 6
+            },
+            "visible": 20498,
+            "output": 21178,
+            "empty": 0,
+            "out_of_vocabulary": 5808,
+            "inference_seconds": 2.8748569000163116
+          }
+        }
+      }
+    },
+    "families": {
+      "cantilever-villa": {
+        "V1 product RGB reader": {
+          "visible": 14364,
+          "correct": 3133,
+          "correct_id": 65,
+          "own": 32,
+          "own_id": 5,
+          "extras": 9617
+        },
+        "V2 native-detail reader, epoch 10": {
+          "visible": 14364,
+          "correct": 5194,
+          "correct_id": 2528,
+          "own": 71,
+          "own_id": 41,
+          "extras": 7405
+        }
+      },
+      "loading-bay": {
+        "V1 product RGB reader": {
+          "visible": 15154,
+          "correct": 2680,
+          "correct_id": 89,
+          "own": 3,
+          "own_id": 0,
+          "extras": 9268
+        },
+        "V2 native-detail reader, epoch 10": {
+          "visible": 15154,
+          "correct": 5290,
+          "correct_id": 2450,
+          "own": 67,
+          "own_id": 30,
+          "extras": 9041
+        }
+      },
+      "sandstone-courtyard": {
+        "V1 product RGB reader": {
+          "visible": 12280,
+          "correct": 2330,
+          "correct_id": 155,
+          "own": 9,
+          "own_id": 3,
+          "extras": 10432
+        },
+        "V2 native-detail reader, epoch 10": {
+          "visible": 12280,
+          "correct": 3616,
+          "correct_id": 61,
+          "own": 35,
+          "own_id": 8,
+          "extras": 8525
+        }
+      },
+      "stables": {
+        "V1 product RGB reader": {
+          "visible": 10726,
+          "correct": 3033,
+          "correct_id": 54,
+          "own": 7,
+          "own_id": 0,
+          "extras": 15404
+        },
+        "V2 native-detail reader, epoch 10": {
+          "visible": 10726,
+          "correct": 4589,
+          "correct_id": 1432,
+          "own": 46,
+          "own_id": 16,
+          "extras": 13777
+        }
+      },
+      "library": {
+        "V1 product RGB reader": {
+          "visible": 3530,
+          "correct": 1595,
+          "correct_id": 165,
+          "own": 3,
+          "own_id": 0,
+          "extras": 26855
+        },
+        "V2 native-detail reader, epoch 10": {
+          "visible": 3530,
+          "correct": 2828,
+          "correct_id": 511,
+          "own": 136,
+          "own_id": 48,
+          "extras": 12977
+        }
+      },
+      "modern-loft": {
+        "V1 product RGB reader": {
+          "visible": 3814,
+          "correct": 1307,
+          "correct_id": 4,
+          "own": 8,
+          "own_id": 0,
+          "extras": 18336
+        },
+        "V2 native-detail reader, epoch 10": {
+          "visible": 3814,
+          "correct": 2647,
+          "correct_id": 43,
+          "own": 50,
+          "own_id": 0,
+          "extras": 13435
+        }
+      }
+    }
+  },
+  "train": {
+    "snapshot_sha256": "ca1c40ed89e16e62e0188166912d49d62f04394f91f4d740a167d6517af3753e",
+    "examples": [],
+    "summary": {
+      "All tiers": {
+        "frames": 18,
+        "families": 12,
+        "arms": {
+          "V1 product RGB reader": {
+            "correct": 2357,
+            "missing": 7663,
+            "extras": 14096,
+            "correct_id": 59,
+            "own": 9,
+            "own_id": 2,
+            "placement_f1": 0.17806822045102558,
+            "typed_f1": 0.004457371661693046,
+            "shapes": {
+              "full cubes": {
+                "visible": 8952,
+                "correct": 2169,
+                "correct_id": 59,
+                "own": 6,
+                "own_id": 2,
+                "missing": 6783,
+                "out_of_vocabulary": 6698,
+                "extras": 7985
+              },
+              "slabs": {
+                "visible": 135,
+                "correct": 47,
+                "correct_id": 0,
+                "own": 0,
+                "own_id": 0,
+                "missing": 88,
+                "out_of_vocabulary": 90
+              },
+              "stairs": {
+                "visible": 777,
+                "correct": 91,
+                "correct_id": 0,
+                "own": 3,
+                "own_id": 0,
+                "missing": 686,
+                "out_of_vocabulary": 438
+              },
+              "doors and trapdoors": {
+                "visible": 25,
+                "correct": 18,
+                "correct_id": 0,
+                "own": 0,
+                "own_id": 0,
+                "missing": 7,
+                "out_of_vocabulary": 12
+              },
+              "fences and gates": {
+                "extras": 14,
+                "visible": 84,
+                "correct": 21,
+                "correct_id": 0,
+                "own": 0,
+                "own_id": 0,
+                "missing": 63,
+                "out_of_vocabulary": 60
+              },
+              "panes and thin blocks": {
+                "visible": 2,
+                "correct": 0,
+                "correct_id": 0,
+                "own": 0,
+                "own_id": 0,
+                "missing": 2,
+                "out_of_vocabulary": 2
+              },
+              "other partial shapes": {
+                "visible": 45,
+                "correct": 11,
+                "correct_id": 0,
+                "own": 0,
+                "own_id": 0,
+                "missing": 34,
+                "out_of_vocabulary": 45
+              },
+              "unresolved": {
+                "extras": 6097
+              }
+            },
+            "shared_vocabulary": {
+              "visible": 2675,
+              "correct": 749,
+              "correct_id": 59,
+              "own_id": 2
+            },
+            "visible": 10020,
+            "output": 16453,
+            "empty": 0,
+            "out_of_vocabulary": 7345,
+            "inference_seconds": 1.5262182000442408
+          },
+          "V2 native-detail reader, epoch 10": {
+            "correct": 4186,
+            "missing": 5834,
+            "extras": 10016,
+            "correct_id": 1874,
+            "own": 104,
+            "own_id": 73,
+            "placement_f1": 0.3456361984972339,
+            "typed_f1": 0.15473536454462886,
+            "shapes": {
+              "full cubes": {
+                "visible": 8952,
+                "correct": 3809,
+                "correct_id": 1740,
+                "own": 95,
+                "own_id": 70,
+                "missing": 5143,
+                "out_of_vocabulary": 0,
+                "extras": 7621
+              },
+              "slabs": {
+                "visible": 135,
+                "correct": 67,
+                "correct_id": 11,
+                "own": 3,
+                "own_id": 2,
+                "missing": 68,
+                "out_of_vocabulary": 0
+              },
+              "stairs": {
+                "extras": 1777,
+                "visible": 777,
+                "correct": 220,
+                "correct_id": 122,
+                "own": 4,
+                "own_id": 1,
+                "missing": 557,
+                "out_of_vocabulary": 0
+              },
+              "doors and trapdoors": {
+                "visible": 25,
+                "correct": 19,
+                "correct_id": 0,
+                "own": 0,
+                "own_id": 0,
+                "missing": 6,
+                "out_of_vocabulary": 0
+              },
+              "fences and gates": {
+                "extras": 19,
+                "visible": 84,
+                "correct": 48,
+                "correct_id": 1,
+                "own": 0,
+                "own_id": 0,
+                "missing": 36,
+                "out_of_vocabulary": 0
+              },
+              "panes and thin blocks": {
+                "visible": 2,
+                "correct": 0,
+                "correct_id": 0,
+                "own": 0,
+                "own_id": 0,
+                "missing": 2,
+                "out_of_vocabulary": 0
+              },
+              "other partial shapes": {
+                "extras": 19,
+                "visible": 45,
+                "correct": 23,
+                "correct_id": 0,
+                "own": 2,
+                "own_id": 0,
+                "missing": 22,
+                "out_of_vocabulary": 0
+              },
+              "unresolved": {
+                "extras": 580
+              }
+            },
+            "shared_vocabulary": {
+              "visible": 2675,
+              "correct": 1046,
+              "correct_id": 171,
+              "own_id": 17
+            },
+            "visible": 10020,
+            "output": 14202,
+            "empty": 0,
+            "out_of_vocabulary": 0,
+            "inference_seconds": 1.6127647000248544
+          }
+        },
+        "paired": {
+          "V1 product RGB reader → V2 native-detail reader, epoch 10": {
+            "gains": {
+              "placement": 2945,
+              "position_and_id": 1868,
+              "photographed_position_and_id": 73,
+              "extras_added": 7383
+            },
+            "losses": {
+              "placement": 1116,
+              "position_and_id": 53,
+              "photographed_position_and_id": 2,
+              "extras_removed": 11463
+            },
+            "shapes": {
+              "full cubes": {
+                "placement_gained": 2687,
+                "placement_lost": 1047,
+                "position_and_id_gained": 1734,
+                "position_and_id_lost": 53,
+                "photographed_position_and_id_gained": 70,
+                "photographed_position_and_id_lost": 2
+              },
+              "slabs": {
+                "placement_gained": 35,
+                "placement_lost": 15,
+                "position_and_id_gained": 11,
+                "photographed_position_and_id_gained": 2
+              },
+              "stairs": {
+                "placement_gained": 167,
+                "placement_lost": 38,
+                "position_and_id_gained": 122,
+                "photographed_position_and_id_gained": 1
+              },
+              "doors and trapdoors": {
+                "placement_gained": 5,
+                "placement_lost": 4
+              },
+              "fences and gates": {
+                "placement_gained": 38,
+                "placement_lost": 11,
+                "position_and_id_gained": 1
+              },
+              "panes and thin blocks": {},
+              "other partial shapes": {
+                "placement_lost": 1,
+                "placement_gained": 13
+              },
+              "unresolved": {}
+            }
+          }
+        },
+        "intermediate": {}
+      },
+      "Full-cube construction": {
+        "frames": 6,
+        "families": 6,
+        "arms": {
+          "V1 product RGB reader": {
+            "correct": 771,
+            "missing": 2756,
+            "extras": 4170,
+            "correct_id": 24,
+            "own": 2,
+            "own_id": 0,
+            "placement_f1": 0.18209730751062825,
+            "typed_f1": 0.005668398677373642,
+            "shapes": {
+              "full cubes": {
+                "visible": 3527,
+                "correct": 771,
+                "correct_id": 24,
+                "own": 2,
+                "own_id": 0,
+                "missing": 2756,
+                "out_of_vocabulary": 2501,
+                "extras": 2309
+              },
+              "slabs": {},
+              "stairs": {},
+              "doors and trapdoors": {},
+              "fences and gates": {
+                "extras": 5
+              },
+              "panes and thin blocks": {},
+              "other partial shapes": {},
+              "unresolved": {
+                "extras": 1856
+              }
+            },
+            "shared_vocabulary": {
+              "visible": 1026,
+              "correct": 282,
+              "correct_id": 24,
+              "own_id": 0
+            },
+            "visible": 3527,
+            "output": 4941,
+            "empty": 0,
+            "out_of_vocabulary": 2501,
+            "inference_seconds": 0.4834800000535324
+          },
+          "V2 native-detail reader, epoch 10": {
+            "correct": 1348,
+            "missing": 2179,
+            "extras": 2965,
+            "correct_id": 668,
+            "own": 36,
+            "own_id": 28,
+            "placement_f1": 0.3438775510204082,
+            "typed_f1": 0.1704081632653061,
+            "shapes": {
+              "full cubes": {
+                "visible": 3527,
+                "correct": 1348,
+                "correct_id": 668,
+                "own": 36,
+                "own_id": 28,
+                "missing": 2179,
+                "out_of_vocabulary": 0,
+                "extras": 2349
+              },
+              "slabs": {},
+              "stairs": {
+                "extras": 504
+              },
+              "doors and trapdoors": {},
+              "fences and gates": {
+                "extras": 6
+              },
+              "panes and thin blocks": {},
+              "other partial shapes": {
+                "extras": 1
+              },
+              "unresolved": {
+                "extras": 105
+              }
+            },
+            "shared_vocabulary": {
+              "visible": 1026,
+              "correct": 281,
+              "correct_id": 48,
+              "own_id": 8
+            },
+            "visible": 3527,
+            "output": 4313,
+            "empty": 0,
+            "out_of_vocabulary": 0,
+            "inference_seconds": 0.5973689000238664
+          }
+        },
+        "paired": {
+          "V1 product RGB reader → V2 native-detail reader, epoch 10": {
+            "gains": {
+              "placement": 993,
+              "position_and_id": 662,
+              "photographed_position_and_id": 28,
+              "extras_added": 2210
+            },
+            "losses": {
+              "placement": 416,
+              "position_and_id": 18,
+              "photographed_position_and_id": 0,
+              "extras_removed": 3415
+            },
+            "shapes": {
+              "full cubes": {
+                "placement_gained": 993,
+                "placement_lost": 416,
+                "position_and_id_gained": 662,
+                "position_and_id_lost": 18,
+                "photographed_position_and_id_gained": 28
+              },
+              "slabs": {},
+              "stairs": {},
+              "doors and trapdoors": {},
+              "fences and gates": {},
+              "panes and thin blocks": {},
+              "other partial shapes": {},
+              "unresolved": {}
+            }
+          }
+        },
+        "intermediate": {}
+      },
+      "Structural detail": {
+        "frames": 6,
+        "families": 6,
+        "arms": {
+          "V1 product RGB reader": {
+            "correct": 785,
+            "missing": 2482,
+            "extras": 5114,
+            "correct_id": 31,
+            "own": 2,
+            "own_id": 0,
+            "placement_f1": 0.1712851843770456,
+            "typed_f1": 0.006764128300240017,
+            "shapes": {
+              "full cubes": {
+                "visible": 2751,
+                "correct": 672,
+                "correct_id": 31,
+                "own": 1,
+                "own_id": 0,
+                "missing": 2079,
+                "out_of_vocabulary": 1971,
+                "extras": 2997
+              },
+              "slabs": {
+                "visible": 72,
+                "correct": 33,
+                "correct_id": 0,
+                "own": 0,
+                "own_id": 0,
+                "missing": 39,
+                "out_of_vocabulary": 55
+              },
+              "stairs": {
+                "visible": 382,
+                "correct": 59,
+                "correct_id": 0,
+                "own": 1,
+                "own_id": 0,
+                "missing": 323,
+                "out_of_vocabulary": 282
+              },
+              "doors and trapdoors": {
+                "visible": 15,
+                "correct": 14,
+                "correct_id": 0,
+                "own": 0,
+                "own_id": 0,
+                "missing": 1,
+                "out_of_vocabulary": 12
+              },
+              "fences and gates": {
+                "visible": 44,
+                "correct": 5,
+                "correct_id": 0,
+                "own": 0,
+                "own_id": 0,
+                "missing": 39,
+                "out_of_vocabulary": 29,
+                "extras": 1
+              },
+              "panes and thin blocks": {},
+              "other partial shapes": {
+                "visible": 3,
+                "correct": 2,
+                "correct_id": 0,
+                "own": 0,
+                "own_id": 0,
+                "missing": 1,
+                "out_of_vocabulary": 3
+              },
+              "unresolved": {
+                "extras": 2116
+              }
+            },
+            "shared_vocabulary": {
+              "visible": 915,
+              "correct": 279,
+              "correct_id": 31,
+              "own_id": 0
+            },
+            "visible": 3267,
+            "output": 5899,
+            "empty": 0,
+            "out_of_vocabulary": 2352,
+            "inference_seconds": 0.5604876999859698
+          },
+          "V2 native-detail reader, epoch 10": {
+            "correct": 1408,
+            "missing": 1859,
+            "extras": 3621,
+            "correct_id": 615,
+            "own": 39,
+            "own_id": 24,
+            "placement_f1": 0.3394406943105111,
+            "typed_f1": 0.1482642237222758,
+            "shapes": {
+              "full cubes": {
+                "visible": 2751,
+                "correct": 1233,
+                "correct_id": 552,
+                "own": 37,
+                "own_id": 23,
+                "missing": 1518,
+                "out_of_vocabulary": 0,
+                "extras": 2670
+              },
+              "slabs": {
+                "visible": 72,
+                "correct": 36,
+                "correct_id": 7,
+                "own": 1,
+                "own_id": 1,
+                "missing": 36,
+                "out_of_vocabulary": 0
+              },
+              "stairs": {
+                "visible": 382,
+                "correct": 96,
+                "correct_id": 55,
+                "own": 1,
+                "own_id": 0,
+                "missing": 286,
+                "out_of_vocabulary": 0,
+                "extras": 658
+              },
+              "doors and trapdoors": {
+                "visible": 15,
+                "correct": 12,
+                "correct_id": 0,
+                "own": 0,
+                "own_id": 0,
+                "missing": 3,
+                "out_of_vocabulary": 0
+              },
+              "fences and gates": {
+                "visible": 44,
+                "correct": 30,
+                "correct_id": 1,
+                "own": 0,
+                "own_id": 0,
+                "missing": 14,
+                "out_of_vocabulary": 0,
+                "extras": 10
+              },
+              "panes and thin blocks": {},
+              "other partial shapes": {
+                "visible": 3,
+                "correct": 1,
+                "correct_id": 0,
+                "own": 0,
+                "own_id": 0,
+                "missing": 2,
+                "out_of_vocabulary": 0,
+                "extras": 13
+              },
+              "unresolved": {
+                "extras": 270
+              }
+            },
+            "shared_vocabulary": {
+              "visible": 915,
+              "correct": 399,
+              "correct_id": 47,
+              "own_id": 2
+            },
+            "visible": 3267,
+            "output": 5029,
+            "empty": 0,
+            "out_of_vocabulary": 0,
+            "inference_seconds": 0.5621773999300785
+          }
+        },
+        "paired": {
+          "V1 product RGB reader → V2 native-detail reader, epoch 10": {
+            "gains": {
+              "placement": 993,
+              "position_and_id": 615,
+              "photographed_position_and_id": 24,
+              "extras_added": 2559
+            },
+            "losses": {
+              "placement": 370,
+              "position_and_id": 31,
+              "photographed_position_and_id": 0,
+              "extras_removed": 4052
+            },
+            "shapes": {
+              "full cubes": {
+                "placement_gained": 884,
+                "placement_lost": 323,
+                "position_and_id_gained": 552,
+                "position_and_id_lost": 31,
+                "photographed_position_and_id_gained": 23
+              },
+              "slabs": {
+                "placement_gained": 16,
+                "placement_lost": 13,
+                "position_and_id_gained": 7,
+                "photographed_position_and_id_gained": 1
+              },
+              "stairs": {
+                "placement_gained": 65,
+                "placement_lost": 28,
+                "position_and_id_gained": 55
+              },
+              "doors and trapdoors": {
+                "placement_gained": 1,
+                "placement_lost": 3
+              },
+              "fences and gates": {
+                "placement_gained": 27,
+                "placement_lost": 2,
+                "position_and_id_gained": 1
+              },
+              "panes and thin blocks": {},
+              "other partial shapes": {
+                "placement_lost": 1
+              },
+              "unresolved": {}
+            }
+          }
+        },
+        "intermediate": {}
+      },
+      "Decorative detail": {
+        "frames": 6,
+        "families": 6,
+        "arms": {
+          "V1 product RGB reader": {
+            "correct": 801,
+            "missing": 2425,
+            "extras": 4812,
+            "correct_id": 4,
+            "own": 5,
+            "own_id": 2,
+            "placement_f1": 0.1812422219708112,
+            "typed_f1": 0.0009050797601538635,
+            "shapes": {
+              "full cubes": {
+                "visible": 2674,
+                "correct": 726,
+                "correct_id": 4,
+                "own": 3,
+                "own_id": 2,
+                "missing": 1948,
+                "out_of_vocabulary": 2226,
+                "extras": 2679
+              },
+              "slabs": {
+                "visible": 63,
+                "correct": 14,
+                "correct_id": 0,
+                "own": 0,
+                "own_id": 0,
+                "missing": 49,
+                "out_of_vocabulary": 35
+              },
+              "stairs": {
+                "visible": 395,
+                "correct": 32,
+                "correct_id": 0,
+                "own": 2,
+                "own_id": 0,
+                "missing": 363,
+                "out_of_vocabulary": 156
+              },
+              "doors and trapdoors": {
+                "visible": 10,
+                "correct": 4,
+                "correct_id": 0,
+                "own": 0,
+                "own_id": 0,
+                "missing": 6,
+                "out_of_vocabulary": 0
+              },
+              "fences and gates": {
+                "visible": 40,
+                "correct": 16,
+                "correct_id": 0,
+                "own": 0,
+                "own_id": 0,
+                "missing": 24,
+                "out_of_vocabulary": 31,
+                "extras": 8
+              },
+              "panes and thin blocks": {
+                "visible": 2,
+                "correct": 0,
+                "correct_id": 0,
+                "own": 0,
+                "own_id": 0,
+                "missing": 2,
+                "out_of_vocabulary": 2
+              },
+              "other partial shapes": {
+                "visible": 42,
+                "correct": 9,
+                "correct_id": 0,
+                "own": 0,
+                "own_id": 0,
+                "missing": 33,
+                "out_of_vocabulary": 42
+              },
+              "unresolved": {
+                "extras": 2125
+              }
+            },
+            "shared_vocabulary": {
+              "visible": 734,
+              "correct": 188,
+              "correct_id": 4,
+              "own_id": 2
+            },
+            "visible": 3226,
+            "output": 5613,
+            "empty": 0,
+            "out_of_vocabulary": 2492,
+            "inference_seconds": 0.48225050000473857
+          },
+          "V2 native-detail reader, epoch 10": {
+            "correct": 1430,
+            "missing": 1796,
+            "extras": 3430,
+            "correct_id": 591,
+            "own": 29,
+            "own_id": 21,
+            "placement_f1": 0.3536977491961415,
+            "typed_f1": 0.14617858026218156,
+            "shapes": {
+              "full cubes": {
+                "visible": 2674,
+                "correct": 1228,
+                "correct_id": 520,
+                "own": 22,
+                "own_id": 19,
+                "missing": 1446,
+                "out_of_vocabulary": 0,
+                "extras": 2602
+              },
+              "slabs": {
+                "visible": 63,
+                "correct": 31,
+                "correct_id": 4,
+                "own": 2,
+                "own_id": 1,
+                "missing": 32,
+                "out_of_vocabulary": 0
+              },
+              "stairs": {
+                "visible": 395,
+                "correct": 124,
+                "correct_id": 67,
+                "own": 3,
+                "own_id": 1,
+                "missing": 271,
+                "out_of_vocabulary": 0,
+                "extras": 615
+              },
+              "doors and trapdoors": {
+                "visible": 10,
+                "correct": 7,
+                "correct_id": 0,
+                "own": 0,
+                "own_id": 0,
+                "missing": 3,
+                "out_of_vocabulary": 0
+              },
+              "fences and gates": {
+                "visible": 40,
+                "correct": 18,
+                "correct_id": 0,
+                "own": 0,
+                "own_id": 0,
+                "missing": 22,
+                "out_of_vocabulary": 0,
+                "extras": 3
+              },
+              "panes and thin blocks": {
+                "visible": 2,
+                "correct": 0,
+                "correct_id": 0,
+                "own": 0,
+                "own_id": 0,
+                "missing": 2,
+                "out_of_vocabulary": 0
+              },
+              "other partial shapes": {
+                "visible": 42,
+                "correct": 22,
+                "correct_id": 0,
+                "own": 2,
+                "own_id": 0,
+                "missing": 20,
+                "out_of_vocabulary": 0,
+                "extras": 5
+              },
+              "unresolved": {
+                "extras": 205
+              }
+            },
+            "shared_vocabulary": {
+              "visible": 734,
+              "correct": 366,
+              "correct_id": 76,
+              "own_id": 7
+            },
+            "visible": 3226,
+            "output": 4860,
+            "empty": 0,
+            "out_of_vocabulary": 0,
+            "inference_seconds": 0.4532184000709094
+          }
+        },
+        "paired": {
+          "V1 product RGB reader → V2 native-detail reader, epoch 10": {
+            "gains": {
+              "placement": 959,
+              "position_and_id": 591,
+              "photographed_position_and_id": 21,
+              "extras_added": 2614
+            },
+            "losses": {
+              "placement": 330,
+              "position_and_id": 4,
+              "photographed_position_and_id": 2,
+              "extras_removed": 3996
+            },
+            "shapes": {
+              "full cubes": {
+                "placement_gained": 810,
+                "placement_lost": 308,
+                "position_and_id_gained": 520,
+                "position_and_id_lost": 4,
+                "photographed_position_and_id_gained": 19,
+                "photographed_position_and_id_lost": 2
+              },
+              "slabs": {
+                "placement_gained": 19,
+                "position_and_id_gained": 4,
+                "placement_lost": 2,
+                "photographed_position_and_id_gained": 1
+              },
+              "stairs": {
+                "placement_gained": 102,
+                "placement_lost": 10,
+                "position_and_id_gained": 67,
+                "photographed_position_and_id_gained": 1
+              },
+              "doors and trapdoors": {
+                "placement_gained": 4,
+                "placement_lost": 1
+              },
+              "fences and gates": {
+                "placement_gained": 11,
+                "placement_lost": 9
+              },
+              "panes and thin blocks": {},
+              "other partial shapes": {
+                "placement_gained": 13
+              },
+              "unresolved": {}
+            }
+          }
+        },
+        "intermediate": {}
+      }
+    }
+  }
+}

@@ -1,0 +1,544 @@
+{
+  "frames": [
+    {
+      "id": "quartz-modern-villa-t0-review-noon",
+      "family": "cantilever-villa",
+      "frame_sha256": "098a896eb6f899e6e97a3eac5cb7b62c1dbb3641a98577b154a5d5ab79b265a1"
+    },
+    {
+      "id": "quartz-modern-villa-t0-review-morning",
+      "family": "cantilever-villa",
+      "frame_sha256": "496ab486ff50f71ff25fe61b220246204e8020d15fd600a5bd2bde1aa661d238"
+    },
+    {
+      "id": "quartz-modern-villa-t0-angle-front-noon",
+      "family": "cantilever-villa",
+      "frame_sha256": "94060c9dbdaefe38058c2fc4d0d18d395b1f4532ecc53790eb299d457d56e533"
+    },
+    {
+      "id": "quartz-modern-villa-t0-angle-front-morning",
+      "family": "cantilever-villa",
+      "frame_sha256": "c8b9a5db62ff148262e8c5053b93c9fbfac3db3eb68ea96ca031d0b617d58c30"
+    },
+    {
+      "id": "quartz-modern-villa-t0-angle-opposite-noon",
+      "family": "cantilever-villa",
+      "frame_sha256": "7a716a9c51b58045e7e38b53144496b4ef38cb916a56b95825d69745ebd48e95"
+    },
+    {
+      "id": "quartz-modern-villa-t0-angle-opposite-morning",
+      "family": "cantilever-villa",
+      "frame_sha256": "51977a2440b6569da38689c6bcd749aa1dffdd11b91064e1ab4ce0826f8c5ea8"
+    },
+    {
+      "id": "quartz-modern-villa-t1-review-noon",
+      "family": "cantilever-villa",
+      "frame_sha256": "f25bd716e23142849c2d13171d415852dc84e0a9422ff6e137acf5d6ac118489"
+    },
+    {
+      "id": "quartz-modern-villa-t1-review-morning",
+      "family": "cantilever-villa",
+      "frame_sha256": "628b137d66c162c9bf9c84777aaab200fea5f8db002a4509d9dde765430c4f0d"
+    },
+    {
+      "id": "quartz-modern-villa-t1-angle-front-noon",
+      "family": "cantilever-villa",
+      "frame_sha256": "5817460c360bc622dfb42b14953984735b3824f865044417e78fbc7b9eaaf5cf"
+    },
+    {
+      "id": "quartz-modern-villa-t1-angle-front-morning",
+      "family": "cantilever-villa",
+      "frame_sha256": "8fe009377d1d8e23e49488c9ee8e3cedfb0b6a91364ab024ea57f11e22f26b7b"
+    },
+    {
+      "id": "quartz-modern-villa-t1-angle-opposite-noon",
+      "family": "cantilever-villa",
+      "frame_sha256": "beee74b8c2fec335bfcf0f8ff6f4433fd0623e618a082b7efbcda4c4f07bf1ee"
+    },
+    {
+      "id": "quartz-modern-villa-t1-angle-opposite-morning",
+      "family": "cantilever-villa",
+      "frame_sha256": "4188e1427232c7954e57374c350183c23a2cce137c78ecbf6810ae16a2177b42"
+    },
+    {
+      "id": "quartz-modern-villa-t2-review-noon",
+      "family": "cantilever-villa",
+      "frame_sha256": "ae16a1d8b758f9fa696c69cf27f6948cb48e4c0c32af074de5144c740b605310"
+    },
+    {
+      "id": "quartz-modern-villa-t2-review-morning",
+      "family": "cantilever-villa",
+      "frame_sha256": "7c9020e3f65534b55978f8554cbd5286a1920a74f947e56b5ad8f2e8827983e9"
+    },
+    {
+      "id": "quartz-modern-villa-t2-angle-front-noon",
+      "family": "cantilever-villa",
+      "frame_sha256": "acfc13beccf53668f775bcce38030cc9cfd33c272e810446cd65b5f3ea6645f3"
+    },
+    {
+      "id": "quartz-modern-villa-t2-angle-front-morning",
+      "family": "cantilever-villa",
+      "frame_sha256": "252e0780ef3ce4b05e1fb01652fc578c49e8581e54f705143289d7991a23c548"
+    },
+    {
+      "id": "quartz-modern-villa-t2-angle-opposite-noon",
+      "family": "cantilever-villa",
+      "frame_sha256": "e97aac411a406bbc91836c4173bdc51c0945f74cbac969594954c05960b131b8"
+    },
+    {
+      "id": "quartz-modern-villa-t2-angle-opposite-morning",
+      "family": "cantilever-villa",
+      "frame_sha256": "a26570ba63a41c5239e033dc1ce29d128c14f5d16729a313637a5b9c8c997a11"
+    },
+    {
+      "id": "brick-freight-warehouse-t0-review-noon",
+      "family": "loading-bay",
+      "frame_sha256": "152a6aa1cab963d340b983f44e78d95c9a841f25b7a4537d7bb7988fea506e56"
+    },
+    {
+      "id": "brick-freight-warehouse-t0-review-morning",
+      "family": "loading-bay",
+      "frame_sha256": "278a7c1ec0641de2d865559da4f4cf3742208c9892dd1994057e2c6488e1e77d"
+    },
+    {
+      "id": "brick-freight-warehouse-t0-angle-front-noon",
+      "family": "loading-bay",
+      "frame_sha256": "3cfb58fad691e801f5ac81220e14bbc7d1f12defc8b6d80a74095025af76454e"
+    },
+    {
+      "id": "brick-freight-warehouse-t0-angle-front-morning",
+      "family": "loading-bay",
+      "frame_sha256": "f87db975591dd5a25a1102934737e8c46febffb563ed06b0c862b8acc0a356f6"
+    },
+    {
+      "id": "brick-freight-warehouse-t0-angle-opposite-noon",
+      "family": "loading-bay",
+      "frame_sha256": "fde6485abf32c61ae7a8197602415b01f910b51f9b6ae01fa197f78b283e6f40"
+    },
+    {
+      "id": "brick-freight-warehouse-t0-angle-opposite-morning",
+      "family": "loading-bay",
+      "frame_sha256": "a6ce6a641461e959e44176676c956ad2bdb308d164f677f95647c39d82a5041b"
+    },
+    {
+      "id": "brick-freight-warehouse-t1-review-noon",
+      "family": "loading-bay",
+      "frame_sha256": "c3ab687e0cfa2c47811037b012d9cb256301e62f7920d677b9fbcbe32af10465"
+    },
+    {
+      "id": "brick-freight-warehouse-t1-review-morning",
+      "family": "loading-bay",
+      "frame_sha256": "e8c6a1d1e0e9aa70a2bb5ee51be3c38986538e010d349af79fcae62f844c317f"
+    },
+    {
+      "id": "brick-freight-warehouse-t1-angle-front-noon",
+      "family": "loading-bay",
+      "frame_sha256": "94d9abff2dbfb49d54e2425f8ea602925440626c1b8133e4a20dfdc74180499d"
+    },
+    {
+      "id": "brick-freight-warehouse-t1-angle-front-morning",
+      "family": "loading-bay",
+      "frame_sha256": "4c0e437431a453d92c98e52d2166f7804ce4c9740f9e12c93254b8dcfdf3f219"
+    },
+    {
+      "id": "brick-freight-warehouse-t1-angle-opposite-noon",
+      "family": "loading-bay",
+      "frame_sha256": "8c63340cad991ee83848a11cd50e84e8ddc5b03b265f470836cf3e8ccd82cf94"
+    },
+    {
+      "id": "brick-freight-warehouse-t1-angle-opposite-morning",
+      "family": "loading-bay",
+      "frame_sha256": "568c2717850a4bd3069ffd74605a6d4fa9f9c45b26bc6d0ef83ec80f0f9f8e0c"
+    },
+    {
+      "id": "brick-freight-warehouse-t2-review-noon",
+      "family": "loading-bay",
+      "frame_sha256": "80c4ee82afc248626aca3d59dded38a19b0650dcbf22189325784b5ee6b59a8f"
+    },
+    {
+      "id": "brick-freight-warehouse-t2-review-morning",
+      "family": "loading-bay",
+      "frame_sha256": "b1f951edf6f3f7e4d9c21ee8ebe6d37a7eb425c2bf5f022e68679350ee9b4878"
+    },
+    {
+      "id": "brick-freight-warehouse-t2-angle-front-noon",
+      "family": "loading-bay",
+      "frame_sha256": "382ebb52da108a84c81041c10d4fc42ad4a28ddc685a0b57b4c206dc90b7e907"
+    },
+    {
+      "id": "brick-freight-warehouse-t2-angle-front-morning",
+      "family": "loading-bay",
+      "frame_sha256": "0db9a9406e7b8a23daaedf69efd50d75f38ce37f4cfa634016b5e5b722a6c8af"
+    },
+    {
+      "id": "brick-freight-warehouse-t2-angle-opposite-noon",
+      "family": "loading-bay",
+      "frame_sha256": "254f06e886ca03f44ac95fde90a4668ecbee19a44f6ea9e81fa72d41681e38e4"
+    },
+    {
+      "id": "brick-freight-warehouse-t2-angle-opposite-morning",
+      "family": "loading-bay",
+      "frame_sha256": "39f4a56ec7716daa30580c00cf72d89311426363c74526decb66a017943b9707"
+    },
+    {
+      "id": "sandstone-courtyard-home-t0-review-noon",
+      "family": "sandstone-courtyard",
+      "frame_sha256": "75926d9ce58943a0584766eead012939a7f548c06c59d297f720996c2c6a728f"
+    },
+    {
+      "id": "sandstone-courtyard-home-t0-review-afternoon",
+      "family": "sandstone-courtyard",
+      "frame_sha256": "88425dbd0126682f3e354e5c106f239ebbc395b56a44130502e971923b2a2277"
+    },
+    {
+      "id": "sandstone-courtyard-home-t0-angle-front-noon",
+      "family": "sandstone-courtyard",
+      "frame_sha256": "a81e8fb14d62a7eb604dbb2e5d2b6da29c76deb4792abdeb92d2d392026e1cda"
+    },
+    {
+      "id": "sandstone-courtyard-home-t0-angle-front-afternoon",
+      "family": "sandstone-courtyard",
+      "frame_sha256": "95cdb662ed019b045def89524bfdc015470ac6c85fc482ef63a4d51024b57653"
+    },
+    {
+      "id": "sandstone-courtyard-home-t0-angle-opposite-noon",
+      "family": "sandstone-courtyard",
+      "frame_sha256": "7f8206b1d6a6556ed5327e9e82cce7b863923d2e94d21e0b4f66a31a14eaea15"
+    },
+    {
+      "id": "sandstone-courtyard-home-t0-angle-opposite-afternoon",
+      "family": "sandstone-courtyard",
+      "frame_sha256": "4894c1bd53ad83ca4f619277005d4238048d50b72ee42a0c874533012a542d88"
+    },
+    {
+      "id": "sandstone-courtyard-home-t1-review-noon",
+      "family": "sandstone-courtyard",
+      "frame_sha256": "fb7e8ae8b9ee901f502a81becae7f63f5212e922531736fa656f6b0f90e42f97"
+    },
+    {
+      "id": "sandstone-courtyard-home-t1-review-afternoon",
+      "family": "sandstone-courtyard",
+      "frame_sha256": "f2634edd245dd014bf2ae5b96b400c2a6030e17e007466e8405320d1bd27003a"
+    },
+    {
+      "id": "sandstone-courtyard-home-t1-angle-front-noon",
+      "family": "sandstone-courtyard",
+      "frame_sha256": "76ff3480dcad94d89e90ea4fab46b2fad65e8c15e5f4c8cb04a78fb1b6185dd9"
+    },
+    {
+      "id": "sandstone-courtyard-home-t1-angle-front-afternoon",
+      "family": "sandstone-courtyard",
+      "frame_sha256": "4cf6bd2b3eeb1e28e8dc86a49c4cc7465a9c6ecd6680bb815a8fd1ff2ebadf06"
+    },
+    {
+      "id": "sandstone-courtyard-home-t1-angle-opposite-noon",
+      "family": "sandstone-courtyard",
+      "frame_sha256": "d723c75fb319c4aa45192e563d26da44843cf21d959acfb37ce8567756ddcb56"
+    },
+    {
+      "id": "sandstone-courtyard-home-t1-angle-opposite-afternoon",
+      "family": "sandstone-courtyard",
+      "frame_sha256": "e25224a189762dc6824baa3e371d9e45141970d0a92ca807459e0e61b44f8bec"
+    },
+    {
+      "id": "sandstone-courtyard-home-t2-review-noon",
+      "family": "sandstone-courtyard",
+      "frame_sha256": "7dab85935049c7b48bd07559be62ad393161464776ae13d69c7de297e52badbe"
+    },
+    {
+      "id": "sandstone-courtyard-home-t2-review-afternoon",
+      "family": "sandstone-courtyard",
+      "frame_sha256": "3cc47679b05115efed5c9e679888d95fa8bb22bda81c1a119a249ee2fe4e7275"
+    },
+    {
+      "id": "sandstone-courtyard-home-t2-angle-front-noon",
+      "family": "sandstone-courtyard",
+      "frame_sha256": "3c11631488587c9e657a85287521b51da34e33ec64dad4ea31249930c8f8368b"
+    },
+    {
+      "id": "sandstone-courtyard-home-t2-angle-front-afternoon",
+      "family": "sandstone-courtyard",
+      "frame_sha256": "f23dcb8197b13591b63d07946d7036e2858fc155cd5077bff9fb25d086cdb228"
+    },
+    {
+      "id": "sandstone-courtyard-home-t2-angle-opposite-noon",
+      "family": "sandstone-courtyard",
+      "frame_sha256": "afab37b469622faa67983f07ffc4d4cef5485874cac6beeac711ad572d6ba263"
+    },
+    {
+      "id": "sandstone-courtyard-home-t2-angle-opposite-afternoon",
+      "family": "sandstone-courtyard",
+      "frame_sha256": "bceb9c9284533fcd50642560963e5629ba268e5e204b2fad110e25139ca59145"
+    },
+    {
+      "id": "spruce-stables-t0-review-noon",
+      "family": "stables",
+      "frame_sha256": "c1153cc2b5eaba99d3da85699c558032817d1dda74b7574f93f636b7fe33176d"
+    },
+    {
+      "id": "spruce-stables-t0-review-afternoon",
+      "family": "stables",
+      "frame_sha256": "b01be6f2e16f197f5b840a92d7a2d255b3908e2b98c196a40a1972e29b5f954e"
+    },
+    {
+      "id": "spruce-stables-t0-angle-front-noon",
+      "family": "stables",
+      "frame_sha256": "0a7c4f251da05fb0920fce246689f877d2ef21cef98084ba98ad9d55717437b5"
+    },
+    {
+      "id": "spruce-stables-t0-angle-front-afternoon",
+      "family": "stables",
+      "frame_sha256": "b2b448627541cd3693b0a92885008d049c2538baff72921118386c055aecd235"
+    },
+    {
+      "id": "spruce-stables-t0-angle-opposite-noon",
+      "family": "stables",
+      "frame_sha256": "ebe005ff1c12162e848ade1ec8ece918570adfdbb7efd268b1d7bc9ec40d00b6"
+    },
+    {
+      "id": "spruce-stables-t0-angle-opposite-afternoon",
+      "family": "stables",
+      "frame_sha256": "fbbe664f040ed0c502a5009c2f136924fb978a4b5909635362b062ef49c98ea0"
+    },
+    {
+      "id": "spruce-stables-t1-review-noon",
+      "family": "stables",
+      "frame_sha256": "69cb794633ca850e53944e223ba2c801ae6d8019d1ca9c7fcbe5a2f252c218a7"
+    },
+    {
+      "id": "spruce-stables-t1-review-afternoon",
+      "family": "stables",
+      "frame_sha256": "2d459a144c72f0c274585c45b816918a7e82b123176b7771b20d717e8bba9b3c"
+    },
+    {
+      "id": "spruce-stables-t1-angle-front-noon",
+      "family": "stables",
+      "frame_sha256": "5656b279db4d7c7d437183c6336c6a2cacb1f363fc284ce032cf85113f1586f9"
+    },
+    {
+      "id": "spruce-stables-t1-angle-front-afternoon",
+      "family": "stables",
+      "frame_sha256": "7ac026cc1dc5168fd94a6a97496da9126bc9892cfdb6399266799a9e8825644c"
+    },
+    {
+      "id": "spruce-stables-t1-angle-opposite-noon",
+      "family": "stables",
+      "frame_sha256": "3fe21565d3b651242d91fabbc36a9b87fcb1e0fcd8f66deed5bf16fc0ab1a50e"
+    },
+    {
+      "id": "spruce-stables-t1-angle-opposite-afternoon",
+      "family": "stables",
+      "frame_sha256": "84bbffb753944843d65f947a4d9f7ffee2b5f0bb49c044bce00b1b3ee26cf6c9"
+    },
+    {
+      "id": "spruce-stables-t2-review-noon",
+      "family": "stables",
+      "frame_sha256": "5ab5148b019cba8e08c3ce06fa44a3e2fd056e9a1ab01eb0618723fcb0001b65"
+    },
+    {
+      "id": "spruce-stables-t2-review-afternoon",
+      "family": "stables",
+      "frame_sha256": "dacc244aceb044a086cbda5720df72f888897ee42deba5bf74dfc4582ac7ab90"
+    },
+    {
+      "id": "spruce-stables-t2-angle-front-noon",
+      "family": "stables",
+      "frame_sha256": "d739f0c6fbfb57fc3ca30c1953e11db48e3e07ea17cea01afc22fa10822fa1cd"
+    },
+    {
+      "id": "spruce-stables-t2-angle-front-afternoon",
+      "family": "stables",
+      "frame_sha256": "e664c77caad902cd77d875bc3e74b0dfa3adca9ac8d28730bfe696b465a129f9"
+    },
+    {
+      "id": "spruce-stables-t2-angle-opposite-noon",
+      "family": "stables",
+      "frame_sha256": "a69b85b69ee919d83aa725b2fa87a9b8716f9f9c706174e08ee8a0dce7cc0fb3"
+    },
+    {
+      "id": "spruce-stables-t2-angle-opposite-afternoon",
+      "family": "stables",
+      "frame_sha256": "b2f6c79990d53439df8664b935c77169263f1c36e662cb37295a752dd0415a02"
+    },
+    {
+      "id": "spruce-library-t0-review-noon",
+      "family": "library",
+      "frame_sha256": "138edc45581f484ca6dc7104780ab261e55bfea78ad68efa120b9d8f97927a2c"
+    },
+    {
+      "id": "spruce-library-t0-review-afternoon",
+      "family": "library",
+      "frame_sha256": "18645c1e6b65a080b1618c9732d7016470868bdfa73605aff72a2f34abe5f19e"
+    },
+    {
+      "id": "spruce-library-t0-pan-left-noon",
+      "family": "library",
+      "frame_sha256": "1cf2f386749980e7303288fb618b37e5dc155add45f2ccee38cc7c879e461a16"
+    },
+    {
+      "id": "spruce-library-t0-pan-left-afternoon",
+      "family": "library",
+      "frame_sha256": "7288570ddfd9b54c85e96f4343073b45f6f7b3708f52a7ddfd196fb02b495257"
+    },
+    {
+      "id": "spruce-library-t0-pan-right-noon",
+      "family": "library",
+      "frame_sha256": "cbe362954c2dbb9dfdf43cca8324ca71172051cb14509b324b882e9d2fe0b887"
+    },
+    {
+      "id": "spruce-library-t0-pan-right-afternoon",
+      "family": "library",
+      "frame_sha256": "02d9bc9f1335769213e0668a66614c3841dc80cff70cf967eead841ed0721147"
+    },
+    {
+      "id": "spruce-library-t1-review-noon",
+      "family": "library",
+      "frame_sha256": "74a77636667da56e032159ea65311f18601cc9e07a86f8d2f35c0b281ba79a42"
+    },
+    {
+      "id": "spruce-library-t1-review-afternoon",
+      "family": "library",
+      "frame_sha256": "03c80d796fa5fb635c31eb81d03a23f673f83317bd1497f9fe435ff07e3b8175"
+    },
+    {
+      "id": "spruce-library-t1-pan-left-noon",
+      "family": "library",
+      "frame_sha256": "adb597bfc56b82a133114ec19a96d4315a6ffbdd9b5b3f98cceb0466e63bab9b"
+    },
+    {
+      "id": "spruce-library-t1-pan-left-afternoon",
+      "family": "library",
+      "frame_sha256": "ebb9b3f734dbb719fae7c3956204f8edbae3731ace9ca15e3c718a42051dea77"
+    },
+    {
+      "id": "spruce-library-t1-pan-right-noon",
+      "family": "library",
+      "frame_sha256": "f6ae5a005ced2cd554ca7227f148118b05cbf78f7e345c25b2a15cb86e5d5f8c"
+    },
+    {
+      "id": "spruce-library-t1-pan-right-afternoon",
+      "family": "library",
+      "frame_sha256": "ff7d20e63dc4f00ec1859682c2e95a88480bb517fac6108111dfac8aa254f712"
+    },
+    {
+      "id": "spruce-library-t2-review-noon",
+      "family": "library",
+      "frame_sha256": "e82609fc39c652167bcd16bd1d2608d53fbd8489608f546072e79f960f3b255e"
+    },
+    {
+      "id": "spruce-library-t2-review-afternoon",
+      "family": "library",
+      "frame_sha256": "a4aedf399a686b51c51ebcb69bcf6114c4d6360a4f29465282bf5c56ef5cda05"
+    },
+    {
+      "id": "spruce-library-t2-pan-left-noon",
+      "family": "library",
+      "frame_sha256": "b22afd0c5439c07ed35d12e6e99138f88bcbcdeee9ca008b358ebd5a2211dd91"
+    },
+    {
+      "id": "spruce-library-t2-pan-left-afternoon",
+      "family": "library",
+      "frame_sha256": "5441aecc2b9f18cb5e360ed69d0b72aac5c9edddf11e99ea7f523be2cdfa08ed"
+    },
+    {
+      "id": "spruce-library-t2-pan-right-noon",
+      "family": "library",
+      "frame_sha256": "2e3d40ba4e7dcf372d1a369196360702fb1d08b2ea26131d21923b5fec6613f4"
+    },
+    {
+      "id": "spruce-library-t2-pan-right-afternoon",
+      "family": "library",
+      "frame_sha256": "36b936ed7c58f801e41eff6c0ccac4b90122933a9a798de568b1dbe8f8ef3317"
+    },
+    {
+      "id": "quartz-modern-loft-t0-review-noon",
+      "family": "modern-loft",
+      "frame_sha256": "313492bc06744306d41a7042c5747f0faf6c8421c4b2ebbfd84907d4ceba49b1"
+    },
+    {
+      "id": "quartz-modern-loft-t0-review-afternoon",
+      "family": "modern-loft",
+      "frame_sha256": "161b5c87c03aab3f27a0f7f83122ca0009ab0a77a99f7a34cbfcc0c0fc7245de"
+    },
+    {
+      "id": "quartz-modern-loft-t0-pan-left-noon",
+      "family": "modern-loft",
+      "frame_sha256": "9930bd1126b1730e3f22563cb6c7565591138e7e346b8d4351c1bc2cb9ae193f"
+    },
+    {
+      "id": "quartz-modern-loft-t0-pan-left-afternoon",
+      "family": "modern-loft",
+      "frame_sha256": "56b34a650e8455e60da1ff5c439f9dce02864388a8c4f69e1d9864c269afe8cb"
+    },
+    {
+      "id": "quartz-modern-loft-t0-pan-right-noon",
+      "family": "modern-loft",
+      "frame_sha256": "6de61d523cbe58927d7d1567ea6c3b607f5e1a3ec6ae6907fca52d50ba07be8a"
+    },
+    {
+      "id": "quartz-modern-loft-t0-pan-right-afternoon",
+      "family": "modern-loft",
+      "frame_sha256": "cce83256ab4012a828c8f17b8374dd28edad88f315d5f78b7533d93584971f8f"
+    },
+    {
+      "id": "quartz-modern-loft-t1-review-noon",
+      "family": "modern-loft",
+      "frame_sha256": "05f6aeffb34d32772f75b793971887d559a525c17a4fac054c19ab06bfbce530"
+    },
+    {
+      "id": "quartz-modern-loft-t1-review-afternoon",
+      "family": "modern-loft",
+      "frame_sha256": "0b4cbbce95b985307be6e0d7a9ee1df2042a8c0f8a43a93b487b4ca62fca7f44"
+    },
+    {
+      "id": "quartz-modern-loft-t1-pan-left-noon",
+      "family": "modern-loft",
+      "frame_sha256": "0fed43913f875f9b003046eab6b79abadd6d4b7b89ac120fa92ad0e86f0810f4"
+    },
+    {
+      "id": "quartz-modern-loft-t1-pan-left-afternoon",
+      "family": "modern-loft",
+      "frame_sha256": "8400d8677dd6ae376ac60abcc75a0ec001250900bda4b6d6eb7deb33a705d6c0"
+    },
+    {
+      "id": "quartz-modern-loft-t1-pan-right-noon",
+      "family": "modern-loft",
+      "frame_sha256": "6b4a975cdecdb178de97f0d5eb2e371220bc299f9192d037452c3aa306932871"
+    },
+    {
+      "id": "quartz-modern-loft-t1-pan-right-afternoon",
+      "family": "modern-loft",
+      "frame_sha256": "ab4953c45e8a1752c7ec313e1d10a948888c63d2346f216411f0ced4f77d1fb2"
+    },
+    {
+      "id": "quartz-modern-loft-t2-review-noon",
+      "family": "modern-loft",
+      "frame_sha256": "977108e25fb67a0a5fc0bee2100a58d50db9eb764947f6e1f801d6a6b24e7b6d"
+    },
+    {
+      "id": "quartz-modern-loft-t2-review-afternoon",
+      "family": "modern-loft",
+      "frame_sha256": "d69237a8b1100b928450a6be7995b632189abf2711b36a7b631946f21f654ace"
+    },
+    {
+      "id": "quartz-modern-loft-t2-pan-left-noon",
+      "family": "modern-loft",
+      "frame_sha256": "be43adf43f7e62d838ef19c504c9238c515c307e1733e013b9debe37a4c63c73"
+    },
+    {
+      "id": "quartz-modern-loft-t2-pan-left-afternoon",
+      "family": "modern-loft",
+      "frame_sha256": "cac45be9243683ed54e87acc0b2d9df84b6556f39c4405106b658ed47c51a6f8"
+    },
+    {
+      "id": "quartz-modern-loft-t2-pan-right-noon",
+      "family": "modern-loft",
+      "frame_sha256": "8e4e0415737e6f8914629ba4c0eab3659bb0bf013579ad487f842f4928ec8e0a"
+    },
+    {
+      "id": "quartz-modern-loft-t2-pan-right-afternoon",
+      "family": "modern-loft",
+      "frame_sha256": "1d508ef1beedc0a2c432364e72fca0f754a6ad459f8ab45d6bb64d79f1e4305d"
+    }
+  ]
+}

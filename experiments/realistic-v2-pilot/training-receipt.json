@@ -1,0 +1,81 @@
+{
+  "seed": 17,
+  "epochs": 10,
+  "frames": 288,
+  "optimizer_steps_per_fit": 2880,
+  "base_code_revision": "1650902fa02fef3a2e79436d7c1964f4f7495b47",
+  "code_sha256": {
+    "training/train.py": "5895b47bcb9914d919f93306359cedc7e9592a1fcd49328ef6e0ec2507ecaf41",
+    "training/dataset.py": "01e9c0afef797c0078e629a30b34d3994cb4501ecd0b6e83ffc3c08ee5213266",
+    "src/unrenderer/model.py": "ba71f5f9675b5ce09bacc6de351a199b9ed269ba3c0d4013a7b73b9cb2466799",
+    "src/unrenderer/native.py": "bdb8291e4040d1a616964bb324eaed7099310f368d44adbe9ca086ead853c347"
+  },
+  "optimizer": "Adam",
+  "learning_rate": 0.003,
+  "device": "cuda",
+  "gpu": "NVIDIA GeForce RTX 4080",
+  "torch": "2.11.0+cu128",
+  "free_vram_at_start": 15806234624,
+  "total_vram": 17170956288,
+  "train_sha256": "ca1c40ed89e16e62e0188166912d49d62f04394f91f4d740a167d6517af3753e",
+  "validation_sha256": "6487bd819bb9705133a01846f69f33dbb6262fcc89665f8e88044a2086349f1a",
+  "wrapper_sha256": "ba93fa83d2ef6ed0d1bac90195a097cbabf3f76fd35ac07fd5272847a8706b41",
+  "arms": [
+    {
+      "name": "same-reader",
+      "command": [
+        "C:\\code\\minecraft\\minecraft-image-reconstruction\\runs\\front100-pretrained-pilot\\depth\\venv\\Scripts\\python.exe",
+        "-m",
+        "training.train",
+        "--root",
+        "C:\\code\\minecraft\\workspace\\artifacts\\reconstruction-fixtures\\realistic-training-pilot-v2\\training-data",
+        "--snapshot",
+        "C:\\code\\minecraft\\unrenderer-worktrees\\realistic-v2-pilot\\datasets\\realistic-v2\\train.json",
+        "--out",
+        "C:\\code\\minecraft\\unrenderer\\runs\\realistic-v2-pilot\\20261201\\same-reader\\reader.pt",
+        "--epochs",
+        "10",
+        "--seed",
+        "17",
+        "--device",
+        "cuda",
+        "--track",
+        "--loss-report-interval",
+        "2",
+        "--device-resident"
+      ],
+      "exit_code": 0,
+      "subprocess_seconds": 38.12079979997361,
+      "checkpoint_sha256": "bbbcab298c7cc5bcc2555edbb05a71e4d71e4e2db0f9adad881ffc5172bc6d4b"
+    },
+    {
+      "name": "native-detail",
+      "command": [
+        "C:\\code\\minecraft\\minecraft-image-reconstruction\\runs\\front100-pretrained-pilot\\depth\\venv\\Scripts\\python.exe",
+        "-m",
+        "training.train",
+        "--root",
+        "C:\\code\\minecraft\\workspace\\artifacts\\reconstruction-fixtures\\realistic-training-pilot-v2\\training-data",
+        "--snapshot",
+        "C:\\code\\minecraft\\unrenderer-worktrees\\realistic-v2-pilot\\datasets\\realistic-v2\\train.json",
+        "--out",
+        "C:\\code\\minecraft\\unrenderer\\runs\\realistic-v2-pilot\\20261201\\native-detail\\reader.pt",
+        "--epochs",
+        "10",
+        "--seed",
+        "17",
+        "--device",
+        "cuda",
+        "--track",
+        "--loss-report-interval",
+        "2",
+        "--native-ownership",
+        "--device-resident"
+      ],
+      "exit_code": 0,
+      "subprocess_seconds": 71.10073339997325,
+      "checkpoint_sha256": "e81952fc5f6208ac8540f7f986eada43ec4b812b6cb25e664e12a90a58c61856"
+    }
+  ],
+  "timing_scope": "Subprocess wall time includes data verification and preparation; not GPU kernel-active time."
+}
