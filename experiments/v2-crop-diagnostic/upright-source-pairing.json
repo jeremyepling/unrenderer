@@ -1,0 +1,1149 @@
+{
+  "sample_sha256": "49fdbaa84bd86b8eae5d4e743999690c623b23153f59255cf828edb24c9782f3",
+  "ranking_sha256": "9a8fecbf8f049df080b144f05598f9b9cd9a815af9765feac217cc3a77f6e36e",
+  "alignment_sha256": "647878c4c49e9986a47a91aea60833bb5c348a3a4694a4279572c5bf5a690415",
+  "scorer_sha256": "1d3aee47fd6501a495a14075f84ff9cb0d7d0472cc327ac7dfff55232243c0a3",
+  "source_sha256": "8bc1c1f9f1f5888bcc88442aeb3777bb432536e1e016754606be5a1a2551fc43",
+  "validation_sha256": "6487bd819bb9705133a01846f69f33dbb6262fcc89665f8e88044a2086349f1a",
+  "sample_size": 540,
+  "eligible_pairs": 23,
+  "historical_pairs": 26,
+  "pairs_common": 7,
+  "pairs_added": 16,
+  "pairs_removed": 19,
+  "registered_coordinate_matches": 214,
+  "overall": {
+    "charts": 23,
+    "original": 18,
+    "source_samples": 3216,
+    "reference_face_samples": 388,
+    "block_other_face_samples": 12,
+    "same_block_samples": 400,
+    "other_block_samples": 2816,
+    "unlabeled_samples": 0,
+    "witness_same_block": 2,
+    "charts_with_any_same_block": 4,
+    "charts_with_75pct_same_block": 3,
+    "charts_with_any_reference_face": 3,
+    "charts_with_75pct_reference_face": 3,
+    "alternate": 5,
+    "recognition": {
+      "all_coordinate_pairs": {
+        "observations": 23,
+        "policies": {
+          "closed": {
+            "source_first": 3,
+            "oracle_first": 5
+          },
+          "closed_guard": {
+            "source_first": 4,
+            "oracle_first": 6
+          },
+          "open": {
+            "source_first": 1,
+            "oracle_first": 3
+          }
+        }
+      },
+      "75pct_same_block": {
+        "observations": 3,
+        "policies": {
+          "closed": {
+            "source_first": 1,
+            "oracle_first": 1
+          },
+          "closed_guard": {
+            "source_first": 2,
+            "oracle_first": 2
+          },
+          "open": {
+            "source_first": 0,
+            "oracle_first": 0
+          }
+        }
+      },
+      "75pct_selected_face": {
+        "observations": 3,
+        "policies": {
+          "closed": {
+            "source_first": 1,
+            "oracle_first": 1
+          },
+          "closed_guard": {
+            "source_first": 2,
+            "oracle_first": 2
+          },
+          "open": {
+            "source_first": 0,
+            "oracle_first": 0
+          }
+        }
+      }
+    }
+  },
+  "tiers": {
+    "0": {
+      "registered_coordinate_matches": 82,
+      "charts": 12,
+      "original": 9,
+      "source_samples": 1678,
+      "reference_face_samples": 144,
+      "block_other_face_samples": 12,
+      "same_block_samples": 156,
+      "other_block_samples": 1522,
+      "unlabeled_samples": 0,
+      "witness_same_block": 1,
+      "charts_with_any_same_block": 2,
+      "charts_with_75pct_same_block": 1,
+      "charts_with_any_reference_face": 1,
+      "charts_with_75pct_reference_face": 1,
+      "alternate": 3,
+      "recognition": {
+        "all_coordinate_pairs": {
+          "observations": 12,
+          "policies": {
+            "closed": {
+              "source_first": 1,
+              "oracle_first": 3
+            },
+            "closed_guard": {
+              "source_first": 1,
+              "oracle_first": 3
+            },
+            "open": {
+              "source_first": 1,
+              "oracle_first": 3
+            }
+          }
+        },
+        "75pct_same_block": {
+          "observations": 1,
+          "policies": {
+            "closed": {
+              "source_first": 0,
+              "oracle_first": 0
+            },
+            "closed_guard": {
+              "source_first": 0,
+              "oracle_first": 0
+            },
+            "open": {
+              "source_first": 0,
+              "oracle_first": 0
+            }
+          }
+        },
+        "75pct_selected_face": {
+          "observations": 1,
+          "policies": {
+            "closed": {
+              "source_first": 0,
+              "oracle_first": 0
+            },
+            "closed_guard": {
+              "source_first": 0,
+              "oracle_first": 0
+            },
+            "open": {
+              "source_first": 0,
+              "oracle_first": 0
+            }
+          }
+        }
+      }
+    },
+    "1": {
+      "registered_coordinate_matches": 68,
+      "charts": 8,
+      "original": 7,
+      "source_samples": 1106,
+      "reference_face_samples": 124,
+      "block_other_face_samples": 0,
+      "same_block_samples": 124,
+      "other_block_samples": 982,
+      "unlabeled_samples": 0,
+      "witness_same_block": 1,
+      "charts_with_any_same_block": 1,
+      "charts_with_75pct_same_block": 1,
+      "charts_with_any_reference_face": 1,
+      "charts_with_75pct_reference_face": 1,
+      "alternate": 1,
+      "recognition": {
+        "all_coordinate_pairs": {
+          "observations": 8,
+          "policies": {
+            "closed": {
+              "source_first": 1,
+              "oracle_first": 1
+            },
+            "closed_guard": {
+              "source_first": 2,
+              "oracle_first": 2
+            },
+            "open": {
+              "source_first": 0,
+              "oracle_first": 0
+            }
+          }
+        },
+        "75pct_same_block": {
+          "observations": 1,
+          "policies": {
+            "closed": {
+              "source_first": 0,
+              "oracle_first": 0
+            },
+            "closed_guard": {
+              "source_first": 1,
+              "oracle_first": 1
+            },
+            "open": {
+              "source_first": 0,
+              "oracle_first": 0
+            }
+          }
+        },
+        "75pct_selected_face": {
+          "observations": 1,
+          "policies": {
+            "closed": {
+              "source_first": 0,
+              "oracle_first": 0
+            },
+            "closed_guard": {
+              "source_first": 1,
+              "oracle_first": 1
+            },
+            "open": {
+              "source_first": 0,
+              "oracle_first": 0
+            }
+          }
+        }
+      }
+    },
+    "2": {
+      "registered_coordinate_matches": 64,
+      "charts": 3,
+      "alternate": 1,
+      "source_samples": 432,
+      "reference_face_samples": 120,
+      "block_other_face_samples": 0,
+      "same_block_samples": 120,
+      "other_block_samples": 312,
+      "unlabeled_samples": 0,
+      "witness_same_block": 0,
+      "charts_with_any_same_block": 1,
+      "charts_with_75pct_same_block": 1,
+      "charts_with_any_reference_face": 1,
+      "charts_with_75pct_reference_face": 1,
+      "original": 2,
+      "recognition": {
+        "all_coordinate_pairs": {
+          "observations": 3,
+          "policies": {
+            "closed": {
+              "source_first": 1,
+              "oracle_first": 1
+            },
+            "closed_guard": {
+              "source_first": 1,
+              "oracle_first": 1
+            },
+            "open": {
+              "source_first": 0,
+              "oracle_first": 0
+            }
+          }
+        },
+        "75pct_same_block": {
+          "observations": 1,
+          "policies": {
+            "closed": {
+              "source_first": 1,
+              "oracle_first": 1
+            },
+            "closed_guard": {
+              "source_first": 1,
+              "oracle_first": 1
+            },
+            "open": {
+              "source_first": 0,
+              "oracle_first": 0
+            }
+          }
+        },
+        "75pct_selected_face": {
+          "observations": 1,
+          "policies": {
+            "closed": {
+              "source_first": 1,
+              "oracle_first": 1
+            },
+            "closed_guard": {
+              "source_first": 1,
+              "oracle_first": 1
+            },
+            "open": {
+              "source_first": 0,
+              "oracle_first": 0
+            }
+          }
+        }
+      }
+    }
+  },
+  "rows": [
+    {
+      "id": "quartz-modern-villa-t0-angle-opposite-morning",
+      "key": "13ded3c8791f19e13467de0c9fb7c62d15e25dabe74810fd34026f5102d0bf3e",
+      "family": "cantilever-villa",
+      "tier": 0,
+      "shape": "full cubes",
+      "material": "minecraft:polished_andesite",
+      "branch": "original",
+      "chart_cell": [
+        "mask-2",
+        -2,
+        1
+      ],
+      "source_samples": 139,
+      "reference_face_samples": 0,
+      "block_other_face_samples": 0,
+      "same_block_samples": 0,
+      "other_block_samples": 139,
+      "unlabeled_samples": 0,
+      "witness_same_block": false,
+      "source_first": {
+        "closed": "minecraft:polished_tuff",
+        "closed_guard": "minecraft:polished_tuff",
+        "open": "minecraft:polished_andesite"
+      },
+      "oracle_first": {
+        "closed": "minecraft:polished_tuff",
+        "closed_guard": "minecraft:polished_tuff",
+        "open": "minecraft:polished_andesite"
+      },
+      "rotation": 180,
+      "shift": [
+        4985,
+        65,
+        20
+      ]
+    },
+    {
+      "id": "quartz-modern-villa-t0-review-noon",
+      "key": "02d9f328847d9b61aa71f3046f285165c96d18d90b6d878bf87bae095ca6e170",
+      "family": "cantilever-villa",
+      "tier": 0,
+      "shape": "full cubes",
+      "material": "minecraft:glass",
+      "branch": "original",
+      "chart_cell": [
+        "mask-1",
+        -8,
+        -3
+      ],
+      "source_samples": 142,
+      "reference_face_samples": 0,
+      "block_other_face_samples": 0,
+      "same_block_samples": 0,
+      "other_block_samples": 142,
+      "unlabeled_samples": 0,
+      "witness_same_block": false,
+      "source_first": {
+        "closed": "minecraft:polished_tuff",
+        "closed_guard": "minecraft:polished_tuff",
+        "open": "minecraft:hopper"
+      },
+      "oracle_first": {
+        "closed": "minecraft:polished_tuff",
+        "closed_guard": "minecraft:polished_tuff",
+        "open": "minecraft:chiseled_stone_bricks"
+      },
+      "rotation": 180,
+      "shift": [
+        5022,
+        70,
+        31
+      ]
+    },
+    {
+      "id": "quartz-modern-villa-t0-angle-front-morning",
+      "key": "024110662084126184fd99c5152d626e371ff75b8010f1640aa5d9d514b9510c",
+      "family": "cantilever-villa",
+      "tier": 0,
+      "shape": "full cubes",
+      "material": "minecraft:polished_deepslate",
+      "branch": "original",
+      "chart_cell": [
+        "mask-0-wall-0",
+        5,
+        0
+      ],
+      "source_samples": 132,
+      "reference_face_samples": 0,
+      "block_other_face_samples": 0,
+      "same_block_samples": 0,
+      "other_block_samples": 132,
+      "unlabeled_samples": 0,
+      "witness_same_block": false,
+      "source_first": {
+        "closed": "minecraft:smooth_stone",
+        "closed_guard": "minecraft:terracotta",
+        "open": "minecraft:clay"
+      },
+      "oracle_first": {
+        "closed": "minecraft:polished_deepslate",
+        "closed_guard": "minecraft:polished_deepslate",
+        "open": "minecraft:polished_deepslate"
+      },
+      "rotation": 180,
+      "shift": [
+        4991,
+        65,
+        11
+      ]
+    },
+    {
+      "id": "quartz-modern-villa-t0-angle-opposite-noon",
+      "key": "03798f5d8b46ae7d4d8f084f477d3799725f3fa4b8880313c7d71cda2e8c8f69",
+      "family": "cantilever-villa",
+      "tier": 0,
+      "shape": "full cubes",
+      "material": "minecraft:glass",
+      "branch": "original",
+      "chart_cell": [
+        "mask-4",
+        -9,
+        -2
+      ],
+      "source_samples": 141,
+      "reference_face_samples": 0,
+      "block_other_face_samples": 0,
+      "same_block_samples": 0,
+      "other_block_samples": 141,
+      "unlabeled_samples": 0,
+      "witness_same_block": false,
+      "source_first": {
+        "closed": "minecraft:polished_deepslate",
+        "closed_guard": "minecraft:polished_deepslate",
+        "open": "minecraft:polished_deepslate"
+      },
+      "oracle_first": {
+        "closed": "minecraft:polished_tuff",
+        "closed_guard": "minecraft:polished_tuff",
+        "open": "minecraft:beacon"
+      },
+      "rotation": 180,
+      "shift": [
+        4985,
+        65,
+        22
+      ]
+    },
+    {
+      "id": "quartz-modern-villa-t1-angle-opposite-morning",
+      "key": "0041aec6cd32b4d774526a0651b7596cffa38f9fb2ffc6468440e4fa631eca96",
+      "family": "cantilever-villa",
+      "tier": 1,
+      "shape": "full cubes",
+      "material": "minecraft:white_concrete",
+      "branch": "original",
+      "chart_cell": [
+        "mask-1",
+        3,
+        0
+      ],
+      "source_samples": 144,
+      "reference_face_samples": 0,
+      "block_other_face_samples": 0,
+      "same_block_samples": 0,
+      "other_block_samples": 144,
+      "unlabeled_samples": 0,
+      "witness_same_block": false,
+      "source_first": {
+        "closed": "minecraft:cyan_terracotta",
+        "closed_guard": "minecraft:blue_concrete",
+        "open": "minecraft:gray_concrete_powder"
+      },
+      "oracle_first": {
+        "closed": "minecraft:cyan_terracotta",
+        "closed_guard": "minecraft:blue_concrete",
+        "open": "minecraft:gray_concrete_powder"
+      },
+      "rotation": 180,
+      "shift": [
+        5369,
+        65,
+        21
+      ]
+    },
+    {
+      "id": "quartz-modern-villa-t1-review-noon",
+      "key": "03fda09efefeb162c3a41cc250ed196f6b7d92b3ad397f897e1c9ebacb7ec138",
+      "family": "cantilever-villa",
+      "tier": 1,
+      "shape": "slabs",
+      "material": "minecraft:smooth_quartz_slab",
+      "branch": "original",
+      "chart_cell": [
+        "mask-0",
+        -14,
+        -2
+      ],
+      "source_samples": 144,
+      "reference_face_samples": 0,
+      "block_other_face_samples": 0,
+      "same_block_samples": 0,
+      "other_block_samples": 144,
+      "unlabeled_samples": 0,
+      "witness_same_block": false,
+      "source_first": {
+        "closed": "minecraft:polished_tuff",
+        "closed_guard": "minecraft:polished_tuff",
+        "open": "minecraft:light_gray_bed"
+      },
+      "oracle_first": {
+        "closed": "minecraft:smooth_stone",
+        "closed_guard": "minecraft:green_terracotta",
+        "open": "minecraft:dried_ghast"
+      },
+      "rotation": 180,
+      "shift": [
+        5406,
+        69,
+        31
+      ]
+    },
+    {
+      "id": "brick-freight-warehouse-t0-angle-opposite-noon",
+      "key": "00173a519ed3ea97b451a0e28e83aec3d0149c1b5c1e77a6d24a1dd87aacfda4",
+      "family": "loading-bay",
+      "tier": 0,
+      "shape": "full cubes",
+      "material": "minecraft:bricks",
+      "branch": "original",
+      "chart_cell": [
+        "mask-0-wall-1",
+        -2,
+        -1
+      ],
+      "source_samples": 144,
+      "reference_face_samples": 0,
+      "block_other_face_samples": 0,
+      "same_block_samples": 0,
+      "other_block_samples": 144,
+      "unlabeled_samples": 0,
+      "witness_same_block": false,
+      "source_first": {
+        "closed": "minecraft:bricks",
+        "closed_guard": "minecraft:bricks",
+        "open": "minecraft:brick_slab"
+      },
+      "oracle_first": {
+        "closed": "minecraft:bricks",
+        "closed_guard": "minecraft:bricks",
+        "open": "minecraft:brick_slab"
+      },
+      "rotation": 180,
+      "shift": [
+        8437,
+        64,
+        22
+      ]
+    },
+    {
+      "id": "brick-freight-warehouse-t0-angle-front-noon",
+      "key": "014ce53460083a44e3e9b347af6a7b58ac2f3ed83aa816921db265fad5c0d08e",
+      "family": "loading-bay",
+      "tier": 0,
+      "shape": "full cubes",
+      "material": "minecraft:polished_granite",
+      "branch": "original",
+      "chart_cell": [
+        "mask-0",
+        3,
+        -12
+      ],
+      "source_samples": 144,
+      "reference_face_samples": 0,
+      "block_other_face_samples": 12,
+      "same_block_samples": 12,
+      "other_block_samples": 132,
+      "unlabeled_samples": 0,
+      "witness_same_block": false,
+      "source_first": {
+        "closed": "minecraft:light_gray_concrete",
+        "closed_guard": "minecraft:light_gray_concrete",
+        "open": "minecraft:chiseled_bookshelf"
+      },
+      "oracle_first": {
+        "closed": "minecraft:cut_sandstone",
+        "closed_guard": "minecraft:cut_sandstone",
+        "open": "minecraft:polished_granite"
+      },
+      "rotation": 180,
+      "shift": [
+        8442,
+        65,
+        11
+      ]
+    },
+    {
+      "id": "brick-freight-warehouse-t0-angle-front-noon",
+      "key": "07ae4dc94f43e0259dfae993c8462c7dfac632cfea184f032c8a47222f28f455",
+      "family": "loading-bay",
+      "tier": 0,
+      "shape": "full cubes",
+      "material": "minecraft:glass",
+      "branch": "original",
+      "chart_cell": [
+        "mask-0",
+        4,
+        -12
+      ],
+      "source_samples": 144,
+      "reference_face_samples": 0,
+      "block_other_face_samples": 0,
+      "same_block_samples": 0,
+      "other_block_samples": 144,
+      "unlabeled_samples": 0,
+      "witness_same_block": false,
+      "source_first": {
+        "closed": "minecraft:light_gray_concrete",
+        "closed_guard": "minecraft:light_gray_concrete",
+        "open": "minecraft:chiseled_bookshelf"
+      },
+      "oracle_first": {
+        "closed": "minecraft:polished_tuff",
+        "closed_guard": "minecraft:polished_tuff",
+        "open": "minecraft:polished_tuff"
+      },
+      "rotation": 180,
+      "shift": [
+        8442,
+        65,
+        11
+      ]
+    },
+    {
+      "id": "brick-freight-warehouse-t1-angle-opposite-morning",
+      "key": "0028d31494ffc21803e139c99af25f53d8929158b7ffdb99c695c28c2065b5d3",
+      "family": "loading-bay",
+      "tier": 1,
+      "shape": "full cubes",
+      "material": "minecraft:dark_oak_planks",
+      "branch": "original",
+      "chart_cell": [
+        "mask-5",
+        -5,
+        0
+      ],
+      "source_samples": 124,
+      "reference_face_samples": 124,
+      "block_other_face_samples": 0,
+      "same_block_samples": 124,
+      "other_block_samples": 0,
+      "unlabeled_samples": 0,
+      "witness_same_block": true,
+      "source_first": {
+        "closed": "minecraft:spruce_trapdoor",
+        "closed_guard": "minecraft:dark_oak_planks",
+        "open": "minecraft:gray_terracotta"
+      },
+      "oracle_first": {
+        "closed": "minecraft:spruce_trapdoor",
+        "closed_guard": "minecraft:dark_oak_planks",
+        "open": "minecraft:gray_terracotta"
+      },
+      "rotation": 180,
+      "shift": [
+        8821,
+        65,
+        22
+      ]
+    },
+    {
+      "id": "brick-freight-warehouse-t1-review-morning",
+      "key": "03b30a0c40dd6b0dafc30e6188b5622c2e43ee40fae584cd7ae776b2f374f210",
+      "family": "loading-bay",
+      "tier": 1,
+      "shape": "slabs",
+      "material": "minecraft:dark_oak_slab",
+      "branch": "alternate",
+      "chart_cell": [
+        "mask-0",
+        7,
+        -5
+      ],
+      "source_samples": 144,
+      "reference_face_samples": 0,
+      "block_other_face_samples": 0,
+      "same_block_samples": 0,
+      "other_block_samples": 144,
+      "unlabeled_samples": 0,
+      "witness_same_block": false,
+      "source_first": {
+        "closed": "minecraft:dark_oak_planks",
+        "closed_guard": "minecraft:dark_oak_planks",
+        "open": "minecraft:dark_oak_shelf"
+      },
+      "oracle_first": {
+        "closed": "minecraft:dark_oak_planks",
+        "closed_guard": "minecraft:dark_oak_planks",
+        "open": "minecraft:dark_oak_shelf"
+      },
+      "rotation": 180,
+      "shift": [
+        8867,
+        71,
+        41
+      ]
+    },
+    {
+      "id": "brick-freight-warehouse-t1-review-morning",
+      "key": "0bb6263ee77903c65c9641b1b8beb3b9f3099f9f61cee43200e048a07ded8b31",
+      "family": "loading-bay",
+      "tier": 1,
+      "shape": "full cubes",
+      "material": "minecraft:glass",
+      "branch": "original",
+      "chart_cell": [
+        "mask-0",
+        14,
+        -12
+      ],
+      "source_samples": 144,
+      "reference_face_samples": 0,
+      "block_other_face_samples": 0,
+      "same_block_samples": 0,
+      "other_block_samples": 144,
+      "unlabeled_samples": 0,
+      "witness_same_block": false,
+      "source_first": {
+        "closed": "minecraft:cyan_terracotta",
+        "closed_guard": "minecraft:cyan_terracotta",
+        "open": "minecraft:blast_furnace"
+      },
+      "oracle_first": {
+        "closed": "minecraft:polished_deepslate",
+        "closed_guard": "minecraft:polished_deepslate",
+        "open": "minecraft:polished_deepslate"
+      },
+      "rotation": 180,
+      "shift": [
+        8867,
+        71,
+        41
+      ]
+    },
+    {
+      "id": "brick-freight-warehouse-t2-review-noon",
+      "key": "007e74ddb6b4e09ea2df6fef5f3086c12119a4f0728031aa991f429d85d28fee",
+      "family": "loading-bay",
+      "tier": 2,
+      "shape": "full cubes",
+      "material": "minecraft:bricks",
+      "branch": "alternate",
+      "chart_cell": [
+        "mask-0",
+        13,
+        -9
+      ],
+      "source_samples": 144,
+      "reference_face_samples": 120,
+      "block_other_face_samples": 0,
+      "same_block_samples": 120,
+      "other_block_samples": 24,
+      "unlabeled_samples": 0,
+      "witness_same_block": false,
+      "source_first": {
+        "closed": "minecraft:bricks",
+        "closed_guard": "minecraft:bricks",
+        "open": "minecraft:brick_slab"
+      },
+      "oracle_first": {
+        "closed": "minecraft:bricks",
+        "closed_guard": "minecraft:bricks",
+        "open": "minecraft:brick_slab"
+      },
+      "rotation": 180,
+      "shift": [
+        9254,
+        70,
+        36
+      ]
+    },
+    {
+      "id": "sandstone-courtyard-home-t0-angle-opposite-noon",
+      "key": "00c66d4d550f25e6e48d1855042b08c968cddbe522e6328e8c6bba1c5bd2fe9d",
+      "family": "sandstone-courtyard",
+      "tier": 0,
+      "shape": "full cubes",
+      "material": "minecraft:cut_sandstone",
+      "branch": "original",
+      "chart_cell": [
+        "mask-2",
+        2,
+        0
+      ],
+      "source_samples": 144,
+      "reference_face_samples": 0,
+      "block_other_face_samples": 0,
+      "same_block_samples": 0,
+      "other_block_samples": 144,
+      "unlabeled_samples": 0,
+      "witness_same_block": false,
+      "source_first": {
+        "closed": "minecraft:sandstone",
+        "closed_guard": "minecraft:sandstone",
+        "open": "minecraft:daylight_detector"
+      },
+      "oracle_first": {
+        "closed": "minecraft:polished_tuff",
+        "closed_guard": "minecraft:polished_tuff",
+        "open": "minecraft:hopper"
+      },
+      "rotation": 180,
+      "shift": [
+        13070,
+        66,
+        8
+      ]
+    },
+    {
+      "id": "sandstone-courtyard-home-t0-angle-front-noon",
+      "key": "0292da379ecc8b384178d275e28c99187aae9b4f8c83d8f6fc707a9cfb161a60",
+      "family": "sandstone-courtyard",
+      "tier": 0,
+      "shape": "full cubes",
+      "material": "minecraft:smooth_sandstone",
+      "branch": "alternate",
+      "chart_cell": [
+        "mask-2",
+        4,
+        -1
+      ],
+      "source_samples": 144,
+      "reference_face_samples": 0,
+      "block_other_face_samples": 0,
+      "same_block_samples": 0,
+      "other_block_samples": 144,
+      "unlabeled_samples": 0,
+      "witness_same_block": false,
+      "source_first": {
+        "closed": "minecraft:cut_sandstone",
+        "closed_guard": "minecraft:cut_sandstone",
+        "open": "minecraft:chiseled_sandstone"
+      },
+      "oracle_first": {
+        "closed": "minecraft:polished_tuff",
+        "closed_guard": "minecraft:polished_tuff",
+        "open": "minecraft:pointed_dripstone"
+      },
+      "rotation": 180,
+      "shift": [
+        13087,
+        71,
+        29
+      ]
+    },
+    {
+      "id": "sandstone-courtyard-home-t0-review-afternoon",
+      "key": "05837f42a8cfc6749129af1a3f9b98be0c98407cadba5a24e6db21adc9590dae",
+      "family": "sandstone-courtyard",
+      "tier": 0,
+      "shape": "full cubes",
+      "material": "minecraft:stripped_oak_log",
+      "branch": "original",
+      "chart_cell": [
+        "mask-2",
+        0,
+        -1
+      ],
+      "source_samples": 144,
+      "reference_face_samples": 144,
+      "block_other_face_samples": 0,
+      "same_block_samples": 144,
+      "other_block_samples": 0,
+      "unlabeled_samples": 0,
+      "witness_same_block": true,
+      "source_first": {
+        "closed": "minecraft:oak_fence",
+        "closed_guard": "minecraft:terracotta",
+        "open": "minecraft:oak_log"
+      },
+      "oracle_first": {
+        "closed": "minecraft:oak_fence",
+        "closed_guard": "minecraft:terracotta",
+        "open": "minecraft:oak_log"
+      },
+      "rotation": 90,
+      "shift": [
+        13078,
+        70,
+        38
+      ]
+    },
+    {
+      "id": "sandstone-courtyard-home-t1-angle-opposite-noon",
+      "key": "0a5008347356b002541d9b7902b37ee5a9edac582c8420683f67e0b07aba9282",
+      "family": "sandstone-courtyard",
+      "tier": 1,
+      "shape": "slabs",
+      "material": "minecraft:oak_slab",
+      "branch": "original",
+      "chart_cell": [
+        "mask-9",
+        0,
+        1
+      ],
+      "source_samples": 139,
+      "reference_face_samples": 0,
+      "block_other_face_samples": 0,
+      "same_block_samples": 0,
+      "other_block_samples": 139,
+      "unlabeled_samples": 0,
+      "witness_same_block": false,
+      "source_first": {
+        "closed": "minecraft:cut_sandstone",
+        "closed_guard": "minecraft:cut_sandstone",
+        "open": "minecraft:daylight_detector"
+      },
+      "oracle_first": {
+        "closed": "minecraft:oak_fence",
+        "closed_guard": "minecraft:oak_fence",
+        "open": "minecraft:black_bed"
+      },
+      "rotation": 180,
+      "shift": [
+        13454,
+        66,
+        8
+      ]
+    },
+    {
+      "id": "sandstone-courtyard-home-t2-angle-opposite-afternoon",
+      "key": "005135cfefe2c0613e73012af9358e9eec4448ea18f6f1a00d4e5fb991b138fe",
+      "family": "sandstone-courtyard",
+      "tier": 2,
+      "shape": "full cubes",
+      "material": "minecraft:glass",
+      "branch": "original",
+      "chart_cell": [
+        "mask-3",
+        1,
+        1
+      ],
+      "source_samples": 144,
+      "reference_face_samples": 0,
+      "block_other_face_samples": 0,
+      "same_block_samples": 0,
+      "other_block_samples": 144,
+      "unlabeled_samples": 0,
+      "witness_same_block": false,
+      "source_first": {
+        "closed": "minecraft:cut_sandstone",
+        "closed_guard": "minecraft:cut_sandstone",
+        "open": "minecraft:bone_block"
+      },
+      "oracle_first": {
+        "closed": "minecraft:polished_tuff",
+        "closed_guard": "minecraft:polished_tuff",
+        "open": "minecraft:chiseled_stone_bricks"
+      },
+      "rotation": 180,
+      "shift": [
+        13841,
+        65,
+        8
+      ]
+    },
+    {
+      "id": "spruce-stables-t0-angle-opposite-afternoon",
+      "key": "04d60523eae5c7d256b3e7e9f7f5fae498fd91228a2a18545fd741cbe6c5978d",
+      "family": "stables",
+      "tier": 0,
+      "shape": "full cubes",
+      "material": "minecraft:spruce_log",
+      "branch": "alternate",
+      "chart_cell": [
+        "mask-0",
+        -4,
+        0
+      ],
+      "source_samples": 116,
+      "reference_face_samples": 0,
+      "block_other_face_samples": 0,
+      "same_block_samples": 0,
+      "other_block_samples": 116,
+      "unlabeled_samples": 0,
+      "witness_same_block": false,
+      "source_first": {
+        "closed": "minecraft:dark_oak_planks",
+        "closed_guard": "minecraft:dark_oak_planks",
+        "open": "minecraft:cartography_table"
+      },
+      "oracle_first": {
+        "closed": "minecraft:dark_oak_planks",
+        "closed_guard": "minecraft:orange_terracotta",
+        "open": "minecraft:dark_oak_shelf"
+      },
+      "rotation": 90,
+      "shift": [
+        19977,
+        64,
+        9
+      ]
+    },
+    {
+      "id": "spruce-stables-t0-angle-front-afternoon",
+      "key": "004d8024bd0c502ceddc5a1f5179e7e52e51d6743783883e4ebc0da9bf7e24af",
+      "family": "stables",
+      "tier": 0,
+      "shape": "full cubes",
+      "material": "minecraft:spruce_planks",
+      "branch": "alternate",
+      "chart_cell": [
+        "mask-2",
+        0,
+        0
+      ],
+      "source_samples": 144,
+      "reference_face_samples": 0,
+      "block_other_face_samples": 0,
+      "same_block_samples": 0,
+      "other_block_samples": 144,
+      "unlabeled_samples": 0,
+      "witness_same_block": false,
+      "source_first": {
+        "closed": "minecraft:dark_oak_planks",
+        "closed_guard": "minecraft:white_concrete",
+        "open": "minecraft:dark_oak_shelf"
+      },
+      "oracle_first": {
+        "closed": "minecraft:spruce_planks",
+        "closed_guard": "minecraft:spruce_planks",
+        "open": "minecraft:spruce_button"
+      },
+      "rotation": 180,
+      "shift": [
+        19968,
+        65,
+        11
+      ]
+    },
+    {
+      "id": "spruce-stables-t1-angle-opposite-noon",
+      "key": "0022f806a3aea3cb4331781ecb8b8a001d0a7cb6835f246d8b843653726d6d18",
+      "family": "stables",
+      "tier": 1,
+      "shape": "full cubes",
+      "material": "minecraft:dark_oak_planks",
+      "branch": "original",
+      "chart_cell": [
+        "mask-3",
+        -10,
+        0
+      ],
+      "source_samples": 135,
+      "reference_face_samples": 0,
+      "block_other_face_samples": 0,
+      "same_block_samples": 0,
+      "other_block_samples": 135,
+      "unlabeled_samples": 0,
+      "witness_same_block": false,
+      "source_first": {
+        "closed": "minecraft:dark_oak_planks",
+        "closed_guard": "minecraft:dark_oak_planks",
+        "open": "minecraft:dark_oak_shelf"
+      },
+      "oracle_first": {
+        "closed": "minecraft:dark_oak_planks",
+        "closed_guard": "minecraft:dark_oak_planks",
+        "open": "minecraft:spruce_log"
+      },
+      "rotation": 90,
+      "shift": [
+        20361,
+        64,
+        9
+      ]
+    },
+    {
+      "id": "spruce-stables-t1-review-noon",
+      "key": "2a47ce0af51e03bf136eee54da613df0d92585823bc506fcf1945dc765d1194f",
+      "family": "stables",
+      "tier": 1,
+      "shape": "fences and gates",
+      "material": "minecraft:spruce_fence_gate",
+      "branch": "original",
+      "chart_cell": [
+        "mask-0",
+        -5,
+        0
+      ],
+      "source_samples": 132,
+      "reference_face_samples": 0,
+      "block_other_face_samples": 0,
+      "same_block_samples": 0,
+      "other_block_samples": 132,
+      "unlabeled_samples": 0,
+      "witness_same_block": false,
+      "source_first": {
+        "closed": "minecraft:spruce_door",
+        "closed_guard": "minecraft:spruce_door",
+        "open": "minecraft:brown_terracotta"
+      },
+      "oracle_first": {
+        "closed": "minecraft:spruce_planks",
+        "closed_guard": "minecraft:spruce_planks",
+        "open": "minecraft:spruce_button"
+      },
+      "rotation": 180,
+      "shift": [
+        20349,
+        64,
+        13
+      ]
+    },
+    {
+      "id": "spruce-stables-t2-angle-opposite-afternoon",
+      "key": "0251c8255768821e4e248a0bc3b37256224e150176d5715270667f7d2062e139",
+      "family": "stables",
+      "tier": 2,
+      "shape": "fences and gates",
+      "material": "minecraft:spruce_fence",
+      "branch": "original",
+      "chart_cell": [
+        "mask-7",
+        0,
+        0
+      ],
+      "source_samples": 144,
+      "reference_face_samples": 0,
+      "block_other_face_samples": 0,
+      "same_block_samples": 0,
+      "other_block_samples": 144,
+      "unlabeled_samples": 0,
+      "witness_same_block": false,
+      "source_first": {
+        "closed": "minecraft:dark_oak_planks",
+        "closed_guard": "minecraft:white_concrete",
+        "open": "minecraft:spruce_log"
+      },
+      "oracle_first": {
+        "closed": "minecraft:spruce_planks",
+        "closed_guard": "minecraft:spruce_planks",
+        "open": "minecraft:spruce_button"
+      },
+      "rotation": 90,
+      "shift": [
+        20744,
+        64,
+        9
+      ]
+    }
+  ]
+}

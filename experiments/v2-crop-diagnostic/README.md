@@ -63,7 +63,22 @@ A metadata check resolved the exact reference-face sprite for all 94 stair and f
 
 In 46 of 74 broad guarded fence/gate cases the named block could use the same sprite as the observed face. Birch buttons proposed for birch fences are one example. The saved rankings identify the winning block ID. The sprite that supplied its winning score remains unknown. Sprite compatibility leaves shape and state unresolved. The broad guarded stair errors show that this distinction does not account for every shape's result. [Per-observation sprite and candidate audit](sprite-compatibility.json)
 
-On 26 selected coordinates where the archived hybrid had a source chart, the reference crop raised first choices from two to four in closed and from one to nine in broad. The guard gave two to five and one to ten. I reproduced the saved crop corners for all 26 charts and traced their 3,582 sample slots through the native first-hit raster to block IDs. Every slot belonged to another labeled block. Zero sampled the selected face or any other face of the intended block. The chart's evidence point also belonged to another block in every case. These are comparisons on the same registered coordinates with different photographed content. This sample contains zero same-block or same-face source pairs for a controlled material-ranking comparison. [Ownership audit counts and digest](summary.json)
+Under the original translation inherited from the unfiltered multiplier, 26 selected coordinates had a source chart. The reference crop raised first choices from two to four in closed and from one to nine in broad. The guard gave two to five and one to ten. The ownership audit reproduced the saved chart corners and traced all 3,582 sample slots to other labeled blocks. The chart's evidence point also belonged to another block in every case. This historical pairing compared different photographed content at the same registered coordinates. [Ownership audit counts and digest](summary.json)
+
+### Source pairing with upright quarter-turns
+
+Re-pairing by the independent upright alignment of the emitted hybrid put 214 of the same 540 targets at an emitted XYZ. Twenty-three had a saved source chart. Seven of the 23 were also present in the historical pairing, 16 were added and 19 historical pairs dropped out. Both comparisons use coordinate membership to join the charts. This sensitivity changes the alignment only and keeps the 540 reference face observations and their rankings fixed.
+
+| Construction tier | Frozen faces | Correct emitted XYZ | Source charts at correct XYZ | Charts with any sample on the intended block | Charts with at least 75% on the selected face |
+|---|---:|---:|---:|---:|---:|
+| Full-cube construction | 180 | 82 | 12 | 2 | 1 |
+| Structural detail | 180 | 68 | 8 | 1 | 1 |
+| Decorative detail | 180 | 64 | 3 | 1 | 1 |
+| All tiers | 540 | 214 | 23 | 4 | 3 |
+
+Of 3,216 accepted source sample slots in these 23 charts, 388 landed on the selected face, 12 on another face of the intended block and 2,816 on other labeled blocks. Two of the 23 source evidence points belonged to the intended block. Three charts met the 75% cutoff for both the intended block and the selected face, one per tier.
+
+Using the already saved block IDs on all 23 pairs, the source and reference crops gave three and five first choices for closed, four and six for closed with the guard, and one and three for broad. In the three pairs with at least 75% selected-face ownership, source and reference tied at one for closed, two for closed with the guard and zero for broad. Those three controlled comparisons offer little evidence about material ranking transfer. The archived hybrid has no broad guarded policy, so it has no saved source ID for that arm. [Per-pair quarter-turn alignment, ownership and saved IDs](upright-source-pairing.json)
 
 **Decision.** Keep the broad grayscale policy as a diagnostic candidate for verified crops. Keep the existing experimental reconstruction decision. Even with supplied geometry and ownership, the best matcher named 152 of 540 targets and found 252 within five. Correct ownership and extent remain upstream dependencies. Catalog access and reliable ranking on supported crops are separate open problems. This run measures no placement, extra-block, state or orientation improvement.
 
@@ -92,3 +107,11 @@ $client = 'C:/Users/jerem/.gradle/caches/neoformruntime/artifacts/minecraft_26.3
 ```
 
 The verified CPU run took 27.0 seconds, including 14.7 seconds to inventory and freeze. It lives at `C:/code/minecraft/unrenderer/runs/v2-diagnostics/20261202/crops/verified`. The parent folder retains a preliminary inventory that excluded otherwise usable opaque weighted rotations. I corrected that fixed geometry equivalence before reading recognition results. The eligibility thresholds and sampling policy stayed the same. [Compact replay receipt](summary.json)
+
+The upright re-pair uses the saved rankings and emitted builds. It reprojects saved chart cells, counts first-hit owners and reads the saved first-choice IDs. It does not run the matcher or any model.
+
+```powershell
+$crops = 'C:/code/minecraft/unrenderer/runs/v2-diagnostics/20261202/crops/verified'
+$alignment = 'C:/code/minecraft/unrenderer/runs/v2-diagnostics/20261202/geometry/yaw-pipeline/scores.json'
+& $python -B experiments/v2-crop-diagnostic/pair_upright.py --root $data --hybrid $hybrid --crops $crops --alignment $alignment --out <fresh-json>
+```
