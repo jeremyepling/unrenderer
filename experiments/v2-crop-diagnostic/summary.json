@@ -495,5 +495,22 @@
         "both_correct": 23
       }
     }
+  },
+  "source_ownership_audit": {
+    "matched_by": "registered XYZ, no reference face or normal",
+    "source_charts": 26,
+    "by_chart_branch": {
+      "original": 22,
+      "alternate": 4
+    },
+    "sample_slots": 3582,
+    "on_selected_face": 0,
+    "on_another_face_of_intended_block": 0,
+    "on_another_labeled_block": 3582,
+    "on_unlabeled_pixels": 0,
+    "source_witnesses_on_intended_block": 0,
+    "source_charts_with_any_intended_block_samples": 0,
+    "source_corners_exact": 26,
+    "raw_audit_sha256": "e56776c6735f0954789ecc8a901ae279cb4308bde63e6cb25ae97fb1f8f01baf"
   }
 }
