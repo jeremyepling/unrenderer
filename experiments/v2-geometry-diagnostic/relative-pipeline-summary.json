@@ -1,0 +1,836 @@
+{
+  "validation_sha256": "6487bd819bb9705133a01846f69f33dbb6262fcc89665f8e88044a2086349f1a",
+  "hybrid_source_sha256": "8bc1c1f9f1f5888bcc88442aeb3777bb432536e1e016754606be5a1a2551fc43",
+  "historical_scores_sha256": "1fb65caeab3f9b73be2d82f63eba0f4aafcd3a6ae54f88bd9bff3d103e22f36c",
+  "headings_scores_sha256": "842ab3e67aaa77e0df1e15f6e39a1bbc5799af1f12072c4a366bd835995118dd",
+  "scorer_sha256": "4b988eaa29f843449ec943e7f79fb11b1a9d8f4edcb8eb8f6f4b9173264d44e1",
+  "device": "cpu",
+  "policy": "Select an upright quarter-turn and integer translation by maximum coordinate overlap on each method's emitted build. Ties prefer 0, +90, -90, then 180 degrees and the original lexicographic translation tie rule. One alignment serves all three identical hybrid rosters.",
+  "rotations": [
+    0,
+    90,
+    -90,
+    180
+  ],
+  "images": 108,
+  "families": 6,
+  "verified_hybrid_build_files": 324,
+  "summary": {
+    "All tiers": {
+      "old-rgb": {
+        "translation": {
+          "correct": 14078,
+          "missing": 45790,
+          "extras": 89912,
+          "correct_id": 532,
+          "own": 62,
+          "own_id": 8,
+          "placement_f1": 0.17183170794224267,
+          "typed_f1": 0.006493427235777319,
+          "visible": 59868,
+          "output": 103990,
+          "rotation_counts": {
+            "0": 108
+          }
+        },
+        "yaw": {
+          "correct": 18138,
+          "missing": 41730,
+          "extras": 85852,
+          "correct_id": 668,
+          "own": 302,
+          "own_id": 21,
+          "placement_f1": 0.2213868105310696,
+          "typed_f1": 0.008153401115600093,
+          "visible": 59868,
+          "output": 103990,
+          "rotation_counts": {
+            "180": 92,
+            "-90": 16
+          }
+        }
+      },
+      "v2-native": {
+        "translation": {
+          "correct": 24164,
+          "missing": 35704,
+          "extras": 65160,
+          "correct_id": 7025,
+          "own": 405,
+          "own_id": 143,
+          "placement_f1": 0.32393157810070244,
+          "typed_f1": 0.09417395034586305,
+          "visible": 59868,
+          "output": 89324,
+          "rotation_counts": {
+            "0": 108
+          }
+        },
+        "yaw": {
+          "correct": 24205,
+          "missing": 35663,
+          "extras": 65119,
+          "correct_id": 7091,
+          "own": 397,
+          "own_id": 142,
+          "placement_f1": 0.32448120542656445,
+          "typed_f1": 0.0950587162850555,
+          "visible": 59868,
+          "output": 89324,
+          "rotation_counts": {
+            "0": 102,
+            "-90": 3,
+            "90": 3
+          }
+        }
+      },
+      "extra-faces": {
+        "translation": {
+          "correct": 14920,
+          "missing": 44948,
+          "extras": 114356,
+          "correct_id": 1118,
+          "own": 54,
+          "own_id": 11,
+          "placement_f1": 0.15776339720001692,
+          "typed_f1": 0.011821680835765343,
+          "visible": 59868,
+          "output": 129276,
+          "rotation_counts": {
+            "0": 108
+          }
+        },
+        "yaw": {
+          "correct": 22573,
+          "missing": 37295,
+          "extras": 106703,
+          "correct_id": 3465,
+          "own": 2553,
+          "own_id": 625,
+          "placement_f1": 0.2386858689675591,
+          "typed_f1": 0.03663875142748382,
+          "visible": 59868,
+          "output": 129276,
+          "rotation_counts": {
+            "180": 94,
+            "90": 14
+          }
+        },
+        "historical_parent": {
+          "correct": 14706,
+          "missing": 45162,
+          "extras": 114570,
+          "correct_id": 1022,
+          "own": 58,
+          "own_id": 5,
+          "placement_f1": 0.15550057099352874,
+          "typed_f1": 0.01080658122911644,
+          "visible": 59868,
+          "output": 129276
+        }
+      },
+      "extra-faces-gray-guard": {
+        "translation": {
+          "correct": 14920,
+          "missing": 44948,
+          "extras": 114356,
+          "correct_id": 1104,
+          "own": 54,
+          "own_id": 13,
+          "placement_f1": 0.15776339720001692,
+          "typed_f1": 0.011673645476462378,
+          "visible": 59868,
+          "output": 129276,
+          "rotation_counts": {
+            "0": 108
+          }
+        },
+        "yaw": {
+          "correct": 22573,
+          "missing": 37295,
+          "extras": 106703,
+          "correct_id": 3494,
+          "own": 2553,
+          "own_id": 640,
+          "placement_f1": 0.2386858689675591,
+          "typed_f1": 0.03694539610032568,
+          "visible": 59868,
+          "output": 129276,
+          "rotation_counts": {
+            "180": 94,
+            "90": 14
+          }
+        },
+        "historical_parent": {
+          "correct": 14706,
+          "missing": 45162,
+          "extras": 114570,
+          "correct_id": 1016,
+          "own": 58,
+          "own_id": 6,
+          "placement_f1": 0.15550057099352874,
+          "typed_f1": 0.010743137503700885,
+          "visible": 59868,
+          "output": 129276
+        }
+      },
+      "same-crop-broad-atlas": {
+        "translation": {
+          "correct": 14920,
+          "missing": 44948,
+          "extras": 114356,
+          "correct_id": 312,
+          "own": 54,
+          "own_id": 1,
+          "placement_f1": 0.15776339720001692,
+          "typed_f1": 0.003299073721608933,
+          "visible": 59868,
+          "output": 129276,
+          "rotation_counts": {
+            "0": 108
+          }
+        },
+        "yaw": {
+          "correct": 22573,
+          "missing": 37295,
+          "extras": 106703,
+          "correct_id": 818,
+          "own": 2553,
+          "own_id": 102,
+          "placement_f1": 0.2386858689675591,
+          "typed_f1": 0.008649494564987523,
+          "visible": 59868,
+          "output": 129276,
+          "rotation_counts": {
+            "180": 94,
+            "90": 14
+          }
+        },
+        "historical_parent": {
+          "correct": 14706,
+          "missing": 45162,
+          "extras": 114570,
+          "correct_id": 273,
+          "own": 58,
+          "own_id": 1,
+          "placement_f1": 0.15550057099352874,
+          "typed_f1": 0.0028866895064078163,
+          "visible": 59868,
+          "output": 129276
+        }
+      }
+    },
+    "Full-cube construction": {
+      "old-rgb": {
+        "translation": {
+          "correct": 4398,
+          "missing": 14700,
+          "extras": 29703,
+          "correct_id": 219,
+          "own": 21,
+          "own_id": 4,
+          "placement_f1": 0.16534145378672532,
+          "typed_f1": 0.008233237466869677,
+          "visible": 19098,
+          "output": 34101,
+          "rotation_counts": {
+            "0": 36
+          }
+        },
+        "yaw": {
+          "correct": 5619,
+          "missing": 13479,
+          "extras": 28482,
+          "correct_id": 240,
+          "own": 85,
+          "own_id": 4,
+          "placement_f1": 0.21124457226639598,
+          "typed_f1": 0.009022725991090058,
+          "visible": 19098,
+          "output": 34101,
+          "rotation_counts": {
+            "180": 32,
+            "-90": 4
+          }
+        }
+      },
+      "v2-native": {
+        "translation": {
+          "correct": 7502,
+          "missing": 11596,
+          "extras": 21596,
+          "correct_id": 2375,
+          "own": 131,
+          "own_id": 46,
+          "placement_f1": 0.3113121420864802,
+          "typed_f1": 0.09855589675491742,
+          "visible": 19098,
+          "output": 29098,
+          "rotation_counts": {
+            "0": 36
+          }
+        },
+        "yaw": {
+          "correct": 7539,
+          "missing": 11559,
+          "extras": 21559,
+          "correct_id": 2440,
+          "own": 125,
+          "own_id": 43,
+          "placement_f1": 0.3128475392148726,
+          "typed_f1": 0.10125321603452568,
+          "visible": 19098,
+          "output": 29098,
+          "rotation_counts": {
+            "0": 32,
+            "-90": 3,
+            "90": 1
+          }
+        }
+      },
+      "extra-faces": {
+        "translation": {
+          "correct": 4742,
+          "missing": 14356,
+          "extras": 36859,
+          "correct_id": 345,
+          "own": 10,
+          "own_id": 1,
+          "placement_f1": 0.15624639615150168,
+          "typed_f1": 0.011367567834725449,
+          "visible": 19098,
+          "output": 41601,
+          "rotation_counts": {
+            "0": 36
+          }
+        },
+        "yaw": {
+          "correct": 7178,
+          "missing": 11920,
+          "extras": 34423,
+          "correct_id": 1207,
+          "own": 866,
+          "own_id": 251,
+          "placement_f1": 0.23651130990625877,
+          "typed_f1": 0.03977001268554672,
+          "visible": 19098,
+          "output": 41601,
+          "rotation_counts": {
+            "180": 30,
+            "90": 6
+          }
+        },
+        "historical_parent": {
+          "correct": 4716,
+          "missing": 14382,
+          "extras": 36885,
+          "correct_id": 351,
+          "own": 13,
+          "own_id": 1,
+          "placement_f1": 0.15538970987989917,
+          "typed_f1": 0.011565264666633717,
+          "visible": 19098,
+          "output": 41601
+        }
+      },
+      "extra-faces-gray-guard": {
+        "translation": {
+          "correct": 4742,
+          "missing": 14356,
+          "extras": 36859,
+          "correct_id": 338,
+          "own": 10,
+          "own_id": 2,
+          "placement_f1": 0.15624639615150168,
+          "typed_f1": 0.01113692153083247,
+          "visible": 19098,
+          "output": 41601,
+          "rotation_counts": {
+            "0": 36
+          }
+        },
+        "yaw": {
+          "correct": 7178,
+          "missing": 11920,
+          "extras": 34423,
+          "correct_id": 1239,
+          "own": 866,
+          "own_id": 260,
+          "placement_f1": 0.23651130990625877,
+          "typed_f1": 0.04082439578905748,
+          "visible": 19098,
+          "output": 41601,
+          "rotation_counts": {
+            "180": 30,
+            "90": 6
+          }
+        },
+        "historical_parent": {
+          "correct": 4716,
+          "missing": 14382,
+          "extras": 36885,
+          "correct_id": 347,
+          "own": 13,
+          "own_id": 1,
+          "placement_f1": 0.15538970987989917,
+          "typed_f1": 0.011433466778694872,
+          "visible": 19098,
+          "output": 41601
+        }
+      },
+      "same-crop-broad-atlas": {
+        "translation": {
+          "correct": 4742,
+          "missing": 14356,
+          "extras": 36859,
+          "correct_id": 92,
+          "own": 10,
+          "own_id": 0,
+          "placement_f1": 0.15624639615150168,
+          "typed_f1": 0.003031351422593453,
+          "visible": 19098,
+          "output": 41601,
+          "rotation_counts": {
+            "0": 36
+          }
+        },
+        "yaw": {
+          "correct": 7178,
+          "missing": 11920,
+          "extras": 34423,
+          "correct_id": 266,
+          "own": 866,
+          "own_id": 30,
+          "placement_f1": 0.23651130990625877,
+          "typed_f1": 0.008764559547933244,
+          "visible": 19098,
+          "output": 41601,
+          "rotation_counts": {
+            "180": 30,
+            "90": 6
+          }
+        },
+        "historical_parent": {
+          "correct": 4716,
+          "missing": 14382,
+          "extras": 36885,
+          "correct_id": 96,
+          "own": 13,
+          "own_id": 0,
+          "placement_f1": 0.15538970987989917,
+          "typed_f1": 0.0031631493105322987,
+          "visible": 19098,
+          "output": 41601
+        }
+      }
+    },
+    "Structural detail": {
+      "old-rgb": {
+        "translation": {
+          "correct": 4749,
+          "missing": 15523,
+          "extras": 29773,
+          "correct_id": 160,
+          "own": 23,
+          "own_id": 2,
+          "placement_f1": 0.17334014673139395,
+          "typed_f1": 0.005840055480527065,
+          "visible": 20272,
+          "output": 34522,
+          "rotation_counts": {
+            "0": 36
+          }
+        },
+        "yaw": {
+          "correct": 6154,
+          "missing": 14118,
+          "extras": 28368,
+          "correct_id": 242,
+          "own": 119,
+          "own_id": 13,
+          "placement_f1": 0.22462313391977223,
+          "typed_f1": 0.008833083914297185,
+          "visible": 20272,
+          "output": 34522,
+          "rotation_counts": {
+            "180": 30,
+            "-90": 6
+          }
+        }
+      },
+      "v2-native": {
+        "translation": {
+          "correct": 8172,
+          "missing": 12100,
+          "extras": 21275,
+          "correct_id": 2376,
+          "own": 133,
+          "own_id": 52,
+          "placement_f1": 0.3287274482592168,
+          "typed_f1": 0.09557714354673263,
+          "visible": 20272,
+          "output": 29447,
+          "rotation_counts": {
+            "0": 36
+          }
+        },
+        "yaw": {
+          "correct": 8174,
+          "missing": 12098,
+          "extras": 21273,
+          "correct_id": 2374,
+          "own": 134,
+          "own_id": 53,
+          "placement_f1": 0.3288079004002494,
+          "typed_f1": 0.09549669140570004,
+          "visible": 20272,
+          "output": 29447,
+          "rotation_counts": {
+            "0": 35,
+            "90": 1
+          }
+        }
+      },
+      "extra-faces": {
+        "translation": {
+          "correct": 5060,
+          "missing": 15212,
+          "extras": 38199,
+          "correct_id": 364,
+          "own": 19,
+          "own_id": 1,
+          "placement_f1": 0.1592923139884466,
+          "typed_f1": 0.011458972784939635,
+          "visible": 20272,
+          "output": 43259,
+          "rotation_counts": {
+            "0": 36
+          }
+        },
+        "yaw": {
+          "correct": 7638,
+          "missing": 12634,
+          "extras": 35621,
+          "correct_id": 1093,
+          "own": 923,
+          "own_id": 216,
+          "placement_f1": 0.24044954431694762,
+          "typed_f1": 0.03440839904928303,
+          "visible": 20272,
+          "output": 43259,
+          "rotation_counts": {
+            "180": 32,
+            "90": 4
+          }
+        },
+        "historical_parent": {
+          "correct": 4944,
+          "missing": 15328,
+          "extras": 38315,
+          "correct_id": 263,
+          "own": 20,
+          "own_id": 1,
+          "placement_f1": 0.15564055343060867,
+          "typed_f1": 0.008279422644063528,
+          "visible": 20272,
+          "output": 43259
+        }
+      },
+      "extra-faces-gray-guard": {
+        "translation": {
+          "correct": 5060,
+          "missing": 15212,
+          "extras": 38199,
+          "correct_id": 367,
+          "own": 19,
+          "own_id": 2,
+          "placement_f1": 0.1592923139884466,
+          "typed_f1": 0.011553414868331995,
+          "visible": 20272,
+          "output": 43259,
+          "rotation_counts": {
+            "0": 36
+          }
+        },
+        "yaw": {
+          "correct": 7638,
+          "missing": 12634,
+          "extras": 35621,
+          "correct_id": 1120,
+          "own": 923,
+          "own_id": 235,
+          "placement_f1": 0.24044954431694762,
+          "typed_f1": 0.035258377799814264,
+          "visible": 20272,
+          "output": 43259,
+          "rotation_counts": {
+            "180": 32,
+            "90": 4
+          }
+        },
+        "historical_parent": {
+          "correct": 4944,
+          "missing": 15328,
+          "extras": 38315,
+          "correct_id": 270,
+          "own": 20,
+          "own_id": 2,
+          "placement_f1": 0.15564055343060867,
+          "typed_f1": 0.008499787505312367,
+          "visible": 20272,
+          "output": 43259
+        }
+      },
+      "same-crop-broad-atlas": {
+        "translation": {
+          "correct": 5060,
+          "missing": 15212,
+          "extras": 38199,
+          "correct_id": 98,
+          "own": 19,
+          "own_id": 1,
+          "placement_f1": 0.1592923139884466,
+          "typed_f1": 0.0030851080574837483,
+          "visible": 20272,
+          "output": 43259,
+          "rotation_counts": {
+            "0": 36
+          }
+        },
+        "yaw": {
+          "correct": 7638,
+          "missing": 12634,
+          "extras": 35621,
+          "correct_id": 254,
+          "own": 923,
+          "own_id": 43,
+          "placement_f1": 0.24044954431694762,
+          "typed_f1": 0.007996096393886449,
+          "visible": 20272,
+          "output": 43259,
+          "rotation_counts": {
+            "180": 32,
+            "90": 4
+          }
+        },
+        "historical_parent": {
+          "correct": 4944,
+          "missing": 15328,
+          "extras": 38315,
+          "correct_id": 49,
+          "own": 20,
+          "own_id": 1,
+          "placement_f1": 0.15564055343060867,
+          "typed_f1": 0.0015425540287418741,
+          "visible": 20272,
+          "output": 43259
+        }
+      }
+    },
+    "Decorative detail": {
+      "old-rgb": {
+        "translation": {
+          "correct": 4931,
+          "missing": 15567,
+          "extras": 30436,
+          "correct_id": 153,
+          "own": 18,
+          "own_id": 2,
+          "placement_f1": 0.17653271278976104,
+          "typed_f1": 0.005477490378591247,
+          "visible": 20498,
+          "output": 35367,
+          "rotation_counts": {
+            "0": 36
+          }
+        },
+        "yaw": {
+          "correct": 6365,
+          "missing": 14133,
+          "extras": 29002,
+          "correct_id": 186,
+          "own": 98,
+          "own_id": 4,
+          "placement_f1": 0.22787075986753783,
+          "typed_f1": 0.006658909872012888,
+          "visible": 20498,
+          "output": 35367,
+          "rotation_counts": {
+            "180": 30,
+            "-90": 6
+          }
+        }
+      },
+      "v2-native": {
+        "translation": {
+          "correct": 8490,
+          "missing": 12008,
+          "extras": 22289,
+          "correct_id": 2274,
+          "own": 141,
+          "own_id": 45,
+          "placement_f1": 0.3311426175478285,
+          "typed_f1": 0.08869473643153851,
+          "visible": 20498,
+          "output": 30779,
+          "rotation_counts": {
+            "0": 36
+          }
+        },
+        "yaw": {
+          "correct": 8492,
+          "missing": 12006,
+          "extras": 22287,
+          "correct_id": 2277,
+          "own": 138,
+          "own_id": 46,
+          "placement_f1": 0.3312206252315853,
+          "typed_f1": 0.08881174795717378,
+          "visible": 20498,
+          "output": 30779,
+          "rotation_counts": {
+            "0": 35,
+            "90": 1
+          }
+        }
+      },
+      "extra-faces": {
+        "translation": {
+          "correct": 5118,
+          "missing": 15380,
+          "extras": 39298,
+          "correct_id": 409,
+          "own": 25,
+          "own_id": 9,
+          "placement_f1": 0.15768555319345595,
+          "typed_f1": 0.012601287857781064,
+          "visible": 20498,
+          "output": 44416,
+          "rotation_counts": {
+            "0": 36
+          }
+        },
+        "yaw": {
+          "correct": 7757,
+          "missing": 12741,
+          "extras": 36659,
+          "correct_id": 1165,
+          "own": 764,
+          "own_id": 158,
+          "placement_f1": 0.238993129371168,
+          "typed_f1": 0.035893643898080536,
+          "visible": 20498,
+          "output": 44416,
+          "rotation_counts": {
+            "180": 32,
+            "90": 4
+          }
+        },
+        "historical_parent": {
+          "correct": 5046,
+          "missing": 15452,
+          "extras": 39370,
+          "correct_id": 408,
+          "own": 25,
+          "own_id": 3,
+          "placement_f1": 0.1554672335705703,
+          "typed_f1": 0.012570477863018764,
+          "visible": 20498,
+          "output": 44416
+        }
+      },
+      "extra-faces-gray-guard": {
+        "translation": {
+          "correct": 5118,
+          "missing": 15380,
+          "extras": 39298,
+          "correct_id": 399,
+          "own": 25,
+          "own_id": 9,
+          "placement_f1": 0.15768555319345595,
+          "typed_f1": 0.012293187910158055,
+          "visible": 20498,
+          "output": 44416,
+          "rotation_counts": {
+            "0": 36
+          }
+        },
+        "yaw": {
+          "correct": 7757,
+          "missing": 12741,
+          "extras": 36659,
+          "correct_id": 1135,
+          "own": 764,
+          "own_id": 145,
+          "placement_f1": 0.238993129371168,
+          "typed_f1": 0.03496934405521151,
+          "visible": 20498,
+          "output": 44416,
+          "rotation_counts": {
+            "180": 32,
+            "90": 4
+          }
+        },
+        "historical_parent": {
+          "correct": 5046,
+          "missing": 15452,
+          "extras": 39370,
+          "correct_id": 399,
+          "own": 25,
+          "own_id": 3,
+          "placement_f1": 0.1554672335705703,
+          "typed_f1": 0.012293187910158055,
+          "visible": 20498,
+          "output": 44416
+        }
+      },
+      "same-crop-broad-atlas": {
+        "translation": {
+          "correct": 5118,
+          "missing": 15380,
+          "extras": 39298,
+          "correct_id": 122,
+          "own": 25,
+          "own_id": 0,
+          "placement_f1": 0.15768555319345595,
+          "typed_f1": 0.0037588193610007085,
+          "visible": 20498,
+          "output": 44416,
+          "rotation_counts": {
+            "0": 36
+          }
+        },
+        "yaw": {
+          "correct": 7757,
+          "missing": 12741,
+          "extras": 36659,
+          "correct_id": 298,
+          "own": 764,
+          "own_id": 29,
+          "placement_f1": 0.238993129371168,
+          "typed_f1": 0.009181378439165666,
+          "visible": 20498,
+          "output": 44416,
+          "rotation_counts": {
+            "180": 32,
+            "90": 4
+          }
+        },
+        "historical_parent": {
+          "correct": 5046,
+          "missing": 15452,
+          "extras": 39370,
+          "correct_id": 128,
+          "own": 25,
+          "own_id": 0,
+          "placement_f1": 0.1554672335705703,
+          "typed_f1": 0.003943679329574514,
+          "visible": 20498,
+          "output": 44416
+        }
+      }
+    }
+  },
+  "seconds": 13.620304799987935,
+  "per_image_scores_sha256": "647878c4c49e9986a47a91aea60833bb5c348a3a4694a4279572c5bf5a690415"
+}

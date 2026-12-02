@@ -56,10 +56,19 @@ The private directories hold per-frame receipts and decoded parent, filtered and
 
 ## Upright alignment sensitivity
 
-The additional scorer uses the saved all-image builds on the CPU. It adds four possible upright headings to the existing reference alignment and reproduces each translation-only row before reporting the alternate alignment. It performs no inference or decoding and does not change the source geometry or the primary scores.
+The additional scorer uses the saved all-image geometry and both saved RGB controls on the CPU. It adds four possible upright headings to the existing reference alignment and reproduces each translation-only row before reporting the alternate alignment. It performs no inference or decoding and leaves the primary scores intact.
 
 ~~~powershell
-& $torch ./experiments/v2-geometry-diagnostic/yaw.py --root $data --validation datasets/realistic-v2/validation.json --geometry "$out/all-cuda" --out "$out/yaw-full"
+$rgb = 'C:/code/minecraft/unrenderer/runs/realistic-v2-pilot/20261201/matched-validation-v2'
+& $torch ./experiments/v2-geometry-diagnostic/yaw.py --root $data --validation datasets/realistic-v2/validation.json --geometry "$out/all-cuda" --rgb $rgb --out "$out/yaw-with-rgb"
 ~~~
 
-The [full heading sensitivity result](YAW_FULL.md) reports all three tiers. The private yaw-full/scores.json receipt retains all four candidate shifts and their scores for each saved build.
+The [full heading sensitivity result](YAW_FULL.md) reports all three tiers. The private yaw-with-rgb/scores.json receipt retains all four candidate shifts and their scores for each saved build.
+
+The complete-pipeline comparison aligns each emitted build instead of using the hybrid's unfiltered parent. The three saved hybrid material arms share one emitted-roster alignment because their coordinates and winning samples match. The scorer reuses the direct-RGB decoded alignments from the preceding command.
+
+~~~powershell
+& $torch ./experiments/v2-geometry-diagnostic/relative_pipeline.py --root $data --validation datasets/realistic-v2/validation.json --hybrid $cached --yaw "$out/yaw-with-rgb" --out "$out/yaw-pipeline"
+~~~
+
+See the [complete-pipeline comparison](YAW_PIPELINE.md). For each image, the private yaw-pipeline/scores.json receipt records the shared hybrid rotation and translation under the extra-faces arm's yaw record.
