@@ -1,42 +1,42 @@
 {
   "scope": "This is a curated map of current research and relevant completed controls. It is not a claim that every historical experiment has been reviewed. Each experiment records execution separately from adoption.",
-  "production_note": "The current round changes experiment and reporting branches only. No production predictor, default, or released checkpoint has been replaced. Saved model inference, atlas matching and diagnostics are not new training.",
+  "production_note": "No production predictor or released model changed. V2 RGB remains a component control; the later camera/texture hybrid was actually rerun on V2 and did not earn promotion.",
   "tracks": [
     {
       "id": "geometry",
       "name": "Camera and geometry",
       "question": "Where are surfaces, grids, depths and local block boundaries?",
-      "current": "Exact-face and 29-candidate extent diagnostics completed; no source crop repair adopted."
+      "current": "Latest hybrid replay completed on realistic V2. Photographed placement is weak; isolate camera/depth versus block correspondence before further tuning."
     },
     {
       "id": "placement",
       "name": "Block placement and assembly",
       "question": "Which visible faces belong to one block, and where should each block go without extras?",
-      "current": "Cached geometry helps rank some additions, but fixed quotas force unsupported crops. Test abstention and opportunity selection next."
+      "current": "V2 hybrid emits 114,570 extras versus 65,160 for the V2 RGB control. Independent alignment does not remove the gap."
     },
     {
       "id": "materials",
       "name": "Material and atlas matching",
       "question": "Which block IDs and face textures explain the observed pixels?",
-      "current": "Reference-cropped upright logs improve18 to24/31 with two faces; source extraction remains unresolved."
+      "current": "V2 extra-face / grayscale / broad-atlas photographed exact IDs: 5 / 6 / 1 at fixed positions. No challenger promoted."
     },
     {
       "id": "shape",
       "name": "Shape and observable states",
       "question": "Is it a cube, slab, stair or another shape, and which visible orientation/state fits?",
-      "current": "Mixed source-only hard/soft gates tied and excluded true candidates; do not adopt this recipe."
+      "current": "All V2 photographed exact-ID hits are full cubes; zero among 3,936 partial-shape targets. States unmeasured."
     },
     {
       "id": "learning",
       "name": "Model training and representation",
       "question": "What should learned models predict, and can training improve those outputs?",
-      "current": "No new optimizer steps or weights this round; use saved model controls."
+      "current": "Realistic V2 native fit completed on CUDA. Stronger RGB-only comparator; no production or hybrid change."
     },
     {
       "id": "evaluation",
       "name": "Dataset, evaluation and review",
       "question": "Does the data cover real builds, and do scores reflect correctly supported reconstruction?",
-      "current": "Overlap and bad-crop choices published; reference pixel audits completed; family-disjoint source replay preserves failures and abstentions."
+      "current": "Realistic V2 is the primary pilot dataset. 396 frames independently audited; report three tiers and actual shape separately."
     }
   ],
   "experiments": [
@@ -312,6 +312,70 @@
         {
           "label": "Audit",
           "url": "review/crop-audit/OVERLAP_README.md"
+        }
+      ]
+    },
+    {
+      "id": "realistic-v2-native-pilot",
+      "title": "Realistic V2 native RGB component control",
+      "tracks": [
+        "learning",
+        "materials",
+        "placement",
+        "shape",
+        "evaluation"
+      ],
+      "status": "completed",
+      "trained_weights": true,
+      "branch": "experiment/realistic-v2-pilot",
+      "decision": "Retain V2 epoch 10 as the RGB-only control: photographed exact IDs 8 to 143; extras 89,912 to 65,160. Not a hybrid or production promotion.",
+      "next": "Compare the latest complete camera/texture approach on the same realistic V2 images.",
+      "evidence": [
+        {
+          "url": "https://unrenderer-training-review.vercel.app/realistic-v2-pilot/",
+          "label": "Tier report"
+        },
+        {
+          "url": "https://github.com/jeremyepling/unrenderer/blob/045f7486663db8982094b343569ed38b4826d715/experiments/realistic-v2-pilot/RUN.md",
+          "label": "Run receipt"
+        }
+      ]
+    },
+    {
+      "id": "realistic-v2-hybrid-transfer",
+      "title": "Latest camera/texture approach on realistic V2",
+      "tracks": [
+        "geometry",
+        "placement",
+        "materials",
+        "shape",
+        "evaluation"
+      ],
+      "status": "completed",
+      "trained_weights": false,
+      "branch": "experiment/realistic-v2-pilot",
+      "decision": "Do not promote on V2. Historical baseline / grayscale / broad own-ID: 5 / 6 / 1. Independently aligned baseline reaches 11; V2 RGB reaches 143.",
+      "next": "Diagnose geometry and image-to-block correspondence with bounded V2 interventions before more material rules; frozen hybrid versus V2-trained RGB is not an architecture-only comparison.",
+      "evidence": [
+        {
+          "label": "Frozen protocol",
+          "url": "https://github.com/jeremyepling/unrenderer/blob/045f7486663db8982094b343569ed38b4826d715/experiments/realistic-v2-pilot/HYBRID_REVIEW.md"
+        },
+        {
+          "label": "Tracking issue",
+          "url": "https://github.com/jeremyepling/unrenderer/issues/3"
+        },
+        {
+          "label": "Matched results",
+          "url": "https://github.com/jeremyepling/unrenderer/blob/045f7486663db8982094b343569ed38b4826d715/experiments/realistic-v2-pilot/HYBRID_RESULTS.md"
+        },
+        {
+          "label": "Alignment sensitivity",
+          "url": "https://github.com/jeremyepling/unrenderer/blob/045f7486663db8982094b343569ed38b4826d715/experiments/realistic-v2-pilot/alignment-sensitivity.md"
+        },
+        {
+          "label": "Visual comparison",
+          "url": "https://unrenderer-training-review.vercel.app/realistic-v2-pilot/#hybrid"
         }
       ]
     }

@@ -16,11 +16,12 @@
     "experiment/product-camera-texture": "9309a7c7ce3d375d033018ff486fc531ea240e8a",
     "experiment/product-neighbor-filter": "24b30ba050fc16e625d7ad338077670763c6093e",
     "experiment/product-pattern-and-openings": "b5fd9f1ffa42aa03e9d8e93c6e1f0431c1bb813f",
+    "experiment/realistic-v2-pilot": "045f7486663db8982094b343569ed38b4826d715",
     "experiment/specialist-evidence": "8aec809124c8cee2049870bbb80abc5881436429",
     "experiment/vote-grouping": "0947d1a7b4880b18df1648f62fca97b0f15b4faf",
     "feature/first-training-report": "743e13c4fae34ee7d0708581867172eb81c48fcc",
     "feature/gpu-training-guidance": "16f5e5a231567ddfee6b3dfadf9b3d4924fa58a0",
-    "feature/guided-image-review": "6012ca3de33c1363d4dbe80aed37bc2ef2529903",
+    "feature/guided-image-review": "1650902fa02fef3a2e79436d7c1964f4f7495b47",
     "feature/local-dataset-review": "388052b9f58971b21100b7a8b71d516119cf10e9",
     "feature/main-training-throughput": "4a1eae27f2170057862a2b0b3bac955f3c7ec0a3",
     "feature/pipeline-setup": "75d32e35ef608d3d5c2d053cd10f5a364299b4e5",
@@ -31,12 +32,22 @@
   "documents": [
     {
       "path": "experiments/STATUS.md",
-      "blob": "1feac7cea5cd3802216a3d244df714c51f08cec1",
-      "commit": "6012ca3de33c1363d4dbe80aed37bc2ef2529903",
+      "blob": "028493b7f230d2c1633c9daf81740dead5dffc8d",
+      "commit": "045f7486663db8982094b343569ed38b4826d715",
+      "branches": [
+        "experiment/realistic-v2-pilot"
+      ],
+      "url": "https://github.com/jeremyepling/unrenderer/blob/045f7486663db8982094b343569ed38b4826d715/experiments/STATUS.md",
+      "status": "discovered-not-reassessed"
+    },
+    {
+      "path": "experiments/STATUS.md",
+      "blob": "ef3a3ac6d2edbdd078419fa71f4daae52e8a81f0",
+      "commit": "1650902fa02fef3a2e79436d7c1964f4f7495b47",
       "branches": [
         "feature/guided-image-review"
       ],
-      "url": "https://github.com/jeremyepling/unrenderer/blob/6012ca3de33c1363d4dbe80aed37bc2ef2529903/experiments/STATUS.md",
+      "url": "https://github.com/jeremyepling/unrenderer/blob/1650902fa02fef3a2e79436d7c1964f4f7495b47/experiments/STATUS.md",
       "status": "discovered-not-reassessed"
     },
     {
@@ -509,6 +520,7 @@
         "experiment/product-camera-texture",
         "experiment/product-neighbor-filter",
         "experiment/product-pattern-and-openings",
+        "experiment/realistic-v2-pilot",
         "experiment/specialist-evidence",
         "experiment/vote-grouping",
         "feature/gpu-training-guidance",
@@ -541,6 +553,7 @@
         "experiment/product-camera-texture",
         "experiment/product-neighbor-filter",
         "experiment/product-pattern-and-openings",
+        "experiment/realistic-v2-pilot",
         "experiment/specialist-evidence",
         "experiment/vote-grouping",
         "feature/gpu-training-guidance",
@@ -573,6 +586,7 @@
         "experiment/product-camera-texture",
         "experiment/product-neighbor-filter",
         "experiment/product-pattern-and-openings",
+        "experiment/realistic-v2-pilot",
         "experiment/specialist-evidence",
         "experiment/vote-grouping",
         "feature/gpu-training-guidance",
@@ -605,6 +619,7 @@
         "experiment/product-camera-texture",
         "experiment/product-neighbor-filter",
         "experiment/product-pattern-and-openings",
+        "experiment/realistic-v2-pilot",
         "experiment/specialist-evidence",
         "experiment/vote-grouping",
         "feature/first-training-report",
@@ -639,6 +654,7 @@
         "experiment/product-camera-texture",
         "experiment/product-neighbor-filter",
         "experiment/product-pattern-and-openings",
+        "experiment/realistic-v2-pilot",
         "experiment/specialist-evidence",
         "experiment/vote-grouping",
         "feature/first-training-report",
@@ -673,6 +689,7 @@
         "experiment/product-camera-texture",
         "experiment/product-neighbor-filter",
         "experiment/product-pattern-and-openings",
+        "experiment/realistic-v2-pilot",
         "experiment/specialist-evidence",
         "experiment/vote-grouping",
         "feature/first-training-report",
@@ -850,43 +867,138 @@
       "status": "discovered-not-reassessed"
     },
     {
-      "path": "experiments/review/README.md",
-      "blob": "65df6c1bedc6d30c4efe7414289c8016ea88fd24",
-      "commit": "6012ca3de33c1363d4dbe80aed37bc2ef2529903",
+      "path": "experiments/realistic-v2-pilot/APPROACH.md",
+      "blob": "ca1dfeb2356b57aa2d657f6f06ec1c3d539d5cb7",
+      "commit": "045f7486663db8982094b343569ed38b4826d715",
       "branches": [
+        "experiment/realistic-v2-pilot"
+      ],
+      "url": "https://github.com/jeremyepling/unrenderer/blob/045f7486663db8982094b343569ed38b4826d715/experiments/realistic-v2-pilot/APPROACH.md",
+      "status": "discovered-not-reassessed"
+    },
+    {
+      "path": "experiments/realistic-v2-pilot/DATA_REVIEW.md",
+      "blob": "f231a5e3c40b3dcb6d24c0041c2e47913a7ad49e",
+      "commit": "045f7486663db8982094b343569ed38b4826d715",
+      "branches": [
+        "experiment/realistic-v2-pilot"
+      ],
+      "url": "https://github.com/jeremyepling/unrenderer/blob/045f7486663db8982094b343569ed38b4826d715/experiments/realistic-v2-pilot/DATA_REVIEW.md",
+      "status": "discovered-not-reassessed"
+    },
+    {
+      "path": "experiments/realistic-v2-pilot/HYBRID_RESULTS.md",
+      "blob": "ffc58752ea8dca2c2996c4dd9aab0553b11359a2",
+      "commit": "045f7486663db8982094b343569ed38b4826d715",
+      "branches": [
+        "experiment/realistic-v2-pilot"
+      ],
+      "url": "https://github.com/jeremyepling/unrenderer/blob/045f7486663db8982094b343569ed38b4826d715/experiments/realistic-v2-pilot/HYBRID_RESULTS.md",
+      "status": "discovered-not-reassessed"
+    },
+    {
+      "path": "experiments/realistic-v2-pilot/HYBRID_REVIEW.md",
+      "blob": "eff6c1ad439a99c244ee2d0b2891e7ef66eac4ca",
+      "commit": "045f7486663db8982094b343569ed38b4826d715",
+      "branches": [
+        "experiment/realistic-v2-pilot"
+      ],
+      "url": "https://github.com/jeremyepling/unrenderer/blob/045f7486663db8982094b343569ed38b4826d715/experiments/realistic-v2-pilot/HYBRID_REVIEW.md",
+      "status": "discovered-not-reassessed"
+    },
+    {
+      "path": "experiments/realistic-v2-pilot/HYBRID_RUN.md",
+      "blob": "5cc71070a19aeed35722f588bb065810fb6d50ca",
+      "commit": "045f7486663db8982094b343569ed38b4826d715",
+      "branches": [
+        "experiment/realistic-v2-pilot"
+      ],
+      "url": "https://github.com/jeremyepling/unrenderer/blob/045f7486663db8982094b343569ed38b4826d715/experiments/realistic-v2-pilot/HYBRID_RUN.md",
+      "status": "discovered-not-reassessed"
+    },
+    {
+      "path": "experiments/realistic-v2-pilot/RESULTS.md",
+      "blob": "4b50650c7b82f643d13529d777a0d5c313765aed",
+      "commit": "045f7486663db8982094b343569ed38b4826d715",
+      "branches": [
+        "experiment/realistic-v2-pilot"
+      ],
+      "url": "https://github.com/jeremyepling/unrenderer/blob/045f7486663db8982094b343569ed38b4826d715/experiments/realistic-v2-pilot/RESULTS.md",
+      "status": "discovered-not-reassessed"
+    },
+    {
+      "path": "experiments/realistic-v2-pilot/RUN.md",
+      "blob": "324837eec69d507926560c94807b94e812dfdd04",
+      "commit": "045f7486663db8982094b343569ed38b4826d715",
+      "branches": [
+        "experiment/realistic-v2-pilot"
+      ],
+      "url": "https://github.com/jeremyepling/unrenderer/blob/045f7486663db8982094b343569ed38b4826d715/experiments/realistic-v2-pilot/RUN.md",
+      "status": "discovered-not-reassessed"
+    },
+    {
+      "path": "experiments/realistic-v2-pilot/alignment-sensitivity.md",
+      "blob": "88abf4ad2ab4ca52eab888ba3628e9258bdc3983",
+      "commit": "045f7486663db8982094b343569ed38b4826d715",
+      "branches": [
+        "experiment/realistic-v2-pilot"
+      ],
+      "url": "https://github.com/jeremyepling/unrenderer/blob/045f7486663db8982094b343569ed38b4826d715/experiments/realistic-v2-pilot/alignment-sensitivity.md",
+      "status": "discovered-not-reassessed"
+    },
+    {
+      "path": "experiments/review/README.md",
+      "blob": "2647c9ceb6c0bbd6e1c78f3b8d0236fe7f09c637",
+      "commit": "045f7486663db8982094b343569ed38b4826d715",
+      "branches": [
+        "experiment/realistic-v2-pilot",
         "feature/guided-image-review"
       ],
-      "url": "https://github.com/jeremyepling/unrenderer/blob/6012ca3de33c1363d4dbe80aed37bc2ef2529903/experiments/review/README.md",
+      "url": "https://github.com/jeremyepling/unrenderer/blob/045f7486663db8982094b343569ed38b4826d715/experiments/review/README.md",
       "status": "discovered-not-reassessed"
     },
     {
       "path": "experiments/review/crop-audit/AUTO_README.md",
       "blob": "58883b20361ba731befe981be3debd09f3701c2b",
-      "commit": "6012ca3de33c1363d4dbe80aed37bc2ef2529903",
+      "commit": "045f7486663db8982094b343569ed38b4826d715",
       "branches": [
+        "experiment/realistic-v2-pilot",
         "feature/guided-image-review"
       ],
-      "url": "https://github.com/jeremyepling/unrenderer/blob/6012ca3de33c1363d4dbe80aed37bc2ef2529903/experiments/review/crop-audit/AUTO_README.md",
+      "url": "https://github.com/jeremyepling/unrenderer/blob/045f7486663db8982094b343569ed38b4826d715/experiments/review/crop-audit/AUTO_README.md",
+      "status": "discovered-not-reassessed"
+    },
+    {
+      "path": "experiments/review/crop-audit/OVERLAP_README.md",
+      "blob": "8b88ea17fda74e2a95a169ee5d65821be79d08f7",
+      "commit": "045f7486663db8982094b343569ed38b4826d715",
+      "branches": [
+        "experiment/realistic-v2-pilot",
+        "feature/guided-image-review"
+      ],
+      "url": "https://github.com/jeremyepling/unrenderer/blob/045f7486663db8982094b343569ed38b4826d715/experiments/review/crop-audit/OVERLAP_README.md",
       "status": "discovered-not-reassessed"
     },
     {
       "path": "experiments/review/crop-audit/README.md",
       "blob": "5a5eefab1ec5ae072bd4d1bc9c1aee855ecdc595",
-      "commit": "6012ca3de33c1363d4dbe80aed37bc2ef2529903",
+      "commit": "045f7486663db8982094b343569ed38b4826d715",
       "branches": [
+        "experiment/realistic-v2-pilot",
         "feature/guided-image-review"
       ],
-      "url": "https://github.com/jeremyepling/unrenderer/blob/6012ca3de33c1363d4dbe80aed37bc2ef2529903/experiments/review/crop-audit/README.md",
+      "url": "https://github.com/jeremyepling/unrenderer/blob/045f7486663db8982094b343569ed38b4826d715/experiments/review/crop-audit/README.md",
       "status": "discovered-not-reassessed"
     },
     {
       "path": "experiments/review/crop-audit/anchor-strategy.md",
       "blob": "39c84eecc4085b319c1034f5ed0e08a674f01a23",
-      "commit": "6012ca3de33c1363d4dbe80aed37bc2ef2529903",
+      "commit": "045f7486663db8982094b343569ed38b4826d715",
       "branches": [
+        "experiment/realistic-v2-pilot",
         "feature/guided-image-review"
       ],
-      "url": "https://github.com/jeremyepling/unrenderer/blob/6012ca3de33c1363d4dbe80aed37bc2ef2529903/experiments/review/crop-audit/anchor-strategy.md",
+      "url": "https://github.com/jeremyepling/unrenderer/blob/045f7486663db8982094b343569ed38b4826d715/experiments/review/crop-audit/anchor-strategy.md",
       "status": "discovered-not-reassessed"
     },
     {
