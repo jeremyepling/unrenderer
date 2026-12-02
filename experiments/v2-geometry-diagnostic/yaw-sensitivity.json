@@ -1,0 +1,1410 @@
+{
+  "fixed_geometry_scores_sha256": "aacb23d0c4480ed9347bbb44f601773fa74e708de5068252c28ba9cab00c3256",
+  "validation_sha256": "6487bd819bb9705133a01846f69f33dbb6262fcc89665f8e88044a2086349f1a",
+  "rotations": [
+    0,
+    90,
+    -90,
+    180
+  ],
+  "policy": "Select the discrete upright rotation and integer shift maximizing overlap on the parent. Keep both fixed through the filter. At a rotation tie prefer 0, +90, -90, then 180 degrees.",
+  "seconds": 1.623663900012616,
+  "summary": {
+    "All tiers": {
+      "source_translation": {
+        "correct": 829,
+        "missing": 2482,
+        "extras": 5366,
+        "correct_id": 43,
+        "own": 5,
+        "own_id": 0,
+        "placement_f1": 0.17441615821586368,
+        "typed_f1": 0.009046917736166631,
+        "visible": 3311,
+        "rotation_counts": {
+          "0": 6
+        }
+      },
+      "source_upright_yaw": {
+        "correct": 1190,
+        "missing": 2121,
+        "extras": 5005,
+        "correct_id": 80,
+        "own": 167,
+        "own_id": 12,
+        "placement_f1": 0.2503681885125184,
+        "typed_f1": 0.016831474857984433,
+        "visible": 3311,
+        "rotation_counts": {
+          "180": 5,
+          "90": 1
+        }
+      },
+      "camera_translation": {
+        "correct": 1180,
+        "missing": 2131,
+        "extras": 5011,
+        "correct_id": 99,
+        "own": 188,
+        "own_id": 21,
+        "placement_f1": 0.24836876447063777,
+        "typed_f1": 0.02083771837507893,
+        "visible": 3311,
+        "rotation_counts": {
+          "0": 6
+        }
+      },
+      "camera_upright_yaw": {
+        "correct": 1195,
+        "missing": 2116,
+        "extras": 4996,
+        "correct_id": 98,
+        "own": 186,
+        "own_id": 21,
+        "placement_f1": 0.2515259945274679,
+        "typed_f1": 0.020627236371290256,
+        "visible": 3311,
+        "rotation_counts": {
+          "0": 5,
+          "90": 1
+        }
+      }
+    },
+    "Full-cube construction": {
+      "source_translation": {
+        "correct": 312,
+        "missing": 1013,
+        "extras": 1703,
+        "correct_id": 0,
+        "own": 2,
+        "own_id": 0,
+        "placement_f1": 0.18682634730538922,
+        "typed_f1": 0.0,
+        "visible": 1325,
+        "rotation_counts": {
+          "0": 2
+        }
+      },
+      "source_upright_yaw": {
+        "correct": 432,
+        "missing": 893,
+        "extras": 1583,
+        "correct_id": 15,
+        "own": 59,
+        "own_id": 4,
+        "placement_f1": 0.25868263473053893,
+        "typed_f1": 0.008982035928143712,
+        "visible": 1325,
+        "rotation_counts": {
+          "180": 2
+        }
+      },
+      "camera_translation": {
+        "correct": 440,
+        "missing": 885,
+        "extras": 1604,
+        "correct_id": 52,
+        "own": 58,
+        "own_id": 10,
+        "placement_f1": 0.2612051053725141,
+        "typed_f1": 0.03086969427129712,
+        "visible": 1325,
+        "rotation_counts": {
+          "0": 2
+        }
+      },
+      "camera_upright_yaw": {
+        "correct": 440,
+        "missing": 885,
+        "extras": 1604,
+        "correct_id": 52,
+        "own": 58,
+        "own_id": 10,
+        "placement_f1": 0.2612051053725141,
+        "typed_f1": 0.03086969427129712,
+        "visible": 1325,
+        "rotation_counts": {
+          "0": 2
+        }
+      }
+    },
+    "Structural detail": {
+      "source_translation": {
+        "correct": 296,
+        "missing": 915,
+        "extras": 1422,
+        "correct_id": 14,
+        "own": 0,
+        "own_id": 0,
+        "placement_f1": 0.202116763400478,
+        "typed_f1": 0.009559576647319904,
+        "visible": 1211,
+        "rotation_counts": {
+          "0": 2
+        }
+      },
+      "source_upright_yaw": {
+        "correct": 469,
+        "missing": 742,
+        "extras": 1249,
+        "correct_id": 34,
+        "own": 102,
+        "own_id": 8,
+        "placement_f1": 0.3202458176852168,
+        "typed_f1": 0.02321611471491977,
+        "visible": 1211,
+        "rotation_counts": {
+          "90": 1,
+          "180": 1
+        }
+      },
+      "camera_translation": {
+        "correct": 471,
+        "missing": 740,
+        "extras": 1253,
+        "correct_id": 39,
+        "own": 102,
+        "own_id": 8,
+        "placement_f1": 0.320954003407155,
+        "typed_f1": 0.026575809199318567,
+        "visible": 1211,
+        "rotation_counts": {
+          "0": 2
+        }
+      },
+      "camera_upright_yaw": {
+        "correct": 471,
+        "missing": 740,
+        "extras": 1253,
+        "correct_id": 39,
+        "own": 102,
+        "own_id": 8,
+        "placement_f1": 0.320954003407155,
+        "typed_f1": 0.026575809199318567,
+        "visible": 1211,
+        "rotation_counts": {
+          "0": 2
+        }
+      }
+    },
+    "Decorative detail": {
+      "source_translation": {
+        "correct": 221,
+        "missing": 554,
+        "extras": 2241,
+        "correct_id": 29,
+        "own": 3,
+        "own_id": 0,
+        "placement_f1": 0.13654618473895583,
+        "typed_f1": 0.01791782514674081,
+        "visible": 775,
+        "rotation_counts": {
+          "0": 2
+        }
+      },
+      "source_upright_yaw": {
+        "correct": 289,
+        "missing": 486,
+        "extras": 2173,
+        "correct_id": 31,
+        "own": 6,
+        "own_id": 0,
+        "placement_f1": 0.1785603954278653,
+        "typed_f1": 0.019153537225826384,
+        "visible": 775,
+        "rotation_counts": {
+          "180": 2
+        }
+      },
+      "camera_translation": {
+        "correct": 269,
+        "missing": 506,
+        "extras": 2154,
+        "correct_id": 8,
+        "own": 28,
+        "own_id": 3,
+        "placement_f1": 0.16823014383989993,
+        "typed_f1": 0.0050031269543464665,
+        "visible": 775,
+        "rotation_counts": {
+          "0": 2
+        }
+      },
+      "camera_upright_yaw": {
+        "correct": 284,
+        "missing": 491,
+        "extras": 2139,
+        "correct_id": 7,
+        "own": 26,
+        "own_id": 3,
+        "placement_f1": 0.17761100687929957,
+        "typed_f1": 0.004377736085053158,
+        "visible": 775,
+        "rotation_counts": {
+          "0": 1,
+          "90": 1
+        }
+      }
+    }
+  },
+  "frames": [
+    {
+      "id": "quartz-modern-villa-t0-angle-front-noon",
+      "tier": 0,
+      "family": "cantilever-villa",
+      "arms": {
+        "source": {
+          "candidates": [
+            {
+              "rotation": 0,
+              "shift": [
+                5009,
+                65,
+                23
+              ],
+              "parent_correct": 192,
+              "visible": 714,
+              "output": 963,
+              "correct": 178,
+              "correct_id": 0,
+              "own": 2,
+              "own_id": 0,
+              "extras": 785,
+              "missing": 536
+            },
+            {
+              "rotation": 90,
+              "shift": [
+                5014,
+                65,
+                18
+              ],
+              "parent_correct": 151,
+              "visible": 714,
+              "output": 963,
+              "correct": 115,
+              "correct_id": 0,
+              "own": 0,
+              "own_id": 0,
+              "extras": 848,
+              "missing": 599
+            },
+            {
+              "rotation": -90,
+              "shift": [
+                4986,
+                65,
+                23
+              ],
+              "parent_correct": 180,
+              "visible": 714,
+              "output": 963,
+              "correct": 144,
+              "correct_id": 0,
+              "own": 0,
+              "own_id": 0,
+              "extras": 819,
+              "missing": 570
+            },
+            {
+              "rotation": 180,
+              "shift": [
+                4991,
+                65,
+                11
+              ],
+              "parent_correct": 293,
+              "visible": 714,
+              "output": 963,
+              "correct": 258,
+              "correct_id": 0,
+              "own": 29,
+              "own_id": 0,
+              "extras": 705,
+              "missing": 456
+            }
+          ],
+          "chosen": {
+            "rotation": 180,
+            "shift": [
+              4991,
+              65,
+              11
+            ],
+            "parent_correct": 293,
+            "visible": 714,
+            "output": 963,
+            "correct": 258,
+            "correct_id": 0,
+            "own": 29,
+            "own_id": 0,
+            "extras": 705,
+            "missing": 456
+          },
+          "build_sha256": {
+            "parent": "b7db3add460587331b9d31064cdcafa62e5194b0b4b36d1d0255912eebc1faf2",
+            "filtered": "3500438fb92a27dc8d83f95221ddeb1c257c90ec3a170475243e76cad576bef9"
+          }
+        },
+        "recorded-camera": {
+          "candidates": [
+            {
+              "rotation": 0,
+              "shift": [
+                4991,
+                65,
+                12
+              ],
+              "parent_correct": 289,
+              "visible": 714,
+              "output": 936,
+              "correct": 256,
+              "correct_id": 0,
+              "own": 30,
+              "own_id": 0,
+              "extras": 680,
+              "missing": 458
+            },
+            {
+              "rotation": 90,
+              "shift": [
+                4986,
+                65,
+                23
+              ],
+              "parent_correct": 177,
+              "visible": 714,
+              "output": 936,
+              "correct": 139,
+              "correct_id": 0,
+              "own": 0,
+              "own_id": 0,
+              "extras": 797,
+              "missing": 575
+            },
+            {
+              "rotation": -90,
+              "shift": [
+                5015,
+                65,
+                18
+              ],
+              "parent_correct": 150,
+              "visible": 714,
+              "output": 936,
+              "correct": 119,
+              "correct_id": 0,
+              "own": 0,
+              "own_id": 0,
+              "extras": 817,
+              "missing": 595
+            },
+            {
+              "rotation": 180,
+              "shift": [
+                5009,
+                65,
+                22
+              ],
+              "parent_correct": 193,
+              "visible": 714,
+              "output": 936,
+              "correct": 184,
+              "correct_id": 0,
+              "own": 2,
+              "own_id": 0,
+              "extras": 752,
+              "missing": 530
+            }
+          ],
+          "chosen": {
+            "rotation": 0,
+            "shift": [
+              4991,
+              65,
+              12
+            ],
+            "parent_correct": 289,
+            "visible": 714,
+            "output": 936,
+            "correct": 256,
+            "correct_id": 0,
+            "own": 30,
+            "own_id": 0,
+            "extras": 680,
+            "missing": 458
+          },
+          "build_sha256": {
+            "parent": "2d97fa2b86c5d21970e0711708395d5da5a87c09683ea9aa43d870232ab6d827",
+            "filtered": "b0a738c07ba43b1b93eaf25a0c1a7c0cb265363ab57e148edd7f32b395be2879"
+          }
+        }
+      }
+    },
+    {
+      "id": "sandstone-courtyard-home-t0-angle-front-noon",
+      "tier": 0,
+      "family": "sandstone-courtyard",
+      "arms": {
+        "source": {
+          "candidates": [
+            {
+              "rotation": 0,
+              "shift": [
+                13034,
+                71,
+                -2
+              ],
+              "parent_correct": 142,
+              "visible": 611,
+              "output": 1052,
+              "correct": 134,
+              "correct_id": 0,
+              "own": 0,
+              "own_id": 0,
+              "extras": 918,
+              "missing": 477
+            },
+            {
+              "rotation": 90,
+              "shift": [
+                13060,
+                71,
+                50
+              ],
+              "parent_correct": 196,
+              "visible": 611,
+              "output": 1052,
+              "correct": 162,
+              "correct_id": 1,
+              "own": 0,
+              "own_id": 0,
+              "extras": 890,
+              "missing": 449
+            },
+            {
+              "rotation": -90,
+              "shift": [
+                13071,
+                70,
+                -3
+              ],
+              "parent_correct": 131,
+              "visible": 611,
+              "output": 1052,
+              "correct": 110,
+              "correct_id": 49,
+              "own": 0,
+              "own_id": 0,
+              "extras": 942,
+              "missing": 501
+            },
+            {
+              "rotation": 180,
+              "shift": [
+                13087,
+                71,
+                29
+              ],
+              "parent_correct": 198,
+              "visible": 611,
+              "output": 1052,
+              "correct": 174,
+              "correct_id": 15,
+              "own": 30,
+              "own_id": 4,
+              "extras": 878,
+              "missing": 437
+            }
+          ],
+          "chosen": {
+            "rotation": 180,
+            "shift": [
+              13087,
+              71,
+              29
+            ],
+            "parent_correct": 198,
+            "visible": 611,
+            "output": 1052,
+            "correct": 174,
+            "correct_id": 15,
+            "own": 30,
+            "own_id": 4,
+            "extras": 878,
+            "missing": 437
+          },
+          "build_sha256": {
+            "parent": "6844163a75feda5db70f1a62b062d6365762a19aeb175f2df6008e9d04989ed2",
+            "filtered": "200e93a7fe4cfddd3eb318bd1a32e311970b2b90e15e18969b19c8e23bf04296"
+          }
+        },
+        "recorded-camera": {
+          "candidates": [
+            {
+              "rotation": 0,
+              "shift": [
+                13086,
+                71,
+                31
+              ],
+              "parent_correct": 211,
+              "visible": 611,
+              "output": 1108,
+              "correct": 184,
+              "correct_id": 52,
+              "own": 28,
+              "own_id": 10,
+              "extras": 924,
+              "missing": 427
+            },
+            {
+              "rotation": 90,
+              "shift": [
+                13073,
+                65,
+                -11
+              ],
+              "parent_correct": 152,
+              "visible": 611,
+              "output": 1108,
+              "correct": 120,
+              "correct_id": 17,
+              "own": 0,
+              "own_id": 0,
+              "extras": 988,
+              "missing": 491
+            },
+            {
+              "rotation": -90,
+              "shift": [
+                13058,
+                71,
+                49
+              ],
+              "parent_correct": 184,
+              "visible": 611,
+              "output": 1108,
+              "correct": 147,
+              "correct_id": 15,
+              "own": 0,
+              "own_id": 0,
+              "extras": 961,
+              "missing": 464
+            },
+            {
+              "rotation": 180,
+              "shift": [
+                13037,
+                71,
+                4
+              ],
+              "parent_correct": 147,
+              "visible": 611,
+              "output": 1108,
+              "correct": 129,
+              "correct_id": 41,
+              "own": 1,
+              "own_id": 1,
+              "extras": 979,
+              "missing": 482
+            }
+          ],
+          "chosen": {
+            "rotation": 0,
+            "shift": [
+              13086,
+              71,
+              31
+            ],
+            "parent_correct": 211,
+            "visible": 611,
+            "output": 1108,
+            "correct": 184,
+            "correct_id": 52,
+            "own": 28,
+            "own_id": 10,
+            "extras": 924,
+            "missing": 427
+          },
+          "build_sha256": {
+            "parent": "1254bbc93e3d68cbad1702cb9534a0d8e641a5853046a5695b940d2024c199af",
+            "filtered": "2c0f308e51e39086aa96fff1030b58086f1204a71680fe0d4596b7d158b51fba"
+          }
+        }
+      }
+    },
+    {
+      "id": "sandstone-courtyard-home-t1-review-noon",
+      "tier": 1,
+      "family": "sandstone-courtyard",
+      "arms": {
+        "source": {
+          "candidates": [
+            {
+              "rotation": 0,
+              "shift": [
+                13430,
+                70,
+                37
+              ],
+              "parent_correct": 133,
+              "visible": 651,
+              "output": 797,
+              "correct": 122,
+              "correct_id": 7,
+              "own": 0,
+              "own_id": 0,
+              "extras": 675,
+              "missing": 529
+            },
+            {
+              "rotation": 90,
+              "shift": [
+                13462,
+                70,
+                38
+              ],
+              "parent_correct": 248,
+              "visible": 651,
+              "output": 797,
+              "correct": 231,
+              "correct_id": 23,
+              "own": 26,
+              "own_id": 8,
+              "extras": 566,
+              "missing": 420
+            },
+            {
+              "rotation": -90,
+              "shift": [
+                13430,
+                69,
+                -5
+              ],
+              "parent_correct": 146,
+              "visible": 651,
+              "output": 797,
+              "correct": 130,
+              "correct_id": 16,
+              "own": 0,
+              "own_id": 0,
+              "extras": 667,
+              "missing": 521
+            },
+            {
+              "rotation": 180,
+              "shift": [
+                13461,
+                70,
+                5
+              ],
+              "parent_correct": 120,
+              "visible": 651,
+              "output": 797,
+              "correct": 107,
+              "correct_id": 13,
+              "own": 0,
+              "own_id": 0,
+              "extras": 690,
+              "missing": 544
+            }
+          ],
+          "chosen": {
+            "rotation": 90,
+            "shift": [
+              13462,
+              70,
+              38
+            ],
+            "parent_correct": 248,
+            "visible": 651,
+            "output": 797,
+            "correct": 231,
+            "correct_id": 23,
+            "own": 26,
+            "own_id": 8,
+            "extras": 566,
+            "missing": 420
+          },
+          "build_sha256": {
+            "parent": "4b22e7f995d03dc466e1ff01fa8abedd8de52a901cd94ab254ec3b5c94b7e7f0",
+            "filtered": "179c4b4be3547f2c8a3d9555d795fd0c661c56896c705fc0fcd4a6f88661dd33"
+          }
+        },
+        "recorded-camera": {
+          "candidates": [
+            {
+              "rotation": 0,
+              "shift": [
+                13464,
+                70,
+                36
+              ],
+              "parent_correct": 254,
+              "visible": 651,
+              "output": 801,
+              "correct": 231,
+              "correct_id": 22,
+              "own": 37,
+              "own_id": 8,
+              "extras": 570,
+              "missing": 420
+            },
+            {
+              "rotation": 90,
+              "shift": [
+                13459,
+                69,
+                3
+              ],
+              "parent_correct": 113,
+              "visible": 651,
+              "output": 801,
+              "correct": 101,
+              "correct_id": 6,
+              "own": 0,
+              "own_id": 0,
+              "extras": 700,
+              "missing": 550
+            },
+            {
+              "rotation": -90,
+              "shift": [
+                13431,
+                70,
+                42
+              ],
+              "parent_correct": 152,
+              "visible": 651,
+              "output": 801,
+              "correct": 136,
+              "correct_id": 9,
+              "own": 0,
+              "own_id": 0,
+              "extras": 665,
+              "missing": 515
+            },
+            {
+              "rotation": 180,
+              "shift": [
+                13428,
+                69,
+                -4
+              ],
+              "parent_correct": 152,
+              "visible": 651,
+              "output": 801,
+              "correct": 135,
+              "correct_id": 15,
+              "own": 0,
+              "own_id": 0,
+              "extras": 666,
+              "missing": 516
+            }
+          ],
+          "chosen": {
+            "rotation": 0,
+            "shift": [
+              13464,
+              70,
+              36
+            ],
+            "parent_correct": 254,
+            "visible": 651,
+            "output": 801,
+            "correct": 231,
+            "correct_id": 22,
+            "own": 37,
+            "own_id": 8,
+            "extras": 570,
+            "missing": 420
+          },
+          "build_sha256": {
+            "parent": "131d25334cdc1553652ccd4de231563ff0e0df26fe1ac3f07b36bcb62bead85e",
+            "filtered": "371148b7f7badbd6f0992e5559560c52fda9b8318fa12540f42f7d9e23e65e2e"
+          }
+        }
+      }
+    },
+    {
+      "id": "spruce-stables-t1-angle-front-afternoon",
+      "tier": 1,
+      "family": "stables",
+      "arms": {
+        "source": {
+          "candidates": [
+            {
+              "rotation": 0,
+              "shift": [
+                20366,
+                65,
+                21
+              ],
+              "parent_correct": 179,
+              "visible": 560,
+              "output": 921,
+              "correct": 174,
+              "correct_id": 7,
+              "own": 0,
+              "own_id": 0,
+              "extras": 747,
+              "missing": 386
+            },
+            {
+              "rotation": 90,
+              "shift": [
+                20363,
+                65,
+                14
+              ],
+              "parent_correct": 84,
+              "visible": 560,
+              "output": 921,
+              "correct": 81,
+              "correct_id": 9,
+              "own": 0,
+              "own_id": 0,
+              "extras": 840,
+              "missing": 479
+            },
+            {
+              "rotation": -90,
+              "shift": [
+                20346,
+                65,
+                30
+              ],
+              "parent_correct": 86,
+              "visible": 560,
+              "output": 921,
+              "correct": 76,
+              "correct_id": 10,
+              "own": 1,
+              "own_id": 1,
+              "extras": 845,
+              "missing": 484
+            },
+            {
+              "rotation": 180,
+              "shift": [
+                20352,
+                65,
+                11
+              ],
+              "parent_correct": 257,
+              "visible": 560,
+              "output": 921,
+              "correct": 238,
+              "correct_id": 11,
+              "own": 76,
+              "own_id": 0,
+              "extras": 683,
+              "missing": 322
+            }
+          ],
+          "chosen": {
+            "rotation": 180,
+            "shift": [
+              20352,
+              65,
+              11
+            ],
+            "parent_correct": 257,
+            "visible": 560,
+            "output": 921,
+            "correct": 238,
+            "correct_id": 11,
+            "own": 76,
+            "own_id": 0,
+            "extras": 683,
+            "missing": 322
+          },
+          "build_sha256": {
+            "parent": "72f5076c5445e011126b506e4cdc6879758402e617087cf396b036f0a5df4f17",
+            "filtered": "23aedd1fe0a25e5f1366886c262488b2a288e5c6ebe76a45ebc7e2a46e88fee0"
+          }
+        },
+        "recorded-camera": {
+          "candidates": [
+            {
+              "rotation": 0,
+              "shift": [
+                20352,
+                65,
+                11
+              ],
+              "parent_correct": 260,
+              "visible": 560,
+              "output": 923,
+              "correct": 240,
+              "correct_id": 17,
+              "own": 65,
+              "own_id": 0,
+              "extras": 683,
+              "missing": 320
+            },
+            {
+              "rotation": 90,
+              "shift": [
+                20356,
+                65,
+                30
+              ],
+              "parent_correct": 83,
+              "visible": 560,
+              "output": 923,
+              "correct": 74,
+              "correct_id": 10,
+              "own": 2,
+              "own_id": 0,
+              "extras": 849,
+              "missing": 486
+            },
+            {
+              "rotation": -90,
+              "shift": [
+                20363,
+                65,
+                14
+              ],
+              "parent_correct": 84,
+              "visible": 560,
+              "output": 923,
+              "correct": 83,
+              "correct_id": 10,
+              "own": 0,
+              "own_id": 0,
+              "extras": 840,
+              "missing": 477
+            },
+            {
+              "rotation": 180,
+              "shift": [
+                20366,
+                65,
+                21
+              ],
+              "parent_correct": 179,
+              "visible": 560,
+              "output": 923,
+              "correct": 175,
+              "correct_id": 7,
+              "own": 0,
+              "own_id": 0,
+              "extras": 748,
+              "missing": 385
+            }
+          ],
+          "chosen": {
+            "rotation": 0,
+            "shift": [
+              20352,
+              65,
+              11
+            ],
+            "parent_correct": 260,
+            "visible": 560,
+            "output": 923,
+            "correct": 240,
+            "correct_id": 17,
+            "own": 65,
+            "own_id": 0,
+            "extras": 683,
+            "missing": 320
+          },
+          "build_sha256": {
+            "parent": "fe27d5fd304006af4454b3d089b39f4caf9c5699a2151a1e9f4055ad0ccc52b8",
+            "filtered": "937083dd59b494c35ff40841881a2ed7bcc41072423ad8e260d5886d2de5f7cc"
+          }
+        }
+      }
+    },
+    {
+      "id": "spruce-stables-t2-review-afternoon",
+      "tier": 2,
+      "family": "stables",
+      "arms": {
+        "source": {
+          "candidates": [
+            {
+              "rotation": 0,
+              "shift": [
+                20754,
+                64,
+                19
+              ],
+              "parent_correct": 152,
+              "visible": 581,
+              "output": 961,
+              "correct": 143,
+              "correct_id": 9,
+              "own": 2,
+              "own_id": 0,
+              "extras": 818,
+              "missing": 438
+            },
+            {
+              "rotation": 90,
+              "shift": [
+                20755,
+                65,
+                13
+              ],
+              "parent_correct": 101,
+              "visible": 581,
+              "output": 961,
+              "correct": 98,
+              "correct_id": 6,
+              "own": 0,
+              "own_id": 0,
+              "extras": 863,
+              "missing": 483
+            },
+            {
+              "rotation": -90,
+              "shift": [
+                20742,
+                65,
+                26
+              ],
+              "parent_correct": 94,
+              "visible": 581,
+              "output": 961,
+              "correct": 85,
+              "correct_id": 5,
+              "own": 1,
+              "own_id": 0,
+              "extras": 876,
+              "missing": 496
+            },
+            {
+              "rotation": 180,
+              "shift": [
+                20733,
+                63,
+                13
+              ],
+              "parent_correct": 209,
+              "visible": 581,
+              "output": 961,
+              "correct": 191,
+              "correct_id": 12,
+              "own": 6,
+              "own_id": 0,
+              "extras": 770,
+              "missing": 390
+            }
+          ],
+          "chosen": {
+            "rotation": 180,
+            "shift": [
+              20733,
+              63,
+              13
+            ],
+            "parent_correct": 209,
+            "visible": 581,
+            "output": 961,
+            "correct": 191,
+            "correct_id": 12,
+            "own": 6,
+            "own_id": 0,
+            "extras": 770,
+            "missing": 390
+          },
+          "build_sha256": {
+            "parent": "6ac2eb8fc0e0d2060bf5d1daf21be3bbca55f76543382750470b3302fe667f0e",
+            "filtered": "ab76ea6fe986b4093e25bd409a13450189bbefcb924cf1c2f3ec0856034f96c2"
+          }
+        },
+        "recorded-camera": {
+          "candidates": [
+            {
+              "rotation": 0,
+              "shift": [
+                20731,
+                64,
+                13
+              ],
+              "parent_correct": 205,
+              "visible": 581,
+              "output": 971,
+              "correct": 187,
+              "correct_id": 7,
+              "own": 25,
+              "own_id": 3,
+              "extras": 784,
+              "missing": 394
+            },
+            {
+              "rotation": 90,
+              "shift": [
+                20733,
+                64,
+                37
+              ],
+              "parent_correct": 97,
+              "visible": 581,
+              "output": 971,
+              "correct": 91,
+              "correct_id": 10,
+              "own": 0,
+              "own_id": 0,
+              "extras": 880,
+              "missing": 490
+            },
+            {
+              "rotation": -90,
+              "shift": [
+                20755,
+                65,
+                13
+              ],
+              "parent_correct": 99,
+              "visible": 581,
+              "output": 971,
+              "correct": 98,
+              "correct_id": 6,
+              "own": 0,
+              "own_id": 0,
+              "extras": 873,
+              "missing": 483
+            },
+            {
+              "rotation": 180,
+              "shift": [
+                20759,
+                63,
+                19
+              ],
+              "parent_correct": 154,
+              "visible": 581,
+              "output": 971,
+              "correct": 141,
+              "correct_id": 6,
+              "own": 0,
+              "own_id": 0,
+              "extras": 830,
+              "missing": 440
+            }
+          ],
+          "chosen": {
+            "rotation": 0,
+            "shift": [
+              20731,
+              64,
+              13
+            ],
+            "parent_correct": 205,
+            "visible": 581,
+            "output": 971,
+            "correct": 187,
+            "correct_id": 7,
+            "own": 25,
+            "own_id": 3,
+            "extras": 784,
+            "missing": 394
+          },
+          "build_sha256": {
+            "parent": "0b3096626cbacb596b91e896c5d2b8e90257fadc560a74aca0d1252a28a171c3",
+            "filtered": "86e6018a661697e8a77b286d04dfd0cdbaac13caaf33407013cd8486ead9a587"
+          }
+        }
+      }
+    },
+    {
+      "id": "spruce-library-t2-pan-right-afternoon",
+      "tier": 2,
+      "family": "library",
+      "arms": {
+        "source": {
+          "candidates": [
+            {
+              "rotation": 0,
+              "shift": [
+                23055,
+                66,
+                27
+              ],
+              "parent_correct": 91,
+              "visible": 194,
+              "output": 1501,
+              "correct": 78,
+              "correct_id": 20,
+              "own": 1,
+              "own_id": 0,
+              "extras": 1423,
+              "missing": 116
+            },
+            {
+              "rotation": 90,
+              "shift": [
+                23051,
+                66,
+                12
+              ],
+              "parent_correct": 94,
+              "visible": 194,
+              "output": 1501,
+              "correct": 87,
+              "correct_id": 22,
+              "own": 1,
+              "own_id": 0,
+              "extras": 1414,
+              "missing": 107
+            },
+            {
+              "rotation": -90,
+              "shift": [
+                23039,
+                66,
+                26
+              ],
+              "parent_correct": 89,
+              "visible": 194,
+              "output": 1501,
+              "correct": 81,
+              "correct_id": 0,
+              "own": 0,
+              "own_id": 0,
+              "extras": 1420,
+              "missing": 113
+            },
+            {
+              "rotation": 180,
+              "shift": [
+                23020,
+                55,
+                16
+              ],
+              "parent_correct": 108,
+              "visible": 194,
+              "output": 1501,
+              "correct": 98,
+              "correct_id": 19,
+              "own": 0,
+              "own_id": 0,
+              "extras": 1403,
+              "missing": 96
+            }
+          ],
+          "chosen": {
+            "rotation": 180,
+            "shift": [
+              23020,
+              55,
+              16
+            ],
+            "parent_correct": 108,
+            "visible": 194,
+            "output": 1501,
+            "correct": 98,
+            "correct_id": 19,
+            "own": 0,
+            "own_id": 0,
+            "extras": 1403,
+            "missing": 96
+          },
+          "build_sha256": {
+            "parent": "4a76d2e7b55788e486a93053f8a3b67d0b5c7e11caa705620a264c20646f1092",
+            "filtered": "1edefbaf46b15a577f1c7c336b8d84a8b8b8a3663d53e992fabfbd923677c8eb"
+          }
+        },
+        "recorded-camera": {
+          "candidates": [
+            {
+              "rotation": 0,
+              "shift": [
+                23021,
+                61,
+                18
+              ],
+              "parent_correct": 102,
+              "visible": 194,
+              "output": 1452,
+              "correct": 82,
+              "correct_id": 1,
+              "own": 3,
+              "own_id": 0,
+              "extras": 1370,
+              "missing": 112
+            },
+            {
+              "rotation": 90,
+              "shift": [
+                23041,
+                67,
+                26
+              ],
+              "parent_correct": 104,
+              "visible": 194,
+              "output": 1452,
+              "correct": 97,
+              "correct_id": 0,
+              "own": 1,
+              "own_id": 0,
+              "extras": 1355,
+              "missing": 97
+            },
+            {
+              "rotation": -90,
+              "shift": [
+                23050,
+                66,
+                11
+              ],
+              "parent_correct": 102,
+              "visible": 194,
+              "output": 1452,
+              "correct": 90,
+              "correct_id": 27,
+              "own": 1,
+              "own_id": 0,
+              "extras": 1362,
+              "missing": 104
+            },
+            {
+              "rotation": 180,
+              "shift": [
+                23055,
+                66,
+                27
+              ],
+              "parent_correct": 85,
+              "visible": 194,
+              "output": 1452,
+              "correct": 72,
+              "correct_id": 20,
+              "own": 1,
+              "own_id": 0,
+              "extras": 1380,
+              "missing": 122
+            }
+          ],
+          "chosen": {
+            "rotation": 90,
+            "shift": [
+              23041,
+              67,
+              26
+            ],
+            "parent_correct": 104,
+            "visible": 194,
+            "output": 1452,
+            "correct": 97,
+            "correct_id": 0,
+            "own": 1,
+            "own_id": 0,
+            "extras": 1355,
+            "missing": 97
+          },
+          "build_sha256": {
+            "parent": "b59b07ea156ce9a54b3f4757c7425df4947a86e93a92be0c9a78a6605d47a610",
+            "filtered": "5c08e3802dfe797daa0a174198b1536d7358101d94a1d6df143e1364ff4502d7"
+          }
+        }
+      }
+    }
+  ]
+}

@@ -19,6 +19,8 @@ A total of 59,868 visible reference blocks across six held-out families. This ta
 
 Recorded camera alone recovered 2,699 photographed positions. First-hit z alone recovered 76 and removed 36,854 extras. Their combination recovered 14,660 photographed positions and removed 62,558 extras. Adding owner-center z to the recorded camera instead recovered 22,249. Replacing the center ray as well recovered 52,171. The last change supplies the true block correspondence and represents stronger evidence than the recorded surface depth.
 
+The camera-only result includes compass alignment. On the six fixed images, allowing upright quarter-turns as well as translation raised source photographed positions from 5 to 167. With the same freedom, recorded camera reached 186, compared with 188 under translation alone. The quarter-turn check used saved outputs and selected the rotation by parent coordinate overlap. It qualifies the camera-only attribution on these six images. The combined camera-and-depth arms retain the primary translation-only scoring. [Yaw sensitivity results](YAW_SENSITIVITY.md)
+
 The native patch lattice sampled 58,586 of 59,868 visible targets (97.9%). The source foreground reached 57,355 (95.8%). With recorded owner-center geometry on that overlap, the parent placed 57,301 photographed owners and the filter retained 52,171 (91.0%). False source foreground still produced 35,133 extras after filtering.
 
 With recorded owner-center geometry and visible-only foreground, all 58,586 sampled owners survived the parent decoder with zero extras. The 80% filter removed 11,678 valid blocks, leaving 46,908 and zero extras. The two exact-center arms also reproduced their summary scores at the translation implied by the recorded eye and the winning quantization anchor. The larger fixed-budget overlap arm retains more observed blocks because its source-only votes enlarge the budget.
@@ -91,6 +93,6 @@ The 108-image replay reproduced the archived source parents, filtered coordinate
 
 Maximum camera reprojection error was 4.55 × 10⁻¹³ pixels. The maximum back-projected raster-to-face-plane residual was 1.25 × 10⁻⁶ blocks. The maximum recorded owner-center round-trip error was 2.47 × 10⁻⁷ blocks. All sampled visible owner centers were in front of the camera.
 
-Retain the substitutions as diagnostic controls. The measured geometry gaps are camera orientation, surface depth and especially the association between an observed patch and its block center. The current adjacency budget is consequential once valid candidates are available. Material gains must be measured independently from correct placement. The recorded-geometry arms require references available only to scoring.
+Retain the substitutions as diagnostic controls. On the fixed panel, most of the camera-only difference comes from compass orientation under translation-only scoring. The larger remaining gaps involve depth and the association between an observed patch and its block center. The current adjacency budget is consequential once valid candidates are available. The recorded-geometry arms require references available only to scoring.
 
 [Runbook](README.md) · [Compact evidence](results.json)
