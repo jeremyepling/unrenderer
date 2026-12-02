@@ -1,0 +1,3150 @@
+{
+  "sample_sha256": "49fdbaa84bd86b8eae5d4e743999690c623b23153f59255cf828edb24c9782f3",
+  "client_sha256": "4508d006323f24fa02876310c192d739af56516eb259000ac50f0909a68c9a2d",
+  "atlas_metadata_sha256": "f33529ac90984827e82bf8720d8bd122e11f1386fb6c49a70379437a3c4c54a2",
+  "method": "Exact reference sprite resolved from recorded model state and quad, matched against published atlas face sprite memberships of the saved top-one ID. This does not reveal the sprite actually used by the ranker.",
+  "totals": {
+    "fences and gates": {
+      "closed": {
+        "exact_id": 29,
+        "wrong_id_without_reference_sprite": 24,
+        "wrong_id_with_reference_sprite": 21
+      },
+      "open": {
+        "wrong_id_with_reference_sprite": 36,
+        "wrong_id_without_reference_sprite": 38
+      },
+      "closed_guard": {
+        "exact_id": 29,
+        "wrong_id_without_reference_sprite": 17,
+        "wrong_id_with_reference_sprite": 28
+      },
+      "open_guard": {
+        "wrong_id_with_reference_sprite": 46,
+        "wrong_id_without_reference_sprite": 28
+      }
+    },
+    "stairs": {
+      "closed": {
+        "wrong_id_without_reference_sprite": 16,
+        "wrong_id_with_reference_sprite": 4
+      },
+      "open": {
+        "wrong_id_without_reference_sprite": 16,
+        "wrong_id_with_reference_sprite": 4
+      },
+      "closed_guard": {
+        "wrong_id_without_reference_sprite": 17,
+        "wrong_id_with_reference_sprite": 3
+      },
+      "open_guard": {
+        "wrong_id_without_reference_sprite": 20
+      }
+    }
+  },
+  "rows": [
+    {
+      "id": "quartz-modern-villa-t1-angle-front-morning",
+      "face_id": 642,
+      "shape": "fences and gates",
+      "material": "minecraft:birch_fence",
+      "reference_sprite": "minecraft:block/birch_planks",
+      "choices": {
+        "closed": {
+          "id": "minecraft:birch_fence",
+          "exact": true,
+          "contains_exact_reference_sprite": true,
+          "coarse_sprite_set_overlap": true
+        },
+        "open": {
+          "id": "minecraft:birch_button",
+          "exact": false,
+          "contains_exact_reference_sprite": true,
+          "coarse_sprite_set_overlap": true
+        },
+        "closed_guard": {
+          "id": "minecraft:birch_fence",
+          "exact": true,
+          "contains_exact_reference_sprite": true,
+          "coarse_sprite_set_overlap": true
+        },
+        "open_guard": {
+          "id": "minecraft:birch_button",
+          "exact": false,
+          "contains_exact_reference_sprite": true,
+          "coarse_sprite_set_overlap": true
+        }
+      }
+    },
+    {
+      "id": "quartz-modern-villa-t1-angle-front-morning",
+      "face_id": 594,
+      "shape": "fences and gates",
+      "material": "minecraft:birch_fence_gate",
+      "reference_sprite": "minecraft:block/birch_planks",
+      "choices": {
+        "closed": {
+          "id": "minecraft:cut_sandstone",
+          "exact": false,
+          "contains_exact_reference_sprite": false,
+          "coarse_sprite_set_overlap": false
+        },
+        "open": {
+          "id": "minecraft:chiseled_sandstone",
+          "exact": false,
+          "contains_exact_reference_sprite": false,
+          "coarse_sprite_set_overlap": false
+        },
+        "closed_guard": {
+          "id": "minecraft:cut_sandstone",
+          "exact": false,
+          "contains_exact_reference_sprite": false,
+          "coarse_sprite_set_overlap": false
+        },
+        "open_guard": {
+          "id": "minecraft:chiseled_sandstone",
+          "exact": false,
+          "contains_exact_reference_sprite": false,
+          "coarse_sprite_set_overlap": false
+        }
+      }
+    },
+    {
+      "id": "quartz-modern-villa-t1-angle-front-morning",
+      "face_id": 547,
+      "shape": "fences and gates",
+      "material": "minecraft:birch_fence",
+      "reference_sprite": "minecraft:block/birch_planks",
+      "choices": {
+        "closed": {
+          "id": "minecraft:birch_fence",
+          "exact": true,
+          "contains_exact_reference_sprite": true,
+          "coarse_sprite_set_overlap": true
+        },
+        "open": {
+          "id": "minecraft:birch_button",
+          "exact": false,
+          "contains_exact_reference_sprite": true,
+          "coarse_sprite_set_overlap": true
+        },
+        "closed_guard": {
+          "id": "minecraft:birch_fence",
+          "exact": true,
+          "contains_exact_reference_sprite": true,
+          "coarse_sprite_set_overlap": true
+        },
+        "open_guard": {
+          "id": "minecraft:birch_button",
+          "exact": false,
+          "contains_exact_reference_sprite": true,
+          "coarse_sprite_set_overlap": true
+        }
+      }
+    },
+    {
+      "id": "quartz-modern-villa-t1-angle-front-morning",
+      "face_id": 459,
+      "shape": "fences and gates",
+      "material": "minecraft:birch_fence",
+      "reference_sprite": "minecraft:block/birch_planks",
+      "choices": {
+        "closed": {
+          "id": "minecraft:birch_fence",
+          "exact": true,
+          "contains_exact_reference_sprite": true,
+          "coarse_sprite_set_overlap": true
+        },
+        "open": {
+          "id": "minecraft:birch_button",
+          "exact": false,
+          "contains_exact_reference_sprite": true,
+          "coarse_sprite_set_overlap": true
+        },
+        "closed_guard": {
+          "id": "minecraft:birch_fence",
+          "exact": true,
+          "contains_exact_reference_sprite": true,
+          "coarse_sprite_set_overlap": true
+        },
+        "open_guard": {
+          "id": "minecraft:birch_button",
+          "exact": false,
+          "contains_exact_reference_sprite": true,
+          "coarse_sprite_set_overlap": true
+        }
+      }
+    },
+    {
+      "id": "quartz-modern-villa-t1-angle-opposite-noon",
+      "face_id": 582,
+      "shape": "fences and gates",
+      "material": "minecraft:birch_fence",
+      "reference_sprite": "minecraft:block/birch_planks",
+      "choices": {
+        "closed": {
+          "id": "minecraft:birch_fence",
+          "exact": true,
+          "contains_exact_reference_sprite": true,
+          "coarse_sprite_set_overlap": true
+        },
+        "open": {
+          "id": "minecraft:birch_button",
+          "exact": false,
+          "contains_exact_reference_sprite": true,
+          "coarse_sprite_set_overlap": true
+        },
+        "closed_guard": {
+          "id": "minecraft:birch_fence",
+          "exact": true,
+          "contains_exact_reference_sprite": true,
+          "coarse_sprite_set_overlap": true
+        },
+        "open_guard": {
+          "id": "minecraft:birch_button",
+          "exact": false,
+          "contains_exact_reference_sprite": true,
+          "coarse_sprite_set_overlap": true
+        }
+      }
+    },
+    {
+      "id": "quartz-modern-villa-t1-angle-opposite-morning",
+      "face_id": 787,
+      "shape": "fences and gates",
+      "material": "minecraft:birch_fence",
+      "reference_sprite": "minecraft:block/birch_planks",
+      "choices": {
+        "closed": {
+          "id": "minecraft:polished_tuff",
+          "exact": false,
+          "contains_exact_reference_sprite": false,
+          "coarse_sprite_set_overlap": false
+        },
+        "open": {
+          "id": "minecraft:hopper",
+          "exact": false,
+          "contains_exact_reference_sprite": false,
+          "coarse_sprite_set_overlap": false
+        },
+        "closed_guard": {
+          "id": "minecraft:polished_tuff",
+          "exact": false,
+          "contains_exact_reference_sprite": false,
+          "coarse_sprite_set_overlap": false
+        },
+        "open_guard": {
+          "id": "minecraft:hopper",
+          "exact": false,
+          "contains_exact_reference_sprite": false,
+          "coarse_sprite_set_overlap": false
+        }
+      }
+    },
+    {
+      "id": "quartz-modern-villa-t1-review-noon",
+      "face_id": 497,
+      "shape": "fences and gates",
+      "material": "minecraft:birch_fence",
+      "reference_sprite": "minecraft:block/birch_planks",
+      "choices": {
+        "closed": {
+          "id": "minecraft:birch_fence",
+          "exact": true,
+          "contains_exact_reference_sprite": true,
+          "coarse_sprite_set_overlap": true
+        },
+        "open": {
+          "id": "minecraft:birch_button",
+          "exact": false,
+          "contains_exact_reference_sprite": true,
+          "coarse_sprite_set_overlap": true
+        },
+        "closed_guard": {
+          "id": "minecraft:birch_fence",
+          "exact": true,
+          "contains_exact_reference_sprite": true,
+          "coarse_sprite_set_overlap": true
+        },
+        "open_guard": {
+          "id": "minecraft:birch_button",
+          "exact": false,
+          "contains_exact_reference_sprite": true,
+          "coarse_sprite_set_overlap": true
+        }
+      }
+    },
+    {
+      "id": "quartz-modern-villa-t2-angle-front-noon",
+      "face_id": 475,
+      "shape": "fences and gates",
+      "material": "minecraft:birch_fence",
+      "reference_sprite": "minecraft:block/birch_planks",
+      "choices": {
+        "closed": {
+          "id": "minecraft:birch_fence",
+          "exact": true,
+          "contains_exact_reference_sprite": true,
+          "coarse_sprite_set_overlap": true
+        },
+        "open": {
+          "id": "minecraft:birch_button",
+          "exact": false,
+          "contains_exact_reference_sprite": true,
+          "coarse_sprite_set_overlap": true
+        },
+        "closed_guard": {
+          "id": "minecraft:birch_fence",
+          "exact": true,
+          "contains_exact_reference_sprite": true,
+          "coarse_sprite_set_overlap": true
+        },
+        "open_guard": {
+          "id": "minecraft:birch_button",
+          "exact": false,
+          "contains_exact_reference_sprite": true,
+          "coarse_sprite_set_overlap": true
+        }
+      }
+    },
+    {
+      "id": "quartz-modern-villa-t2-review-morning",
+      "face_id": 561,
+      "shape": "fences and gates",
+      "material": "minecraft:birch_fence",
+      "reference_sprite": "minecraft:block/birch_planks",
+      "choices": {
+        "closed": {
+          "id": "minecraft:birch_fence",
+          "exact": true,
+          "contains_exact_reference_sprite": true,
+          "coarse_sprite_set_overlap": true
+        },
+        "open": {
+          "id": "minecraft:birch_button",
+          "exact": false,
+          "contains_exact_reference_sprite": true,
+          "coarse_sprite_set_overlap": true
+        },
+        "closed_guard": {
+          "id": "minecraft:birch_fence",
+          "exact": true,
+          "contains_exact_reference_sprite": true,
+          "coarse_sprite_set_overlap": true
+        },
+        "open_guard": {
+          "id": "minecraft:birch_button",
+          "exact": false,
+          "contains_exact_reference_sprite": true,
+          "coarse_sprite_set_overlap": true
+        }
+      }
+    },
+    {
+      "id": "quartz-modern-villa-t2-review-morning",
+      "face_id": 421,
+      "shape": "fences and gates",
+      "material": "minecraft:birch_fence",
+      "reference_sprite": "minecraft:block/birch_planks",
+      "choices": {
+        "closed": {
+          "id": "minecraft:birch_fence",
+          "exact": true,
+          "contains_exact_reference_sprite": true,
+          "coarse_sprite_set_overlap": true
+        },
+        "open": {
+          "id": "minecraft:birch_button",
+          "exact": false,
+          "contains_exact_reference_sprite": true,
+          "coarse_sprite_set_overlap": true
+        },
+        "closed_guard": {
+          "id": "minecraft:birch_fence",
+          "exact": true,
+          "contains_exact_reference_sprite": true,
+          "coarse_sprite_set_overlap": true
+        },
+        "open_guard": {
+          "id": "minecraft:birch_button",
+          "exact": false,
+          "contains_exact_reference_sprite": true,
+          "coarse_sprite_set_overlap": true
+        }
+      }
+    },
+    {
+      "id": "quartz-modern-villa-t2-angle-opposite-morning",
+      "face_id": 753,
+      "shape": "fences and gates",
+      "material": "minecraft:birch_fence_gate",
+      "reference_sprite": "minecraft:block/birch_planks",
+      "choices": {
+        "closed": {
+          "id": "minecraft:cut_sandstone",
+          "exact": false,
+          "contains_exact_reference_sprite": false,
+          "coarse_sprite_set_overlap": false
+        },
+        "open": {
+          "id": "minecraft:chiseled_sandstone",
+          "exact": false,
+          "contains_exact_reference_sprite": false,
+          "coarse_sprite_set_overlap": false
+        },
+        "closed_guard": {
+          "id": "minecraft:cut_sandstone",
+          "exact": false,
+          "contains_exact_reference_sprite": false,
+          "coarse_sprite_set_overlap": false
+        },
+        "open_guard": {
+          "id": "minecraft:chiseled_sandstone",
+          "exact": false,
+          "contains_exact_reference_sprite": false,
+          "coarse_sprite_set_overlap": false
+        }
+      }
+    },
+    {
+      "id": "quartz-modern-villa-t2-angle-opposite-morning",
+      "face_id": 798,
+      "shape": "fences and gates",
+      "material": "minecraft:birch_fence",
+      "reference_sprite": "minecraft:block/birch_planks",
+      "choices": {
+        "closed": {
+          "id": "minecraft:birch_fence",
+          "exact": true,
+          "contains_exact_reference_sprite": true,
+          "coarse_sprite_set_overlap": true
+        },
+        "open": {
+          "id": "minecraft:birch_button",
+          "exact": false,
+          "contains_exact_reference_sprite": true,
+          "coarse_sprite_set_overlap": true
+        },
+        "closed_guard": {
+          "id": "minecraft:birch_fence",
+          "exact": true,
+          "contains_exact_reference_sprite": true,
+          "coarse_sprite_set_overlap": true
+        },
+        "open_guard": {
+          "id": "minecraft:birch_button",
+          "exact": false,
+          "contains_exact_reference_sprite": true,
+          "coarse_sprite_set_overlap": true
+        }
+      }
+    },
+    {
+      "id": "quartz-modern-villa-t2-angle-opposite-noon",
+      "face_id": 805,
+      "shape": "fences and gates",
+      "material": "minecraft:birch_fence",
+      "reference_sprite": "minecraft:block/birch_planks",
+      "choices": {
+        "closed": {
+          "id": "minecraft:birch_fence",
+          "exact": true,
+          "contains_exact_reference_sprite": true,
+          "coarse_sprite_set_overlap": true
+        },
+        "open": {
+          "id": "minecraft:hopper",
+          "exact": false,
+          "contains_exact_reference_sprite": false,
+          "coarse_sprite_set_overlap": false
+        },
+        "closed_guard": {
+          "id": "minecraft:birch_fence",
+          "exact": true,
+          "contains_exact_reference_sprite": true,
+          "coarse_sprite_set_overlap": true
+        },
+        "open_guard": {
+          "id": "minecraft:hopper",
+          "exact": false,
+          "contains_exact_reference_sprite": false,
+          "coarse_sprite_set_overlap": false
+        }
+      }
+    },
+    {
+      "id": "spruce-library-t1-pan-right-afternoon",
+      "face_id": 82,
+      "shape": "stairs",
+      "material": "minecraft:spruce_stairs",
+      "reference_sprite": "minecraft:block/spruce_planks",
+      "choices": {
+        "closed": {
+          "id": "minecraft:dark_oak_planks",
+          "exact": false,
+          "contains_exact_reference_sprite": false,
+          "coarse_sprite_set_overlap": false
+        },
+        "open": {
+          "id": "minecraft:dark_oak_log",
+          "exact": false,
+          "contains_exact_reference_sprite": false,
+          "coarse_sprite_set_overlap": false
+        },
+        "closed_guard": {
+          "id": "minecraft:dark_oak_planks",
+          "exact": false,
+          "contains_exact_reference_sprite": false,
+          "coarse_sprite_set_overlap": false
+        },
+        "open_guard": {
+          "id": "minecraft:bell",
+          "exact": false,
+          "contains_exact_reference_sprite": false,
+          "coarse_sprite_set_overlap": false
+        }
+      }
+    },
+    {
+      "id": "spruce-library-t1-pan-right-noon",
+      "face_id": 134,
+      "shape": "stairs",
+      "material": "minecraft:spruce_stairs",
+      "reference_sprite": "minecraft:block/spruce_planks",
+      "choices": {
+        "closed": {
+          "id": "minecraft:spruce_door",
+          "exact": false,
+          "contains_exact_reference_sprite": false,
+          "coarse_sprite_set_overlap": false
+        },
+        "open": {
+          "id": "minecraft:dark_oak_shelf",
+          "exact": false,
+          "contains_exact_reference_sprite": false,
+          "coarse_sprite_set_overlap": false
+        },
+        "closed_guard": {
+          "id": "minecraft:dark_oak_planks",
+          "exact": false,
+          "contains_exact_reference_sprite": false,
+          "coarse_sprite_set_overlap": false
+        },
+        "open_guard": {
+          "id": "minecraft:bell",
+          "exact": false,
+          "contains_exact_reference_sprite": false,
+          "coarse_sprite_set_overlap": false
+        }
+      }
+    },
+    {
+      "id": "spruce-library-t2-review-afternoon",
+      "face_id": 117,
+      "shape": "stairs",
+      "material": "minecraft:spruce_stairs",
+      "reference_sprite": "minecraft:block/spruce_planks",
+      "choices": {
+        "closed": {
+          "id": "minecraft:spruce_door",
+          "exact": false,
+          "contains_exact_reference_sprite": false,
+          "coarse_sprite_set_overlap": false
+        },
+        "open": {
+          "id": "minecraft:dark_oak_shelf",
+          "exact": false,
+          "contains_exact_reference_sprite": false,
+          "coarse_sprite_set_overlap": false
+        },
+        "closed_guard": {
+          "id": "minecraft:dark_oak_planks",
+          "exact": false,
+          "contains_exact_reference_sprite": false,
+          "coarse_sprite_set_overlap": false
+        },
+        "open_guard": {
+          "id": "minecraft:bell",
+          "exact": false,
+          "contains_exact_reference_sprite": false,
+          "coarse_sprite_set_overlap": false
+        }
+      }
+    },
+    {
+      "id": "spruce-library-t2-pan-right-noon",
+      "face_id": 82,
+      "shape": "stairs",
+      "material": "minecraft:spruce_stairs",
+      "reference_sprite": "minecraft:block/spruce_planks",
+      "choices": {
+        "closed": {
+          "id": "minecraft:dark_oak_planks",
+          "exact": false,
+          "contains_exact_reference_sprite": false,
+          "coarse_sprite_set_overlap": false
+        },
+        "open": {
+          "id": "minecraft:dark_oak_log",
+          "exact": false,
+          "contains_exact_reference_sprite": false,
+          "coarse_sprite_set_overlap": false
+        },
+        "closed_guard": {
+          "id": "minecraft:dark_oak_planks",
+          "exact": false,
+          "contains_exact_reference_sprite": false,
+          "coarse_sprite_set_overlap": false
+        },
+        "open_guard": {
+          "id": "minecraft:bell",
+          "exact": false,
+          "contains_exact_reference_sprite": false,
+          "coarse_sprite_set_overlap": false
+        }
+      }
+    },
+    {
+      "id": "brick-freight-warehouse-t1-review-noon",
+      "face_id": 586,
+      "shape": "fences and gates",
+      "material": "minecraft:dark_oak_fence",
+      "reference_sprite": "minecraft:block/dark_oak_planks",
+      "choices": {
+        "closed": {
+          "id": "minecraft:dark_oak_planks",
+          "exact": false,
+          "contains_exact_reference_sprite": true,
+          "coarse_sprite_set_overlap": true
+        },
+        "open": {
+          "id": "minecraft:bell",
+          "exact": false,
+          "contains_exact_reference_sprite": true,
+          "coarse_sprite_set_overlap": true
+        },
+        "closed_guard": {
+          "id": "minecraft:dark_oak_planks",
+          "exact": false,
+          "contains_exact_reference_sprite": true,
+          "coarse_sprite_set_overlap": true
+        },
+        "open_guard": {
+          "id": "minecraft:bell",
+          "exact": false,
+          "contains_exact_reference_sprite": true,
+          "coarse_sprite_set_overlap": true
+        }
+      }
+    },
+    {
+      "id": "brick-freight-warehouse-t1-angle-front-morning",
+      "face_id": 807,
+      "shape": "fences and gates",
+      "material": "minecraft:dark_oak_fence",
+      "reference_sprite": "minecraft:block/dark_oak_planks",
+      "choices": {
+        "closed": {
+          "id": "minecraft:spruce_door",
+          "exact": false,
+          "contains_exact_reference_sprite": false,
+          "coarse_sprite_set_overlap": false
+        },
+        "open": {
+          "id": "minecraft:black_terracotta",
+          "exact": false,
+          "contains_exact_reference_sprite": false,
+          "coarse_sprite_set_overlap": false
+        },
+        "closed_guard": {
+          "id": "minecraft:acacia_planks",
+          "exact": false,
+          "contains_exact_reference_sprite": false,
+          "coarse_sprite_set_overlap": false
+        },
+        "open_guard": {
+          "id": "minecraft:acacia_button",
+          "exact": false,
+          "contains_exact_reference_sprite": false,
+          "coarse_sprite_set_overlap": false
+        }
+      }
+    },
+    {
+      "id": "brick-freight-warehouse-t1-angle-front-morning",
+      "face_id": 575,
+      "shape": "fences and gates",
+      "material": "minecraft:dark_oak_fence",
+      "reference_sprite": "minecraft:block/dark_oak_planks",
+      "choices": {
+        "closed": {
+          "id": "minecraft:spruce_door",
+          "exact": false,
+          "contains_exact_reference_sprite": false,
+          "coarse_sprite_set_overlap": false
+        },
+        "open": {
+          "id": "minecraft:dark_oak_shelf",
+          "exact": false,
+          "contains_exact_reference_sprite": false,
+          "coarse_sprite_set_overlap": false
+        },
+        "closed_guard": {
+          "id": "minecraft:dark_oak_planks",
+          "exact": false,
+          "contains_exact_reference_sprite": true,
+          "coarse_sprite_set_overlap": true
+        },
+        "open_guard": {
+          "id": "minecraft:bell",
+          "exact": false,
+          "contains_exact_reference_sprite": true,
+          "coarse_sprite_set_overlap": true
+        }
+      }
+    },
+    {
+      "id": "brick-freight-warehouse-t1-angle-front-morning",
+      "face_id": 317,
+      "shape": "fences and gates",
+      "material": "minecraft:dark_oak_fence_gate",
+      "reference_sprite": "minecraft:block/dark_oak_planks",
+      "choices": {
+        "closed": {
+          "id": "minecraft:deepslate_tiles",
+          "exact": false,
+          "contains_exact_reference_sprite": false,
+          "coarse_sprite_set_overlap": false
+        },
+        "open": {
+          "id": "minecraft:gray_terracotta",
+          "exact": false,
+          "contains_exact_reference_sprite": false,
+          "coarse_sprite_set_overlap": false
+        },
+        "closed_guard": {
+          "id": "minecraft:cut_sandstone",
+          "exact": false,
+          "contains_exact_reference_sprite": false,
+          "coarse_sprite_set_overlap": false
+        },
+        "open_guard": {
+          "id": "minecraft:chiseled_red_sandstone",
+          "exact": false,
+          "contains_exact_reference_sprite": false,
+          "coarse_sprite_set_overlap": false
+        }
+      }
+    },
+    {
+      "id": "brick-freight-warehouse-t1-angle-front-morning",
+      "face_id": 372,
+      "shape": "fences and gates",
+      "material": "minecraft:dark_oak_fence_gate",
+      "reference_sprite": "minecraft:block/dark_oak_planks",
+      "choices": {
+        "closed": {
+          "id": "minecraft:spruce_door",
+          "exact": false,
+          "contains_exact_reference_sprite": false,
+          "coarse_sprite_set_overlap": false
+        },
+        "open": {
+          "id": "minecraft:gray_terracotta",
+          "exact": false,
+          "contains_exact_reference_sprite": false,
+          "coarse_sprite_set_overlap": false
+        },
+        "closed_guard": {
+          "id": "minecraft:dark_oak_planks",
+          "exact": false,
+          "contains_exact_reference_sprite": true,
+          "coarse_sprite_set_overlap": true
+        },
+        "open_guard": {
+          "id": "minecraft:bell",
+          "exact": false,
+          "contains_exact_reference_sprite": true,
+          "coarse_sprite_set_overlap": true
+        }
+      }
+    },
+    {
+      "id": "brick-freight-warehouse-t1-angle-opposite-morning",
+      "face_id": 977,
+      "shape": "fences and gates",
+      "material": "minecraft:dark_oak_fence_gate",
+      "reference_sprite": "minecraft:block/dark_oak_planks",
+      "choices": {
+        "closed": {
+          "id": "minecraft:spruce_door",
+          "exact": false,
+          "contains_exact_reference_sprite": false,
+          "coarse_sprite_set_overlap": false
+        },
+        "open": {
+          "id": "minecraft:black_terracotta",
+          "exact": false,
+          "contains_exact_reference_sprite": false,
+          "coarse_sprite_set_overlap": false
+        },
+        "closed_guard": {
+          "id": "minecraft:acacia_planks",
+          "exact": false,
+          "contains_exact_reference_sprite": false,
+          "coarse_sprite_set_overlap": false
+        },
+        "open_guard": {
+          "id": "minecraft:acacia_button",
+          "exact": false,
+          "contains_exact_reference_sprite": false,
+          "coarse_sprite_set_overlap": false
+        }
+      }
+    },
+    {
+      "id": "brick-freight-warehouse-t1-angle-opposite-noon",
+      "face_id": 679,
+      "shape": "fences and gates",
+      "material": "minecraft:dark_oak_fence_gate",
+      "reference_sprite": "minecraft:block/dark_oak_planks",
+      "choices": {
+        "closed": {
+          "id": "minecraft:spruce_door",
+          "exact": false,
+          "contains_exact_reference_sprite": false,
+          "coarse_sprite_set_overlap": false
+        },
+        "open": {
+          "id": "minecraft:dark_oak_shelf",
+          "exact": false,
+          "contains_exact_reference_sprite": false,
+          "coarse_sprite_set_overlap": false
+        },
+        "closed_guard": {
+          "id": "minecraft:dark_oak_planks",
+          "exact": false,
+          "contains_exact_reference_sprite": true,
+          "coarse_sprite_set_overlap": true
+        },
+        "open_guard": {
+          "id": "minecraft:bell",
+          "exact": false,
+          "contains_exact_reference_sprite": true,
+          "coarse_sprite_set_overlap": true
+        }
+      }
+    },
+    {
+      "id": "brick-freight-warehouse-t1-angle-front-noon",
+      "face_id": 623,
+      "shape": "fences and gates",
+      "material": "minecraft:dark_oak_fence",
+      "reference_sprite": "minecraft:block/dark_oak_planks",
+      "choices": {
+        "closed": {
+          "id": "minecraft:dark_oak_planks",
+          "exact": false,
+          "contains_exact_reference_sprite": true,
+          "coarse_sprite_set_overlap": true
+        },
+        "open": {
+          "id": "minecraft:cartography_table",
+          "exact": false,
+          "contains_exact_reference_sprite": true,
+          "coarse_sprite_set_overlap": true
+        },
+        "closed_guard": {
+          "id": "minecraft:dark_oak_planks",
+          "exact": false,
+          "contains_exact_reference_sprite": true,
+          "coarse_sprite_set_overlap": true
+        },
+        "open_guard": {
+          "id": "minecraft:cartography_table",
+          "exact": false,
+          "contains_exact_reference_sprite": true,
+          "coarse_sprite_set_overlap": true
+        }
+      }
+    },
+    {
+      "id": "brick-freight-warehouse-t1-angle-front-noon",
+      "face_id": 521,
+      "shape": "fences and gates",
+      "material": "minecraft:dark_oak_fence_gate",
+      "reference_sprite": "minecraft:block/dark_oak_planks",
+      "choices": {
+        "closed": {
+          "id": "minecraft:spruce_door",
+          "exact": false,
+          "contains_exact_reference_sprite": false,
+          "coarse_sprite_set_overlap": false
+        },
+        "open": {
+          "id": "minecraft:dark_oak_shelf",
+          "exact": false,
+          "contains_exact_reference_sprite": false,
+          "coarse_sprite_set_overlap": false
+        },
+        "closed_guard": {
+          "id": "minecraft:dark_oak_planks",
+          "exact": false,
+          "contains_exact_reference_sprite": true,
+          "coarse_sprite_set_overlap": true
+        },
+        "open_guard": {
+          "id": "minecraft:bell",
+          "exact": false,
+          "contains_exact_reference_sprite": true,
+          "coarse_sprite_set_overlap": true
+        }
+      }
+    },
+    {
+      "id": "brick-freight-warehouse-t1-angle-front-noon",
+      "face_id": 513,
+      "shape": "fences and gates",
+      "material": "minecraft:dark_oak_fence",
+      "reference_sprite": "minecraft:block/dark_oak_planks",
+      "choices": {
+        "closed": {
+          "id": "minecraft:dark_oak_planks",
+          "exact": false,
+          "contains_exact_reference_sprite": true,
+          "coarse_sprite_set_overlap": true
+        },
+        "open": {
+          "id": "minecraft:bell",
+          "exact": false,
+          "contains_exact_reference_sprite": true,
+          "coarse_sprite_set_overlap": true
+        },
+        "closed_guard": {
+          "id": "minecraft:dark_oak_planks",
+          "exact": false,
+          "contains_exact_reference_sprite": true,
+          "coarse_sprite_set_overlap": true
+        },
+        "open_guard": {
+          "id": "minecraft:bell",
+          "exact": false,
+          "contains_exact_reference_sprite": true,
+          "coarse_sprite_set_overlap": true
+        }
+      }
+    },
+    {
+      "id": "brick-freight-warehouse-t2-angle-front-noon",
+      "face_id": 333,
+      "shape": "fences and gates",
+      "material": "minecraft:dark_oak_fence_gate",
+      "reference_sprite": "minecraft:block/dark_oak_planks",
+      "choices": {
+        "closed": {
+          "id": "minecraft:spruce_door",
+          "exact": false,
+          "contains_exact_reference_sprite": false,
+          "coarse_sprite_set_overlap": false
+        },
+        "open": {
+          "id": "minecraft:soul_soil",
+          "exact": false,
+          "contains_exact_reference_sprite": false,
+          "coarse_sprite_set_overlap": false
+        },
+        "closed_guard": {
+          "id": "minecraft:dark_oak_planks",
+          "exact": false,
+          "contains_exact_reference_sprite": true,
+          "coarse_sprite_set_overlap": true
+        },
+        "open_guard": {
+          "id": "minecraft:bell",
+          "exact": false,
+          "contains_exact_reference_sprite": true,
+          "coarse_sprite_set_overlap": true
+        }
+      }
+    },
+    {
+      "id": "brick-freight-warehouse-t2-angle-opposite-morning",
+      "face_id": 1065,
+      "shape": "fences and gates",
+      "material": "minecraft:dark_oak_fence",
+      "reference_sprite": "minecraft:block/dark_oak_planks",
+      "choices": {
+        "closed": {
+          "id": "minecraft:spruce_trapdoor",
+          "exact": false,
+          "contains_exact_reference_sprite": false,
+          "coarse_sprite_set_overlap": false
+        },
+        "open": {
+          "id": "minecraft:gray_terracotta",
+          "exact": false,
+          "contains_exact_reference_sprite": false,
+          "coarse_sprite_set_overlap": false
+        },
+        "closed_guard": {
+          "id": "minecraft:dark_oak_planks",
+          "exact": false,
+          "contains_exact_reference_sprite": true,
+          "coarse_sprite_set_overlap": true
+        },
+        "open_guard": {
+          "id": "minecraft:bell",
+          "exact": false,
+          "contains_exact_reference_sprite": true,
+          "coarse_sprite_set_overlap": true
+        }
+      }
+    },
+    {
+      "id": "brick-freight-warehouse-t2-angle-opposite-morning",
+      "face_id": 696,
+      "shape": "fences and gates",
+      "material": "minecraft:dark_oak_fence_gate",
+      "reference_sprite": "minecraft:block/dark_oak_planks",
+      "choices": {
+        "closed": {
+          "id": "minecraft:dark_oak_planks",
+          "exact": false,
+          "contains_exact_reference_sprite": true,
+          "coarse_sprite_set_overlap": true
+        },
+        "open": {
+          "id": "minecraft:dark_oak_shelf",
+          "exact": false,
+          "contains_exact_reference_sprite": false,
+          "coarse_sprite_set_overlap": false
+        },
+        "closed_guard": {
+          "id": "minecraft:dark_oak_planks",
+          "exact": false,
+          "contains_exact_reference_sprite": true,
+          "coarse_sprite_set_overlap": true
+        },
+        "open_guard": {
+          "id": "minecraft:bell",
+          "exact": false,
+          "contains_exact_reference_sprite": true,
+          "coarse_sprite_set_overlap": true
+        }
+      }
+    },
+    {
+      "id": "brick-freight-warehouse-t2-angle-opposite-morning",
+      "face_id": 1058,
+      "shape": "fences and gates",
+      "material": "minecraft:dark_oak_fence",
+      "reference_sprite": "minecraft:block/dark_oak_planks",
+      "choices": {
+        "closed": {
+          "id": "minecraft:spruce_trapdoor",
+          "exact": false,
+          "contains_exact_reference_sprite": false,
+          "coarse_sprite_set_overlap": false
+        },
+        "open": {
+          "id": "minecraft:gray_terracotta",
+          "exact": false,
+          "contains_exact_reference_sprite": false,
+          "coarse_sprite_set_overlap": false
+        },
+        "closed_guard": {
+          "id": "minecraft:acacia_planks",
+          "exact": false,
+          "contains_exact_reference_sprite": false,
+          "coarse_sprite_set_overlap": false
+        },
+        "open_guard": {
+          "id": "minecraft:acacia_button",
+          "exact": false,
+          "contains_exact_reference_sprite": false,
+          "coarse_sprite_set_overlap": false
+        }
+      }
+    },
+    {
+      "id": "brick-freight-warehouse-t2-angle-opposite-noon",
+      "face_id": 881,
+      "shape": "fences and gates",
+      "material": "minecraft:dark_oak_fence",
+      "reference_sprite": "minecraft:block/dark_oak_planks",
+      "choices": {
+        "closed": {
+          "id": "minecraft:dark_oak_planks",
+          "exact": false,
+          "contains_exact_reference_sprite": true,
+          "coarse_sprite_set_overlap": true
+        },
+        "open": {
+          "id": "minecraft:bell",
+          "exact": false,
+          "contains_exact_reference_sprite": true,
+          "coarse_sprite_set_overlap": true
+        },
+        "closed_guard": {
+          "id": "minecraft:dark_oak_planks",
+          "exact": false,
+          "contains_exact_reference_sprite": true,
+          "coarse_sprite_set_overlap": true
+        },
+        "open_guard": {
+          "id": "minecraft:bell",
+          "exact": false,
+          "contains_exact_reference_sprite": true,
+          "coarse_sprite_set_overlap": true
+        }
+      }
+    },
+    {
+      "id": "brick-freight-warehouse-t2-angle-opposite-noon",
+      "face_id": 582,
+      "shape": "fences and gates",
+      "material": "minecraft:dark_oak_fence_gate",
+      "reference_sprite": "minecraft:block/dark_oak_planks",
+      "choices": {
+        "closed": {
+          "id": "minecraft:dark_oak_planks",
+          "exact": false,
+          "contains_exact_reference_sprite": true,
+          "coarse_sprite_set_overlap": true
+        },
+        "open": {
+          "id": "minecraft:dark_oak_shelf",
+          "exact": false,
+          "contains_exact_reference_sprite": false,
+          "coarse_sprite_set_overlap": false
+        },
+        "closed_guard": {
+          "id": "minecraft:dark_oak_planks",
+          "exact": false,
+          "contains_exact_reference_sprite": true,
+          "coarse_sprite_set_overlap": true
+        },
+        "open_guard": {
+          "id": "minecraft:bell",
+          "exact": false,
+          "contains_exact_reference_sprite": true,
+          "coarse_sprite_set_overlap": true
+        }
+      }
+    },
+    {
+      "id": "brick-freight-warehouse-t2-angle-opposite-noon",
+      "face_id": 750,
+      "shape": "fences and gates",
+      "material": "minecraft:dark_oak_fence",
+      "reference_sprite": "minecraft:block/dark_oak_planks",
+      "choices": {
+        "closed": {
+          "id": "minecraft:spruce_door",
+          "exact": false,
+          "contains_exact_reference_sprite": false,
+          "coarse_sprite_set_overlap": false
+        },
+        "open": {
+          "id": "minecraft:dark_oak_shelf",
+          "exact": false,
+          "contains_exact_reference_sprite": false,
+          "coarse_sprite_set_overlap": false
+        },
+        "closed_guard": {
+          "id": "minecraft:dark_oak_planks",
+          "exact": false,
+          "contains_exact_reference_sprite": true,
+          "coarse_sprite_set_overlap": true
+        },
+        "open_guard": {
+          "id": "minecraft:bell",
+          "exact": false,
+          "contains_exact_reference_sprite": true,
+          "coarse_sprite_set_overlap": true
+        }
+      }
+    },
+    {
+      "id": "brick-freight-warehouse-t2-angle-opposite-noon",
+      "face_id": 759,
+      "shape": "fences and gates",
+      "material": "minecraft:dark_oak_fence_gate",
+      "reference_sprite": "minecraft:block/dark_oak_planks",
+      "choices": {
+        "closed": {
+          "id": "minecraft:dark_oak_planks",
+          "exact": false,
+          "contains_exact_reference_sprite": true,
+          "coarse_sprite_set_overlap": true
+        },
+        "open": {
+          "id": "minecraft:dark_oak_shelf",
+          "exact": false,
+          "contains_exact_reference_sprite": false,
+          "coarse_sprite_set_overlap": false
+        },
+        "closed_guard": {
+          "id": "minecraft:dark_oak_planks",
+          "exact": false,
+          "contains_exact_reference_sprite": true,
+          "coarse_sprite_set_overlap": true
+        },
+        "open_guard": {
+          "id": "minecraft:bell",
+          "exact": false,
+          "contains_exact_reference_sprite": true,
+          "coarse_sprite_set_overlap": true
+        }
+      }
+    },
+    {
+      "id": "quartz-modern-loft-t1-pan-right-noon",
+      "face_id": 179,
+      "shape": "fences and gates",
+      "material": "minecraft:birch_fence",
+      "reference_sprite": "minecraft:block/birch_planks",
+      "choices": {
+        "closed": {
+          "id": "minecraft:birch_fence",
+          "exact": true,
+          "contains_exact_reference_sprite": true,
+          "coarse_sprite_set_overlap": true
+        },
+        "open": {
+          "id": "minecraft:birch_button",
+          "exact": false,
+          "contains_exact_reference_sprite": true,
+          "coarse_sprite_set_overlap": true
+        },
+        "closed_guard": {
+          "id": "minecraft:birch_fence",
+          "exact": true,
+          "contains_exact_reference_sprite": true,
+          "coarse_sprite_set_overlap": true
+        },
+        "open_guard": {
+          "id": "minecraft:birch_button",
+          "exact": false,
+          "contains_exact_reference_sprite": true,
+          "coarse_sprite_set_overlap": true
+        }
+      }
+    },
+    {
+      "id": "quartz-modern-loft-t1-pan-right-noon",
+      "face_id": 235,
+      "shape": "stairs",
+      "material": "minecraft:smooth_quartz_stairs",
+      "reference_sprite": "minecraft:block/quartz_block_bottom",
+      "choices": {
+        "closed": {
+          "id": "minecraft:polished_tuff",
+          "exact": false,
+          "contains_exact_reference_sprite": false,
+          "coarse_sprite_set_overlap": false
+        },
+        "open": {
+          "id": "minecraft:anvil",
+          "exact": false,
+          "contains_exact_reference_sprite": false,
+          "coarse_sprite_set_overlap": false
+        },
+        "closed_guard": {
+          "id": "minecraft:polished_tuff",
+          "exact": false,
+          "contains_exact_reference_sprite": false,
+          "coarse_sprite_set_overlap": false
+        },
+        "open_guard": {
+          "id": "minecraft:anvil",
+          "exact": false,
+          "contains_exact_reference_sprite": false,
+          "coarse_sprite_set_overlap": false
+        }
+      }
+    },
+    {
+      "id": "quartz-modern-loft-t1-pan-right-noon",
+      "face_id": 126,
+      "shape": "fences and gates",
+      "material": "minecraft:birch_fence",
+      "reference_sprite": "minecraft:block/birch_planks",
+      "choices": {
+        "closed": {
+          "id": "minecraft:spruce_planks",
+          "exact": false,
+          "contains_exact_reference_sprite": false,
+          "coarse_sprite_set_overlap": false
+        },
+        "open": {
+          "id": "minecraft:spruce_button",
+          "exact": false,
+          "contains_exact_reference_sprite": false,
+          "coarse_sprite_set_overlap": false
+        },
+        "closed_guard": {
+          "id": "minecraft:spruce_planks",
+          "exact": false,
+          "contains_exact_reference_sprite": false,
+          "coarse_sprite_set_overlap": false
+        },
+        "open_guard": {
+          "id": "minecraft:spruce_button",
+          "exact": false,
+          "contains_exact_reference_sprite": false,
+          "coarse_sprite_set_overlap": false
+        }
+      }
+    },
+    {
+      "id": "quartz-modern-loft-t1-pan-right-noon",
+      "face_id": 88,
+      "shape": "fences and gates",
+      "material": "minecraft:birch_fence",
+      "reference_sprite": "minecraft:block/birch_planks",
+      "choices": {
+        "closed": {
+          "id": "minecraft:birch_fence",
+          "exact": true,
+          "contains_exact_reference_sprite": true,
+          "coarse_sprite_set_overlap": true
+        },
+        "open": {
+          "id": "minecraft:birch_button",
+          "exact": false,
+          "contains_exact_reference_sprite": true,
+          "coarse_sprite_set_overlap": true
+        },
+        "closed_guard": {
+          "id": "minecraft:birch_fence",
+          "exact": true,
+          "contains_exact_reference_sprite": true,
+          "coarse_sprite_set_overlap": true
+        },
+        "open_guard": {
+          "id": "minecraft:birch_button",
+          "exact": false,
+          "contains_exact_reference_sprite": true,
+          "coarse_sprite_set_overlap": true
+        }
+      }
+    },
+    {
+      "id": "quartz-modern-loft-t1-pan-right-afternoon",
+      "face_id": 154,
+      "shape": "fences and gates",
+      "material": "minecraft:birch_fence",
+      "reference_sprite": "minecraft:block/birch_planks",
+      "choices": {
+        "closed": {
+          "id": "minecraft:birch_fence",
+          "exact": true,
+          "contains_exact_reference_sprite": true,
+          "coarse_sprite_set_overlap": true
+        },
+        "open": {
+          "id": "minecraft:birch_button",
+          "exact": false,
+          "contains_exact_reference_sprite": true,
+          "coarse_sprite_set_overlap": true
+        },
+        "closed_guard": {
+          "id": "minecraft:birch_fence",
+          "exact": true,
+          "contains_exact_reference_sprite": true,
+          "coarse_sprite_set_overlap": true
+        },
+        "open_guard": {
+          "id": "minecraft:birch_button",
+          "exact": false,
+          "contains_exact_reference_sprite": true,
+          "coarse_sprite_set_overlap": true
+        }
+      }
+    },
+    {
+      "id": "quartz-modern-loft-t1-pan-left-afternoon",
+      "face_id": 213,
+      "shape": "stairs",
+      "material": "minecraft:smooth_quartz_stairs",
+      "reference_sprite": "minecraft:block/quartz_block_bottom",
+      "choices": {
+        "closed": {
+          "id": "minecraft:polished_tuff",
+          "exact": false,
+          "contains_exact_reference_sprite": false,
+          "coarse_sprite_set_overlap": false
+        },
+        "open": {
+          "id": "minecraft:pointed_dripstone",
+          "exact": false,
+          "contains_exact_reference_sprite": false,
+          "coarse_sprite_set_overlap": false
+        },
+        "closed_guard": {
+          "id": "minecraft:polished_tuff",
+          "exact": false,
+          "contains_exact_reference_sprite": false,
+          "coarse_sprite_set_overlap": false
+        },
+        "open_guard": {
+          "id": "minecraft:pointed_dripstone",
+          "exact": false,
+          "contains_exact_reference_sprite": false,
+          "coarse_sprite_set_overlap": false
+        }
+      }
+    },
+    {
+      "id": "quartz-modern-loft-t1-pan-left-afternoon",
+      "face_id": 179,
+      "shape": "fences and gates",
+      "material": "minecraft:birch_fence",
+      "reference_sprite": "minecraft:block/birch_planks",
+      "choices": {
+        "closed": {
+          "id": "minecraft:birch_fence",
+          "exact": true,
+          "contains_exact_reference_sprite": true,
+          "coarse_sprite_set_overlap": true
+        },
+        "open": {
+          "id": "minecraft:birch_button",
+          "exact": false,
+          "contains_exact_reference_sprite": true,
+          "coarse_sprite_set_overlap": true
+        },
+        "closed_guard": {
+          "id": "minecraft:birch_fence",
+          "exact": true,
+          "contains_exact_reference_sprite": true,
+          "coarse_sprite_set_overlap": true
+        },
+        "open_guard": {
+          "id": "minecraft:birch_button",
+          "exact": false,
+          "contains_exact_reference_sprite": true,
+          "coarse_sprite_set_overlap": true
+        }
+      }
+    },
+    {
+      "id": "quartz-modern-loft-t1-pan-left-noon",
+      "face_id": 221,
+      "shape": "fences and gates",
+      "material": "minecraft:birch_fence",
+      "reference_sprite": "minecraft:block/birch_planks",
+      "choices": {
+        "closed": {
+          "id": "minecraft:birch_fence",
+          "exact": true,
+          "contains_exact_reference_sprite": true,
+          "coarse_sprite_set_overlap": true
+        },
+        "open": {
+          "id": "minecraft:birch_button",
+          "exact": false,
+          "contains_exact_reference_sprite": true,
+          "coarse_sprite_set_overlap": true
+        },
+        "closed_guard": {
+          "id": "minecraft:birch_fence",
+          "exact": true,
+          "contains_exact_reference_sprite": true,
+          "coarse_sprite_set_overlap": true
+        },
+        "open_guard": {
+          "id": "minecraft:birch_button",
+          "exact": false,
+          "contains_exact_reference_sprite": true,
+          "coarse_sprite_set_overlap": true
+        }
+      }
+    },
+    {
+      "id": "quartz-modern-loft-t1-review-afternoon",
+      "face_id": 219,
+      "shape": "stairs",
+      "material": "minecraft:smooth_quartz_stairs",
+      "reference_sprite": "minecraft:block/quartz_block_bottom",
+      "choices": {
+        "closed": {
+          "id": "minecraft:tuff",
+          "exact": false,
+          "contains_exact_reference_sprite": false,
+          "coarse_sprite_set_overlap": false
+        },
+        "open": {
+          "id": "minecraft:acacia_log",
+          "exact": false,
+          "contains_exact_reference_sprite": false,
+          "coarse_sprite_set_overlap": false
+        },
+        "closed_guard": {
+          "id": "minecraft:stone_bricks",
+          "exact": false,
+          "contains_exact_reference_sprite": false,
+          "coarse_sprite_set_overlap": false
+        },
+        "open_guard": {
+          "id": "minecraft:bone_block",
+          "exact": false,
+          "contains_exact_reference_sprite": false,
+          "coarse_sprite_set_overlap": false
+        }
+      }
+    },
+    {
+      "id": "quartz-modern-loft-t2-pan-left-noon",
+      "face_id": 238,
+      "shape": "fences and gates",
+      "material": "minecraft:birch_fence",
+      "reference_sprite": "minecraft:block/birch_planks",
+      "choices": {
+        "closed": {
+          "id": "minecraft:birch_fence",
+          "exact": true,
+          "contains_exact_reference_sprite": true,
+          "coarse_sprite_set_overlap": true
+        },
+        "open": {
+          "id": "minecraft:birch_button",
+          "exact": false,
+          "contains_exact_reference_sprite": true,
+          "coarse_sprite_set_overlap": true
+        },
+        "closed_guard": {
+          "id": "minecraft:birch_fence",
+          "exact": true,
+          "contains_exact_reference_sprite": true,
+          "coarse_sprite_set_overlap": true
+        },
+        "open_guard": {
+          "id": "minecraft:birch_button",
+          "exact": false,
+          "contains_exact_reference_sprite": true,
+          "coarse_sprite_set_overlap": true
+        }
+      }
+    },
+    {
+      "id": "quartz-modern-loft-t2-pan-left-noon",
+      "face_id": 223,
+      "shape": "stairs",
+      "material": "minecraft:smooth_quartz_stairs",
+      "reference_sprite": "minecraft:block/quartz_block_bottom",
+      "choices": {
+        "closed": {
+          "id": "minecraft:tuff",
+          "exact": false,
+          "contains_exact_reference_sprite": false,
+          "coarse_sprite_set_overlap": false
+        },
+        "open": {
+          "id": "minecraft:acacia_log",
+          "exact": false,
+          "contains_exact_reference_sprite": false,
+          "coarse_sprite_set_overlap": false
+        },
+        "closed_guard": {
+          "id": "minecraft:stone_bricks",
+          "exact": false,
+          "contains_exact_reference_sprite": false,
+          "coarse_sprite_set_overlap": false
+        },
+        "open_guard": {
+          "id": "minecraft:bone_block",
+          "exact": false,
+          "contains_exact_reference_sprite": false,
+          "coarse_sprite_set_overlap": false
+        }
+      }
+    },
+    {
+      "id": "quartz-modern-loft-t2-review-afternoon",
+      "face_id": 243,
+      "shape": "stairs",
+      "material": "minecraft:smooth_quartz_stairs",
+      "reference_sprite": "minecraft:block/quartz_block_bottom",
+      "choices": {
+        "closed": {
+          "id": "minecraft:polished_tuff",
+          "exact": false,
+          "contains_exact_reference_sprite": false,
+          "coarse_sprite_set_overlap": false
+        },
+        "open": {
+          "id": "minecraft:pointed_dripstone",
+          "exact": false,
+          "contains_exact_reference_sprite": false,
+          "coarse_sprite_set_overlap": false
+        },
+        "closed_guard": {
+          "id": "minecraft:polished_tuff",
+          "exact": false,
+          "contains_exact_reference_sprite": false,
+          "coarse_sprite_set_overlap": false
+        },
+        "open_guard": {
+          "id": "minecraft:pointed_dripstone",
+          "exact": false,
+          "contains_exact_reference_sprite": false,
+          "coarse_sprite_set_overlap": false
+        }
+      }
+    },
+    {
+      "id": "quartz-modern-loft-t2-review-afternoon",
+      "face_id": 143,
+      "shape": "fences and gates",
+      "material": "minecraft:birch_fence",
+      "reference_sprite": "minecraft:block/birch_planks",
+      "choices": {
+        "closed": {
+          "id": "minecraft:birch_fence",
+          "exact": true,
+          "contains_exact_reference_sprite": true,
+          "coarse_sprite_set_overlap": true
+        },
+        "open": {
+          "id": "minecraft:birch_button",
+          "exact": false,
+          "contains_exact_reference_sprite": true,
+          "coarse_sprite_set_overlap": true
+        },
+        "closed_guard": {
+          "id": "minecraft:birch_fence",
+          "exact": true,
+          "contains_exact_reference_sprite": true,
+          "coarse_sprite_set_overlap": true
+        },
+        "open_guard": {
+          "id": "minecraft:birch_button",
+          "exact": false,
+          "contains_exact_reference_sprite": true,
+          "coarse_sprite_set_overlap": true
+        }
+      }
+    },
+    {
+      "id": "quartz-modern-loft-t2-review-noon",
+      "face_id": 213,
+      "shape": "fences and gates",
+      "material": "minecraft:birch_fence",
+      "reference_sprite": "minecraft:block/birch_planks",
+      "choices": {
+        "closed": {
+          "id": "minecraft:birch_fence",
+          "exact": true,
+          "contains_exact_reference_sprite": true,
+          "coarse_sprite_set_overlap": true
+        },
+        "open": {
+          "id": "minecraft:birch_button",
+          "exact": false,
+          "contains_exact_reference_sprite": true,
+          "coarse_sprite_set_overlap": true
+        },
+        "closed_guard": {
+          "id": "minecraft:birch_fence",
+          "exact": true,
+          "contains_exact_reference_sprite": true,
+          "coarse_sprite_set_overlap": true
+        },
+        "open_guard": {
+          "id": "minecraft:birch_button",
+          "exact": false,
+          "contains_exact_reference_sprite": true,
+          "coarse_sprite_set_overlap": true
+        }
+      }
+    },
+    {
+      "id": "quartz-modern-loft-t2-pan-left-afternoon",
+      "face_id": 234,
+      "shape": "stairs",
+      "material": "minecraft:smooth_quartz_stairs",
+      "reference_sprite": "minecraft:block/quartz_block_bottom",
+      "choices": {
+        "closed": {
+          "id": "minecraft:polished_tuff",
+          "exact": false,
+          "contains_exact_reference_sprite": false,
+          "coarse_sprite_set_overlap": false
+        },
+        "open": {
+          "id": "minecraft:anvil",
+          "exact": false,
+          "contains_exact_reference_sprite": false,
+          "coarse_sprite_set_overlap": false
+        },
+        "closed_guard": {
+          "id": "minecraft:polished_tuff",
+          "exact": false,
+          "contains_exact_reference_sprite": false,
+          "coarse_sprite_set_overlap": false
+        },
+        "open_guard": {
+          "id": "minecraft:anvil",
+          "exact": false,
+          "contains_exact_reference_sprite": false,
+          "coarse_sprite_set_overlap": false
+        }
+      }
+    },
+    {
+      "id": "quartz-modern-loft-t2-pan-right-noon",
+      "face_id": 196,
+      "shape": "fences and gates",
+      "material": "minecraft:birch_fence",
+      "reference_sprite": "minecraft:block/birch_planks",
+      "choices": {
+        "closed": {
+          "id": "minecraft:birch_fence",
+          "exact": true,
+          "contains_exact_reference_sprite": true,
+          "coarse_sprite_set_overlap": true
+        },
+        "open": {
+          "id": "minecraft:birch_button",
+          "exact": false,
+          "contains_exact_reference_sprite": true,
+          "coarse_sprite_set_overlap": true
+        },
+        "closed_guard": {
+          "id": "minecraft:birch_fence",
+          "exact": true,
+          "contains_exact_reference_sprite": true,
+          "coarse_sprite_set_overlap": true
+        },
+        "open_guard": {
+          "id": "minecraft:birch_button",
+          "exact": false,
+          "contains_exact_reference_sprite": true,
+          "coarse_sprite_set_overlap": true
+        }
+      }
+    },
+    {
+      "id": "quartz-modern-loft-t2-pan-right-noon",
+      "face_id": 88,
+      "shape": "fences and gates",
+      "material": "minecraft:birch_fence",
+      "reference_sprite": "minecraft:block/birch_planks",
+      "choices": {
+        "closed": {
+          "id": "minecraft:birch_fence",
+          "exact": true,
+          "contains_exact_reference_sprite": true,
+          "coarse_sprite_set_overlap": true
+        },
+        "open": {
+          "id": "minecraft:birch_button",
+          "exact": false,
+          "contains_exact_reference_sprite": true,
+          "coarse_sprite_set_overlap": true
+        },
+        "closed_guard": {
+          "id": "minecraft:birch_fence",
+          "exact": true,
+          "contains_exact_reference_sprite": true,
+          "coarse_sprite_set_overlap": true
+        },
+        "open_guard": {
+          "id": "minecraft:birch_button",
+          "exact": false,
+          "contains_exact_reference_sprite": true,
+          "coarse_sprite_set_overlap": true
+        }
+      }
+    },
+    {
+      "id": "quartz-modern-loft-t2-pan-right-noon",
+      "face_id": 126,
+      "shape": "fences and gates",
+      "material": "minecraft:birch_fence",
+      "reference_sprite": "minecraft:block/birch_planks",
+      "choices": {
+        "closed": {
+          "id": "minecraft:spruce_planks",
+          "exact": false,
+          "contains_exact_reference_sprite": false,
+          "coarse_sprite_set_overlap": false
+        },
+        "open": {
+          "id": "minecraft:spruce_button",
+          "exact": false,
+          "contains_exact_reference_sprite": false,
+          "coarse_sprite_set_overlap": false
+        },
+        "closed_guard": {
+          "id": "minecraft:spruce_planks",
+          "exact": false,
+          "contains_exact_reference_sprite": false,
+          "coarse_sprite_set_overlap": false
+        },
+        "open_guard": {
+          "id": "minecraft:spruce_button",
+          "exact": false,
+          "contains_exact_reference_sprite": false,
+          "coarse_sprite_set_overlap": false
+        }
+      }
+    },
+    {
+      "id": "sandstone-courtyard-home-t1-angle-front-afternoon",
+      "face_id": 488,
+      "shape": "fences and gates",
+      "material": "minecraft:oak_fence",
+      "reference_sprite": "minecraft:block/oak_planks",
+      "choices": {
+        "closed": {
+          "id": "minecraft:oak_fence",
+          "exact": true,
+          "contains_exact_reference_sprite": true,
+          "coarse_sprite_set_overlap": true
+        },
+        "open": {
+          "id": "minecraft:black_bed",
+          "exact": false,
+          "contains_exact_reference_sprite": false,
+          "coarse_sprite_set_overlap": false
+        },
+        "closed_guard": {
+          "id": "minecraft:oak_fence",
+          "exact": true,
+          "contains_exact_reference_sprite": true,
+          "coarse_sprite_set_overlap": true
+        },
+        "open_guard": {
+          "id": "minecraft:black_bed",
+          "exact": false,
+          "contains_exact_reference_sprite": false,
+          "coarse_sprite_set_overlap": false
+        }
+      }
+    },
+    {
+      "id": "sandstone-courtyard-home-t1-angle-front-afternoon",
+      "face_id": 285,
+      "shape": "stairs",
+      "material": "minecraft:smooth_sandstone_stairs",
+      "reference_sprite": "minecraft:block/sandstone_top",
+      "choices": {
+        "closed": {
+          "id": "minecraft:light_gray_concrete",
+          "exact": false,
+          "contains_exact_reference_sprite": false,
+          "coarse_sprite_set_overlap": false
+        },
+        "open": {
+          "id": "minecraft:bone_block",
+          "exact": false,
+          "contains_exact_reference_sprite": false,
+          "coarse_sprite_set_overlap": false
+        },
+        "closed_guard": {
+          "id": "minecraft:cut_sandstone",
+          "exact": false,
+          "contains_exact_reference_sprite": true,
+          "coarse_sprite_set_overlap": true
+        },
+        "open_guard": {
+          "id": "minecraft:dead_tube_coral_fan",
+          "exact": false,
+          "contains_exact_reference_sprite": false,
+          "coarse_sprite_set_overlap": false
+        }
+      }
+    },
+    {
+      "id": "sandstone-courtyard-home-t1-angle-front-afternoon",
+      "face_id": 559,
+      "shape": "fences and gates",
+      "material": "minecraft:oak_fence_gate",
+      "reference_sprite": "minecraft:block/oak_planks",
+      "choices": {
+        "closed": {
+          "id": "minecraft:spruce_planks",
+          "exact": false,
+          "contains_exact_reference_sprite": false,
+          "coarse_sprite_set_overlap": false
+        },
+        "open": {
+          "id": "minecraft:spruce_button",
+          "exact": false,
+          "contains_exact_reference_sprite": false,
+          "coarse_sprite_set_overlap": false
+        },
+        "closed_guard": {
+          "id": "minecraft:spruce_planks",
+          "exact": false,
+          "contains_exact_reference_sprite": false,
+          "coarse_sprite_set_overlap": false
+        },
+        "open_guard": {
+          "id": "minecraft:spruce_button",
+          "exact": false,
+          "contains_exact_reference_sprite": false,
+          "coarse_sprite_set_overlap": false
+        }
+      }
+    },
+    {
+      "id": "sandstone-courtyard-home-t1-angle-front-afternoon",
+      "face_id": 248,
+      "shape": "stairs",
+      "material": "minecraft:smooth_sandstone_stairs",
+      "reference_sprite": "minecraft:block/sandstone_top",
+      "choices": {
+        "closed": {
+          "id": "minecraft:light_gray_concrete",
+          "exact": false,
+          "contains_exact_reference_sprite": false,
+          "coarse_sprite_set_overlap": false
+        },
+        "open": {
+          "id": "minecraft:bone_block",
+          "exact": false,
+          "contains_exact_reference_sprite": false,
+          "coarse_sprite_set_overlap": false
+        },
+        "closed_guard": {
+          "id": "minecraft:cut_sandstone",
+          "exact": false,
+          "contains_exact_reference_sprite": true,
+          "coarse_sprite_set_overlap": true
+        },
+        "open_guard": {
+          "id": "minecraft:dead_tube_coral_fan",
+          "exact": false,
+          "contains_exact_reference_sprite": false,
+          "coarse_sprite_set_overlap": false
+        }
+      }
+    },
+    {
+      "id": "sandstone-courtyard-home-t1-angle-opposite-noon",
+      "face_id": 791,
+      "shape": "fences and gates",
+      "material": "minecraft:oak_fence",
+      "reference_sprite": "minecraft:block/oak_planks",
+      "choices": {
+        "closed": {
+          "id": "minecraft:spruce_planks",
+          "exact": false,
+          "contains_exact_reference_sprite": false,
+          "coarse_sprite_set_overlap": false
+        },
+        "open": {
+          "id": "minecraft:spruce_button",
+          "exact": false,
+          "contains_exact_reference_sprite": false,
+          "coarse_sprite_set_overlap": false
+        },
+        "closed_guard": {
+          "id": "minecraft:spruce_planks",
+          "exact": false,
+          "contains_exact_reference_sprite": false,
+          "coarse_sprite_set_overlap": false
+        },
+        "open_guard": {
+          "id": "minecraft:spruce_button",
+          "exact": false,
+          "contains_exact_reference_sprite": false,
+          "coarse_sprite_set_overlap": false
+        }
+      }
+    },
+    {
+      "id": "sandstone-courtyard-home-t1-angle-front-noon",
+      "face_id": 172,
+      "shape": "stairs",
+      "material": "minecraft:smooth_sandstone_stairs",
+      "reference_sprite": "minecraft:block/sandstone_top",
+      "choices": {
+        "closed": {
+          "id": "minecraft:tuff_bricks",
+          "exact": false,
+          "contains_exact_reference_sprite": false,
+          "coarse_sprite_set_overlap": false
+        },
+        "open": {
+          "id": "minecraft:tuff_brick_slab",
+          "exact": false,
+          "contains_exact_reference_sprite": false,
+          "coarse_sprite_set_overlap": false
+        },
+        "closed_guard": {
+          "id": "minecraft:tuff_bricks",
+          "exact": false,
+          "contains_exact_reference_sprite": false,
+          "coarse_sprite_set_overlap": false
+        },
+        "open_guard": {
+          "id": "minecraft:tuff_brick_slab",
+          "exact": false,
+          "contains_exact_reference_sprite": false,
+          "coarse_sprite_set_overlap": false
+        }
+      }
+    },
+    {
+      "id": "sandstone-courtyard-home-t1-angle-front-noon",
+      "face_id": 317,
+      "shape": "stairs",
+      "material": "minecraft:smooth_sandstone_stairs",
+      "reference_sprite": "minecraft:block/sandstone_top",
+      "choices": {
+        "closed": {
+          "id": "minecraft:tuff_bricks",
+          "exact": false,
+          "contains_exact_reference_sprite": false,
+          "coarse_sprite_set_overlap": false
+        },
+        "open": {
+          "id": "minecraft:tuff_brick_slab",
+          "exact": false,
+          "contains_exact_reference_sprite": false,
+          "coarse_sprite_set_overlap": false
+        },
+        "closed_guard": {
+          "id": "minecraft:tuff_bricks",
+          "exact": false,
+          "contains_exact_reference_sprite": false,
+          "coarse_sprite_set_overlap": false
+        },
+        "open_guard": {
+          "id": "minecraft:tuff_brick_slab",
+          "exact": false,
+          "contains_exact_reference_sprite": false,
+          "coarse_sprite_set_overlap": false
+        }
+      }
+    },
+    {
+      "id": "sandstone-courtyard-home-t1-angle-front-noon",
+      "face_id": 213,
+      "shape": "stairs",
+      "material": "minecraft:smooth_sandstone_stairs",
+      "reference_sprite": "minecraft:block/sandstone_top",
+      "choices": {
+        "closed": {
+          "id": "minecraft:cut_sandstone",
+          "exact": false,
+          "contains_exact_reference_sprite": true,
+          "coarse_sprite_set_overlap": true
+        },
+        "open": {
+          "id": "minecraft:chiseled_sandstone",
+          "exact": false,
+          "contains_exact_reference_sprite": true,
+          "coarse_sprite_set_overlap": true
+        },
+        "closed_guard": {
+          "id": "minecraft:cut_sandstone",
+          "exact": false,
+          "contains_exact_reference_sprite": true,
+          "coarse_sprite_set_overlap": true
+        },
+        "open_guard": {
+          "id": "minecraft:dead_tube_coral_fan",
+          "exact": false,
+          "contains_exact_reference_sprite": false,
+          "coarse_sprite_set_overlap": false
+        }
+      }
+    },
+    {
+      "id": "sandstone-courtyard-home-t1-review-afternoon",
+      "face_id": 333,
+      "shape": "fences and gates",
+      "material": "minecraft:oak_fence",
+      "reference_sprite": "minecraft:block/oak_planks",
+      "choices": {
+        "closed": {
+          "id": "minecraft:oak_fence",
+          "exact": true,
+          "contains_exact_reference_sprite": true,
+          "coarse_sprite_set_overlap": true
+        },
+        "open": {
+          "id": "minecraft:black_bed",
+          "exact": false,
+          "contains_exact_reference_sprite": false,
+          "coarse_sprite_set_overlap": false
+        },
+        "closed_guard": {
+          "id": "minecraft:oak_fence",
+          "exact": true,
+          "contains_exact_reference_sprite": true,
+          "coarse_sprite_set_overlap": true
+        },
+        "open_guard": {
+          "id": "minecraft:black_bed",
+          "exact": false,
+          "contains_exact_reference_sprite": false,
+          "coarse_sprite_set_overlap": false
+        }
+      }
+    },
+    {
+      "id": "sandstone-courtyard-home-t1-angle-opposite-afternoon",
+      "face_id": 540,
+      "shape": "fences and gates",
+      "material": "minecraft:oak_fence",
+      "reference_sprite": "minecraft:block/oak_planks",
+      "choices": {
+        "closed": {
+          "id": "minecraft:oak_fence",
+          "exact": true,
+          "contains_exact_reference_sprite": true,
+          "coarse_sprite_set_overlap": true
+        },
+        "open": {
+          "id": "minecraft:black_bed",
+          "exact": false,
+          "contains_exact_reference_sprite": false,
+          "coarse_sprite_set_overlap": false
+        },
+        "closed_guard": {
+          "id": "minecraft:oak_fence",
+          "exact": true,
+          "contains_exact_reference_sprite": true,
+          "coarse_sprite_set_overlap": true
+        },
+        "open_guard": {
+          "id": "minecraft:black_bed",
+          "exact": false,
+          "contains_exact_reference_sprite": false,
+          "coarse_sprite_set_overlap": false
+        }
+      }
+    },
+    {
+      "id": "sandstone-courtyard-home-t1-angle-opposite-afternoon",
+      "face_id": 784,
+      "shape": "fences and gates",
+      "material": "minecraft:oak_fence",
+      "reference_sprite": "minecraft:block/oak_planks",
+      "choices": {
+        "closed": {
+          "id": "minecraft:spruce_planks",
+          "exact": false,
+          "contains_exact_reference_sprite": false,
+          "coarse_sprite_set_overlap": false
+        },
+        "open": {
+          "id": "minecraft:spruce_button",
+          "exact": false,
+          "contains_exact_reference_sprite": false,
+          "coarse_sprite_set_overlap": false
+        },
+        "closed_guard": {
+          "id": "minecraft:spruce_planks",
+          "exact": false,
+          "contains_exact_reference_sprite": false,
+          "coarse_sprite_set_overlap": false
+        },
+        "open_guard": {
+          "id": "minecraft:spruce_button",
+          "exact": false,
+          "contains_exact_reference_sprite": false,
+          "coarse_sprite_set_overlap": false
+        }
+      }
+    },
+    {
+      "id": "sandstone-courtyard-home-t1-review-noon",
+      "face_id": 256,
+      "shape": "fences and gates",
+      "material": "minecraft:oak_fence",
+      "reference_sprite": "minecraft:block/oak_planks",
+      "choices": {
+        "closed": {
+          "id": "minecraft:oak_fence",
+          "exact": true,
+          "contains_exact_reference_sprite": true,
+          "coarse_sprite_set_overlap": true
+        },
+        "open": {
+          "id": "minecraft:black_bed",
+          "exact": false,
+          "contains_exact_reference_sprite": false,
+          "coarse_sprite_set_overlap": false
+        },
+        "closed_guard": {
+          "id": "minecraft:oak_fence",
+          "exact": true,
+          "contains_exact_reference_sprite": true,
+          "coarse_sprite_set_overlap": true
+        },
+        "open_guard": {
+          "id": "minecraft:black_bed",
+          "exact": false,
+          "contains_exact_reference_sprite": false,
+          "coarse_sprite_set_overlap": false
+        }
+      }
+    },
+    {
+      "id": "sandstone-courtyard-home-t2-angle-front-noon",
+      "face_id": 176,
+      "shape": "stairs",
+      "material": "minecraft:smooth_sandstone_stairs",
+      "reference_sprite": "minecraft:block/sandstone_top",
+      "choices": {
+        "closed": {
+          "id": "minecraft:tuff_bricks",
+          "exact": false,
+          "contains_exact_reference_sprite": false,
+          "coarse_sprite_set_overlap": false
+        },
+        "open": {
+          "id": "minecraft:tuff_brick_slab",
+          "exact": false,
+          "contains_exact_reference_sprite": false,
+          "coarse_sprite_set_overlap": false
+        },
+        "closed_guard": {
+          "id": "minecraft:tuff_bricks",
+          "exact": false,
+          "contains_exact_reference_sprite": false,
+          "coarse_sprite_set_overlap": false
+        },
+        "open_guard": {
+          "id": "minecraft:tuff_brick_slab",
+          "exact": false,
+          "contains_exact_reference_sprite": false,
+          "coarse_sprite_set_overlap": false
+        }
+      }
+    },
+    {
+      "id": "sandstone-courtyard-home-t2-angle-front-afternoon",
+      "face_id": 622,
+      "shape": "fences and gates",
+      "material": "minecraft:oak_fence",
+      "reference_sprite": "minecraft:block/oak_planks",
+      "choices": {
+        "closed": {
+          "id": "minecraft:oak_fence",
+          "exact": true,
+          "contains_exact_reference_sprite": true,
+          "coarse_sprite_set_overlap": true
+        },
+        "open": {
+          "id": "minecraft:black_bed",
+          "exact": false,
+          "contains_exact_reference_sprite": false,
+          "coarse_sprite_set_overlap": false
+        },
+        "closed_guard": {
+          "id": "minecraft:oak_fence",
+          "exact": true,
+          "contains_exact_reference_sprite": true,
+          "coarse_sprite_set_overlap": true
+        },
+        "open_guard": {
+          "id": "minecraft:black_bed",
+          "exact": false,
+          "contains_exact_reference_sprite": false,
+          "coarse_sprite_set_overlap": false
+        }
+      }
+    },
+    {
+      "id": "sandstone-courtyard-home-t2-angle-front-afternoon",
+      "face_id": 579,
+      "shape": "fences and gates",
+      "material": "minecraft:oak_fence_gate",
+      "reference_sprite": "minecraft:block/oak_planks",
+      "choices": {
+        "closed": {
+          "id": "minecraft:oak_fence",
+          "exact": false,
+          "contains_exact_reference_sprite": true,
+          "coarse_sprite_set_overlap": true
+        },
+        "open": {
+          "id": "minecraft:black_bed",
+          "exact": false,
+          "contains_exact_reference_sprite": false,
+          "coarse_sprite_set_overlap": false
+        },
+        "closed_guard": {
+          "id": "minecraft:oak_fence",
+          "exact": false,
+          "contains_exact_reference_sprite": true,
+          "coarse_sprite_set_overlap": true
+        },
+        "open_guard": {
+          "id": "minecraft:black_bed",
+          "exact": false,
+          "contains_exact_reference_sprite": false,
+          "coarse_sprite_set_overlap": false
+        }
+      }
+    },
+    {
+      "id": "sandstone-courtyard-home-t2-angle-front-afternoon",
+      "face_id": 260,
+      "shape": "stairs",
+      "material": "minecraft:smooth_sandstone_stairs",
+      "reference_sprite": "minecraft:block/sandstone_top",
+      "choices": {
+        "closed": {
+          "id": "minecraft:sandstone",
+          "exact": false,
+          "contains_exact_reference_sprite": true,
+          "coarse_sprite_set_overlap": true
+        },
+        "open": {
+          "id": "minecraft:sandstone",
+          "exact": false,
+          "contains_exact_reference_sprite": true,
+          "coarse_sprite_set_overlap": true
+        },
+        "closed_guard": {
+          "id": "minecraft:stone_bricks",
+          "exact": false,
+          "contains_exact_reference_sprite": false,
+          "coarse_sprite_set_overlap": false
+        },
+        "open_guard": {
+          "id": "minecraft:firefly_bush",
+          "exact": false,
+          "contains_exact_reference_sprite": false,
+          "coarse_sprite_set_overlap": false
+        }
+      }
+    },
+    {
+      "id": "sandstone-courtyard-home-t2-angle-front-afternoon",
+      "face_id": 225,
+      "shape": "stairs",
+      "material": "minecraft:smooth_sandstone_stairs",
+      "reference_sprite": "minecraft:block/sandstone_top",
+      "choices": {
+        "closed": {
+          "id": "minecraft:sandstone",
+          "exact": false,
+          "contains_exact_reference_sprite": true,
+          "coarse_sprite_set_overlap": true
+        },
+        "open": {
+          "id": "minecraft:sandstone",
+          "exact": false,
+          "contains_exact_reference_sprite": true,
+          "coarse_sprite_set_overlap": true
+        },
+        "closed_guard": {
+          "id": "minecraft:deepslate_bricks",
+          "exact": false,
+          "contains_exact_reference_sprite": false,
+          "coarse_sprite_set_overlap": false
+        },
+        "open_guard": {
+          "id": "minecraft:firefly_bush",
+          "exact": false,
+          "contains_exact_reference_sprite": false,
+          "coarse_sprite_set_overlap": false
+        }
+      }
+    },
+    {
+      "id": "sandstone-courtyard-home-t2-angle-front-afternoon",
+      "face_id": 334,
+      "shape": "fences and gates",
+      "material": "minecraft:oak_fence",
+      "reference_sprite": "minecraft:block/oak_planks",
+      "choices": {
+        "closed": {
+          "id": "minecraft:oak_fence",
+          "exact": true,
+          "contains_exact_reference_sprite": true,
+          "coarse_sprite_set_overlap": true
+        },
+        "open": {
+          "id": "minecraft:black_bed",
+          "exact": false,
+          "contains_exact_reference_sprite": false,
+          "coarse_sprite_set_overlap": false
+        },
+        "closed_guard": {
+          "id": "minecraft:oak_fence",
+          "exact": true,
+          "contains_exact_reference_sprite": true,
+          "coarse_sprite_set_overlap": true
+        },
+        "open_guard": {
+          "id": "minecraft:black_bed",
+          "exact": false,
+          "contains_exact_reference_sprite": false,
+          "coarse_sprite_set_overlap": false
+        }
+      }
+    },
+    {
+      "id": "sandstone-courtyard-home-t2-angle-front-afternoon",
+      "face_id": 297,
+      "shape": "stairs",
+      "material": "minecraft:smooth_sandstone_stairs",
+      "reference_sprite": "minecraft:block/sandstone_top",
+      "choices": {
+        "closed": {
+          "id": "minecraft:sandstone",
+          "exact": false,
+          "contains_exact_reference_sprite": true,
+          "coarse_sprite_set_overlap": true
+        },
+        "open": {
+          "id": "minecraft:sandstone",
+          "exact": false,
+          "contains_exact_reference_sprite": true,
+          "coarse_sprite_set_overlap": true
+        },
+        "closed_guard": {
+          "id": "minecraft:tuff_bricks",
+          "exact": false,
+          "contains_exact_reference_sprite": false,
+          "coarse_sprite_set_overlap": false
+        },
+        "open_guard": {
+          "id": "minecraft:firefly_bush",
+          "exact": false,
+          "contains_exact_reference_sprite": false,
+          "coarse_sprite_set_overlap": false
+        }
+      }
+    },
+    {
+      "id": "sandstone-courtyard-home-t2-angle-opposite-afternoon",
+      "face_id": 558,
+      "shape": "fences and gates",
+      "material": "minecraft:oak_fence",
+      "reference_sprite": "minecraft:block/oak_planks",
+      "choices": {
+        "closed": {
+          "id": "minecraft:oak_fence",
+          "exact": true,
+          "contains_exact_reference_sprite": true,
+          "coarse_sprite_set_overlap": true
+        },
+        "open": {
+          "id": "minecraft:black_bed",
+          "exact": false,
+          "contains_exact_reference_sprite": false,
+          "coarse_sprite_set_overlap": false
+        },
+        "closed_guard": {
+          "id": "minecraft:oak_fence",
+          "exact": true,
+          "contains_exact_reference_sprite": true,
+          "coarse_sprite_set_overlap": true
+        },
+        "open_guard": {
+          "id": "minecraft:black_bed",
+          "exact": false,
+          "contains_exact_reference_sprite": false,
+          "coarse_sprite_set_overlap": false
+        }
+      }
+    },
+    {
+      "id": "sandstone-courtyard-home-t2-review-afternoon",
+      "face_id": 397,
+      "shape": "fences and gates",
+      "material": "minecraft:oak_fence",
+      "reference_sprite": "minecraft:block/oak_planks",
+      "choices": {
+        "closed": {
+          "id": "minecraft:oak_fence",
+          "exact": true,
+          "contains_exact_reference_sprite": true,
+          "coarse_sprite_set_overlap": true
+        },
+        "open": {
+          "id": "minecraft:black_bed",
+          "exact": false,
+          "contains_exact_reference_sprite": false,
+          "coarse_sprite_set_overlap": false
+        },
+        "closed_guard": {
+          "id": "minecraft:oak_fence",
+          "exact": true,
+          "contains_exact_reference_sprite": true,
+          "coarse_sprite_set_overlap": true
+        },
+        "open_guard": {
+          "id": "minecraft:black_bed",
+          "exact": false,
+          "contains_exact_reference_sprite": false,
+          "coarse_sprite_set_overlap": false
+        }
+      }
+    },
+    {
+      "id": "sandstone-courtyard-home-t2-review-afternoon",
+      "face_id": 351,
+      "shape": "fences and gates",
+      "material": "minecraft:oak_fence",
+      "reference_sprite": "minecraft:block/oak_planks",
+      "choices": {
+        "closed": {
+          "id": "minecraft:oak_fence",
+          "exact": true,
+          "contains_exact_reference_sprite": true,
+          "coarse_sprite_set_overlap": true
+        },
+        "open": {
+          "id": "minecraft:black_bed",
+          "exact": false,
+          "contains_exact_reference_sprite": false,
+          "coarse_sprite_set_overlap": false
+        },
+        "closed_guard": {
+          "id": "minecraft:oak_fence",
+          "exact": true,
+          "contains_exact_reference_sprite": true,
+          "coarse_sprite_set_overlap": true
+        },
+        "open_guard": {
+          "id": "minecraft:black_bed",
+          "exact": false,
+          "contains_exact_reference_sprite": false,
+          "coarse_sprite_set_overlap": false
+        }
+      }
+    },
+    {
+      "id": "sandstone-courtyard-home-t2-angle-opposite-noon",
+      "face_id": 507,
+      "shape": "stairs",
+      "material": "minecraft:smooth_sandstone_stairs",
+      "reference_sprite": "minecraft:block/sandstone_top",
+      "choices": {
+        "closed": {
+          "id": "minecraft:tuff_bricks",
+          "exact": false,
+          "contains_exact_reference_sprite": false,
+          "coarse_sprite_set_overlap": false
+        },
+        "open": {
+          "id": "minecraft:tuff_brick_slab",
+          "exact": false,
+          "contains_exact_reference_sprite": false,
+          "coarse_sprite_set_overlap": false
+        },
+        "closed_guard": {
+          "id": "minecraft:tuff_bricks",
+          "exact": false,
+          "contains_exact_reference_sprite": false,
+          "coarse_sprite_set_overlap": false
+        },
+        "open_guard": {
+          "id": "minecraft:tuff_brick_slab",
+          "exact": false,
+          "contains_exact_reference_sprite": false,
+          "coarse_sprite_set_overlap": false
+        }
+      }
+    },
+    {
+      "id": "spruce-stables-t1-angle-front-noon",
+      "face_id": 542,
+      "shape": "fences and gates",
+      "material": "minecraft:spruce_fence",
+      "reference_sprite": "minecraft:block/spruce_planks",
+      "choices": {
+        "closed": {
+          "id": "minecraft:spruce_planks",
+          "exact": false,
+          "contains_exact_reference_sprite": true,
+          "coarse_sprite_set_overlap": true
+        },
+        "open": {
+          "id": "minecraft:spruce_button",
+          "exact": false,
+          "contains_exact_reference_sprite": true,
+          "coarse_sprite_set_overlap": true
+        },
+        "closed_guard": {
+          "id": "minecraft:spruce_planks",
+          "exact": false,
+          "contains_exact_reference_sprite": true,
+          "coarse_sprite_set_overlap": true
+        },
+        "open_guard": {
+          "id": "minecraft:spruce_button",
+          "exact": false,
+          "contains_exact_reference_sprite": true,
+          "coarse_sprite_set_overlap": true
+        }
+      }
+    },
+    {
+      "id": "spruce-stables-t1-angle-front-afternoon",
+      "face_id": 660,
+      "shape": "fences and gates",
+      "material": "minecraft:spruce_fence",
+      "reference_sprite": "minecraft:block/spruce_planks",
+      "choices": {
+        "closed": {
+          "id": "minecraft:spruce_planks",
+          "exact": false,
+          "contains_exact_reference_sprite": true,
+          "coarse_sprite_set_overlap": true
+        },
+        "open": {
+          "id": "minecraft:spruce_button",
+          "exact": false,
+          "contains_exact_reference_sprite": true,
+          "coarse_sprite_set_overlap": true
+        },
+        "closed_guard": {
+          "id": "minecraft:spruce_planks",
+          "exact": false,
+          "contains_exact_reference_sprite": true,
+          "coarse_sprite_set_overlap": true
+        },
+        "open_guard": {
+          "id": "minecraft:spruce_button",
+          "exact": false,
+          "contains_exact_reference_sprite": true,
+          "coarse_sprite_set_overlap": true
+        }
+      }
+    },
+    {
+      "id": "spruce-stables-t1-angle-front-afternoon",
+      "face_id": 580,
+      "shape": "fences and gates",
+      "material": "minecraft:spruce_fence",
+      "reference_sprite": "minecraft:block/spruce_planks",
+      "choices": {
+        "closed": {
+          "id": "minecraft:spruce_planks",
+          "exact": false,
+          "contains_exact_reference_sprite": true,
+          "coarse_sprite_set_overlap": true
+        },
+        "open": {
+          "id": "minecraft:spruce_button",
+          "exact": false,
+          "contains_exact_reference_sprite": true,
+          "coarse_sprite_set_overlap": true
+        },
+        "closed_guard": {
+          "id": "minecraft:spruce_planks",
+          "exact": false,
+          "contains_exact_reference_sprite": true,
+          "coarse_sprite_set_overlap": true
+        },
+        "open_guard": {
+          "id": "minecraft:spruce_button",
+          "exact": false,
+          "contains_exact_reference_sprite": true,
+          "coarse_sprite_set_overlap": true
+        }
+      }
+    },
+    {
+      "id": "spruce-stables-t1-angle-opposite-afternoon",
+      "face_id": 526,
+      "shape": "fences and gates",
+      "material": "minecraft:spruce_fence",
+      "reference_sprite": "minecraft:block/spruce_planks",
+      "choices": {
+        "closed": {
+          "id": "minecraft:deepslate_tiles",
+          "exact": false,
+          "contains_exact_reference_sprite": false,
+          "coarse_sprite_set_overlap": false
+        },
+        "open": {
+          "id": "minecraft:gray_terracotta",
+          "exact": false,
+          "contains_exact_reference_sprite": false,
+          "coarse_sprite_set_overlap": false
+        },
+        "closed_guard": {
+          "id": "minecraft:dark_oak_planks",
+          "exact": false,
+          "contains_exact_reference_sprite": false,
+          "coarse_sprite_set_overlap": false
+        },
+        "open_guard": {
+          "id": "minecraft:bell",
+          "exact": false,
+          "contains_exact_reference_sprite": false,
+          "coarse_sprite_set_overlap": false
+        }
+      }
+    },
+    {
+      "id": "spruce-stables-t1-angle-opposite-afternoon",
+      "face_id": 736,
+      "shape": "fences and gates",
+      "material": "minecraft:spruce_fence",
+      "reference_sprite": "minecraft:block/spruce_planks",
+      "choices": {
+        "closed": {
+          "id": "minecraft:spruce_planks",
+          "exact": false,
+          "contains_exact_reference_sprite": true,
+          "coarse_sprite_set_overlap": true
+        },
+        "open": {
+          "id": "minecraft:spruce_button",
+          "exact": false,
+          "contains_exact_reference_sprite": true,
+          "coarse_sprite_set_overlap": true
+        },
+        "closed_guard": {
+          "id": "minecraft:spruce_planks",
+          "exact": false,
+          "contains_exact_reference_sprite": true,
+          "coarse_sprite_set_overlap": true
+        },
+        "open_guard": {
+          "id": "minecraft:spruce_button",
+          "exact": false,
+          "contains_exact_reference_sprite": true,
+          "coarse_sprite_set_overlap": true
+        }
+      }
+    },
+    {
+      "id": "spruce-stables-t1-angle-opposite-afternoon",
+      "face_id": 299,
+      "shape": "fences and gates",
+      "material": "minecraft:spruce_fence",
+      "reference_sprite": "minecraft:block/spruce_planks",
+      "choices": {
+        "closed": {
+          "id": "minecraft:deepslate_tiles",
+          "exact": false,
+          "contains_exact_reference_sprite": false,
+          "coarse_sprite_set_overlap": false
+        },
+        "open": {
+          "id": "minecraft:gray_terracotta",
+          "exact": false,
+          "contains_exact_reference_sprite": false,
+          "coarse_sprite_set_overlap": false
+        },
+        "closed_guard": {
+          "id": "minecraft:dark_oak_planks",
+          "exact": false,
+          "contains_exact_reference_sprite": false,
+          "coarse_sprite_set_overlap": false
+        },
+        "open_guard": {
+          "id": "minecraft:bell",
+          "exact": false,
+          "contains_exact_reference_sprite": false,
+          "coarse_sprite_set_overlap": false
+        }
+      }
+    },
+    {
+      "id": "spruce-stables-t1-review-afternoon",
+      "face_id": 663,
+      "shape": "fences and gates",
+      "material": "minecraft:spruce_fence_gate",
+      "reference_sprite": "minecraft:block/spruce_planks",
+      "choices": {
+        "closed": {
+          "id": "minecraft:spruce_planks",
+          "exact": false,
+          "contains_exact_reference_sprite": true,
+          "coarse_sprite_set_overlap": true
+        },
+        "open": {
+          "id": "minecraft:spruce_button",
+          "exact": false,
+          "contains_exact_reference_sprite": true,
+          "coarse_sprite_set_overlap": true
+        },
+        "closed_guard": {
+          "id": "minecraft:spruce_planks",
+          "exact": false,
+          "contains_exact_reference_sprite": true,
+          "coarse_sprite_set_overlap": true
+        },
+        "open_guard": {
+          "id": "minecraft:spruce_button",
+          "exact": false,
+          "contains_exact_reference_sprite": true,
+          "coarse_sprite_set_overlap": true
+        }
+      }
+    },
+    {
+      "id": "spruce-stables-t1-review-afternoon",
+      "face_id": 331,
+      "shape": "fences and gates",
+      "material": "minecraft:spruce_fence",
+      "reference_sprite": "minecraft:block/spruce_planks",
+      "choices": {
+        "closed": {
+          "id": "minecraft:spruce_door",
+          "exact": false,
+          "contains_exact_reference_sprite": false,
+          "coarse_sprite_set_overlap": false
+        },
+        "open": {
+          "id": "minecraft:dark_oak_shelf",
+          "exact": false,
+          "contains_exact_reference_sprite": false,
+          "coarse_sprite_set_overlap": false
+        },
+        "closed_guard": {
+          "id": "minecraft:dark_oak_planks",
+          "exact": false,
+          "contains_exact_reference_sprite": false,
+          "coarse_sprite_set_overlap": false
+        },
+        "open_guard": {
+          "id": "minecraft:bell",
+          "exact": false,
+          "contains_exact_reference_sprite": false,
+          "coarse_sprite_set_overlap": false
+        }
+      }
+    },
+    {
+      "id": "spruce-stables-t1-review-noon",
+      "face_id": 621,
+      "shape": "fences and gates",
+      "material": "minecraft:spruce_fence_gate",
+      "reference_sprite": "minecraft:block/spruce_planks",
+      "choices": {
+        "closed": {
+          "id": "minecraft:spruce_planks",
+          "exact": false,
+          "contains_exact_reference_sprite": true,
+          "coarse_sprite_set_overlap": true
+        },
+        "open": {
+          "id": "minecraft:spruce_button",
+          "exact": false,
+          "contains_exact_reference_sprite": true,
+          "coarse_sprite_set_overlap": true
+        },
+        "closed_guard": {
+          "id": "minecraft:spruce_planks",
+          "exact": false,
+          "contains_exact_reference_sprite": true,
+          "coarse_sprite_set_overlap": true
+        },
+        "open_guard": {
+          "id": "minecraft:spruce_button",
+          "exact": false,
+          "contains_exact_reference_sprite": true,
+          "coarse_sprite_set_overlap": true
+        }
+      }
+    },
+    {
+      "id": "spruce-stables-t1-review-noon",
+      "face_id": 481,
+      "shape": "fences and gates",
+      "material": "minecraft:spruce_fence",
+      "reference_sprite": "minecraft:block/spruce_planks",
+      "choices": {
+        "closed": {
+          "id": "minecraft:spruce_planks",
+          "exact": false,
+          "contains_exact_reference_sprite": true,
+          "coarse_sprite_set_overlap": true
+        },
+        "open": {
+          "id": "minecraft:spruce_button",
+          "exact": false,
+          "contains_exact_reference_sprite": true,
+          "coarse_sprite_set_overlap": true
+        },
+        "closed_guard": {
+          "id": "minecraft:spruce_planks",
+          "exact": false,
+          "contains_exact_reference_sprite": true,
+          "coarse_sprite_set_overlap": true
+        },
+        "open_guard": {
+          "id": "minecraft:spruce_button",
+          "exact": false,
+          "contains_exact_reference_sprite": true,
+          "coarse_sprite_set_overlap": true
+        }
+      }
+    },
+    {
+      "id": "spruce-stables-t2-angle-opposite-afternoon",
+      "face_id": 733,
+      "shape": "fences and gates",
+      "material": "minecraft:spruce_fence",
+      "reference_sprite": "minecraft:block/spruce_planks",
+      "choices": {
+        "closed": {
+          "id": "minecraft:spruce_planks",
+          "exact": false,
+          "contains_exact_reference_sprite": true,
+          "coarse_sprite_set_overlap": true
+        },
+        "open": {
+          "id": "minecraft:spruce_button",
+          "exact": false,
+          "contains_exact_reference_sprite": true,
+          "coarse_sprite_set_overlap": true
+        },
+        "closed_guard": {
+          "id": "minecraft:spruce_planks",
+          "exact": false,
+          "contains_exact_reference_sprite": true,
+          "coarse_sprite_set_overlap": true
+        },
+        "open_guard": {
+          "id": "minecraft:spruce_button",
+          "exact": false,
+          "contains_exact_reference_sprite": true,
+          "coarse_sprite_set_overlap": true
+        }
+      }
+    },
+    {
+      "id": "spruce-stables-t2-review-afternoon",
+      "face_id": 652,
+      "shape": "fences and gates",
+      "material": "minecraft:spruce_fence_gate",
+      "reference_sprite": "minecraft:block/spruce_planks",
+      "choices": {
+        "closed": {
+          "id": "minecraft:spruce_planks",
+          "exact": false,
+          "contains_exact_reference_sprite": true,
+          "coarse_sprite_set_overlap": true
+        },
+        "open": {
+          "id": "minecraft:spruce_button",
+          "exact": false,
+          "contains_exact_reference_sprite": true,
+          "coarse_sprite_set_overlap": true
+        },
+        "closed_guard": {
+          "id": "minecraft:spruce_planks",
+          "exact": false,
+          "contains_exact_reference_sprite": true,
+          "coarse_sprite_set_overlap": true
+        },
+        "open_guard": {
+          "id": "minecraft:spruce_button",
+          "exact": false,
+          "contains_exact_reference_sprite": true,
+          "coarse_sprite_set_overlap": true
+        }
+      }
+    },
+    {
+      "id": "spruce-stables-t2-review-afternoon",
+      "face_id": 535,
+      "shape": "fences and gates",
+      "material": "minecraft:spruce_fence",
+      "reference_sprite": "minecraft:block/spruce_planks",
+      "choices": {
+        "closed": {
+          "id": "minecraft:spruce_door",
+          "exact": false,
+          "contains_exact_reference_sprite": false,
+          "coarse_sprite_set_overlap": false
+        },
+        "open": {
+          "id": "minecraft:dark_oak_shelf",
+          "exact": false,
+          "contains_exact_reference_sprite": false,
+          "coarse_sprite_set_overlap": false
+        },
+        "closed_guard": {
+          "id": "minecraft:acacia_planks",
+          "exact": false,
+          "contains_exact_reference_sprite": false,
+          "coarse_sprite_set_overlap": false
+        },
+        "open_guard": {
+          "id": "minecraft:acacia_button",
+          "exact": false,
+          "contains_exact_reference_sprite": false,
+          "coarse_sprite_set_overlap": false
+        }
+      }
+    },
+    {
+      "id": "spruce-stables-t2-review-afternoon",
+      "face_id": 165,
+      "shape": "fences and gates",
+      "material": "minecraft:spruce_fence",
+      "reference_sprite": "minecraft:block/spruce_planks",
+      "choices": {
+        "closed": {
+          "id": "minecraft:spruce_planks",
+          "exact": false,
+          "contains_exact_reference_sprite": true,
+          "coarse_sprite_set_overlap": true
+        },
+        "open": {
+          "id": "minecraft:spruce_button",
+          "exact": false,
+          "contains_exact_reference_sprite": true,
+          "coarse_sprite_set_overlap": true
+        },
+        "closed_guard": {
+          "id": "minecraft:spruce_planks",
+          "exact": false,
+          "contains_exact_reference_sprite": true,
+          "coarse_sprite_set_overlap": true
+        },
+        "open_guard": {
+          "id": "minecraft:spruce_button",
+          "exact": false,
+          "contains_exact_reference_sprite": true,
+          "coarse_sprite_set_overlap": true
+        }
+      }
+    },
+    {
+      "id": "spruce-stables-t2-review-noon",
+      "face_id": 702,
+      "shape": "fences and gates",
+      "material": "minecraft:spruce_fence_gate",
+      "reference_sprite": "minecraft:block/spruce_planks",
+      "choices": {
+        "closed": {
+          "id": "minecraft:spruce_planks",
+          "exact": false,
+          "contains_exact_reference_sprite": true,
+          "coarse_sprite_set_overlap": true
+        },
+        "open": {
+          "id": "minecraft:spruce_button",
+          "exact": false,
+          "contains_exact_reference_sprite": true,
+          "coarse_sprite_set_overlap": true
+        },
+        "closed_guard": {
+          "id": "minecraft:spruce_planks",
+          "exact": false,
+          "contains_exact_reference_sprite": true,
+          "coarse_sprite_set_overlap": true
+        },
+        "open_guard": {
+          "id": "minecraft:spruce_button",
+          "exact": false,
+          "contains_exact_reference_sprite": true,
+          "coarse_sprite_set_overlap": true
+        }
+      }
+    },
+    {
+      "id": "spruce-stables-t2-angle-front-afternoon",
+      "face_id": 520,
+      "shape": "fences and gates",
+      "material": "minecraft:spruce_fence",
+      "reference_sprite": "minecraft:block/spruce_planks",
+      "choices": {
+        "closed": {
+          "id": "minecraft:spruce_planks",
+          "exact": false,
+          "contains_exact_reference_sprite": true,
+          "coarse_sprite_set_overlap": true
+        },
+        "open": {
+          "id": "minecraft:spruce_button",
+          "exact": false,
+          "contains_exact_reference_sprite": true,
+          "coarse_sprite_set_overlap": true
+        },
+        "closed_guard": {
+          "id": "minecraft:spruce_planks",
+          "exact": false,
+          "contains_exact_reference_sprite": true,
+          "coarse_sprite_set_overlap": true
+        },
+        "open_guard": {
+          "id": "minecraft:spruce_button",
+          "exact": false,
+          "contains_exact_reference_sprite": true,
+          "coarse_sprite_set_overlap": true
+        }
+      }
+    },
+    {
+      "id": "spruce-stables-t2-angle-opposite-noon",
+      "face_id": 552,
+      "shape": "fences and gates",
+      "material": "minecraft:spruce_fence",
+      "reference_sprite": "minecraft:block/spruce_planks",
+      "choices": {
+        "closed": {
+          "id": "minecraft:spruce_trapdoor",
+          "exact": false,
+          "contains_exact_reference_sprite": false,
+          "coarse_sprite_set_overlap": false
+        },
+        "open": {
+          "id": "minecraft:dark_oak_shelf",
+          "exact": false,
+          "contains_exact_reference_sprite": false,
+          "coarse_sprite_set_overlap": false
+        },
+        "closed_guard": {
+          "id": "minecraft:dark_oak_planks",
+          "exact": false,
+          "contains_exact_reference_sprite": false,
+          "coarse_sprite_set_overlap": false
+        },
+        "open_guard": {
+          "id": "minecraft:bell",
+          "exact": false,
+          "contains_exact_reference_sprite": false,
+          "coarse_sprite_set_overlap": false
+        }
+      }
+    },
+    {
+      "id": "spruce-stables-t2-angle-opposite-noon",
+      "face_id": 494,
+      "shape": "fences and gates",
+      "material": "minecraft:spruce_fence",
+      "reference_sprite": "minecraft:block/spruce_planks",
+      "choices": {
+        "closed": {
+          "id": "minecraft:spruce_planks",
+          "exact": false,
+          "contains_exact_reference_sprite": true,
+          "coarse_sprite_set_overlap": true
+        },
+        "open": {
+          "id": "minecraft:spruce_button",
+          "exact": false,
+          "contains_exact_reference_sprite": true,
+          "coarse_sprite_set_overlap": true
+        },
+        "closed_guard": {
+          "id": "minecraft:spruce_planks",
+          "exact": false,
+          "contains_exact_reference_sprite": true,
+          "coarse_sprite_set_overlap": true
+        },
+        "open_guard": {
+          "id": "minecraft:spruce_button",
+          "exact": false,
+          "contains_exact_reference_sprite": true,
+          "coarse_sprite_set_overlap": true
+        }
+      }
+    }
+  ],
+  "rankings_sha256": "9a8fecbf8f049df080b144f05598f9b9cd9a815af9765feac217cc3a77f6e36e"
+}

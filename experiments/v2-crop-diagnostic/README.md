@@ -44,7 +44,24 @@ Each observation supplies one face for one target block. Table cells give correc
 | Fences and gates | 74 | 29 / 38 | 29 / 38 | 0 / 36 | 0 / 46 |
 | Other partial shapes | 31 | 0 / 0 | 0 / 0 | 25 / 25 | 27 / 27 |
 
-There were no panes, thin-block or unresolved-shape observations in this panel. The broad matcher frequently chose IDs with plausibly similar local tiles, including spruce buttons for spruce fences and smooth quartz blocks for smooth quartz slabs. The tile match alone leaves those block types ambiguous. With the broad catalog, grayscale gained 36 first choices and lost 10. On the 181 face targets in both catalogs, the closed and broad unguarded policies scored 85 and 23 first choices respectively. The broad policy's overall gain comes from IDs absent from the historical catalog, while its broader competition weakens ranking on familiar IDs.
+There were no panes, thin-block or unresolved-shape observations in this panel. With the broad catalog, grayscale gained 36 first choices and lost 10. On the 181 face targets in both catalogs, the closed and broad unguarded policies scored 85 and 23 first choices respectively. The broad policy's overall gain comes from IDs absent from the historical catalog, while its broader competition weakens ranking on familiar IDs.
+
+### Texture compatibility of wrong block IDs
+
+A metadata check resolved the exact reference-face sprite for all 94 stair and fence/gate faces from their captured block states and matching vanilla model quads. The check uses the saved first-choice IDs. The wrong-ID columns count whether each candidate has that exact reference sprite among its atlas face textures.
+
+| Actual shape | Catalog and policy | Exact block ID | Wrong ID with the reference sprite | Wrong ID without the reference sprite |
+|---|---|---:|---:|---:|
+| Fences and gates | Closed | 29 | 21 | 24 |
+| Fences and gates | Closed with guard | 29 | 28 | 17 |
+| Fences and gates | Broad | 0 | 36 | 38 |
+| Fences and gates | Broad with guard | 0 | 46 | 28 |
+| Stairs | Closed | 0 | 4 | 16 |
+| Stairs | Closed with guard | 0 | 3 | 17 |
+| Stairs | Broad | 0 | 4 | 16 |
+| Stairs | Broad with guard | 0 | 0 | 20 |
+
+In 46 of 74 broad guarded fence/gate cases the named block could use the same sprite as the observed face. Birch buttons proposed for birch fences are one example. The saved rankings identify the winning block ID. The sprite that supplied its winning score remains unknown. Sprite compatibility leaves shape and state unresolved. The broad guarded stair errors show that this distinction does not account for every shape's result. [Per-observation sprite and candidate audit](sprite-compatibility.json)
 
 On 26 selected coordinates where the archived hybrid had a source chart, the reference crop raised first choices from two to four in closed and from one to nine in broad. The guard gave two to five and one to ten. I reproduced the saved crop corners for all 26 charts and traced their 3,582 sample slots through the native first-hit raster to block IDs. Every slot belonged to another labeled block. Zero sampled the selected face or any other face of the intended block. The chart's evidence point also belonged to another block in every case. These are comparisons on the same registered coordinates with different photographed content. This sample contains zero same-block or same-face source pairs for a controlled material-ranking comparison. [Ownership audit counts and digest](summary.json)
 
