@@ -1,0 +1,4663 @@
+{
+  "panels": {
+    "fixed": {
+      "scope": "fixed",
+      "fixed_examples": [
+        "quartz-modern-villa-t0-angle-front-noon",
+        "sandstone-courtyard-home-t0-angle-front-noon",
+        "sandstone-courtyard-home-t1-review-noon",
+        "spruce-stables-t1-angle-front-afternoon",
+        "spruce-stables-t2-review-afternoon",
+        "spruce-library-t2-pan-right-afternoon"
+      ],
+      "arms": {
+        "source": "Historical RGB pose, calibrated multiplier depth, and learned center ray.",
+        "recorded-camera": "Recorded world-to-camera rotation with source center ray, metric depth and foreground.",
+        "first-hit-depth": "Recorded first-hit surface z substituted for center z on overlapping patches, with source rotation and center ray.",
+        "recorded-camera-and-first-hit-depth": "Recorded rotation plus first-hit surface z substituted for center z on overlapping patches.",
+        "owner-center-depth": "Recorded owner block center z on overlapping eligible patches, with source rotation and center ray.",
+        "recorded-camera-and-owner-center-depth": "Recorded rotation plus recorded owner center z, preserving the source center ray.",
+        "recorded-camera-and-owner-center": "Recorded rotation, owner center ray and owner center z on source/visible eligible overlap; source-only patches survive.",
+        "recorded-owner-center-and-foreground": "Exact owner center geometry and visible-only patch foreground, including previously missed foreground; frozen non-background material logits select its IDs."
+      },
+      "manifest_sha256": "6487bd819bb9705133a01846f69f33dbb6262fcc89665f8e88044a2086349f1a",
+      "chart_receipt_sha256": "dce44dacbf98ceba715e479ae358f2db0337c44b0de9f7059778645a2e126289",
+      "source_receipt_sha256": "8bc1c1f9f1f5888bcc88442aeb3777bb432536e1e016754606be5a1a2551fc43",
+      "source_scores_sha256": "1fb65caeab3f9b73be2d82f63eba0f4aafcd3a6ae54f88bd9bff3d103e22f36c",
+      "model_hashes": {
+        "baseline.pt": "be56fc5b7698c44c0f3e5329cb382dc513f45aa1ae8be92c106bfdb1a9709810",
+        "camera.pt": "64794783a96493ebab27b5a8f170bc9615778e5cdd2b9c92ac099f6da2578c54",
+        "calibrated-depth.json": "83df5b031a6940fbada27cf967ee63170b94f710977cdb665e1ca99d71981c33"
+      },
+      "code_sha256": "05a046f12cf71b6f41d84c13b75b434ebacb708017fa5fc762c23da4300c0963",
+      "code_revision": "78b41f165a2485bb4b6d6a88d5957b32194caf15",
+      "device": "cpu",
+      "torch": "2.11.0+cu128",
+      "seconds": 8.650279199995566,
+      "metrics": "Each arm uses its own unfiltered parent's best coordinate-overlap shift, held fixed for the filter and texture. Known-origin rows are separate.",
+      "summary": {
+        "All tiers": {
+          "frames": 6,
+          "families": 4,
+          "reach": {
+            "label_owners": 3311,
+            "sampled_owners": 3278,
+            "source_foreground_owners": 3201,
+            "positive_center_owners": 3278,
+            "source_positive_center_owners": 3201,
+            "source_patch_count": 380569,
+            "source_and_labeled_patch_count": 337193
+          },
+          "arms": {
+            "source": {
+              "correct": 829,
+              "missing": 2482,
+              "extras": 5366,
+              "correct_id": 43,
+              "own": 5,
+              "own_id": 0,
+              "placement_f1": 0.17441615821586368,
+              "typed_f1": 0.009046917736166631,
+              "visible": 3311,
+              "output": 6195,
+              "empty": 0,
+              "out_of_vocabulary": 1786
+            },
+            "recorded-camera": {
+              "correct": 1180,
+              "missing": 2131,
+              "extras": 5011,
+              "correct_id": 99,
+              "own": 188,
+              "own_id": 21,
+              "placement_f1": 0.24836876447063777,
+              "typed_f1": 0.02083771837507893,
+              "visible": 3311,
+              "output": 6191,
+              "empty": 0,
+              "out_of_vocabulary": 1786
+            },
+            "first-hit-depth": {
+              "correct": 1196,
+              "missing": 2115,
+              "extras": 3807,
+              "correct_id": 79,
+              "own": 5,
+              "own_id": 2,
+              "placement_f1": 0.2877074813567477,
+              "typed_f1": 0.01900408948761126,
+              "visible": 3311,
+              "output": 5003,
+              "empty": 0,
+              "out_of_vocabulary": 1786
+            },
+            "recorded-camera-and-first-hit-depth": {
+              "correct": 2632,
+              "missing": 679,
+              "extras": 2343,
+              "correct_id": 230,
+              "own": 935,
+              "own_id": 54,
+              "placement_f1": 0.6352884383297128,
+              "typed_f1": 0.05551532705768766,
+              "visible": 3311,
+              "output": 4975,
+              "empty": 0,
+              "out_of_vocabulary": 1786
+            },
+            "owner-center-depth": {
+              "correct": 1248,
+              "missing": 2063,
+              "extras": 4306,
+              "correct_id": 77,
+              "own": 7,
+              "own_id": 1,
+              "placement_f1": 0.2815566835871404,
+              "typed_f1": 0.0173716864072194,
+              "visible": 3311,
+              "output": 5554,
+              "empty": 0,
+              "out_of_vocabulary": 1786
+            },
+            "recorded-camera-and-owner-center-depth": {
+              "correct": 2716,
+              "missing": 595,
+              "extras": 2783,
+              "correct_id": 251,
+              "own": 1673,
+              "own_id": 139,
+              "placement_f1": 0.616572077185017,
+              "typed_f1": 0.056980703745743475,
+              "visible": 3311,
+              "output": 5499,
+              "empty": 0,
+              "out_of_vocabulary": 1786
+            },
+            "recorded-camera-and-owner-center": {
+              "correct": 2902,
+              "missing": 409,
+              "extras": 1515,
+              "correct_id": 297,
+              "own": 2901,
+              "own_id": 297,
+              "placement_f1": 0.7510351966873706,
+              "typed_f1": 0.07686335403726709,
+              "visible": 3311,
+              "output": 4417,
+              "empty": 0,
+              "out_of_vocabulary": 1786
+            },
+            "recorded-owner-center-and-foreground": {
+              "correct": 2626,
+              "missing": 685,
+              "extras": 0,
+              "correct_id": 245,
+              "own": 2626,
+              "own_id": 245,
+              "placement_f1": 0.8846218628937174,
+              "typed_f1": 0.08253326595923867,
+              "visible": 3311,
+              "output": 2626,
+              "empty": 0,
+              "out_of_vocabulary": 1786
+            }
+          }
+        },
+        "Full-cube construction": {
+          "frames": 2,
+          "families": 2,
+          "reach": {
+            "label_owners": 1325,
+            "sampled_owners": 1311,
+            "source_foreground_owners": 1253,
+            "positive_center_owners": 1311,
+            "source_positive_center_owners": 1253,
+            "source_patch_count": 123237,
+            "source_and_labeled_patch_count": 99221
+          },
+          "arms": {
+            "source": {
+              "correct": 312,
+              "missing": 1013,
+              "extras": 1703,
+              "correct_id": 0,
+              "own": 2,
+              "own_id": 0,
+              "placement_f1": 0.18682634730538922,
+              "typed_f1": 0.0,
+              "visible": 1325,
+              "output": 2015,
+              "empty": 0,
+              "out_of_vocabulary": 707
+            },
+            "recorded-camera": {
+              "correct": 440,
+              "missing": 885,
+              "extras": 1604,
+              "correct_id": 52,
+              "own": 58,
+              "own_id": 10,
+              "placement_f1": 0.2612051053725141,
+              "typed_f1": 0.03086969427129712,
+              "visible": 1325,
+              "output": 2044,
+              "empty": 0,
+              "out_of_vocabulary": 707
+            },
+            "first-hit-depth": {
+              "correct": 515,
+              "missing": 810,
+              "extras": 1622,
+              "correct_id": 57,
+              "own": 4,
+              "own_id": 2,
+              "placement_f1": 0.2975158867706528,
+              "typed_f1": 0.03292894280762565,
+              "visible": 1325,
+              "output": 2137,
+              "empty": 0,
+              "out_of_vocabulary": 707
+            },
+            "recorded-camera-and-first-hit-depth": {
+              "correct": 1079,
+              "missing": 246,
+              "extras": 1041,
+              "correct_id": 130,
+              "own": 337,
+              "own_id": 25,
+              "placement_f1": 0.6264150943396226,
+              "typed_f1": 0.07547169811320754,
+              "visible": 1325,
+              "output": 2120,
+              "empty": 0,
+              "out_of_vocabulary": 707
+            },
+            "owner-center-depth": {
+              "correct": 514,
+              "missing": 811,
+              "extras": 2009,
+              "correct_id": 56,
+              "own": 4,
+              "own_id": 0,
+              "placement_f1": 0.26715176715176714,
+              "typed_f1": 0.029106029106029108,
+              "visible": 1325,
+              "output": 2523,
+              "empty": 0,
+              "out_of_vocabulary": 707
+            },
+            "recorded-camera-and-owner-center-depth": {
+              "correct": 1046,
+              "missing": 279,
+              "extras": 1435,
+              "correct_id": 115,
+              "own": 660,
+              "own_id": 84,
+              "placement_f1": 0.5496584340514976,
+              "typed_f1": 0.0604308985811876,
+              "visible": 1325,
+              "output": 2481,
+              "empty": 0,
+              "out_of_vocabulary": 707
+            },
+            "recorded-camera-and-owner-center": {
+              "correct": 1126,
+              "missing": 199,
+              "extras": 826,
+              "correct_id": 135,
+              "own": 1126,
+              "own_id": 135,
+              "placement_f1": 0.6872139151663107,
+              "typed_f1": 0.0823924321025328,
+              "visible": 1325,
+              "output": 1952,
+              "empty": 0,
+              "out_of_vocabulary": 707
+            },
+            "recorded-owner-center-and-foreground": {
+              "correct": 1050,
+              "missing": 275,
+              "extras": 0,
+              "correct_id": 110,
+              "own": 1050,
+              "own_id": 110,
+              "placement_f1": 0.8842105263157894,
+              "typed_f1": 0.09263157894736843,
+              "visible": 1325,
+              "output": 1050,
+              "empty": 0,
+              "out_of_vocabulary": 707
+            }
+          }
+        },
+        "Structural detail": {
+          "frames": 2,
+          "families": 2,
+          "reach": {
+            "label_owners": 1211,
+            "sampled_owners": 1202,
+            "source_foreground_owners": 1185,
+            "positive_center_owners": 1202,
+            "source_positive_center_owners": 1185,
+            "source_patch_count": 116981,
+            "source_and_labeled_patch_count": 101995
+          },
+          "arms": {
+            "source": {
+              "correct": 296,
+              "missing": 915,
+              "extras": 1422,
+              "correct_id": 14,
+              "own": 0,
+              "own_id": 0,
+              "placement_f1": 0.202116763400478,
+              "typed_f1": 0.009559576647319904,
+              "visible": 1211,
+              "output": 1718,
+              "empty": 0,
+              "out_of_vocabulary": 556
+            },
+            "recorded-camera": {
+              "correct": 471,
+              "missing": 740,
+              "extras": 1253,
+              "correct_id": 39,
+              "own": 102,
+              "own_id": 8,
+              "placement_f1": 0.320954003407155,
+              "typed_f1": 0.026575809199318567,
+              "visible": 1211,
+              "output": 1724,
+              "empty": 0,
+              "out_of_vocabulary": 556
+            },
+            "first-hit-depth": {
+              "correct": 418,
+              "missing": 793,
+              "extras": 1397,
+              "correct_id": 11,
+              "own": 0,
+              "own_id": 0,
+              "placement_f1": 0.2762723066754792,
+              "typed_f1": 0.007270323859881031,
+              "visible": 1211,
+              "output": 1815,
+              "empty": 0,
+              "out_of_vocabulary": 556
+            },
+            "recorded-camera-and-first-hit-depth": {
+              "correct": 951,
+              "missing": 260,
+              "extras": 879,
+              "correct_id": 55,
+              "own": 321,
+              "own_id": 3,
+              "placement_f1": 0.6254521538967445,
+              "typed_f1": 0.03617231173955936,
+              "visible": 1211,
+              "output": 1830,
+              "empty": 0,
+              "out_of_vocabulary": 556
+            },
+            "owner-center-depth": {
+              "correct": 446,
+              "missing": 765,
+              "extras": 1475,
+              "correct_id": 13,
+              "own": 0,
+              "own_id": 0,
+              "placement_f1": 0.2848020434227331,
+              "typed_f1": 0.008301404853128991,
+              "visible": 1211,
+              "output": 1921,
+              "empty": 0,
+              "out_of_vocabulary": 556
+            },
+            "recorded-camera-and-owner-center-depth": {
+              "correct": 1018,
+              "missing": 193,
+              "extras": 931,
+              "correct_id": 80,
+              "own": 590,
+              "own_id": 25,
+              "placement_f1": 0.6443037974683544,
+              "typed_f1": 0.05063291139240506,
+              "visible": 1211,
+              "output": 1949,
+              "empty": 0,
+              "out_of_vocabulary": 556
+            },
+            "recorded-camera-and-owner-center": {
+              "correct": 1088,
+              "missing": 123,
+              "extras": 490,
+              "correct_id": 102,
+              "own": 1087,
+              "own_id": 102,
+              "placement_f1": 0.7802079598422373,
+              "typed_f1": 0.07314449623520976,
+              "visible": 1211,
+              "output": 1578,
+              "empty": 0,
+              "out_of_vocabulary": 556
+            },
+            "recorded-owner-center-and-foreground": {
+              "correct": 963,
+              "missing": 248,
+              "extras": 0,
+              "correct_id": 78,
+              "own": 963,
+              "own_id": 78,
+              "placement_f1": 0.8859245630174793,
+              "typed_f1": 0.07175712971481141,
+              "visible": 1211,
+              "output": 963,
+              "empty": 0,
+              "out_of_vocabulary": 556
+            }
+          }
+        },
+        "Decorative detail": {
+          "frames": 2,
+          "families": 2,
+          "reach": {
+            "label_owners": 775,
+            "sampled_owners": 765,
+            "source_foreground_owners": 763,
+            "positive_center_owners": 765,
+            "source_positive_center_owners": 763,
+            "source_patch_count": 140351,
+            "source_and_labeled_patch_count": 135977
+          },
+          "arms": {
+            "source": {
+              "correct": 221,
+              "missing": 554,
+              "extras": 2241,
+              "correct_id": 29,
+              "own": 3,
+              "own_id": 0,
+              "placement_f1": 0.13654618473895583,
+              "typed_f1": 0.01791782514674081,
+              "visible": 775,
+              "output": 2462,
+              "empty": 0,
+              "out_of_vocabulary": 523
+            },
+            "recorded-camera": {
+              "correct": 269,
+              "missing": 506,
+              "extras": 2154,
+              "correct_id": 8,
+              "own": 28,
+              "own_id": 3,
+              "placement_f1": 0.16823014383989993,
+              "typed_f1": 0.0050031269543464665,
+              "visible": 775,
+              "output": 2423,
+              "empty": 0,
+              "out_of_vocabulary": 523
+            },
+            "first-hit-depth": {
+              "correct": 263,
+              "missing": 512,
+              "extras": 788,
+              "correct_id": 11,
+              "own": 1,
+              "own_id": 0,
+              "placement_f1": 0.28806133625410735,
+              "typed_f1": 0.012048192771084338,
+              "visible": 775,
+              "output": 1051,
+              "empty": 0,
+              "out_of_vocabulary": 523
+            },
+            "recorded-camera-and-first-hit-depth": {
+              "correct": 602,
+              "missing": 173,
+              "extras": 423,
+              "correct_id": 45,
+              "own": 277,
+              "own_id": 26,
+              "placement_f1": 0.6688888888888889,
+              "typed_f1": 0.05,
+              "visible": 775,
+              "output": 1025,
+              "empty": 0,
+              "out_of_vocabulary": 523
+            },
+            "owner-center-depth": {
+              "correct": 288,
+              "missing": 487,
+              "extras": 822,
+              "correct_id": 8,
+              "own": 3,
+              "own_id": 1,
+              "placement_f1": 0.3055702917771883,
+              "typed_f1": 0.008488063660477453,
+              "visible": 775,
+              "output": 1110,
+              "empty": 0,
+              "out_of_vocabulary": 523
+            },
+            "recorded-camera-and-owner-center-depth": {
+              "correct": 652,
+              "missing": 123,
+              "extras": 417,
+              "correct_id": 56,
+              "own": 423,
+              "own_id": 30,
+              "placement_f1": 0.7071583514099783,
+              "typed_f1": 0.06073752711496746,
+              "visible": 775,
+              "output": 1069,
+              "empty": 0,
+              "out_of_vocabulary": 523
+            },
+            "recorded-camera-and-owner-center": {
+              "correct": 688,
+              "missing": 87,
+              "extras": 199,
+              "correct_id": 60,
+              "own": 688,
+              "own_id": 60,
+              "placement_f1": 0.8279181708784596,
+              "typed_f1": 0.07220216606498195,
+              "visible": 775,
+              "output": 887,
+              "empty": 0,
+              "out_of_vocabulary": 523
+            },
+            "recorded-owner-center-and-foreground": {
+              "correct": 613,
+              "missing": 162,
+              "extras": 0,
+              "correct_id": 57,
+              "own": 613,
+              "own_id": 57,
+              "placement_f1": 0.8832853025936599,
+              "typed_f1": 0.08213256484149856,
+              "visible": 775,
+              "output": 613,
+              "empty": 0,
+              "out_of_vocabulary": 523
+            }
+          }
+        }
+      },
+      "scores_sha256": "aacb23d0c4480ed9347bbb44f601773fa74e708de5068252c28ba9cab00c3256",
+      "verified_build_and_witness_files": 96,
+      "projection_maxima": {
+        "max_corner_pixel_error": 4.547473508864641e-13,
+        "max_surface_plane_error_blocks": 1.0950043787261166e-06,
+        "max_owner_center_error_blocks": 7.449472150256042e-08
+      },
+      "sampled_hits_with_nonpositive_owner_centers": 0
+    },
+    "all": {
+      "scope": "all",
+      "fixed_examples": [
+        "quartz-modern-villa-t0-angle-front-noon",
+        "sandstone-courtyard-home-t0-angle-front-noon",
+        "sandstone-courtyard-home-t1-review-noon",
+        "spruce-stables-t1-angle-front-afternoon",
+        "spruce-stables-t2-review-afternoon",
+        "spruce-library-t2-pan-right-afternoon"
+      ],
+      "arms": {
+        "source": "Historical RGB pose, calibrated multiplier depth, and learned center ray.",
+        "recorded-camera": "Recorded world-to-camera rotation with source center ray, metric depth and foreground.",
+        "first-hit-depth": "Recorded first-hit surface z substituted for center z on overlapping patches, with source rotation and center ray.",
+        "recorded-camera-and-first-hit-depth": "Recorded rotation plus first-hit surface z substituted for center z on overlapping patches.",
+        "owner-center-depth": "Recorded owner block center z on overlapping eligible patches, with source rotation and center ray.",
+        "recorded-camera-and-owner-center-depth": "Recorded rotation plus recorded owner center z, preserving the source center ray.",
+        "recorded-camera-and-owner-center": "Recorded rotation, owner center ray and owner center z on source/visible eligible overlap; source-only patches survive.",
+        "recorded-owner-center-and-foreground": "Exact owner center geometry and visible-only patch foreground, including previously missed foreground; frozen non-background material logits select its IDs."
+      },
+      "manifest_sha256": "6487bd819bb9705133a01846f69f33dbb6262fcc89665f8e88044a2086349f1a",
+      "chart_receipt_sha256": "dce44dacbf98ceba715e479ae358f2db0337c44b0de9f7059778645a2e126289",
+      "source_receipt_sha256": "8bc1c1f9f1f5888bcc88442aeb3777bb432536e1e016754606be5a1a2551fc43",
+      "source_scores_sha256": "1fb65caeab3f9b73be2d82f63eba0f4aafcd3a6ae54f88bd9bff3d103e22f36c",
+      "model_hashes": {
+        "baseline.pt": "be56fc5b7698c44c0f3e5329cb382dc513f45aa1ae8be92c106bfdb1a9709810",
+        "camera.pt": "64794783a96493ebab27b5a8f170bc9615778e5cdd2b9c92ac099f6da2578c54",
+        "calibrated-depth.json": "83df5b031a6940fbada27cf967ee63170b94f710977cdb665e1ca99d71981c33"
+      },
+      "code_sha256": "a183d4ec16f7928a088213e0cef0304e48c1a51fdac2958d18ec973f1ed20d1a",
+      "code_revision": "78b41f165a2485bb4b6d6a88d5957b32194caf15",
+      "device": "cuda",
+      "gpu": "NVIDIA GeForce RTX 4080",
+      "torch": "2.11.0+cu128",
+      "seconds": 123.48842549999245,
+      "network_forward_seconds": 1.6128946000244468,
+      "network_boundary_seconds": 4.04927089944249,
+      "metrics": "Each arm uses its own unfiltered parent's best coordinate-overlap shift, held fixed for the filter and texture. Known-origin rows are separate.",
+      "summary": {
+        "All tiers": {
+          "frames": 108,
+          "families": 6,
+          "reach": {
+            "label_owners": 59868,
+            "sampled_owners": 58586,
+            "source_foreground_owners": 57355,
+            "positive_center_owners": 58586,
+            "source_positive_center_owners": 57355,
+            "source_patch_count": 6887912,
+            "source_and_labeled_patch_count": 6012512
+          },
+          "reach_shapes": {
+            "label_owners": {
+              "full cubes": 55932,
+              "slabs": 2720,
+              "doors and trapdoors": 100,
+              "stairs": 196,
+              "fences and gates": 652,
+              "other partial shapes": 268
+            },
+            "sampled_owners": {
+              "full cubes": 54762,
+              "slabs": 2612,
+              "doors and trapdoors": 96,
+              "stairs": 196,
+              "fences and gates": 652,
+              "other partial shapes": 268
+            },
+            "source_foreground_owners": {
+              "full cubes": 53558,
+              "slabs": 2585,
+              "doors and trapdoors": 96,
+              "stairs": 196,
+              "fences and gates": 652,
+              "other partial shapes": 268
+            },
+            "positive_center_owners": {
+              "full cubes": 54762,
+              "slabs": 2612,
+              "doors and trapdoors": 96,
+              "stairs": 196,
+              "fences and gates": 652,
+              "other partial shapes": 268
+            },
+            "source_positive_center_owners": {
+              "full cubes": 53558,
+              "slabs": 2585,
+              "doors and trapdoors": 96,
+              "stairs": 196,
+              "fences and gates": 652,
+              "other partial shapes": 268
+            }
+          },
+          "arms": {
+            "source": {
+              "correct": 14706,
+              "missing": 45162,
+              "extras": 114570,
+              "correct_id": 676,
+              "own": 58,
+              "own_id": 4,
+              "placement_f1": 0.15550057099352874,
+              "typed_f1": 0.007147993063486021,
+              "shapes": {
+                "full cubes": {
+                  "visible": 55932,
+                  "correct": 14006,
+                  "correct_id": 676,
+                  "own": 47,
+                  "own_id": 4,
+                  "missing": 41926,
+                  "out_of_vocabulary": 32782,
+                  "extras": 69393
+                },
+                "slabs": {
+                  "visible": 2720,
+                  "correct": 461,
+                  "correct_id": 0,
+                  "own": 3,
+                  "own_id": 0,
+                  "missing": 2259,
+                  "out_of_vocabulary": 2372
+                },
+                "stairs": {
+                  "visible": 196,
+                  "correct": 12,
+                  "correct_id": 0,
+                  "own": 0,
+                  "own_id": 0,
+                  "missing": 184,
+                  "out_of_vocabulary": 104
+                },
+                "doors and trapdoors": {
+                  "visible": 100,
+                  "correct": 31,
+                  "correct_id": 0,
+                  "own": 1,
+                  "own_id": 0,
+                  "missing": 69,
+                  "out_of_vocabulary": 52
+                },
+                "fences and gates": {
+                  "visible": 652,
+                  "correct": 145,
+                  "correct_id": 0,
+                  "own": 7,
+                  "own_id": 0,
+                  "missing": 507,
+                  "out_of_vocabulary": 412
+                },
+                "panes and thin blocks": {},
+                "other partial shapes": {
+                  "visible": 268,
+                  "correct": 51,
+                  "correct_id": 0,
+                  "own": 0,
+                  "own_id": 0,
+                  "missing": 217,
+                  "out_of_vocabulary": 268
+                },
+                "unresolved": {
+                  "extras": 45177
+                }
+              },
+              "visible": 59868,
+              "output": 129276,
+              "empty": 0,
+              "out_of_vocabulary": 35990
+            },
+            "recorded-camera": {
+              "correct": 21856,
+              "missing": 38012,
+              "extras": 107781,
+              "correct_id": 2113,
+              "own": 2699,
+              "own_id": 292,
+              "placement_f1": 0.23066409857259704,
+              "typed_f1": 0.022300203160866467,
+              "shapes": {
+                "full cubes": {
+                  "visible": 55932,
+                  "correct": 20728,
+                  "correct_id": 2113,
+                  "own": 2549,
+                  "own_id": 292,
+                  "missing": 35204,
+                  "out_of_vocabulary": 32782,
+                  "extras": 64179
+                },
+                "slabs": {
+                  "visible": 2720,
+                  "correct": 686,
+                  "correct_id": 0,
+                  "own": 73,
+                  "own_id": 0,
+                  "missing": 2034,
+                  "out_of_vocabulary": 2372
+                },
+                "stairs": {
+                  "visible": 196,
+                  "correct": 79,
+                  "correct_id": 0,
+                  "own": 11,
+                  "own_id": 0,
+                  "missing": 117,
+                  "out_of_vocabulary": 104
+                },
+                "doors and trapdoors": {
+                  "visible": 100,
+                  "correct": 45,
+                  "correct_id": 0,
+                  "own": 4,
+                  "own_id": 0,
+                  "missing": 55,
+                  "out_of_vocabulary": 52
+                },
+                "fences and gates": {
+                  "visible": 652,
+                  "correct": 228,
+                  "correct_id": 0,
+                  "own": 56,
+                  "own_id": 0,
+                  "missing": 424,
+                  "out_of_vocabulary": 412
+                },
+                "panes and thin blocks": {},
+                "other partial shapes": {
+                  "visible": 268,
+                  "correct": 90,
+                  "correct_id": 0,
+                  "own": 6,
+                  "own_id": 0,
+                  "missing": 178,
+                  "out_of_vocabulary": 268
+                },
+                "unresolved": {
+                  "extras": 43602
+                }
+              },
+              "visible": 59868,
+              "output": 129637,
+              "empty": 0,
+              "out_of_vocabulary": 35990
+            },
+            "first-hit-depth": {
+              "correct": 21080,
+              "missing": 38788,
+              "extras": 77716,
+              "correct_id": 1277,
+              "own": 76,
+              "own_id": 18,
+              "placement_f1": 0.2657187515756567,
+              "typed_f1": 0.01609690919175112,
+              "shapes": {
+                "full cubes": {
+                  "visible": 55932,
+                  "correct": 20181,
+                  "correct_id": 1277,
+                  "own": 66,
+                  "own_id": 18,
+                  "missing": 35751,
+                  "out_of_vocabulary": 32782,
+                  "extras": 44547
+                },
+                "slabs": {
+                  "visible": 2720,
+                  "correct": 603,
+                  "correct_id": 0,
+                  "own": 0,
+                  "own_id": 0,
+                  "missing": 2117,
+                  "out_of_vocabulary": 2372
+                },
+                "stairs": {
+                  "visible": 196,
+                  "correct": 51,
+                  "correct_id": 0,
+                  "own": 0,
+                  "own_id": 0,
+                  "missing": 145,
+                  "out_of_vocabulary": 104
+                },
+                "doors and trapdoors": {
+                  "visible": 100,
+                  "correct": 24,
+                  "correct_id": 0,
+                  "own": 0,
+                  "own_id": 0,
+                  "missing": 76,
+                  "out_of_vocabulary": 52
+                },
+                "fences and gates": {
+                  "visible": 652,
+                  "correct": 181,
+                  "correct_id": 0,
+                  "own": 10,
+                  "own_id": 0,
+                  "missing": 471,
+                  "out_of_vocabulary": 412,
+                  "extras": 2
+                },
+                "panes and thin blocks": {},
+                "other partial shapes": {
+                  "visible": 268,
+                  "correct": 40,
+                  "correct_id": 0,
+                  "own": 0,
+                  "own_id": 0,
+                  "missing": 228,
+                  "out_of_vocabulary": 268
+                },
+                "unresolved": {
+                  "extras": 33167
+                }
+              },
+              "visible": 59868,
+              "output": 98796,
+              "empty": 0,
+              "out_of_vocabulary": 35990
+            },
+            "recorded-camera-and-first-hit-depth": {
+              "correct": 46840,
+              "missing": 13028,
+              "extras": 52012,
+              "correct_id": 3836,
+              "own": 14660,
+              "own_id": 1323,
+              "placement_f1": 0.5902217741935484,
+              "typed_f1": 0.0483366935483871,
+              "shapes": {
+                "full cubes": {
+                  "visible": 55932,
+                  "correct": 44340,
+                  "correct_id": 3836,
+                  "own": 13447,
+                  "own_id": 1323,
+                  "missing": 11592,
+                  "out_of_vocabulary": 32782,
+                  "extras": 27966
+                },
+                "slabs": {
+                  "visible": 2720,
+                  "correct": 1666,
+                  "correct_id": 0,
+                  "own": 787,
+                  "own_id": 0,
+                  "missing": 1054,
+                  "out_of_vocabulary": 2372
+                },
+                "stairs": {
+                  "visible": 196,
+                  "correct": 162,
+                  "correct_id": 0,
+                  "own": 74,
+                  "own_id": 0,
+                  "missing": 34,
+                  "out_of_vocabulary": 104
+                },
+                "doors and trapdoors": {
+                  "visible": 100,
+                  "correct": 65,
+                  "correct_id": 0,
+                  "own": 7,
+                  "own_id": 0,
+                  "missing": 35,
+                  "out_of_vocabulary": 52
+                },
+                "fences and gates": {
+                  "visible": 652,
+                  "correct": 503,
+                  "correct_id": 0,
+                  "own": 291,
+                  "own_id": 0,
+                  "missing": 149,
+                  "out_of_vocabulary": 412,
+                  "extras": 1
+                },
+                "panes and thin blocks": {},
+                "other partial shapes": {
+                  "visible": 268,
+                  "correct": 104,
+                  "correct_id": 0,
+                  "own": 54,
+                  "own_id": 0,
+                  "missing": 164,
+                  "out_of_vocabulary": 268
+                },
+                "unresolved": {
+                  "extras": 24045
+                }
+              },
+              "visible": 59868,
+              "output": 98852,
+              "empty": 0,
+              "out_of_vocabulary": 35990
+            },
+            "owner-center-depth": {
+              "correct": 22804,
+              "missing": 37064,
+              "extras": 89383,
+              "correct_id": 1185,
+              "own": 104,
+              "own_id": 26,
+              "placement_f1": 0.26507802737496733,
+              "typed_f1": 0.013774665078027375,
+              "shapes": {
+                "full cubes": {
+                  "visible": 55932,
+                  "correct": 21784,
+                  "correct_id": 1185,
+                  "own": 93,
+                  "own_id": 26,
+                  "missing": 34148,
+                  "out_of_vocabulary": 32782,
+                  "extras": 50815
+                },
+                "slabs": {
+                  "visible": 2720,
+                  "correct": 678,
+                  "correct_id": 0,
+                  "own": 4,
+                  "own_id": 0,
+                  "missing": 2042,
+                  "out_of_vocabulary": 2372
+                },
+                "stairs": {
+                  "visible": 196,
+                  "correct": 50,
+                  "correct_id": 0,
+                  "own": 0,
+                  "own_id": 0,
+                  "missing": 146,
+                  "out_of_vocabulary": 104
+                },
+                "doors and trapdoors": {
+                  "visible": 100,
+                  "correct": 24,
+                  "correct_id": 0,
+                  "own": 0,
+                  "own_id": 0,
+                  "missing": 76,
+                  "out_of_vocabulary": 52
+                },
+                "fences and gates": {
+                  "visible": 652,
+                  "correct": 214,
+                  "correct_id": 0,
+                  "own": 7,
+                  "own_id": 0,
+                  "missing": 438,
+                  "out_of_vocabulary": 412
+                },
+                "panes and thin blocks": {},
+                "other partial shapes": {
+                  "visible": 268,
+                  "correct": 54,
+                  "correct_id": 0,
+                  "own": 0,
+                  "own_id": 0,
+                  "missing": 214,
+                  "out_of_vocabulary": 268
+                },
+                "unresolved": {
+                  "extras": 38568
+                }
+              },
+              "visible": 59868,
+              "output": 112187,
+              "empty": 0,
+              "out_of_vocabulary": 35990
+            },
+            "recorded-camera-and-owner-center-depth": {
+              "correct": 49209,
+              "missing": 10659,
+              "extras": 60817,
+              "correct_id": 4248,
+              "own": 22249,
+              "own_id": 1667,
+              "placement_f1": 0.5792906165020543,
+              "typed_f1": 0.05000765182996457,
+              "shapes": {
+                "full cubes": {
+                  "visible": 55932,
+                  "correct": 46301,
+                  "correct_id": 4248,
+                  "own": 20620,
+                  "own_id": 1667,
+                  "missing": 9631,
+                  "out_of_vocabulary": 32782,
+                  "extras": 32748
+                },
+                "slabs": {
+                  "visible": 2720,
+                  "correct": 1904,
+                  "correct_id": 0,
+                  "own": 977,
+                  "own_id": 0,
+                  "missing": 816,
+                  "out_of_vocabulary": 2372
+                },
+                "stairs": {
+                  "visible": 196,
+                  "correct": 180,
+                  "correct_id": 0,
+                  "own": 138,
+                  "own_id": 0,
+                  "missing": 16,
+                  "out_of_vocabulary": 104
+                },
+                "doors and trapdoors": {
+                  "visible": 100,
+                  "correct": 81,
+                  "correct_id": 0,
+                  "own": 36,
+                  "own_id": 0,
+                  "missing": 19,
+                  "out_of_vocabulary": 52
+                },
+                "fences and gates": {
+                  "visible": 652,
+                  "correct": 589,
+                  "correct_id": 0,
+                  "own": 386,
+                  "own_id": 0,
+                  "missing": 63,
+                  "out_of_vocabulary": 412
+                },
+                "panes and thin blocks": {},
+                "other partial shapes": {
+                  "visible": 268,
+                  "correct": 154,
+                  "correct_id": 0,
+                  "own": 92,
+                  "own_id": 0,
+                  "missing": 114,
+                  "out_of_vocabulary": 268
+                },
+                "unresolved": {
+                  "extras": 28069
+                }
+              },
+              "visible": 59868,
+              "output": 110026,
+              "empty": 0,
+              "out_of_vocabulary": 35990
+            },
+            "recorded-camera-and-owner-center": {
+              "correct": 52225,
+              "missing": 7643,
+              "extras": 35133,
+              "correct_id": 4781,
+              "own": 52171,
+              "own_id": 4780,
+              "placement_f1": 0.709453493268852,
+              "typed_f1": 0.06494776737804464,
+              "shapes": {
+                "full cubes": {
+                  "visible": 55932,
+                  "correct": 48785,
+                  "correct_id": 4781,
+                  "own": 48731,
+                  "own_id": 4780,
+                  "missing": 7147,
+                  "out_of_vocabulary": 32782,
+                  "extras": 16087
+                },
+                "slabs": {
+                  "visible": 2720,
+                  "correct": 2284,
+                  "correct_id": 0,
+                  "own": 2284,
+                  "own_id": 0,
+                  "missing": 436,
+                  "out_of_vocabulary": 2372
+                },
+                "stairs": {
+                  "visible": 196,
+                  "correct": 183,
+                  "correct_id": 0,
+                  "own": 183,
+                  "own_id": 0,
+                  "missing": 13,
+                  "out_of_vocabulary": 104
+                },
+                "doors and trapdoors": {
+                  "visible": 100,
+                  "correct": 96,
+                  "correct_id": 0,
+                  "own": 96,
+                  "own_id": 0,
+                  "missing": 4,
+                  "out_of_vocabulary": 52
+                },
+                "fences and gates": {
+                  "visible": 652,
+                  "correct": 638,
+                  "correct_id": 0,
+                  "own": 638,
+                  "own_id": 0,
+                  "missing": 14,
+                  "out_of_vocabulary": 412
+                },
+                "panes and thin blocks": {},
+                "other partial shapes": {
+                  "visible": 268,
+                  "correct": 239,
+                  "correct_id": 0,
+                  "own": 239,
+                  "own_id": 0,
+                  "missing": 29,
+                  "out_of_vocabulary": 268
+                },
+                "unresolved": {
+                  "extras": 19046
+                }
+              },
+              "visible": 59868,
+              "output": 87358,
+              "empty": 0,
+              "out_of_vocabulary": 35990
+            },
+            "recorded-owner-center-and-foreground": {
+              "correct": 46908,
+              "missing": 12960,
+              "extras": 0,
+              "correct_id": 3813,
+              "own": 46908,
+              "own_id": 3813,
+              "placement_f1": 0.8786244099797708,
+              "typed_f1": 0.07142054394245897,
+              "shapes": {
+                "full cubes": {
+                  "visible": 55932,
+                  "correct": 43849,
+                  "correct_id": 3813,
+                  "own": 43849,
+                  "own_id": 3813,
+                  "missing": 12083,
+                  "out_of_vocabulary": 32782
+                },
+                "slabs": {
+                  "visible": 2720,
+                  "correct": 1996,
+                  "correct_id": 0,
+                  "own": 1996,
+                  "own_id": 0,
+                  "missing": 724,
+                  "out_of_vocabulary": 2372
+                },
+                "stairs": {
+                  "visible": 196,
+                  "correct": 168,
+                  "correct_id": 0,
+                  "own": 168,
+                  "own_id": 0,
+                  "missing": 28,
+                  "out_of_vocabulary": 104
+                },
+                "doors and trapdoors": {
+                  "visible": 100,
+                  "correct": 91,
+                  "correct_id": 0,
+                  "own": 91,
+                  "own_id": 0,
+                  "missing": 9,
+                  "out_of_vocabulary": 52
+                },
+                "fences and gates": {
+                  "visible": 652,
+                  "correct": 620,
+                  "correct_id": 0,
+                  "own": 620,
+                  "own_id": 0,
+                  "missing": 32,
+                  "out_of_vocabulary": 412
+                },
+                "panes and thin blocks": {},
+                "other partial shapes": {
+                  "visible": 268,
+                  "correct": 184,
+                  "correct_id": 0,
+                  "own": 184,
+                  "own_id": 0,
+                  "missing": 84,
+                  "out_of_vocabulary": 268
+                },
+                "unresolved": {}
+              },
+              "visible": 59868,
+              "output": 46908,
+              "empty": 0,
+              "out_of_vocabulary": 35990
+            }
+          },
+          "parents": {
+            "source": {
+              "correct": 16170,
+              "missing": 43698,
+              "extras": 145376,
+              "correct_id": 731,
+              "own": 63,
+              "own_id": 4,
+              "placement_f1": 0.14606122467413984,
+              "typed_f1": 0.006603015166159322,
+              "visible": 59868,
+              "output": 161546,
+              "empty": 0,
+              "out_of_vocabulary": 35990
+            },
+            "recorded-camera": {
+              "correct": 24702,
+              "missing": 35166,
+              "extras": 137291,
+              "correct_id": 2307,
+              "own": 3053,
+              "own_id": 311,
+              "placement_f1": 0.2226799662851966,
+              "typed_f1": 0.020796805206863757,
+              "visible": 59868,
+              "output": 161993,
+              "empty": 0,
+              "out_of_vocabulary": 35990
+            },
+            "first-hit-depth": {
+              "correct": 23212,
+              "missing": 36656,
+              "extras": 100226,
+              "correct_id": 1425,
+              "own": 80,
+              "own_id": 18,
+              "placement_f1": 0.25325957688237155,
+              "typed_f1": 0.01554777257700239,
+              "visible": 59868,
+              "output": 123438,
+              "empty": 0,
+              "out_of_vocabulary": 35990
+            },
+            "recorded-camera-and-first-hit-depth": {
+              "correct": 50636,
+              "missing": 9232,
+              "extras": 72884,
+              "correct_id": 4096,
+              "own": 16218,
+              "own_id": 1441,
+              "placement_f1": 0.5522280629048792,
+              "typed_f1": 0.04467031648744738,
+              "visible": 59868,
+              "output": 123520,
+              "empty": 0,
+              "out_of_vocabulary": 35990
+            },
+            "owner-center-depth": {
+              "correct": 24945,
+              "missing": 34923,
+              "extras": 115241,
+              "correct_id": 1363,
+              "own": 108,
+              "own_id": 26,
+              "placement_f1": 0.2493826666799964,
+              "typed_f1": 0.013626320893358794,
+              "visible": 59868,
+              "output": 140186,
+              "empty": 0,
+              "out_of_vocabulary": 35990
+            },
+            "recorded-camera-and-owner-center-depth": {
+              "correct": 52970,
+              "missing": 6898,
+              "extras": 84508,
+              "correct_id": 4507,
+              "own": 24475,
+              "own_id": 1811,
+              "placement_f1": 0.5368236498332877,
+              "typed_f1": 0.04567612214080853,
+              "visible": 59868,
+              "output": 137478,
+              "empty": 0,
+              "out_of_vocabulary": 35990
+            },
+            "recorded-camera-and-owner-center": {
+              "correct": 57357,
+              "missing": 2511,
+              "extras": 51790,
+              "correct_id": 5228,
+              "own": 57301,
+              "own_id": 5227,
+              "placement_f1": 0.6787208235955389,
+              "typed_f1": 0.061864331568204006,
+              "visible": 59868,
+              "output": 109147,
+              "empty": 0,
+              "out_of_vocabulary": 35990
+            },
+            "recorded-owner-center-and-foreground": {
+              "correct": 58586,
+              "missing": 1282,
+              "extras": 0,
+              "correct_id": 5231,
+              "own": 58586,
+              "own_id": 5231,
+              "placement_f1": 0.9891772333564084,
+              "typed_f1": 0.08832120485589343,
+              "visible": 59868,
+              "output": 58586,
+              "empty": 0,
+              "out_of_vocabulary": 35990
+            }
+          },
+          "texture": {},
+          "known_origin": {
+            "recorded-camera-and-owner-center": {
+              "correct": 52225,
+              "missing": 7643,
+              "extras": 35133,
+              "correct_id": 4781,
+              "own": 52171,
+              "own_id": 4780,
+              "placement_f1": 0.709453493268852,
+              "typed_f1": 0.06494776737804464,
+              "visible": 59868,
+              "output": 87358,
+              "empty": 0,
+              "out_of_vocabulary": 35990
+            },
+            "recorded-owner-center-and-foreground": {
+              "correct": 46908,
+              "missing": 12960,
+              "extras": 0,
+              "correct_id": 3813,
+              "own": 46908,
+              "own_id": 3813,
+              "placement_f1": 0.8786244099797708,
+              "typed_f1": 0.07142054394245897,
+              "visible": 59868,
+              "output": 46908,
+              "empty": 0,
+              "out_of_vocabulary": 35990
+            }
+          }
+        },
+        "Full-cube construction": {
+          "frames": 36,
+          "families": 6,
+          "reach": {
+            "label_owners": 19098,
+            "sampled_owners": 18698,
+            "source_foreground_owners": 18268,
+            "positive_center_owners": 18698,
+            "source_positive_center_owners": 18268,
+            "source_patch_count": 2296528,
+            "source_and_labeled_patch_count": 2006975
+          },
+          "reach_shapes": {
+            "label_owners": {
+              "full cubes": 19098
+            },
+            "sampled_owners": {
+              "full cubes": 18698
+            },
+            "source_foreground_owners": {
+              "full cubes": 18268
+            },
+            "positive_center_owners": {
+              "full cubes": 18698
+            },
+            "source_positive_center_owners": {
+              "full cubes": 18268
+            }
+          },
+          "arms": {
+            "source": {
+              "correct": 4716,
+              "missing": 14382,
+              "extras": 36885,
+              "correct_id": 242,
+              "own": 13,
+              "own_id": 2,
+              "placement_f1": 0.15538970987989917,
+              "typed_f1": 0.00797377222030017,
+              "shapes": {
+                "full cubes": {
+                  "visible": 19098,
+                  "correct": 4716,
+                  "correct_id": 242,
+                  "own": 13,
+                  "own_id": 2,
+                  "missing": 14382,
+                  "out_of_vocabulary": 11044,
+                  "extras": 22272
+                },
+                "slabs": {},
+                "stairs": {},
+                "doors and trapdoors": {},
+                "fences and gates": {},
+                "panes and thin blocks": {},
+                "other partial shapes": {},
+                "unresolved": {
+                  "extras": 14613
+                }
+              },
+              "visible": 19098,
+              "output": 41601,
+              "empty": 0,
+              "out_of_vocabulary": 11044
+            },
+            "recorded-camera": {
+              "correct": 7096,
+              "missing": 12002,
+              "extras": 34756,
+              "correct_id": 755,
+              "own": 1045,
+              "own_id": 140,
+              "placement_f1": 0.23284659557013945,
+              "typed_f1": 0.024774405250205085,
+              "shapes": {
+                "full cubes": {
+                  "visible": 19098,
+                  "correct": 7096,
+                  "correct_id": 755,
+                  "own": 1045,
+                  "own_id": 140,
+                  "missing": 12002,
+                  "out_of_vocabulary": 11044,
+                  "extras": 20626
+                },
+                "slabs": {},
+                "stairs": {},
+                "doors and trapdoors": {},
+                "fences and gates": {},
+                "panes and thin blocks": {},
+                "other partial shapes": {},
+                "unresolved": {
+                  "extras": 14130
+                }
+              },
+              "visible": 19098,
+              "output": 41852,
+              "empty": 0,
+              "out_of_vocabulary": 11044
+            },
+            "first-hit-depth": {
+              "correct": 6850,
+              "missing": 12248,
+              "extras": 25312,
+              "correct_id": 431,
+              "own": 19,
+              "own_id": 9,
+              "placement_f1": 0.26726492391728446,
+              "typed_f1": 0.01681623097932111,
+              "shapes": {
+                "full cubes": {
+                  "visible": 19098,
+                  "correct": 6850,
+                  "correct_id": 431,
+                  "own": 19,
+                  "own_id": 9,
+                  "missing": 12248,
+                  "out_of_vocabulary": 11044,
+                  "extras": 14309
+                },
+                "slabs": {},
+                "stairs": {},
+                "doors and trapdoors": {},
+                "fences and gates": {
+                  "extras": 2
+                },
+                "panes and thin blocks": {},
+                "other partial shapes": {},
+                "unresolved": {
+                  "extras": 11001
+                }
+              },
+              "visible": 19098,
+              "output": 32162,
+              "empty": 0,
+              "out_of_vocabulary": 11044
+            },
+            "recorded-camera-and-first-hit-depth": {
+              "correct": 15062,
+              "missing": 4036,
+              "extras": 17476,
+              "correct_id": 1408,
+              "own": 4797,
+              "own_id": 535,
+              "placement_f1": 0.5833914323340306,
+              "typed_f1": 0.05453559532109381,
+              "shapes": {
+                "full cubes": {
+                  "visible": 19098,
+                  "correct": 15062,
+                  "correct_id": 1408,
+                  "own": 4797,
+                  "own_id": 535,
+                  "missing": 4036,
+                  "out_of_vocabulary": 11044,
+                  "extras": 9313
+                },
+                "slabs": {},
+                "stairs": {},
+                "doors and trapdoors": {},
+                "fences and gates": {
+                  "extras": 1
+                },
+                "panes and thin blocks": {},
+                "other partial shapes": {},
+                "unresolved": {
+                  "extras": 8162
+                }
+              },
+              "visible": 19098,
+              "output": 32538,
+              "empty": 0,
+              "out_of_vocabulary": 11044
+            },
+            "owner-center-depth": {
+              "correct": 7300,
+              "missing": 11798,
+              "extras": 29601,
+              "correct_id": 485,
+              "own": 23,
+              "own_id": 7,
+              "placement_f1": 0.260718941409668,
+              "typed_f1": 0.017321737888176574,
+              "shapes": {
+                "full cubes": {
+                  "visible": 19098,
+                  "correct": 7300,
+                  "correct_id": 485,
+                  "own": 23,
+                  "own_id": 7,
+                  "missing": 11798,
+                  "out_of_vocabulary": 11044,
+                  "extras": 16549
+                },
+                "slabs": {},
+                "stairs": {},
+                "doors and trapdoors": {},
+                "fences and gates": {},
+                "panes and thin blocks": {},
+                "other partial shapes": {},
+                "unresolved": {
+                  "extras": 13052
+                }
+              },
+              "visible": 19098,
+              "output": 36901,
+              "empty": 0,
+              "out_of_vocabulary": 11044
+            },
+            "recorded-camera-and-owner-center-depth": {
+              "correct": 15764,
+              "missing": 3334,
+              "extras": 20805,
+              "correct_id": 1517,
+              "own": 8110,
+              "own_id": 687,
+              "placement_f1": 0.5663678660606822,
+              "typed_f1": 0.05450266764869671,
+              "shapes": {
+                "full cubes": {
+                  "visible": 19098,
+                  "correct": 15764,
+                  "correct_id": 1517,
+                  "own": 8110,
+                  "own_id": 687,
+                  "missing": 3334,
+                  "out_of_vocabulary": 11044,
+                  "extras": 11237
+                },
+                "slabs": {},
+                "stairs": {},
+                "doors and trapdoors": {},
+                "fences and gates": {},
+                "panes and thin blocks": {},
+                "other partial shapes": {},
+                "unresolved": {
+                  "extras": 9568
+                }
+              },
+              "visible": 19098,
+              "output": 36569,
+              "empty": 0,
+              "out_of_vocabulary": 11044
+            },
+            "recorded-camera-and-owner-center": {
+              "correct": 16704,
+              "missing": 2394,
+              "extras": 11783,
+              "correct_id": 1725,
+              "own": 16693,
+              "own_id": 1724,
+              "placement_f1": 0.7020699800357255,
+              "typed_f1": 0.07250183881475254,
+              "shapes": {
+                "full cubes": {
+                  "visible": 19098,
+                  "correct": 16704,
+                  "correct_id": 1725,
+                  "own": 16693,
+                  "own_id": 1724,
+                  "missing": 2394,
+                  "out_of_vocabulary": 11044,
+                  "extras": 5370
+                },
+                "slabs": {},
+                "stairs": {},
+                "doors and trapdoors": {},
+                "fences and gates": {},
+                "panes and thin blocks": {},
+                "other partial shapes": {},
+                "unresolved": {
+                  "extras": 6413
+                }
+              },
+              "visible": 19098,
+              "output": 28487,
+              "empty": 0,
+              "out_of_vocabulary": 11044
+            },
+            "recorded-owner-center-and-foreground": {
+              "correct": 14972,
+              "missing": 4126,
+              "extras": 0,
+              "correct_id": 1366,
+              "own": 14972,
+              "own_id": 1366,
+              "placement_f1": 0.8788963897857353,
+              "typed_f1": 0.08018784854710889,
+              "shapes": {
+                "full cubes": {
+                  "visible": 19098,
+                  "correct": 14972,
+                  "correct_id": 1366,
+                  "own": 14972,
+                  "own_id": 1366,
+                  "missing": 4126,
+                  "out_of_vocabulary": 11044
+                },
+                "slabs": {},
+                "stairs": {},
+                "doors and trapdoors": {},
+                "fences and gates": {},
+                "panes and thin blocks": {},
+                "other partial shapes": {},
+                "unresolved": {}
+              },
+              "visible": 19098,
+              "output": 14972,
+              "empty": 0,
+              "out_of_vocabulary": 11044
+            }
+          },
+          "parents": {
+            "source": {
+              "correct": 5107,
+              "missing": 13991,
+              "extras": 46879,
+              "correct_id": 255,
+              "own": 14,
+              "own_id": 2,
+              "placement_f1": 0.14368915649091216,
+              "typed_f1": 0.00717461032018457,
+              "visible": 19098,
+              "output": 51986,
+              "empty": 0,
+              "out_of_vocabulary": 11044
+            },
+            "recorded-camera": {
+              "correct": 7878,
+              "missing": 11220,
+              "extras": 44419,
+              "correct_id": 799,
+              "own": 1157,
+              "own_id": 146,
+              "placement_f1": 0.22068772322991806,
+              "typed_f1": 0.02238251978429862,
+              "visible": 19098,
+              "output": 52297,
+              "empty": 0,
+              "out_of_vocabulary": 11044
+            },
+            "first-hit-depth": {
+              "correct": 7507,
+              "missing": 11591,
+              "extras": 32676,
+              "correct_id": 487,
+              "own": 20,
+              "own_id": 9,
+              "placement_f1": 0.2532683321806312,
+              "typed_f1": 0.016430222162244226,
+              "visible": 19098,
+              "output": 40183,
+              "empty": 0,
+              "out_of_vocabulary": 11044
+            },
+            "recorded-camera-and-first-hit-depth": {
+              "correct": 16207,
+              "missing": 2891,
+              "extras": 24452,
+              "correct_id": 1490,
+              "own": 5264,
+              "own_id": 568,
+              "placement_f1": 0.5424301755442877,
+              "typed_f1": 0.049868634636946296,
+              "visible": 19098,
+              "output": 40659,
+              "empty": 0,
+              "out_of_vocabulary": 11044
+            },
+            "owner-center-depth": {
+              "correct": 7977,
+              "missing": 11121,
+              "extras": 38136,
+              "correct_id": 552,
+              "own": 24,
+              "own_id": 7,
+              "placement_f1": 0.24465197589363757,
+              "typed_f1": 0.016929659106592446,
+              "visible": 19098,
+              "output": 46113,
+              "empty": 0,
+              "out_of_vocabulary": 11044
+            },
+            "recorded-camera-and-owner-center-depth": {
+              "correct": 16918,
+              "missing": 2180,
+              "extras": 28774,
+              "correct_id": 1608,
+              "own": 8852,
+              "own_id": 742,
+              "placement_f1": 0.5222410865874363,
+              "typed_f1": 0.04963728970520142,
+              "visible": 19098,
+              "output": 45692,
+              "empty": 0,
+              "out_of_vocabulary": 11044
+            },
+            "recorded-camera-and-owner-center": {
+              "correct": 18268,
+              "missing": 830,
+              "extras": 17321,
+              "correct_id": 1872,
+              "own": 18256,
+              "own_id": 1871,
+              "placement_f1": 0.6680929654213982,
+              "typed_f1": 0.06846234022711065,
+              "visible": 19098,
+              "output": 35589,
+              "empty": 0,
+              "out_of_vocabulary": 11044
+            },
+            "recorded-owner-center-and-foreground": {
+              "correct": 18698,
+              "missing": 400,
+              "extras": 0,
+              "correct_id": 1873,
+              "own": 18698,
+              "own_id": 1873,
+              "placement_f1": 0.9894168695100011,
+              "typed_f1": 0.0991110170388401,
+              "visible": 19098,
+              "output": 18698,
+              "empty": 0,
+              "out_of_vocabulary": 11044
+            }
+          },
+          "texture": {},
+          "known_origin": {
+            "recorded-camera-and-owner-center": {
+              "correct": 16704,
+              "missing": 2394,
+              "extras": 11783,
+              "correct_id": 1725,
+              "own": 16693,
+              "own_id": 1724,
+              "placement_f1": 0.7020699800357255,
+              "typed_f1": 0.07250183881475254,
+              "visible": 19098,
+              "output": 28487,
+              "empty": 0,
+              "out_of_vocabulary": 11044
+            },
+            "recorded-owner-center-and-foreground": {
+              "correct": 14972,
+              "missing": 4126,
+              "extras": 0,
+              "correct_id": 1366,
+              "own": 14972,
+              "own_id": 1366,
+              "placement_f1": 0.8788963897857353,
+              "typed_f1": 0.08018784854710889,
+              "visible": 19098,
+              "output": 14972,
+              "empty": 0,
+              "out_of_vocabulary": 11044
+            }
+          }
+        },
+        "Structural detail": {
+          "frames": 36,
+          "families": 6,
+          "reach": {
+            "label_owners": 20272,
+            "sampled_owners": 19830,
+            "source_foreground_owners": 19417,
+            "positive_center_owners": 19830,
+            "source_positive_center_owners": 19417,
+            "source_patch_count": 2293076,
+            "source_and_labeled_patch_count": 2000208
+          },
+          "reach_shapes": {
+            "label_owners": {
+              "full cubes": 18432,
+              "slabs": 1360,
+              "doors and trapdoors": 50,
+              "stairs": 98,
+              "fences and gates": 326,
+              "other partial shapes": 6
+            },
+            "sampled_owners": {
+              "full cubes": 18046,
+              "slabs": 1306,
+              "doors and trapdoors": 48,
+              "stairs": 98,
+              "fences and gates": 326,
+              "other partial shapes": 6
+            },
+            "source_foreground_owners": {
+              "full cubes": 17647,
+              "slabs": 1292,
+              "doors and trapdoors": 48,
+              "stairs": 98,
+              "fences and gates": 326,
+              "other partial shapes": 6
+            },
+            "positive_center_owners": {
+              "full cubes": 18046,
+              "slabs": 1306,
+              "doors and trapdoors": 48,
+              "stairs": 98,
+              "fences and gates": 326,
+              "other partial shapes": 6
+            },
+            "source_positive_center_owners": {
+              "full cubes": 17647,
+              "slabs": 1292,
+              "doors and trapdoors": 48,
+              "stairs": 98,
+              "fences and gates": 326,
+              "other partial shapes": 6
+            }
+          },
+          "arms": {
+            "source": {
+              "correct": 4944,
+              "missing": 15328,
+              "extras": 38315,
+              "correct_id": 202,
+              "own": 20,
+              "own_id": 1,
+              "placement_f1": 0.15564055343060867,
+              "typed_f1": 0.006359100281752216,
+              "shapes": {
+                "full cubes": {
+                  "visible": 18432,
+                  "correct": 4641,
+                  "correct_id": 202,
+                  "own": 14,
+                  "own_id": 1,
+                  "missing": 13791,
+                  "out_of_vocabulary": 10862,
+                  "extras": 23093
+                },
+                "slabs": {
+                  "visible": 1360,
+                  "correct": 213,
+                  "correct_id": 0,
+                  "own": 2,
+                  "own_id": 0,
+                  "missing": 1147,
+                  "out_of_vocabulary": 1186
+                },
+                "stairs": {
+                  "visible": 98,
+                  "correct": 7,
+                  "correct_id": 0,
+                  "own": 0,
+                  "own_id": 0,
+                  "missing": 91,
+                  "out_of_vocabulary": 52
+                },
+                "doors and trapdoors": {
+                  "visible": 50,
+                  "correct": 14,
+                  "correct_id": 0,
+                  "own": 0,
+                  "own_id": 0,
+                  "missing": 36,
+                  "out_of_vocabulary": 26
+                },
+                "fences and gates": {
+                  "visible": 326,
+                  "correct": 68,
+                  "correct_id": 0,
+                  "own": 4,
+                  "own_id": 0,
+                  "missing": 258,
+                  "out_of_vocabulary": 206
+                },
+                "panes and thin blocks": {},
+                "other partial shapes": {
+                  "visible": 6,
+                  "correct": 1,
+                  "correct_id": 0,
+                  "own": 0,
+                  "own_id": 0,
+                  "missing": 5,
+                  "out_of_vocabulary": 6
+                },
+                "unresolved": {
+                  "extras": 15222
+                }
+              },
+              "visible": 20272,
+              "output": 43259,
+              "empty": 0,
+              "out_of_vocabulary": 12338
+            },
+            "recorded-camera": {
+              "correct": 7300,
+              "missing": 12972,
+              "extras": 36124,
+              "correct_id": 718,
+              "own": 908,
+              "own_id": 96,
+              "placement_f1": 0.22921376538558152,
+              "typed_f1": 0.022544586787239387,
+              "shapes": {
+                "full cubes": {
+                  "visible": 18432,
+                  "correct": 6782,
+                  "correct_id": 718,
+                  "own": 828,
+                  "own_id": 96,
+                  "missing": 11650,
+                  "out_of_vocabulary": 10862,
+                  "extras": 21349
+                },
+                "slabs": {
+                  "visible": 1360,
+                  "correct": 345,
+                  "correct_id": 0,
+                  "own": 39,
+                  "own_id": 0,
+                  "missing": 1015,
+                  "out_of_vocabulary": 1186
+                },
+                "stairs": {
+                  "visible": 98,
+                  "correct": 38,
+                  "correct_id": 0,
+                  "own": 7,
+                  "own_id": 0,
+                  "missing": 60,
+                  "out_of_vocabulary": 52
+                },
+                "doors and trapdoors": {
+                  "visible": 50,
+                  "correct": 21,
+                  "correct_id": 0,
+                  "own": 3,
+                  "own_id": 0,
+                  "missing": 29,
+                  "out_of_vocabulary": 26
+                },
+                "fences and gates": {
+                  "visible": 326,
+                  "correct": 114,
+                  "correct_id": 0,
+                  "own": 31,
+                  "own_id": 0,
+                  "missing": 212,
+                  "out_of_vocabulary": 206
+                },
+                "panes and thin blocks": {},
+                "other partial shapes": {
+                  "visible": 6,
+                  "correct": 0,
+                  "correct_id": 0,
+                  "own": 0,
+                  "own_id": 0,
+                  "missing": 6,
+                  "out_of_vocabulary": 6
+                },
+                "unresolved": {
+                  "extras": 14775
+                }
+              },
+              "visible": 20272,
+              "output": 43424,
+              "empty": 0,
+              "out_of_vocabulary": 12338
+            },
+            "first-hit-depth": {
+              "correct": 7110,
+              "missing": 13162,
+              "extras": 25810,
+              "correct_id": 429,
+              "own": 30,
+              "own_id": 8,
+              "placement_f1": 0.26733343359903744,
+              "typed_f1": 0.016130245149646564,
+              "shapes": {
+                "full cubes": {
+                  "visible": 18432,
+                  "correct": 6685,
+                  "correct_id": 429,
+                  "own": 25,
+                  "own_id": 8,
+                  "missing": 11747,
+                  "out_of_vocabulary": 10862,
+                  "extras": 14837
+                },
+                "slabs": {
+                  "visible": 1360,
+                  "correct": 299,
+                  "correct_id": 0,
+                  "own": 0,
+                  "own_id": 0,
+                  "missing": 1061,
+                  "out_of_vocabulary": 1186
+                },
+                "stairs": {
+                  "visible": 98,
+                  "correct": 23,
+                  "correct_id": 0,
+                  "own": 0,
+                  "own_id": 0,
+                  "missing": 75,
+                  "out_of_vocabulary": 52
+                },
+                "doors and trapdoors": {
+                  "visible": 50,
+                  "correct": 13,
+                  "correct_id": 0,
+                  "own": 0,
+                  "own_id": 0,
+                  "missing": 37,
+                  "out_of_vocabulary": 26
+                },
+                "fences and gates": {
+                  "visible": 326,
+                  "correct": 86,
+                  "correct_id": 0,
+                  "own": 5,
+                  "own_id": 0,
+                  "missing": 240,
+                  "out_of_vocabulary": 206
+                },
+                "panes and thin blocks": {},
+                "other partial shapes": {
+                  "visible": 6,
+                  "correct": 4,
+                  "correct_id": 0,
+                  "own": 0,
+                  "own_id": 0,
+                  "missing": 2,
+                  "out_of_vocabulary": 6
+                },
+                "unresolved": {
+                  "extras": 10973
+                }
+              },
+              "visible": 20272,
+              "output": 32920,
+              "empty": 0,
+              "out_of_vocabulary": 12338
+            },
+            "recorded-camera-and-first-hit-depth": {
+              "correct": 15847,
+              "missing": 4425,
+              "extras": 16848,
+              "correct_id": 1252,
+              "own": 4925,
+              "own_id": 395,
+              "placement_f1": 0.5983725716011856,
+              "typed_f1": 0.04727471822077898,
+              "shapes": {
+                "full cubes": {
+                  "visible": 18432,
+                  "correct": 14666,
+                  "correct_id": 1252,
+                  "own": 4330,
+                  "own_id": 395,
+                  "missing": 3766,
+                  "out_of_vocabulary": 10862,
+                  "extras": 9089
+                },
+                "slabs": {
+                  "visible": 1360,
+                  "correct": 823,
+                  "correct_id": 0,
+                  "own": 412,
+                  "own_id": 0,
+                  "missing": 537,
+                  "out_of_vocabulary": 1186
+                },
+                "stairs": {
+                  "visible": 98,
+                  "correct": 80,
+                  "correct_id": 0,
+                  "own": 32,
+                  "own_id": 0,
+                  "missing": 18,
+                  "out_of_vocabulary": 52
+                },
+                "doors and trapdoors": {
+                  "visible": 50,
+                  "correct": 26,
+                  "correct_id": 0,
+                  "own": 3,
+                  "own_id": 0,
+                  "missing": 24,
+                  "out_of_vocabulary": 26
+                },
+                "fences and gates": {
+                  "visible": 326,
+                  "correct": 252,
+                  "correct_id": 0,
+                  "own": 148,
+                  "own_id": 0,
+                  "missing": 74,
+                  "out_of_vocabulary": 206
+                },
+                "panes and thin blocks": {},
+                "other partial shapes": {
+                  "visible": 6,
+                  "correct": 0,
+                  "correct_id": 0,
+                  "own": 0,
+                  "own_id": 0,
+                  "missing": 6,
+                  "out_of_vocabulary": 6
+                },
+                "unresolved": {
+                  "extras": 7759
+                }
+              },
+              "visible": 20272,
+              "output": 32695,
+              "empty": 0,
+              "out_of_vocabulary": 12338
+            },
+            "owner-center-depth": {
+              "correct": 7703,
+              "missing": 12569,
+              "extras": 29446,
+              "correct_id": 360,
+              "own": 45,
+              "own_id": 12,
+              "placement_f1": 0.2682990543529371,
+              "typed_f1": 0.012538966580171017,
+              "shapes": {
+                "full cubes": {
+                  "visible": 18432,
+                  "correct": 7220,
+                  "correct_id": 360,
+                  "own": 38,
+                  "own_id": 12,
+                  "missing": 11212,
+                  "out_of_vocabulary": 10862,
+                  "extras": 16902
+                },
+                "slabs": {
+                  "visible": 1360,
+                  "correct": 341,
+                  "correct_id": 0,
+                  "own": 2,
+                  "own_id": 0,
+                  "missing": 1019,
+                  "out_of_vocabulary": 1186
+                },
+                "stairs": {
+                  "visible": 98,
+                  "correct": 24,
+                  "correct_id": 0,
+                  "own": 0,
+                  "own_id": 0,
+                  "missing": 74,
+                  "out_of_vocabulary": 52
+                },
+                "doors and trapdoors": {
+                  "visible": 50,
+                  "correct": 12,
+                  "correct_id": 0,
+                  "own": 0,
+                  "own_id": 0,
+                  "missing": 38,
+                  "out_of_vocabulary": 26
+                },
+                "fences and gates": {
+                  "visible": 326,
+                  "correct": 102,
+                  "correct_id": 0,
+                  "own": 5,
+                  "own_id": 0,
+                  "missing": 224,
+                  "out_of_vocabulary": 206
+                },
+                "panes and thin blocks": {},
+                "other partial shapes": {
+                  "visible": 6,
+                  "correct": 4,
+                  "correct_id": 0,
+                  "own": 0,
+                  "own_id": 0,
+                  "missing": 2,
+                  "out_of_vocabulary": 6
+                },
+                "unresolved": {
+                  "extras": 12544
+                }
+              },
+              "visible": 20272,
+              "output": 37149,
+              "empty": 0,
+              "out_of_vocabulary": 12338
+            },
+            "recorded-camera-and-owner-center-depth": {
+              "correct": 16656,
+              "missing": 3616,
+              "extras": 19934,
+              "correct_id": 1424,
+              "own": 7393,
+              "own_id": 498,
+              "placement_f1": 0.5858394006542155,
+              "typed_f1": 0.050086173542963665,
+              "shapes": {
+                "full cubes": {
+                  "visible": 18432,
+                  "correct": 15272,
+                  "correct_id": 1424,
+                  "own": 6582,
+                  "own_id": 498,
+                  "missing": 3160,
+                  "out_of_vocabulary": 10862,
+                  "extras": 10705
+                },
+                "slabs": {
+                  "visible": 1360,
+                  "correct": 958,
+                  "correct_id": 0,
+                  "own": 506,
+                  "own_id": 0,
+                  "missing": 402,
+                  "out_of_vocabulary": 1186
+                },
+                "stairs": {
+                  "visible": 98,
+                  "correct": 90,
+                  "correct_id": 0,
+                  "own": 68,
+                  "own_id": 0,
+                  "missing": 8,
+                  "out_of_vocabulary": 52
+                },
+                "doors and trapdoors": {
+                  "visible": 50,
+                  "correct": 37,
+                  "correct_id": 0,
+                  "own": 21,
+                  "own_id": 0,
+                  "missing": 13,
+                  "out_of_vocabulary": 26
+                },
+                "fences and gates": {
+                  "visible": 326,
+                  "correct": 299,
+                  "correct_id": 0,
+                  "own": 216,
+                  "own_id": 0,
+                  "missing": 27,
+                  "out_of_vocabulary": 206
+                },
+                "panes and thin blocks": {},
+                "other partial shapes": {
+                  "visible": 6,
+                  "correct": 0,
+                  "correct_id": 0,
+                  "own": 0,
+                  "own_id": 0,
+                  "missing": 6,
+                  "out_of_vocabulary": 6
+                },
+                "unresolved": {
+                  "extras": 9229
+                }
+              },
+              "visible": 20272,
+              "output": 36590,
+              "empty": 0,
+              "out_of_vocabulary": 12338
+            },
+            "recorded-camera-and-owner-center": {
+              "correct": 17645,
+              "missing": 2627,
+              "extras": 11580,
+              "correct_id": 1583,
+              "own": 17617,
+              "own_id": 1583,
+              "placement_f1": 0.7129725033840435,
+              "typed_f1": 0.0639634725336889,
+              "shapes": {
+                "full cubes": {
+                  "visible": 18432,
+                  "correct": 16039,
+                  "correct_id": 1583,
+                  "own": 16011,
+                  "own_id": 1583,
+                  "missing": 2393,
+                  "out_of_vocabulary": 10862,
+                  "extras": 5301
+                },
+                "slabs": {
+                  "visible": 1360,
+                  "correct": 1146,
+                  "correct_id": 0,
+                  "own": 1146,
+                  "own_id": 0,
+                  "missing": 214,
+                  "out_of_vocabulary": 1186
+                },
+                "stairs": {
+                  "visible": 98,
+                  "correct": 91,
+                  "correct_id": 0,
+                  "own": 91,
+                  "own_id": 0,
+                  "missing": 7,
+                  "out_of_vocabulary": 52
+                },
+                "doors and trapdoors": {
+                  "visible": 50,
+                  "correct": 48,
+                  "correct_id": 0,
+                  "own": 48,
+                  "own_id": 0,
+                  "missing": 2,
+                  "out_of_vocabulary": 26
+                },
+                "fences and gates": {
+                  "visible": 326,
+                  "correct": 320,
+                  "correct_id": 0,
+                  "own": 320,
+                  "own_id": 0,
+                  "missing": 6,
+                  "out_of_vocabulary": 206
+                },
+                "panes and thin blocks": {},
+                "other partial shapes": {
+                  "visible": 6,
+                  "correct": 1,
+                  "correct_id": 0,
+                  "own": 1,
+                  "own_id": 0,
+                  "missing": 5,
+                  "out_of_vocabulary": 6
+                },
+                "unresolved": {
+                  "extras": 6279
+                }
+              },
+              "visible": 20272,
+              "output": 29225,
+              "empty": 0,
+              "out_of_vocabulary": 12338
+            },
+            "recorded-owner-center-and-foreground": {
+              "correct": 15876,
+              "missing": 4396,
+              "extras": 0,
+              "correct_id": 1274,
+              "own": 15876,
+              "own_id": 1274,
+              "placement_f1": 0.8783888458559257,
+              "typed_f1": 0.0704879938032533,
+              "shapes": {
+                "full cubes": {
+                  "visible": 18432,
+                  "correct": 14441,
+                  "correct_id": 1274,
+                  "own": 14441,
+                  "own_id": 1274,
+                  "missing": 3991,
+                  "out_of_vocabulary": 10862
+                },
+                "slabs": {
+                  "visible": 1360,
+                  "correct": 996,
+                  "correct_id": 0,
+                  "own": 996,
+                  "own_id": 0,
+                  "missing": 364,
+                  "out_of_vocabulary": 1186
+                },
+                "stairs": {
+                  "visible": 98,
+                  "correct": 84,
+                  "correct_id": 0,
+                  "own": 84,
+                  "own_id": 0,
+                  "missing": 14,
+                  "out_of_vocabulary": 52
+                },
+                "doors and trapdoors": {
+                  "visible": 50,
+                  "correct": 45,
+                  "correct_id": 0,
+                  "own": 45,
+                  "own_id": 0,
+                  "missing": 5,
+                  "out_of_vocabulary": 26
+                },
+                "fences and gates": {
+                  "visible": 326,
+                  "correct": 310,
+                  "correct_id": 0,
+                  "own": 310,
+                  "own_id": 0,
+                  "missing": 16,
+                  "out_of_vocabulary": 206
+                },
+                "panes and thin blocks": {},
+                "other partial shapes": {
+                  "visible": 6,
+                  "correct": 0,
+                  "correct_id": 0,
+                  "own": 0,
+                  "own_id": 0,
+                  "missing": 6,
+                  "out_of_vocabulary": 6
+                },
+                "unresolved": {}
+              },
+              "visible": 20272,
+              "output": 15876,
+              "empty": 0,
+              "out_of_vocabulary": 12338
+            }
+          },
+          "parents": {
+            "source": {
+              "correct": 5474,
+              "missing": 14798,
+              "extras": 48584,
+              "correct_id": 223,
+              "own": 22,
+              "own_id": 1,
+              "placement_f1": 0.14728911610386117,
+              "typed_f1": 0.006000269070361899,
+              "visible": 20272,
+              "output": 54058,
+              "empty": 0,
+              "out_of_vocabulary": 12338
+            },
+            "recorded-camera": {
+              "correct": 8330,
+              "missing": 11942,
+              "extras": 45930,
+              "correct_id": 785,
+              "own": 1023,
+              "own_id": 102,
+              "placement_f1": 0.22352814898298717,
+              "typed_f1": 0.021064777545215477,
+              "visible": 20272,
+              "output": 54260,
+              "empty": 0,
+              "out_of_vocabulary": 12338
+            },
+            "first-hit-depth": {
+              "correct": 7867,
+              "missing": 12405,
+              "extras": 33264,
+              "correct_id": 483,
+              "own": 30,
+              "own_id": 8,
+              "placement_f1": 0.2562415517157142,
+              "typed_f1": 0.015732130351937202,
+              "visible": 20272,
+              "output": 41131,
+              "empty": 0,
+              "out_of_vocabulary": 12338
+            },
+            "recorded-camera-and-first-hit-depth": {
+              "correct": 17177,
+              "missing": 3095,
+              "extras": 23676,
+              "correct_id": 1341,
+              "own": 5448,
+              "own_id": 434,
+              "placement_f1": 0.5620286298568508,
+              "typed_f1": 0.043877300613496935,
+              "visible": 20272,
+              "output": 40853,
+              "empty": 0,
+              "out_of_vocabulary": 12338
+            },
+            "owner-center-depth": {
+              "correct": 8437,
+              "missing": 11835,
+              "extras": 37983,
+              "correct_id": 428,
+              "own": 46,
+              "own_id": 12,
+              "placement_f1": 0.2530138547352006,
+              "typed_f1": 0.012835122653391711,
+              "visible": 20272,
+              "output": 46420,
+              "empty": 0,
+              "out_of_vocabulary": 12338
+            },
+            "recorded-camera-and-owner-center-depth": {
+              "correct": 17949,
+              "missing": 2323,
+              "extras": 27772,
+              "correct_id": 1522,
+              "own": 8109,
+              "own_id": 548,
+              "placement_f1": 0.5439667843559165,
+              "typed_f1": 0.046126104283787675,
+              "visible": 20272,
+              "output": 45721,
+              "empty": 0,
+              "out_of_vocabulary": 12338
+            },
+            "recorded-camera-and-owner-center": {
+              "correct": 19418,
+              "missing": 854,
+              "extras": 17098,
+              "correct_id": 1737,
+              "own": 19390,
+              "own_id": 1737,
+              "placement_f1": 0.6838768753962104,
+              "typed_f1": 0.061174896104810875,
+              "visible": 20272,
+              "output": 36516,
+              "empty": 0,
+              "out_of_vocabulary": 12338
+            },
+            "recorded-owner-center-and-foreground": {
+              "correct": 19830,
+              "missing": 442,
+              "extras": 0,
+              "correct_id": 1738,
+              "own": 19830,
+              "own_id": 1738,
+              "placement_f1": 0.9889781058301331,
+              "typed_f1": 0.08667896862999351,
+              "visible": 20272,
+              "output": 19830,
+              "empty": 0,
+              "out_of_vocabulary": 12338
+            }
+          },
+          "texture": {},
+          "known_origin": {
+            "recorded-camera-and-owner-center": {
+              "correct": 17645,
+              "missing": 2627,
+              "extras": 11580,
+              "correct_id": 1583,
+              "own": 17617,
+              "own_id": 1583,
+              "placement_f1": 0.7129725033840435,
+              "typed_f1": 0.0639634725336889,
+              "visible": 20272,
+              "output": 29225,
+              "empty": 0,
+              "out_of_vocabulary": 12338
+            },
+            "recorded-owner-center-and-foreground": {
+              "correct": 15876,
+              "missing": 4396,
+              "extras": 0,
+              "correct_id": 1274,
+              "own": 15876,
+              "own_id": 1274,
+              "placement_f1": 0.8783888458559257,
+              "typed_f1": 0.0704879938032533,
+              "visible": 20272,
+              "output": 15876,
+              "empty": 0,
+              "out_of_vocabulary": 12338
+            }
+          }
+        },
+        "Decorative detail": {
+          "frames": 36,
+          "families": 6,
+          "reach": {
+            "label_owners": 20498,
+            "sampled_owners": 20058,
+            "source_foreground_owners": 19670,
+            "positive_center_owners": 20058,
+            "source_positive_center_owners": 19670,
+            "source_patch_count": 2298308,
+            "source_and_labeled_patch_count": 2005329
+          },
+          "reach_shapes": {
+            "label_owners": {
+              "full cubes": 18402,
+              "slabs": 1360,
+              "other partial shapes": 262,
+              "doors and trapdoors": 50,
+              "stairs": 98,
+              "fences and gates": 326
+            },
+            "sampled_owners": {
+              "full cubes": 18018,
+              "slabs": 1306,
+              "other partial shapes": 262,
+              "doors and trapdoors": 48,
+              "stairs": 98,
+              "fences and gates": 326
+            },
+            "source_foreground_owners": {
+              "full cubes": 17643,
+              "slabs": 1293,
+              "other partial shapes": 262,
+              "doors and trapdoors": 48,
+              "stairs": 98,
+              "fences and gates": 326
+            },
+            "positive_center_owners": {
+              "full cubes": 18018,
+              "slabs": 1306,
+              "other partial shapes": 262,
+              "doors and trapdoors": 48,
+              "stairs": 98,
+              "fences and gates": 326
+            },
+            "source_positive_center_owners": {
+              "full cubes": 17643,
+              "slabs": 1293,
+              "other partial shapes": 262,
+              "doors and trapdoors": 48,
+              "stairs": 98,
+              "fences and gates": 326
+            }
+          },
+          "arms": {
+            "source": {
+              "correct": 5046,
+              "missing": 15452,
+              "extras": 39370,
+              "correct_id": 232,
+              "own": 25,
+              "own_id": 1,
+              "placement_f1": 0.1554672335705703,
+              "typed_f1": 0.007147918784853807,
+              "shapes": {
+                "full cubes": {
+                  "visible": 18402,
+                  "correct": 4649,
+                  "correct_id": 232,
+                  "own": 20,
+                  "own_id": 1,
+                  "missing": 13753,
+                  "out_of_vocabulary": 10876,
+                  "extras": 24028
+                },
+                "slabs": {
+                  "visible": 1360,
+                  "correct": 248,
+                  "correct_id": 0,
+                  "own": 1,
+                  "own_id": 0,
+                  "missing": 1112,
+                  "out_of_vocabulary": 1186
+                },
+                "stairs": {
+                  "visible": 98,
+                  "correct": 5,
+                  "correct_id": 0,
+                  "own": 0,
+                  "own_id": 0,
+                  "missing": 93,
+                  "out_of_vocabulary": 52
+                },
+                "doors and trapdoors": {
+                  "visible": 50,
+                  "correct": 17,
+                  "correct_id": 0,
+                  "own": 1,
+                  "own_id": 0,
+                  "missing": 33,
+                  "out_of_vocabulary": 26
+                },
+                "fences and gates": {
+                  "visible": 326,
+                  "correct": 77,
+                  "correct_id": 0,
+                  "own": 3,
+                  "own_id": 0,
+                  "missing": 249,
+                  "out_of_vocabulary": 206
+                },
+                "panes and thin blocks": {},
+                "other partial shapes": {
+                  "visible": 262,
+                  "correct": 50,
+                  "correct_id": 0,
+                  "own": 0,
+                  "own_id": 0,
+                  "missing": 212,
+                  "out_of_vocabulary": 262
+                },
+                "unresolved": {
+                  "extras": 15342
+                }
+              },
+              "visible": 20498,
+              "output": 44416,
+              "empty": 0,
+              "out_of_vocabulary": 12608
+            },
+            "recorded-camera": {
+              "correct": 7460,
+              "missing": 13038,
+              "extras": 36901,
+              "correct_id": 640,
+              "own": 746,
+              "own_id": 56,
+              "placement_f1": 0.23003746588754068,
+              "typed_f1": 0.01973511771689357,
+              "shapes": {
+                "full cubes": {
+                  "visible": 18402,
+                  "correct": 6850,
+                  "correct_id": 640,
+                  "own": 676,
+                  "own_id": 56,
+                  "missing": 11552,
+                  "out_of_vocabulary": 10876,
+                  "extras": 22204
+                },
+                "slabs": {
+                  "visible": 1360,
+                  "correct": 341,
+                  "correct_id": 0,
+                  "own": 34,
+                  "own_id": 0,
+                  "missing": 1019,
+                  "out_of_vocabulary": 1186
+                },
+                "stairs": {
+                  "visible": 98,
+                  "correct": 41,
+                  "correct_id": 0,
+                  "own": 4,
+                  "own_id": 0,
+                  "missing": 57,
+                  "out_of_vocabulary": 52
+                },
+                "doors and trapdoors": {
+                  "visible": 50,
+                  "correct": 24,
+                  "correct_id": 0,
+                  "own": 1,
+                  "own_id": 0,
+                  "missing": 26,
+                  "out_of_vocabulary": 26
+                },
+                "fences and gates": {
+                  "visible": 326,
+                  "correct": 114,
+                  "correct_id": 0,
+                  "own": 25,
+                  "own_id": 0,
+                  "missing": 212,
+                  "out_of_vocabulary": 206
+                },
+                "panes and thin blocks": {},
+                "other partial shapes": {
+                  "visible": 262,
+                  "correct": 90,
+                  "correct_id": 0,
+                  "own": 6,
+                  "own_id": 0,
+                  "missing": 172,
+                  "out_of_vocabulary": 262
+                },
+                "unresolved": {
+                  "extras": 14697
+                }
+              },
+              "visible": 20498,
+              "output": 44361,
+              "empty": 0,
+              "out_of_vocabulary": 12608
+            },
+            "first-hit-depth": {
+              "correct": 7120,
+              "missing": 13378,
+              "extras": 26594,
+              "correct_id": 417,
+              "own": 27,
+              "own_id": 1,
+              "placement_f1": 0.2626724710396222,
+              "typed_f1": 0.015384047812292481,
+              "shapes": {
+                "full cubes": {
+                  "visible": 18402,
+                  "correct": 6646,
+                  "correct_id": 417,
+                  "own": 22,
+                  "own_id": 1,
+                  "missing": 11756,
+                  "out_of_vocabulary": 10876,
+                  "extras": 15401
+                },
+                "slabs": {
+                  "visible": 1360,
+                  "correct": 304,
+                  "correct_id": 0,
+                  "own": 0,
+                  "own_id": 0,
+                  "missing": 1056,
+                  "out_of_vocabulary": 1186
+                },
+                "stairs": {
+                  "visible": 98,
+                  "correct": 28,
+                  "correct_id": 0,
+                  "own": 0,
+                  "own_id": 0,
+                  "missing": 70,
+                  "out_of_vocabulary": 52
+                },
+                "doors and trapdoors": {
+                  "visible": 50,
+                  "correct": 11,
+                  "correct_id": 0,
+                  "own": 0,
+                  "own_id": 0,
+                  "missing": 39,
+                  "out_of_vocabulary": 26
+                },
+                "fences and gates": {
+                  "visible": 326,
+                  "correct": 95,
+                  "correct_id": 0,
+                  "own": 5,
+                  "own_id": 0,
+                  "missing": 231,
+                  "out_of_vocabulary": 206
+                },
+                "panes and thin blocks": {},
+                "other partial shapes": {
+                  "visible": 262,
+                  "correct": 36,
+                  "correct_id": 0,
+                  "own": 0,
+                  "own_id": 0,
+                  "missing": 226,
+                  "out_of_vocabulary": 262
+                },
+                "unresolved": {
+                  "extras": 11193
+                }
+              },
+              "visible": 20498,
+              "output": 33714,
+              "empty": 0,
+              "out_of_vocabulary": 12608
+            },
+            "recorded-camera-and-first-hit-depth": {
+              "correct": 15931,
+              "missing": 4567,
+              "extras": 17688,
+              "correct_id": 1176,
+              "own": 4938,
+              "own_id": 393,
+              "placement_f1": 0.5887613873644142,
+              "typed_f1": 0.04346138921226232,
+              "shapes": {
+                "full cubes": {
+                  "visible": 18402,
+                  "correct": 14612,
+                  "correct_id": 1176,
+                  "own": 4320,
+                  "own_id": 393,
+                  "missing": 3790,
+                  "out_of_vocabulary": 10876,
+                  "extras": 9564
+                },
+                "slabs": {
+                  "visible": 1360,
+                  "correct": 843,
+                  "correct_id": 0,
+                  "own": 375,
+                  "own_id": 0,
+                  "missing": 517,
+                  "out_of_vocabulary": 1186
+                },
+                "stairs": {
+                  "visible": 98,
+                  "correct": 82,
+                  "correct_id": 0,
+                  "own": 42,
+                  "own_id": 0,
+                  "missing": 16,
+                  "out_of_vocabulary": 52
+                },
+                "doors and trapdoors": {
+                  "visible": 50,
+                  "correct": 39,
+                  "correct_id": 0,
+                  "own": 4,
+                  "own_id": 0,
+                  "missing": 11,
+                  "out_of_vocabulary": 26
+                },
+                "fences and gates": {
+                  "visible": 326,
+                  "correct": 251,
+                  "correct_id": 0,
+                  "own": 143,
+                  "own_id": 0,
+                  "missing": 75,
+                  "out_of_vocabulary": 206
+                },
+                "panes and thin blocks": {},
+                "other partial shapes": {
+                  "visible": 262,
+                  "correct": 104,
+                  "correct_id": 0,
+                  "own": 54,
+                  "own_id": 0,
+                  "missing": 158,
+                  "out_of_vocabulary": 262
+                },
+                "unresolved": {
+                  "extras": 8124
+                }
+              },
+              "visible": 20498,
+              "output": 33619,
+              "empty": 0,
+              "out_of_vocabulary": 12608
+            },
+            "owner-center-depth": {
+              "correct": 7801,
+              "missing": 12697,
+              "extras": 30336,
+              "correct_id": 340,
+              "own": 36,
+              "own_id": 7,
+              "placement_f1": 0.2660868082203462,
+              "typed_f1": 0.011597168926409142,
+              "shapes": {
+                "full cubes": {
+                  "visible": 18402,
+                  "correct": 7264,
+                  "correct_id": 340,
+                  "own": 32,
+                  "own_id": 7,
+                  "missing": 11138,
+                  "out_of_vocabulary": 10876,
+                  "extras": 17364
+                },
+                "slabs": {
+                  "visible": 1360,
+                  "correct": 337,
+                  "correct_id": 0,
+                  "own": 2,
+                  "own_id": 0,
+                  "missing": 1023,
+                  "out_of_vocabulary": 1186
+                },
+                "stairs": {
+                  "visible": 98,
+                  "correct": 26,
+                  "correct_id": 0,
+                  "own": 0,
+                  "own_id": 0,
+                  "missing": 72,
+                  "out_of_vocabulary": 52
+                },
+                "doors and trapdoors": {
+                  "visible": 50,
+                  "correct": 12,
+                  "correct_id": 0,
+                  "own": 0,
+                  "own_id": 0,
+                  "missing": 38,
+                  "out_of_vocabulary": 26
+                },
+                "fences and gates": {
+                  "visible": 326,
+                  "correct": 112,
+                  "correct_id": 0,
+                  "own": 2,
+                  "own_id": 0,
+                  "missing": 214,
+                  "out_of_vocabulary": 206
+                },
+                "panes and thin blocks": {},
+                "other partial shapes": {
+                  "visible": 262,
+                  "correct": 50,
+                  "correct_id": 0,
+                  "own": 0,
+                  "own_id": 0,
+                  "missing": 212,
+                  "out_of_vocabulary": 262
+                },
+                "unresolved": {
+                  "extras": 12972
+                }
+              },
+              "visible": 20498,
+              "output": 38137,
+              "empty": 0,
+              "out_of_vocabulary": 12608
+            },
+            "recorded-camera-and-owner-center-depth": {
+              "correct": 16789,
+              "missing": 3709,
+              "extras": 20078,
+              "correct_id": 1307,
+              "own": 6746,
+              "own_id": 482,
+              "placement_f1": 0.5853394927220431,
+              "typed_f1": 0.04556785496382812,
+              "shapes": {
+                "full cubes": {
+                  "visible": 18402,
+                  "correct": 15265,
+                  "correct_id": 1307,
+                  "own": 5928,
+                  "own_id": 482,
+                  "missing": 3137,
+                  "out_of_vocabulary": 10876,
+                  "extras": 10806
+                },
+                "slabs": {
+                  "visible": 1360,
+                  "correct": 946,
+                  "correct_id": 0,
+                  "own": 471,
+                  "own_id": 0,
+                  "missing": 414,
+                  "out_of_vocabulary": 1186
+                },
+                "stairs": {
+                  "visible": 98,
+                  "correct": 90,
+                  "correct_id": 0,
+                  "own": 70,
+                  "own_id": 0,
+                  "missing": 8,
+                  "out_of_vocabulary": 52
+                },
+                "doors and trapdoors": {
+                  "visible": 50,
+                  "correct": 44,
+                  "correct_id": 0,
+                  "own": 15,
+                  "own_id": 0,
+                  "missing": 6,
+                  "out_of_vocabulary": 26
+                },
+                "fences and gates": {
+                  "visible": 326,
+                  "correct": 290,
+                  "correct_id": 0,
+                  "own": 170,
+                  "own_id": 0,
+                  "missing": 36,
+                  "out_of_vocabulary": 206
+                },
+                "panes and thin blocks": {},
+                "other partial shapes": {
+                  "visible": 262,
+                  "correct": 154,
+                  "correct_id": 0,
+                  "own": 92,
+                  "own_id": 0,
+                  "missing": 108,
+                  "out_of_vocabulary": 262
+                },
+                "unresolved": {
+                  "extras": 9272
+                }
+              },
+              "visible": 20498,
+              "output": 36867,
+              "empty": 0,
+              "out_of_vocabulary": 12608
+            },
+            "recorded-camera-and-owner-center": {
+              "correct": 17876,
+              "missing": 2622,
+              "extras": 11770,
+              "correct_id": 1473,
+              "own": 17861,
+              "own_id": 1473,
+              "placement_f1": 0.7129865985960434,
+              "typed_f1": 0.058750797702616465,
+              "shapes": {
+                "full cubes": {
+                  "visible": 18402,
+                  "correct": 16042,
+                  "correct_id": 1473,
+                  "own": 16027,
+                  "own_id": 1473,
+                  "missing": 2360,
+                  "out_of_vocabulary": 10876,
+                  "extras": 5416
+                },
+                "slabs": {
+                  "visible": 1360,
+                  "correct": 1138,
+                  "correct_id": 0,
+                  "own": 1138,
+                  "own_id": 0,
+                  "missing": 222,
+                  "out_of_vocabulary": 1186
+                },
+                "stairs": {
+                  "visible": 98,
+                  "correct": 92,
+                  "correct_id": 0,
+                  "own": 92,
+                  "own_id": 0,
+                  "missing": 6,
+                  "out_of_vocabulary": 52
+                },
+                "doors and trapdoors": {
+                  "visible": 50,
+                  "correct": 48,
+                  "correct_id": 0,
+                  "own": 48,
+                  "own_id": 0,
+                  "missing": 2,
+                  "out_of_vocabulary": 26
+                },
+                "fences and gates": {
+                  "visible": 326,
+                  "correct": 318,
+                  "correct_id": 0,
+                  "own": 318,
+                  "own_id": 0,
+                  "missing": 8,
+                  "out_of_vocabulary": 206
+                },
+                "panes and thin blocks": {},
+                "other partial shapes": {
+                  "visible": 262,
+                  "correct": 238,
+                  "correct_id": 0,
+                  "own": 238,
+                  "own_id": 0,
+                  "missing": 24,
+                  "out_of_vocabulary": 262
+                },
+                "unresolved": {
+                  "extras": 6354
+                }
+              },
+              "visible": 20498,
+              "output": 29646,
+              "empty": 0,
+              "out_of_vocabulary": 12608
+            },
+            "recorded-owner-center-and-foreground": {
+              "correct": 16060,
+              "missing": 4438,
+              "extras": 0,
+              "correct_id": 1173,
+              "own": 16060,
+              "own_id": 1173,
+              "placement_f1": 0.8786038623557088,
+              "typed_f1": 0.06417200065649105,
+              "shapes": {
+                "full cubes": {
+                  "visible": 18402,
+                  "correct": 14436,
+                  "correct_id": 1173,
+                  "own": 14436,
+                  "own_id": 1173,
+                  "missing": 3966,
+                  "out_of_vocabulary": 10876
+                },
+                "slabs": {
+                  "visible": 1360,
+                  "correct": 1000,
+                  "correct_id": 0,
+                  "own": 1000,
+                  "own_id": 0,
+                  "missing": 360,
+                  "out_of_vocabulary": 1186
+                },
+                "stairs": {
+                  "visible": 98,
+                  "correct": 84,
+                  "correct_id": 0,
+                  "own": 84,
+                  "own_id": 0,
+                  "missing": 14,
+                  "out_of_vocabulary": 52
+                },
+                "doors and trapdoors": {
+                  "visible": 50,
+                  "correct": 46,
+                  "correct_id": 0,
+                  "own": 46,
+                  "own_id": 0,
+                  "missing": 4,
+                  "out_of_vocabulary": 26
+                },
+                "fences and gates": {
+                  "visible": 326,
+                  "correct": 310,
+                  "correct_id": 0,
+                  "own": 310,
+                  "own_id": 0,
+                  "missing": 16,
+                  "out_of_vocabulary": 206
+                },
+                "panes and thin blocks": {},
+                "other partial shapes": {
+                  "visible": 262,
+                  "correct": 184,
+                  "correct_id": 0,
+                  "own": 184,
+                  "own_id": 0,
+                  "missing": 78,
+                  "out_of_vocabulary": 262
+                },
+                "unresolved": {}
+              },
+              "visible": 20498,
+              "output": 16060,
+              "empty": 0,
+              "out_of_vocabulary": 12608
+            }
+          },
+          "parents": {
+            "source": {
+              "correct": 5589,
+              "missing": 14909,
+              "extras": 49913,
+              "correct_id": 253,
+              "own": 27,
+              "own_id": 1,
+              "placement_f1": 0.14707894736842106,
+              "typed_f1": 0.006657894736842105,
+              "visible": 20498,
+              "output": 55502,
+              "empty": 0,
+              "out_of_vocabulary": 12608
+            },
+            "recorded-camera": {
+              "correct": 8494,
+              "missing": 12004,
+              "extras": 46942,
+              "correct_id": 723,
+              "own": 873,
+              "own_id": 63,
+              "placement_f1": 0.22372059946795902,
+              "typed_f1": 0.01904285300392446,
+              "visible": 20498,
+              "output": 55436,
+              "empty": 0,
+              "out_of_vocabulary": 12608
+            },
+            "first-hit-depth": {
+              "correct": 7838,
+              "missing": 12660,
+              "extras": 34286,
+              "correct_id": 455,
+              "own": 30,
+              "own_id": 1,
+              "placement_f1": 0.2503273609913449,
+              "typed_f1": 0.014531634249944109,
+              "visible": 20498,
+              "output": 42124,
+              "empty": 0,
+              "out_of_vocabulary": 12608
+            },
+            "recorded-camera-and-first-hit-depth": {
+              "correct": 17252,
+              "missing": 3246,
+              "extras": 24756,
+              "correct_id": 1265,
+              "own": 5506,
+              "own_id": 439,
+              "placement_f1": 0.5520110069433335,
+              "typed_f1": 0.040476114293027866,
+              "visible": 20498,
+              "output": 42008,
+              "empty": 0,
+              "out_of_vocabulary": 12608
+            },
+            "owner-center-depth": {
+              "correct": 8531,
+              "missing": 11967,
+              "extras": 39122,
+              "correct_id": 383,
+              "own": 38,
+              "own_id": 7,
+              "placement_f1": 0.25035582750069696,
+              "typed_f1": 0.011239747032325277,
+              "visible": 20498,
+              "output": 47653,
+              "empty": 0,
+              "out_of_vocabulary": 12608
+            },
+            "recorded-camera-and-owner-center-depth": {
+              "correct": 18103,
+              "missing": 2395,
+              "extras": 27962,
+              "correct_id": 1377,
+              "own": 7514,
+              "own_id": 521,
+              "placement_f1": 0.5439358202004116,
+              "typed_f1": 0.04137433709418145,
+              "visible": 20498,
+              "output": 46065,
+              "empty": 0,
+              "out_of_vocabulary": 12608
+            },
+            "recorded-camera-and-owner-center": {
+              "correct": 19671,
+              "missing": 827,
+              "extras": 17371,
+              "correct_id": 1619,
+              "own": 19655,
+              "own_id": 1619,
+              "placement_f1": 0.683733055265902,
+              "typed_f1": 0.05627389641988182,
+              "visible": 20498,
+              "output": 37042,
+              "empty": 0,
+              "out_of_vocabulary": 12608
+            },
+            "recorded-owner-center-and-foreground": {
+              "correct": 20058,
+              "missing": 440,
+              "extras": 0,
+              "correct_id": 1620,
+              "own": 20058,
+              "own_id": 1620,
+              "placement_f1": 0.9891508038268074,
+              "typed_f1": 0.07988953545714568,
+              "visible": 20498,
+              "output": 20058,
+              "empty": 0,
+              "out_of_vocabulary": 12608
+            }
+          },
+          "texture": {},
+          "known_origin": {
+            "recorded-camera-and-owner-center": {
+              "correct": 17876,
+              "missing": 2622,
+              "extras": 11770,
+              "correct_id": 1473,
+              "own": 17861,
+              "own_id": 1473,
+              "placement_f1": 0.7129865985960434,
+              "typed_f1": 0.058750797702616465,
+              "visible": 20498,
+              "output": 29646,
+              "empty": 0,
+              "out_of_vocabulary": 12608
+            },
+            "recorded-owner-center-and-foreground": {
+              "correct": 16060,
+              "missing": 4438,
+              "extras": 0,
+              "correct_id": 1173,
+              "own": 16060,
+              "own_id": 1173,
+              "placement_f1": 0.8786038623557088,
+              "typed_f1": 0.06417200065649105,
+              "visible": 20498,
+              "output": 16060,
+              "empty": 0,
+              "out_of_vocabulary": 12608
+            }
+          }
+        }
+      },
+      "scores_sha256": "0aa0a42e19ec8e1aa3421d042c61d654e5714a3d77d7d063c1c5852b6fbf3df1",
+      "verified_build_and_witness_files": 1728,
+      "projection_maxima": {
+        "max_corner_pixel_error": 4.547473508864641e-13,
+        "max_surface_plane_error_blocks": 1.2459095160011202e-06,
+        "max_owner_center_error_blocks": 2.468330251303996e-07
+      },
+      "sampled_hits_with_nonpositive_owner_centers": 0
+    },
+    "fixed_texture": {
+      "scope": "fixed",
+      "fixed_examples": [
+        "quartz-modern-villa-t0-angle-front-noon",
+        "sandstone-courtyard-home-t0-angle-front-noon",
+        "sandstone-courtyard-home-t1-review-noon",
+        "spruce-stables-t1-angle-front-afternoon",
+        "spruce-stables-t2-review-afternoon",
+        "spruce-library-t2-pan-right-afternoon"
+      ],
+      "arms": {
+        "source": "Historical RGB pose, calibrated multiplier depth, and learned center ray.",
+        "recorded-camera": "Recorded world-to-camera rotation with source center ray, metric depth and foreground.",
+        "first-hit-depth": "Recorded first-hit surface z substituted for center z on overlapping patches, with source rotation and center ray.",
+        "recorded-camera-and-first-hit-depth": "Recorded rotation plus first-hit surface z substituted for center z on overlapping patches.",
+        "owner-center-depth": "Recorded owner block center z on overlapping eligible patches, with source rotation and center ray.",
+        "recorded-camera-and-owner-center-depth": "Recorded rotation plus recorded owner center z, preserving the source center ray.",
+        "recorded-camera-and-owner-center": "Recorded rotation, owner center ray and owner center z on source/visible eligible overlap; source-only patches survive.",
+        "recorded-owner-center-and-foreground": "Exact owner center geometry and visible-only patch foreground, including previously missed foreground; frozen non-background material logits select its IDs."
+      },
+      "manifest_sha256": "6487bd819bb9705133a01846f69f33dbb6262fcc89665f8e88044a2086349f1a",
+      "chart_receipt_sha256": "dce44dacbf98ceba715e479ae358f2db0337c44b0de9f7059778645a2e126289",
+      "source_receipt_sha256": "8bc1c1f9f1f5888bcc88442aeb3777bb432536e1e016754606be5a1a2551fc43",
+      "source_scores_sha256": "1fb65caeab3f9b73be2d82f63eba0f4aafcd3a6ae54f88bd9bff3d103e22f36c",
+      "model_hashes": {
+        "baseline.pt": "be56fc5b7698c44c0f3e5329cb382dc513f45aa1ae8be92c106bfdb1a9709810",
+        "camera.pt": "64794783a96493ebab27b5a8f170bc9615778e5cdd2b9c92ac099f6da2578c54",
+        "calibrated-depth.json": "83df5b031a6940fbada27cf967ee63170b94f710977cdb665e1ca99d71981c33"
+      },
+      "code_sha256": "05a046f12cf71b6f41d84c13b75b434ebacb708017fa5fc762c23da4300c0963",
+      "code_revision": "78b41f165a2485bb4b6d6a88d5957b32194caf15",
+      "device": "cpu",
+      "torch": "2.11.0+cu128",
+      "seconds": 129.33772509999108,
+      "metrics": "Each arm uses its own unfiltered parent's best coordinate-overlap shift, held fixed for the filter and texture. Known-origin rows are separate.",
+      "summary": {
+        "All tiers": {
+          "frames": 6,
+          "families": 4,
+          "reach": {
+            "label_owners": 3311,
+            "sampled_owners": 3278,
+            "source_foreground_owners": 3201,
+            "positive_center_owners": 3278,
+            "source_positive_center_owners": 3201,
+            "source_patch_count": 380569,
+            "source_and_labeled_patch_count": 337193
+          },
+          "texture": {
+            "source": {
+              "correct": 829,
+              "missing": 2482,
+              "extras": 5366,
+              "correct_id": 33,
+              "own": 5,
+              "own_id": 0,
+              "placement_f1": 0.17441615821586368,
+              "typed_f1": 0.006942983378918578,
+              "shapes": {
+                "full cubes": {
+                  "visible": 3099,
+                  "correct": 767,
+                  "correct_id": 33,
+                  "own": 4,
+                  "own_id": 0,
+                  "missing": 2332,
+                  "out_of_vocabulary": 1613,
+                  "extras": 4740
+                },
+                "slabs": {
+                  "visible": 137,
+                  "correct": 37,
+                  "correct_id": 0,
+                  "own": 0,
+                  "own_id": 0,
+                  "missing": 100,
+                  "out_of_vocabulary": 115
+                },
+                "stairs": {
+                  "visible": 12,
+                  "correct": 1,
+                  "correct_id": 0,
+                  "own": 0,
+                  "own_id": 0,
+                  "missing": 11,
+                  "out_of_vocabulary": 5
+                },
+                "doors and trapdoors": {
+                  "extras": 349,
+                  "visible": 5,
+                  "correct": 1,
+                  "correct_id": 0,
+                  "own": 0,
+                  "own_id": 0,
+                  "missing": 4,
+                  "out_of_vocabulary": 2
+                },
+                "fences and gates": {
+                  "extras": 41,
+                  "visible": 48,
+                  "correct": 21,
+                  "correct_id": 0,
+                  "own": 1,
+                  "own_id": 0,
+                  "missing": 27,
+                  "out_of_vocabulary": 41
+                },
+                "panes and thin blocks": {},
+                "other partial shapes": {
+                  "visible": 10,
+                  "correct": 2,
+                  "correct_id": 0,
+                  "own": 0,
+                  "own_id": 0,
+                  "missing": 8,
+                  "out_of_vocabulary": 10
+                },
+                "unresolved": {
+                  "extras": 236
+                }
+              },
+              "visible": 3311,
+              "output": 6195,
+              "empty": 0,
+              "out_of_vocabulary": 1786
+            },
+            "recorded-camera-and-first-hit-depth": {
+              "correct": 2632,
+              "missing": 679,
+              "extras": 2343,
+              "correct_id": 379,
+              "own": 935,
+              "own_id": 131,
+              "placement_f1": 0.6352884383297128,
+              "typed_f1": 0.09147960415158098,
+              "shapes": {
+                "full cubes": {
+                  "visible": 3099,
+                  "correct": 2499,
+                  "correct_id": 379,
+                  "own": 871,
+                  "own_id": 131,
+                  "missing": 600,
+                  "out_of_vocabulary": 1613,
+                  "extras": 2141
+                },
+                "slabs": {
+                  "visible": 137,
+                  "correct": 76,
+                  "correct_id": 0,
+                  "own": 32,
+                  "own_id": 0,
+                  "missing": 61,
+                  "out_of_vocabulary": 115
+                },
+                "stairs": {
+                  "visible": 12,
+                  "correct": 10,
+                  "correct_id": 0,
+                  "own": 2,
+                  "own_id": 0,
+                  "missing": 2,
+                  "out_of_vocabulary": 5
+                },
+                "doors and trapdoors": {
+                  "extras": 71,
+                  "visible": 5,
+                  "correct": 1,
+                  "correct_id": 0,
+                  "own": 0,
+                  "own_id": 0,
+                  "missing": 4,
+                  "out_of_vocabulary": 2
+                },
+                "fences and gates": {
+                  "extras": 7,
+                  "visible": 48,
+                  "correct": 40,
+                  "correct_id": 0,
+                  "own": 26,
+                  "own_id": 0,
+                  "missing": 8,
+                  "out_of_vocabulary": 41
+                },
+                "panes and thin blocks": {},
+                "other partial shapes": {
+                  "visible": 10,
+                  "correct": 6,
+                  "correct_id": 0,
+                  "own": 4,
+                  "own_id": 0,
+                  "missing": 4,
+                  "out_of_vocabulary": 10
+                },
+                "unresolved": {
+                  "extras": 124
+                }
+              },
+              "visible": 3311,
+              "output": 4975,
+              "empty": 0,
+              "out_of_vocabulary": 1786
+            },
+            "recorded-camera-and-owner-center": {
+              "correct": 2902,
+              "missing": 409,
+              "extras": 1515,
+              "correct_id": 432,
+              "own": 2901,
+              "own_id": 432,
+              "placement_f1": 0.7510351966873706,
+              "typed_f1": 0.11180124223602485,
+              "shapes": {
+                "full cubes": {
+                  "visible": 3099,
+                  "correct": 2708,
+                  "correct_id": 432,
+                  "own": 2707,
+                  "own_id": 432,
+                  "missing": 391,
+                  "out_of_vocabulary": 1613,
+                  "extras": 1431
+                },
+                "slabs": {
+                  "visible": 137,
+                  "correct": 124,
+                  "correct_id": 0,
+                  "own": 124,
+                  "own_id": 0,
+                  "missing": 13,
+                  "out_of_vocabulary": 115
+                },
+                "stairs": {
+                  "visible": 12,
+                  "correct": 10,
+                  "correct_id": 0,
+                  "own": 10,
+                  "own_id": 0,
+                  "missing": 2,
+                  "out_of_vocabulary": 5
+                },
+                "doors and trapdoors": {
+                  "extras": 2,
+                  "visible": 5,
+                  "correct": 5,
+                  "correct_id": 0,
+                  "own": 5,
+                  "own_id": 0,
+                  "missing": 0,
+                  "out_of_vocabulary": 2
+                },
+                "fences and gates": {
+                  "extras": 1,
+                  "visible": 48,
+                  "correct": 47,
+                  "correct_id": 0,
+                  "own": 47,
+                  "own_id": 0,
+                  "missing": 1,
+                  "out_of_vocabulary": 41
+                },
+                "panes and thin blocks": {},
+                "other partial shapes": {
+                  "visible": 10,
+                  "correct": 8,
+                  "correct_id": 0,
+                  "own": 8,
+                  "own_id": 0,
+                  "missing": 2,
+                  "out_of_vocabulary": 10
+                },
+                "unresolved": {
+                  "extras": 81
+                }
+              },
+              "visible": 3311,
+              "output": 4417,
+              "empty": 0,
+              "out_of_vocabulary": 1786
+            },
+            "recorded-owner-center-and-foreground": {
+              "correct": 2626,
+              "missing": 685,
+              "extras": 0,
+              "correct_id": 366,
+              "own": 2626,
+              "own_id": 366,
+              "placement_f1": 0.8846218628937174,
+              "typed_f1": 0.12329459322890349,
+              "shapes": {
+                "full cubes": {
+                  "visible": 3099,
+                  "correct": 2447,
+                  "correct_id": 366,
+                  "own": 2447,
+                  "own_id": 366,
+                  "missing": 652,
+                  "out_of_vocabulary": 1613
+                },
+                "slabs": {
+                  "visible": 137,
+                  "correct": 110,
+                  "correct_id": 0,
+                  "own": 110,
+                  "own_id": 0,
+                  "missing": 27,
+                  "out_of_vocabulary": 115
+                },
+                "stairs": {
+                  "visible": 12,
+                  "correct": 9,
+                  "correct_id": 0,
+                  "own": 9,
+                  "own_id": 0,
+                  "missing": 3,
+                  "out_of_vocabulary": 5
+                },
+                "doors and trapdoors": {
+                  "visible": 5,
+                  "correct": 5,
+                  "correct_id": 0,
+                  "own": 5,
+                  "own_id": 0,
+                  "missing": 0,
+                  "out_of_vocabulary": 2
+                },
+                "fences and gates": {
+                  "visible": 48,
+                  "correct": 47,
+                  "correct_id": 0,
+                  "own": 47,
+                  "own_id": 0,
+                  "missing": 1,
+                  "out_of_vocabulary": 41
+                },
+                "panes and thin blocks": {},
+                "other partial shapes": {
+                  "visible": 10,
+                  "correct": 8,
+                  "correct_id": 0,
+                  "own": 8,
+                  "own_id": 0,
+                  "missing": 2,
+                  "out_of_vocabulary": 10
+                },
+                "unresolved": {}
+              },
+              "visible": 3311,
+              "output": 2626,
+              "empty": 0,
+              "out_of_vocabulary": 1786
+            }
+          }
+        },
+        "Full-cube construction": {
+          "frames": 2,
+          "families": 2,
+          "reach": {
+            "label_owners": 1325,
+            "sampled_owners": 1311,
+            "source_foreground_owners": 1253,
+            "positive_center_owners": 1311,
+            "source_positive_center_owners": 1253,
+            "source_patch_count": 123237,
+            "source_and_labeled_patch_count": 99221
+          },
+          "texture": {
+            "source": {
+              "correct": 312,
+              "missing": 1013,
+              "extras": 1703,
+              "correct_id": 7,
+              "own": 2,
+              "own_id": 0,
+              "placement_f1": 0.18682634730538922,
+              "typed_f1": 0.004191616766467066,
+              "shapes": {
+                "full cubes": {
+                  "visible": 1325,
+                  "correct": 312,
+                  "correct_id": 7,
+                  "own": 2,
+                  "own_id": 0,
+                  "missing": 1013,
+                  "out_of_vocabulary": 707,
+                  "extras": 1555
+                },
+                "slabs": {},
+                "stairs": {},
+                "doors and trapdoors": {
+                  "extras": 25
+                },
+                "fences and gates": {
+                  "extras": 10
+                },
+                "panes and thin blocks": {},
+                "other partial shapes": {},
+                "unresolved": {
+                  "extras": 113
+                }
+              },
+              "visible": 1325,
+              "output": 2015,
+              "empty": 0,
+              "out_of_vocabulary": 707
+            },
+            "recorded-camera-and-first-hit-depth": {
+              "correct": 1079,
+              "missing": 246,
+              "extras": 1041,
+              "correct_id": 156,
+              "own": 337,
+              "own_id": 34,
+              "placement_f1": 0.6264150943396226,
+              "typed_f1": 0.09056603773584905,
+              "shapes": {
+                "full cubes": {
+                  "visible": 1325,
+                  "correct": 1079,
+                  "correct_id": 156,
+                  "own": 337,
+                  "own_id": 34,
+                  "missing": 246,
+                  "out_of_vocabulary": 707,
+                  "extras": 945
+                },
+                "slabs": {},
+                "stairs": {},
+                "doors and trapdoors": {
+                  "extras": 23
+                },
+                "fences and gates": {
+                  "extras": 2
+                },
+                "panes and thin blocks": {},
+                "other partial shapes": {},
+                "unresolved": {
+                  "extras": 71
+                }
+              },
+              "visible": 1325,
+              "output": 2120,
+              "empty": 0,
+              "out_of_vocabulary": 707
+            },
+            "recorded-camera-and-owner-center": {
+              "correct": 1126,
+              "missing": 199,
+              "extras": 826,
+              "correct_id": 140,
+              "own": 1126,
+              "own_id": 140,
+              "placement_f1": 0.6872139151663107,
+              "typed_f1": 0.08544400366188587,
+              "shapes": {
+                "full cubes": {
+                  "visible": 1325,
+                  "correct": 1126,
+                  "correct_id": 140,
+                  "own": 1126,
+                  "own_id": 140,
+                  "missing": 199,
+                  "out_of_vocabulary": 707,
+                  "extras": 770
+                },
+                "slabs": {},
+                "stairs": {},
+                "doors and trapdoors": {
+                  "extras": 2
+                },
+                "fences and gates": {
+                  "extras": 1
+                },
+                "panes and thin blocks": {},
+                "other partial shapes": {},
+                "unresolved": {
+                  "extras": 53
+                }
+              },
+              "visible": 1325,
+              "output": 1952,
+              "empty": 0,
+              "out_of_vocabulary": 707
+            },
+            "recorded-owner-center-and-foreground": {
+              "correct": 1050,
+              "missing": 275,
+              "extras": 0,
+              "correct_id": 114,
+              "own": 1050,
+              "own_id": 114,
+              "placement_f1": 0.8842105263157894,
+              "typed_f1": 0.096,
+              "shapes": {
+                "full cubes": {
+                  "visible": 1325,
+                  "correct": 1050,
+                  "correct_id": 114,
+                  "own": 1050,
+                  "own_id": 114,
+                  "missing": 275,
+                  "out_of_vocabulary": 707
+                },
+                "slabs": {},
+                "stairs": {},
+                "doors and trapdoors": {},
+                "fences and gates": {},
+                "panes and thin blocks": {},
+                "other partial shapes": {},
+                "unresolved": {}
+              },
+              "visible": 1325,
+              "output": 1050,
+              "empty": 0,
+              "out_of_vocabulary": 707
+            }
+          }
+        },
+        "Structural detail": {
+          "frames": 2,
+          "families": 2,
+          "reach": {
+            "label_owners": 1211,
+            "sampled_owners": 1202,
+            "source_foreground_owners": 1185,
+            "positive_center_owners": 1202,
+            "source_positive_center_owners": 1185,
+            "source_patch_count": 116981,
+            "source_and_labeled_patch_count": 101995
+          },
+          "texture": {
+            "source": {
+              "correct": 296,
+              "missing": 915,
+              "extras": 1422,
+              "correct_id": 19,
+              "own": 0,
+              "own_id": 0,
+              "placement_f1": 0.202116763400478,
+              "typed_f1": 0.012973711164219871,
+              "shapes": {
+                "full cubes": {
+                  "visible": 1087,
+                  "correct": 259,
+                  "correct_id": 19,
+                  "own": 0,
+                  "own_id": 0,
+                  "missing": 828,
+                  "out_of_vocabulary": 447,
+                  "extras": 1204
+                },
+                "slabs": {
+                  "visible": 90,
+                  "correct": 28,
+                  "correct_id": 0,
+                  "own": 0,
+                  "own_id": 0,
+                  "missing": 62,
+                  "out_of_vocabulary": 85
+                },
+                "stairs": {
+                  "visible": 6,
+                  "correct": 0,
+                  "correct_id": 0,
+                  "own": 0,
+                  "own_id": 0,
+                  "missing": 6,
+                  "out_of_vocabulary": 5
+                },
+                "doors and trapdoors": {
+                  "visible": 4,
+                  "correct": 0,
+                  "correct_id": 0,
+                  "own": 0,
+                  "own_id": 0,
+                  "missing": 4,
+                  "out_of_vocabulary": 2,
+                  "extras": 125
+                },
+                "fences and gates": {
+                  "visible": 24,
+                  "correct": 9,
+                  "correct_id": 0,
+                  "own": 0,
+                  "own_id": 0,
+                  "missing": 15,
+                  "out_of_vocabulary": 17,
+                  "extras": 28
+                },
+                "panes and thin blocks": {},
+                "other partial shapes": {},
+                "unresolved": {
+                  "extras": 65
+                }
+              },
+              "visible": 1211,
+              "output": 1718,
+              "empty": 0,
+              "out_of_vocabulary": 556
+            },
+            "recorded-camera-and-first-hit-depth": {
+              "correct": 951,
+              "missing": 260,
+              "extras": 879,
+              "correct_id": 132,
+              "own": 321,
+              "own_id": 38,
+              "placement_f1": 0.6254521538967445,
+              "typed_f1": 0.08681354817494245,
+              "shapes": {
+                "full cubes": {
+                  "visible": 1087,
+                  "correct": 877,
+                  "correct_id": 132,
+                  "own": 290,
+                  "own_id": 38,
+                  "missing": 210,
+                  "out_of_vocabulary": 447,
+                  "extras": 808
+                },
+                "slabs": {
+                  "visible": 90,
+                  "correct": 50,
+                  "correct_id": 0,
+                  "own": 20,
+                  "own_id": 0,
+                  "missing": 40,
+                  "out_of_vocabulary": 85
+                },
+                "stairs": {
+                  "visible": 6,
+                  "correct": 6,
+                  "correct_id": 0,
+                  "own": 0,
+                  "own_id": 0,
+                  "missing": 0,
+                  "out_of_vocabulary": 5
+                },
+                "doors and trapdoors": {
+                  "visible": 4,
+                  "correct": 1,
+                  "correct_id": 0,
+                  "own": 0,
+                  "own_id": 0,
+                  "missing": 3,
+                  "out_of_vocabulary": 2,
+                  "extras": 26
+                },
+                "fences and gates": {
+                  "visible": 24,
+                  "correct": 17,
+                  "correct_id": 0,
+                  "own": 11,
+                  "own_id": 0,
+                  "missing": 7,
+                  "out_of_vocabulary": 17,
+                  "extras": 5
+                },
+                "panes and thin blocks": {},
+                "other partial shapes": {},
+                "unresolved": {
+                  "extras": 40
+                }
+              },
+              "visible": 1211,
+              "output": 1830,
+              "empty": 0,
+              "out_of_vocabulary": 556
+            },
+            "recorded-camera-and-owner-center": {
+              "correct": 1088,
+              "missing": 123,
+              "extras": 490,
+              "correct_id": 187,
+              "own": 1087,
+              "own_id": 187,
+              "placement_f1": 0.7802079598422373,
+              "typed_f1": 0.13409824309788454,
+              "shapes": {
+                "full cubes": {
+                  "visible": 1087,
+                  "correct": 975,
+                  "correct_id": 187,
+                  "own": 974,
+                  "own_id": 187,
+                  "missing": 112,
+                  "out_of_vocabulary": 447,
+                  "extras": 468
+                },
+                "slabs": {
+                  "visible": 90,
+                  "correct": 80,
+                  "correct_id": 0,
+                  "own": 80,
+                  "own_id": 0,
+                  "missing": 10,
+                  "out_of_vocabulary": 85
+                },
+                "stairs": {
+                  "visible": 6,
+                  "correct": 6,
+                  "correct_id": 0,
+                  "own": 6,
+                  "own_id": 0,
+                  "missing": 0,
+                  "out_of_vocabulary": 5
+                },
+                "doors and trapdoors": {
+                  "visible": 4,
+                  "correct": 4,
+                  "correct_id": 0,
+                  "own": 4,
+                  "own_id": 0,
+                  "missing": 0,
+                  "out_of_vocabulary": 2
+                },
+                "fences and gates": {
+                  "visible": 24,
+                  "correct": 23,
+                  "correct_id": 0,
+                  "own": 23,
+                  "own_id": 0,
+                  "missing": 1,
+                  "out_of_vocabulary": 17
+                },
+                "panes and thin blocks": {},
+                "other partial shapes": {},
+                "unresolved": {
+                  "extras": 22
+                }
+              },
+              "visible": 1211,
+              "output": 1578,
+              "empty": 0,
+              "out_of_vocabulary": 556
+            },
+            "recorded-owner-center-and-foreground": {
+              "correct": 963,
+              "missing": 248,
+              "extras": 0,
+              "correct_id": 148,
+              "own": 963,
+              "own_id": 148,
+              "placement_f1": 0.8859245630174793,
+              "typed_f1": 0.13615455381784727,
+              "shapes": {
+                "full cubes": {
+                  "visible": 1087,
+                  "correct": 860,
+                  "correct_id": 148,
+                  "own": 860,
+                  "own_id": 148,
+                  "missing": 227,
+                  "out_of_vocabulary": 447
+                },
+                "slabs": {
+                  "visible": 90,
+                  "correct": 70,
+                  "correct_id": 0,
+                  "own": 70,
+                  "own_id": 0,
+                  "missing": 20,
+                  "out_of_vocabulary": 85
+                },
+                "stairs": {
+                  "visible": 6,
+                  "correct": 6,
+                  "correct_id": 0,
+                  "own": 6,
+                  "own_id": 0,
+                  "missing": 0,
+                  "out_of_vocabulary": 5
+                },
+                "doors and trapdoors": {
+                  "visible": 4,
+                  "correct": 4,
+                  "correct_id": 0,
+                  "own": 4,
+                  "own_id": 0,
+                  "missing": 0,
+                  "out_of_vocabulary": 2
+                },
+                "fences and gates": {
+                  "visible": 24,
+                  "correct": 23,
+                  "correct_id": 0,
+                  "own": 23,
+                  "own_id": 0,
+                  "missing": 1,
+                  "out_of_vocabulary": 17
+                },
+                "panes and thin blocks": {},
+                "other partial shapes": {},
+                "unresolved": {}
+              },
+              "visible": 1211,
+              "output": 963,
+              "empty": 0,
+              "out_of_vocabulary": 556
+            }
+          }
+        },
+        "Decorative detail": {
+          "frames": 2,
+          "families": 2,
+          "reach": {
+            "label_owners": 775,
+            "sampled_owners": 765,
+            "source_foreground_owners": 763,
+            "positive_center_owners": 765,
+            "source_positive_center_owners": 763,
+            "source_patch_count": 140351,
+            "source_and_labeled_patch_count": 135977
+          },
+          "texture": {
+            "source": {
+              "correct": 221,
+              "missing": 554,
+              "extras": 2241,
+              "correct_id": 7,
+              "own": 3,
+              "own_id": 0,
+              "placement_f1": 0.13654618473895583,
+              "typed_f1": 0.004324992276799506,
+              "shapes": {
+                "full cubes": {
+                  "visible": 687,
+                  "correct": 196,
+                  "correct_id": 7,
+                  "own": 2,
+                  "own_id": 0,
+                  "missing": 491,
+                  "out_of_vocabulary": 459,
+                  "extras": 1981
+                },
+                "slabs": {
+                  "visible": 47,
+                  "correct": 9,
+                  "correct_id": 0,
+                  "own": 0,
+                  "own_id": 0,
+                  "missing": 38,
+                  "out_of_vocabulary": 30
+                },
+                "stairs": {
+                  "visible": 6,
+                  "correct": 1,
+                  "correct_id": 0,
+                  "own": 0,
+                  "own_id": 0,
+                  "missing": 5,
+                  "out_of_vocabulary": 0
+                },
+                "doors and trapdoors": {
+                  "visible": 1,
+                  "correct": 1,
+                  "correct_id": 0,
+                  "own": 0,
+                  "own_id": 0,
+                  "missing": 0,
+                  "out_of_vocabulary": 0,
+                  "extras": 199
+                },
+                "fences and gates": {
+                  "visible": 24,
+                  "correct": 12,
+                  "correct_id": 0,
+                  "own": 1,
+                  "own_id": 0,
+                  "missing": 12,
+                  "out_of_vocabulary": 24,
+                  "extras": 3
+                },
+                "panes and thin blocks": {},
+                "other partial shapes": {
+                  "visible": 10,
+                  "correct": 2,
+                  "correct_id": 0,
+                  "own": 0,
+                  "own_id": 0,
+                  "missing": 8,
+                  "out_of_vocabulary": 10
+                },
+                "unresolved": {
+                  "extras": 58
+                }
+              },
+              "visible": 775,
+              "output": 2462,
+              "empty": 0,
+              "out_of_vocabulary": 523
+            },
+            "recorded-camera-and-first-hit-depth": {
+              "correct": 602,
+              "missing": 173,
+              "extras": 423,
+              "correct_id": 91,
+              "own": 277,
+              "own_id": 59,
+              "placement_f1": 0.6688888888888889,
+              "typed_f1": 0.10111111111111111,
+              "shapes": {
+                "full cubes": {
+                  "visible": 687,
+                  "correct": 543,
+                  "correct_id": 91,
+                  "own": 244,
+                  "own_id": 59,
+                  "missing": 144,
+                  "out_of_vocabulary": 459,
+                  "extras": 388
+                },
+                "slabs": {
+                  "visible": 47,
+                  "correct": 26,
+                  "correct_id": 0,
+                  "own": 12,
+                  "own_id": 0,
+                  "missing": 21,
+                  "out_of_vocabulary": 30
+                },
+                "stairs": {
+                  "visible": 6,
+                  "correct": 4,
+                  "correct_id": 0,
+                  "own": 2,
+                  "own_id": 0,
+                  "missing": 2,
+                  "out_of_vocabulary": 0
+                },
+                "doors and trapdoors": {
+                  "visible": 1,
+                  "correct": 0,
+                  "correct_id": 0,
+                  "own": 0,
+                  "own_id": 0,
+                  "missing": 1,
+                  "out_of_vocabulary": 0,
+                  "extras": 22
+                },
+                "fences and gates": {
+                  "visible": 24,
+                  "correct": 23,
+                  "correct_id": 0,
+                  "own": 15,
+                  "own_id": 0,
+                  "missing": 1,
+                  "out_of_vocabulary": 24
+                },
+                "panes and thin blocks": {},
+                "other partial shapes": {
+                  "visible": 10,
+                  "correct": 6,
+                  "correct_id": 0,
+                  "own": 4,
+                  "own_id": 0,
+                  "missing": 4,
+                  "out_of_vocabulary": 10
+                },
+                "unresolved": {
+                  "extras": 13
+                }
+              },
+              "visible": 775,
+              "output": 1025,
+              "empty": 0,
+              "out_of_vocabulary": 523
+            },
+            "recorded-camera-and-owner-center": {
+              "correct": 688,
+              "missing": 87,
+              "extras": 199,
+              "correct_id": 105,
+              "own": 688,
+              "own_id": 105,
+              "placement_f1": 0.8279181708784596,
+              "typed_f1": 0.1263537906137184,
+              "shapes": {
+                "full cubes": {
+                  "visible": 687,
+                  "correct": 607,
+                  "correct_id": 105,
+                  "own": 607,
+                  "own_id": 105,
+                  "missing": 80,
+                  "out_of_vocabulary": 459,
+                  "extras": 193
+                },
+                "slabs": {
+                  "visible": 47,
+                  "correct": 44,
+                  "correct_id": 0,
+                  "own": 44,
+                  "own_id": 0,
+                  "missing": 3,
+                  "out_of_vocabulary": 30
+                },
+                "stairs": {
+                  "visible": 6,
+                  "correct": 4,
+                  "correct_id": 0,
+                  "own": 4,
+                  "own_id": 0,
+                  "missing": 2,
+                  "out_of_vocabulary": 0
+                },
+                "doors and trapdoors": {
+                  "visible": 1,
+                  "correct": 1,
+                  "correct_id": 0,
+                  "own": 1,
+                  "own_id": 0,
+                  "missing": 0,
+                  "out_of_vocabulary": 0
+                },
+                "fences and gates": {
+                  "visible": 24,
+                  "correct": 24,
+                  "correct_id": 0,
+                  "own": 24,
+                  "own_id": 0,
+                  "missing": 0,
+                  "out_of_vocabulary": 24
+                },
+                "panes and thin blocks": {},
+                "other partial shapes": {
+                  "visible": 10,
+                  "correct": 8,
+                  "correct_id": 0,
+                  "own": 8,
+                  "own_id": 0,
+                  "missing": 2,
+                  "out_of_vocabulary": 10
+                },
+                "unresolved": {
+                  "extras": 6
+                }
+              },
+              "visible": 775,
+              "output": 887,
+              "empty": 0,
+              "out_of_vocabulary": 523
+            },
+            "recorded-owner-center-and-foreground": {
+              "correct": 613,
+              "missing": 162,
+              "extras": 0,
+              "correct_id": 104,
+              "own": 613,
+              "own_id": 104,
+              "placement_f1": 0.8832853025936599,
+              "typed_f1": 0.14985590778097982,
+              "shapes": {
+                "full cubes": {
+                  "visible": 687,
+                  "correct": 537,
+                  "correct_id": 104,
+                  "own": 537,
+                  "own_id": 104,
+                  "missing": 150,
+                  "out_of_vocabulary": 459
+                },
+                "slabs": {
+                  "visible": 47,
+                  "correct": 40,
+                  "correct_id": 0,
+                  "own": 40,
+                  "own_id": 0,
+                  "missing": 7,
+                  "out_of_vocabulary": 30
+                },
+                "stairs": {
+                  "visible": 6,
+                  "correct": 3,
+                  "correct_id": 0,
+                  "own": 3,
+                  "own_id": 0,
+                  "missing": 3,
+                  "out_of_vocabulary": 0
+                },
+                "doors and trapdoors": {
+                  "visible": 1,
+                  "correct": 1,
+                  "correct_id": 0,
+                  "own": 1,
+                  "own_id": 0,
+                  "missing": 0,
+                  "out_of_vocabulary": 0
+                },
+                "fences and gates": {
+                  "visible": 24,
+                  "correct": 24,
+                  "correct_id": 0,
+                  "own": 24,
+                  "own_id": 0,
+                  "missing": 0,
+                  "out_of_vocabulary": 24
+                },
+                "panes and thin blocks": {},
+                "other partial shapes": {
+                  "visible": 10,
+                  "correct": 8,
+                  "correct_id": 0,
+                  "own": 8,
+                  "own_id": 0,
+                  "missing": 2,
+                  "out_of_vocabulary": 10
+                },
+                "unresolved": {}
+              },
+              "visible": 775,
+              "output": 613,
+              "empty": 0,
+              "out_of_vocabulary": 523
+            }
+          }
+        }
+      },
+      "scores_sha256": "a32a458c8c36e475fbfd81cbb4a4d181ab22d6b4690316094b4f270378ccc022",
+      "verified_build_and_witness_files": 144,
+      "projection_maxima": {
+        "max_corner_pixel_error": 4.547473508864641e-13,
+        "max_surface_plane_error_blocks": 1.0950043787261166e-06,
+        "max_owner_center_error_blocks": 7.449472150256042e-08
+      },
+      "sampled_hits_with_nonpositive_owner_centers": 0
+    }
+  },
+  "cpu_parity_failure": {
+    "status": "stopped on strict decoded witness parity",
+    "completed_frames_before_stop": 69,
+    "id": "spruce-stables-t2-angle-opposite-noon",
+    "cpu_code_sha256": "05a046f12cf71b6f41d84c13b75b434ebacb708017fa5fc762c23da4300c0963",
+    "rgb_sha256": "4ab562a440cff74c5764830a62b1de86ce476e0b52dd397f3581d2957f2fed5c",
+    "archived_parent_sha256": "1e646576b63ffc653fc211c4723d80e2980ebf9c4e9af0fbfb91c4d7fd6c24cb",
+    "archived_filtered_sha256": "6dfc535e7aa41a7af9b141cfda6fcfbb17df28dd4d23258f9f3710c6e6bb0f1b",
+    "parent": {
+      "output": 1230,
+      "cpu_only": [
+        [
+          [
+            -7,
+            5,
+            4
+          ],
+          "minecraft:spruce_planks",
+          [
+            159,
+            113
+          ]
+        ]
+      ],
+      "archive_only": [
+        [
+          [
+            -7,
+            5,
+            4
+          ],
+          "minecraft:spruce_planks",
+          [
+            159,
+            114
+          ]
+        ]
+      ],
+      "coordinate_differences": 0
+    },
+    "filtered": {
+      "output": 984,
+      "cpu_only": [
+        [
+          [
+            -7,
+            5,
+            4
+          ],
+          [
+            159,
+            113
+          ]
+        ]
+      ],
+      "archive_only": [
+        [
+          [
+            -7,
+            5,
+            4
+          ],
+          [
+            159,
+            114
+          ]
+        ]
+      ],
+      "coordinate_differences": 0
+    }
+  },
+  "cpu_parity_failure_sha256": "7474a048380420c6842baba9adf846b0b731ab9c76afeed66ed71f48b8f5096e"
+}
