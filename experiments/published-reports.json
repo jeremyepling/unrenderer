@@ -86,6 +86,34 @@
         "training-curve.json",
         "training-receipt.json"
       ]
+    },
+    {
+      "name": "ground-context",
+      "revision": "8c79b220a4a2f966c31e089311bfaccb5aa0bd4c",
+      "files": [
+        "README.md",
+        "REVIEW.md",
+        "VERDICT.txt",
+        "images/brick-freight-warehouse-t1-angle-front-noon.webp",
+        "images/build-paired-colonnades-01-v1-p0-near-frontal-noon.jpg",
+        "images/build-quartz-modern-loft-t0-review-afternoon.jpg",
+        "images/build-sandstone-courtyard-home-t2-angle-opposite-afternoon.jpg",
+        "images/hip-roof-03-v1-p0-near-frontal-noon.webp",
+        "images/lean-to-01-v1-p0-near-frontal-noon.webp",
+        "images/paired-colonnades-01-v1-p0-near-frontal-noon.webp",
+        "images/quartz-modern-loft-t0-review-afternoon.webp",
+        "images/quartz-modern-villa-t1-angle-front-noon.webp",
+        "images/sandstone-courtyard-home-t2-angle-opposite-afternoon.webp",
+        "images/spruce-library-t0-pan-left-noon.webp",
+        "images/spruce-library-t2-review-noon.webp",
+        "index.html",
+        "protocol.json",
+        "render_builds.py",
+        "render_report.py",
+        "replay.py",
+        "scores.json",
+        "visuals.json"
+      ]
     }
   ]
 }

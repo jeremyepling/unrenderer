@@ -1,5 +1,7 @@
 # unrenderer project plan
 
+Primary evaluation preserves orientation: whole-build rotations are diagnostic only. Floating builds and builds on varied ground are both required. Ground cues are optional; authored floors and paths remain valid targets.
+
 Recover the visible blocks in one Minecraft screenshot, in their correct positions relative to one another. A world translation is arbitrary. A porch shifted relative to its house is an error. Occluded volume stays unknown. The capture owner's other views, camera records and world truth supply supervision or scoring only.
 
 ## Training order and decision points

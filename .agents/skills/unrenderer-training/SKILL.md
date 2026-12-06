@@ -31,9 +31,15 @@ The local Python process performs fitting and per-image scoring. Wait on that pr
 
 ## Analysis
 
+For a new dataset pilot, identify the latest relevant saved model and pipeline from their linked receipts. Do not silently restart from the first bootstrap model. Keep an RGB-only comparison separate from a hybrid pipeline comparison. When Jeremy accepts historical results on a different dataset, show them as clearly labeled context alongside the new cohort; do not manufacture a matched improvement delta. Realistic V2 is the current pilot-data priority in PROJECT_PLAN.md, with the three scene tiers reported separately.
+
+When asked to test the latest approach, reproduce the complete relevant experimental pipeline, including its geometry, crop, atlas and assembly policies. A newer fit of an older component is an auxiliary control, not a substitute for that comparison. Identify the last supported reference and unpromoted challengers from receipts before launching. If an upstream stage must be regenerated on new images, include that work and its resource estimate; do not silently replace it with a cheaper component-only comparison.
+
 Delegate interpretation to `training_report_reviewer` using GPT-6.2 Sol with medium reasoning when there is a decision to make. Pass the receipt, score JSON, loss curve and fixed review panels. Separate training-set memorization from held-out-family performance. Check position-plus-ID F1, photographed ownership, misses and extras. Give one evidence-based recommendation and identify what the results leave unresolved.
 
 ### Make experiment decisions explicit
+
+For product build comparisons, preserve orientation: Jeremy withdrew the earlier whole-build rotation allowance. Use the documented integer translation with a common alignment objective and tie policy. Quarter-turn results are diagnostic sensitivity only. For pruning tests, freeze each frame's baseline translation across arms and report correct blocks lost as well as extras removed. Floating builds and builds on varied ground are both required; report these cohorts separately and disclose differing families, checkpoints or capture conditions. Ground cues must be optional, and surrounding terrain must not be conflated with authored floors, paths or foundations. Reference-assisted masks and camera values are oracle diagnostics, never ordinary prediction. Raw training-head metrics remain in their supervised coordinate frame.
 
 Explain what the test changed, what stayed fixed, and whether any weights were trained. Name the baseline and candidate in everyday language before presenting scores. Give matched before/after counts and denominators; distinguish correct positions from correct materials at those positions and from extras. Explain unfamiliar split names. Show gains and regressions separately and do not pool overlapping panels.
 

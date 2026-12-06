@@ -1,5 +1,19 @@
 # What we have learned
 
+## 2026-12-06: ground context and safe removal
+
+[Protocol, category results and receipt](https://github.com/jeremyepling/unrenderer/blob/8c79b220a4a2f966c31e089311bfaccb5aa0bd4c/experiments/ground-context/README.md) · [Independent review](https://github.com/jeremyepling/unrenderer/blob/8c79b220a4a2f966c31e089311bfaccb5aa0bd4c/experiments/ground-context/REVIEW.md) · [Visual report](https://unrenderer-training-review.vercel.app/ground-context/).
+
+**Measured:** frozen hybrid replay matched all 144 development frames, with identical checkpoint fingerprints across cohorts. On 72 grounded exteriors / 52,524 targets, source-only sky pruning removes 6 extras and no correct coordinates; on 36 floating views / 10,087 targets it removes 47 extras but loses 2 correct coordinates. Isolated-cell pruning removes 4 exterior and 10 floating extras, losing one floating coordinate. Neither affects 36 interiors / 7,344 targets. All preserve photographed and photographed-plus-ID matches, but neither meets a zero-loss coordinate criterion across both required contexts. No training or production change.
+
+**Oracle diagnostic:** removing winners outside the first-visible target map removes 37,175 exterior extras (51.2%), 442 interior extras (1.1%), and 408 floating extras (3.3%), while losing 425, 9, and 21 correct coordinates respectively. Two floating exact-ID matches are lost. Preservation of photographed matches is guaranteed by this oracle's definition, not evidence that a learned separator is safe. Authored terrain stays in scope; labels lack reliable building/terrain semantic roles.
+
+**Decision:** reject the tested source-only rules as general defaults. Investigate image-only target-region evidence on grounded scenes while retaining floating/interior regressions. Independently address camera/depth and image-to-block correspondence: a mask cannot repair their errors. Ground/horizon inference was not implemented; recorded-camera diagnostics must not be described as a tested ground detector. Cross-cohort images, families, views and fit overlap differ, so context differences do not establish ground as the cause.
+
+**Product contract:** latest user instruction supersedes the temporary rotation allowance. Use orientation-preserving primary scores. Quarter-turn sensitivity remains diagnostic only. Freeze baseline translation across pruning arms. Floating and varied-ground builds are both required.
+
+
+
 ## Current dataset priority: realistic V2
 
 Jeremy selected realistic V2 as the primary development population. [Pilot report](https://unrenderer-training-review.vercel.app/realistic-v2-pilot/) and `experiment/realistic-v2-pilot` record the first native RGB fit: 288 train views/16 families, 108 validation views/six disjoint families, with full-block, structural-detail and decorative-detail tiers kept separate. All tiers of each family remain together. Do not return to the old synthetic corpus as the default without a concrete control or regression reason.
