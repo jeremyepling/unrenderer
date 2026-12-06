@@ -2,6 +2,8 @@
 
 Recover the visible blocks in one Minecraft screenshot, in their correct positions relative to one another. A world translation is arbitrary. A porch shifted relative to its house is an error. Occluded volume stays unknown. The capture owner's other views, camera records and world truth supply supervision or scoring only.
 
+Jeremy's latest instruction supersedes the earlier rotation allowance: primary product scores preserve orientation and allow only the documented integer translation. Quarter-turn rescoring is diagnostic only, never a promoted result. Floating builds and builds on varied ground are both required; ground-plane cues must be optional. Keep authored floors, paths and foundations in scope. Raw training-head metrics retain their supervised target coordinates.
+
 ## Training order and decision points
 
 The current pilot-data priority is the [realistic V2 dataset](datasets/realistic-v2/README.md), selected for builds people would actually submit. Report full-block, structural-detail and decorative-detail scene tiers separately. Compare with the latest relevant model/pipeline results from V1, clearly identifying dataset and method changes; do not automatically restart from the original bootstrap pilot.
