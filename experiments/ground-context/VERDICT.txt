@@ -1,0 +1,5 @@
+Do not adopt either source-only filter as a general improvement. The sky rule removes 6 exterior extras without losing correct coordinates, but removes 47 floating extras while losing 2 correct coordinates. The isolated-cell rule removes 4 and 10 extras respectively, losing one floating correct coordinate. Neither changes interiors. Both preserve photographed placements and materials, but the gains are tiny.
+
+The reference-assisted target mask removes 37,175 exterior extras (51.2%), 442 interior extras (1.1%), and 408 floating extras (3.3%). It loses 425, 9, and 21 correct-coordinate matches respectively. Its zero loss of photograph-supported blocks follows from the oracle definition; it is not evidence that a learned separator will be equally safe.
+
+Next: test a learned or pretrained image-only target-region proposal on grounded exteriors, with floors/paths retained, and keep floating/interior regression controls. Geometry and image-to-block correspondence still need separate work. No weights or production defaults changed. A ground-plane/horizon estimator has not been implemented or tested in this round.

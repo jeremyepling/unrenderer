@@ -1,0 +1,22 @@
+{
+  "validation_sha256": "6487bd819bb9705133a01846f69f33dbb6262fcc89665f8e88044a2086349f1a",
+  "inputs": {
+    "floating_panel": ["product-camera-texture-36/panel.json", "b4215818351ba4409f8f440ef33215f5a040a6156d3f43a022108f125a45f82e"],
+    "floating_geometry": ["product-neighbor-filter-36/source-receipt.json", "6e974f62066bfae18feb1580471cb9f24e32325442e4c4a0ba77080d3e3ae432"],
+    "floating_geometry_scores": ["product-neighbor-filter-36/scores.json", "f9339e2ac13806b2fb861d91bb9fa6288c7cd15fdb41712574d9dbc6c5d33ef7"],
+    "floating_material": ["combined-material-cues/product/source-receipt.json", "e66097669c20133ebd6382c42fa65888c36a3d8488950759fe337ea7dffdc37c"],
+    "floating_material_scores": ["combined-material-cues/product/scores.json", "30fb3b035809f3fe68ff460b408cdfa611992437fe3bc353ac60758e08a44dc4"],
+    "v2_hybrid": ["realistic-v2-pilot/20261201/hybrid-v2/source/receipt.json", "8bc1c1f9f1f5888bcc88442aeb3777bb432536e1e016754606be5a1a2551fc43"],
+    "v2_hybrid_scores": ["realistic-v2-pilot/20261201/hybrid-v2/report/scores.json", "1fb65caeab3f9b73be2d82f63eba0f4aafcd3a6ae54f88bd9bff3d103e22f36c"],
+    "v2_geometry": ["v2-diagnostics/20261202/geometry/all-cuda/scores.json", "0aa0a42e19ec8e1aa3421d042c61d654e5714a3d77d7d063c1c5852b6fbf3df1"]
+  },
+  "sky": {
+    "upstream": "https://github.com/jeremyepling/unrenderer/blob/b5fd9f1/experiments/product-pattern-and-openings/opening_sky_protocol.json",
+    "border_pixels": 4,
+    "rgb_tolerance": 2,
+    "min_blue": 230,
+    "min_blue_minus_red": 40,
+    "min_green_minus_red": 15
+  },
+  "geometry_arms": ["source", "recorded-camera", "first-hit-depth", "recorded-camera-and-first-hit-depth", "recorded-camera-and-owner-center", "recorded-owner-center-and-foreground"]
+}

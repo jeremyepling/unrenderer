@@ -1,0 +1,498 @@
+[
+  {
+    "id": "sandstone-courtyard-home-t2-angle-opposite-afternoon",
+    "scope": "grounded_exterior",
+    "file": "images/build-sandstone-courtyard-home-t2-angle-opposite-afternoon.jpg",
+    "selection": "Most extras removed by the target-support oracle",
+    "witness_sha256": "f1eaeca0bc4b60afa42375eb09c33b8ccd75a4f4a5a7b08b50d9767e5123580c",
+    "rotation": 0,
+    "shift": [
+      13818,
+      65,
+      34
+    ],
+    "arms": {
+      "baseline": {
+        "visible": 768,
+        "output": 1448,
+        "correct": 159,
+        "correct_id": 35,
+        "own": 0,
+        "own_id": 0,
+        "extras": 1289,
+        "missing": 609,
+        "paired": {
+          "gained": {
+            "correct": 0,
+            "correct_id": 0,
+            "own": 0,
+            "own_id": 0,
+            "extras": 0
+          },
+          "lost": {
+            "correct": 0,
+            "correct_id": 0,
+            "own": 0,
+            "own_id": 0,
+            "extras": 0
+          },
+          "shapes": {
+            "full cubes": {},
+            "slabs": {},
+            "stairs": {},
+            "doors and trapdoors": {},
+            "fences and gates": {},
+            "panes and thin blocks": {},
+            "other partial shapes": {},
+            "unresolved": {}
+          }
+        }
+      },
+      "source_filter": {
+        "visible": 768,
+        "output": 1448,
+        "correct": 159,
+        "correct_id": 35,
+        "own": 0,
+        "own_id": 0,
+        "extras": 1289,
+        "missing": 609,
+        "paired": {
+          "gained": {
+            "correct": 0,
+            "correct_id": 0,
+            "own": 0,
+            "own_id": 0,
+            "extras": 0
+          },
+          "lost": {
+            "correct": 0,
+            "correct_id": 0,
+            "own": 0,
+            "own_id": 0,
+            "extras": 0
+          },
+          "shapes": {
+            "full cubes": {},
+            "slabs": {},
+            "stairs": {},
+            "doors and trapdoors": {},
+            "fences and gates": {},
+            "panes and thin blocks": {},
+            "other partial shapes": {},
+            "unresolved": {}
+          }
+        }
+      },
+      "source_isolated": {
+        "visible": 768,
+        "output": 1448,
+        "correct": 159,
+        "correct_id": 35,
+        "own": 0,
+        "own_id": 0,
+        "extras": 1289,
+        "missing": 609,
+        "paired": {
+          "gained": {
+            "correct": 0,
+            "correct_id": 0,
+            "own": 0,
+            "own_id": 0,
+            "extras": 0
+          },
+          "lost": {
+            "correct": 0,
+            "correct_id": 0,
+            "own": 0,
+            "own_id": 0,
+            "extras": 0
+          },
+          "shapes": {
+            "full cubes": {},
+            "slabs": {},
+            "stairs": {},
+            "doors and trapdoors": {},
+            "fences and gates": {},
+            "panes and thin blocks": {},
+            "other partial shapes": {},
+            "unresolved": {}
+          }
+        }
+      },
+      "oracle_target_support": {
+        "visible": 768,
+        "output": 806,
+        "correct": 153,
+        "correct_id": 35,
+        "own": 0,
+        "own_id": 0,
+        "extras": 653,
+        "missing": 615,
+        "paired": {
+          "gained": {
+            "correct": 0,
+            "correct_id": 0,
+            "own": 0,
+            "own_id": 0,
+            "extras": 0
+          },
+          "lost": {
+            "correct": 6,
+            "correct_id": 0,
+            "own": 0,
+            "own_id": 0,
+            "extras": 636
+          },
+          "shapes": {
+            "full cubes": {
+              "correct_lost": 6,
+              "extras_lost": 1
+            },
+            "slabs": {},
+            "stairs": {},
+            "doors and trapdoors": {},
+            "fences and gates": {},
+            "panes and thin blocks": {},
+            "other partial shapes": {},
+            "unresolved": {
+              "extras_lost": 635
+            }
+          }
+        }
+      }
+    }
+  },
+  {
+    "id": "quartz-modern-loft-t0-review-afternoon",
+    "scope": "interior",
+    "file": "images/build-quartz-modern-loft-t0-review-afternoon.jpg",
+    "selection": "Most extras removed by the target-support oracle",
+    "witness_sha256": "8cfb495bf26786c5150e3e19e4bdc5fca209de206ef8282959b863ed2a239abf",
+    "rotation": 0,
+    "shift": [
+      33782,
+      79,
+      29
+    ],
+    "arms": {
+      "baseline": {
+        "visible": 193,
+        "output": 1049,
+        "correct": 72,
+        "correct_id": 0,
+        "own": 0,
+        "own_id": 0,
+        "extras": 977,
+        "missing": 121,
+        "paired": {
+          "gained": {
+            "correct": 0,
+            "correct_id": 0,
+            "own": 0,
+            "own_id": 0,
+            "extras": 0
+          },
+          "lost": {
+            "correct": 0,
+            "correct_id": 0,
+            "own": 0,
+            "own_id": 0,
+            "extras": 0
+          },
+          "shapes": {
+            "full cubes": {},
+            "slabs": {},
+            "stairs": {},
+            "doors and trapdoors": {},
+            "fences and gates": {},
+            "panes and thin blocks": {},
+            "other partial shapes": {},
+            "unresolved": {}
+          }
+        }
+      },
+      "source_filter": {
+        "visible": 193,
+        "output": 1049,
+        "correct": 72,
+        "correct_id": 0,
+        "own": 0,
+        "own_id": 0,
+        "extras": 977,
+        "missing": 121,
+        "paired": {
+          "gained": {
+            "correct": 0,
+            "correct_id": 0,
+            "own": 0,
+            "own_id": 0,
+            "extras": 0
+          },
+          "lost": {
+            "correct": 0,
+            "correct_id": 0,
+            "own": 0,
+            "own_id": 0,
+            "extras": 0
+          },
+          "shapes": {
+            "full cubes": {},
+            "slabs": {},
+            "stairs": {},
+            "doors and trapdoors": {},
+            "fences and gates": {},
+            "panes and thin blocks": {},
+            "other partial shapes": {},
+            "unresolved": {}
+          }
+        }
+      },
+      "source_isolated": {
+        "visible": 193,
+        "output": 1049,
+        "correct": 72,
+        "correct_id": 0,
+        "own": 0,
+        "own_id": 0,
+        "extras": 977,
+        "missing": 121,
+        "paired": {
+          "gained": {
+            "correct": 0,
+            "correct_id": 0,
+            "own": 0,
+            "own_id": 0,
+            "extras": 0
+          },
+          "lost": {
+            "correct": 0,
+            "correct_id": 0,
+            "own": 0,
+            "own_id": 0,
+            "extras": 0
+          },
+          "shapes": {
+            "full cubes": {},
+            "slabs": {},
+            "stairs": {},
+            "doors and trapdoors": {},
+            "fences and gates": {},
+            "panes and thin blocks": {},
+            "other partial shapes": {},
+            "unresolved": {}
+          }
+        }
+      },
+      "oracle_target_support": {
+        "visible": 193,
+        "output": 1020,
+        "correct": 72,
+        "correct_id": 0,
+        "own": 0,
+        "own_id": 0,
+        "extras": 948,
+        "missing": 121,
+        "paired": {
+          "gained": {
+            "correct": 0,
+            "correct_id": 0,
+            "own": 0,
+            "own_id": 0,
+            "extras": 0
+          },
+          "lost": {
+            "correct": 0,
+            "correct_id": 0,
+            "own": 0,
+            "own_id": 0,
+            "extras": 29
+          },
+          "shapes": {
+            "full cubes": {},
+            "slabs": {},
+            "stairs": {},
+            "doors and trapdoors": {},
+            "fences and gates": {},
+            "panes and thin blocks": {},
+            "other partial shapes": {},
+            "unresolved": {
+              "extras_lost": 29
+            }
+          }
+        }
+      }
+    }
+  },
+  {
+    "id": "paired-colonnades-01-v1-p0-near-frontal-noon",
+    "scope": "floating",
+    "file": "images/build-paired-colonnades-01-v1-p0-near-frontal-noon.jpg",
+    "selection": "Most extras removed by the target-support oracle",
+    "witness_sha256": "f772f4fb22387b46d1aba8be9cc9627723c9d2e9f30357f7ff443d2cb8fc882e",
+    "rotation": 0,
+    "shift": [
+      5760,
+      151,
+      16
+    ],
+    "arms": {
+      "baseline": {
+        "visible": 143,
+        "output": 803,
+        "correct": 88,
+        "correct_id": 43,
+        "own": 12,
+        "own_id": 8,
+        "extras": 715,
+        "missing": 55,
+        "paired": {
+          "gained": {
+            "correct": 0,
+            "correct_id": 0,
+            "own": 0,
+            "own_id": 0,
+            "extras": 0
+          },
+          "lost": {
+            "correct": 0,
+            "correct_id": 0,
+            "own": 0,
+            "own_id": 0,
+            "extras": 0
+          },
+          "shapes": {
+            "full cubes": {},
+            "slabs": {},
+            "stairs": {},
+            "doors and trapdoors": {},
+            "fences and gates": {},
+            "panes and thin blocks": {},
+            "other partial shapes": {},
+            "unresolved": {}
+          }
+        }
+      },
+      "source_filter": {
+        "visible": 143,
+        "output": 795,
+        "correct": 88,
+        "correct_id": 43,
+        "own": 12,
+        "own_id": 8,
+        "extras": 707,
+        "missing": 55,
+        "paired": {
+          "gained": {
+            "correct": 0,
+            "correct_id": 0,
+            "own": 0,
+            "own_id": 0,
+            "extras": 0
+          },
+          "lost": {
+            "correct": 0,
+            "correct_id": 0,
+            "own": 0,
+            "own_id": 0,
+            "extras": 8
+          },
+          "shapes": {
+            "full cubes": {
+              "extras_lost": 7
+            },
+            "slabs": {},
+            "stairs": {},
+            "doors and trapdoors": {},
+            "fences and gates": {},
+            "panes and thin blocks": {},
+            "other partial shapes": {},
+            "unresolved": {
+              "extras_lost": 1
+            }
+          }
+        }
+      },
+      "source_isolated": {
+        "visible": 143,
+        "output": 802,
+        "correct": 88,
+        "correct_id": 43,
+        "own": 12,
+        "own_id": 8,
+        "extras": 714,
+        "missing": 55,
+        "paired": {
+          "gained": {
+            "correct": 0,
+            "correct_id": 0,
+            "own": 0,
+            "own_id": 0,
+            "extras": 0
+          },
+          "lost": {
+            "correct": 0,
+            "correct_id": 0,
+            "own": 0,
+            "own_id": 0,
+            "extras": 1
+          },
+          "shapes": {
+            "full cubes": {
+              "extras_lost": 1
+            },
+            "slabs": {},
+            "stairs": {},
+            "doors and trapdoors": {},
+            "fences and gates": {},
+            "panes and thin blocks": {},
+            "other partial shapes": {},
+            "unresolved": {}
+          }
+        }
+      },
+      "oracle_target_support": {
+        "visible": 143,
+        "output": 740,
+        "correct": 85,
+        "correct_id": 42,
+        "own": 12,
+        "own_id": 8,
+        "extras": 655,
+        "missing": 58,
+        "paired": {
+          "gained": {
+            "correct": 0,
+            "correct_id": 0,
+            "own": 0,
+            "own_id": 0,
+            "extras": 0
+          },
+          "lost": {
+            "correct": 3,
+            "correct_id": 1,
+            "own": 0,
+            "own_id": 0,
+            "extras": 60
+          },
+          "shapes": {
+            "full cubes": {
+              "correct_lost": 3,
+              "correct_id_lost": 1,
+              "extras_lost": 57
+            },
+            "slabs": {},
+            "stairs": {},
+            "doors and trapdoors": {},
+            "fences and gates": {},
+            "panes and thin blocks": {},
+            "other partial shapes": {},
+            "unresolved": {
+              "extras_lost": 3
+            }
+          }
+        }
+      }
+    }
+  }
+]
