@@ -43,7 +43,7 @@ Accept circles, rough lines, arrows, and notes on a copy of the original screens
 
 During a longer run, the coordinator should send a focused screenshot and question when Jeremy's answer could change the next experiment or resolve a visually ambiguous result. Pause the dependent decision while the answer is pending. Keep active jobs and independent work running. Use the end-of-round review for questions that can wait.
 
-Return routine implementation fixes to a Sol worker. For consequential uncertainty such as a suspected label leak or a change in learning objective, send the specific question and evidence to the coordinator for deeper analysis. Use GPT-6.2 Astra high for that decision if needed. Reuse completed analysis when a later request only needs report generation or publication.
+Return routine implementation fixes to a Sol worker. For consequential uncertainty such as a suspected label leak or a change in learning objective, send the specific question and evidence to the coordinator for deeper analysis. Use GPT-6.3 Astra high for that decision if needed. Reuse completed analysis when a later request only needs report generation or publication.
 
 ## Track experiments
 
