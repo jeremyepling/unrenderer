@@ -19,7 +19,7 @@ The coordinator chooses the experiment, compute budget and acceptance measure. A
 
 ## Execution
 
-On the Windows development machine, pass `D:/MinecraftDatasets/visible-block-training-v1` as `--root` for the full V1 reference. Check for `plan.json` and `frames/` there. The legacy `training-datasets/visible-block-training-v1/full` junction points to the same data. Treat both paths as read-only. If the drive is unavailable, stop and report the missing input. Keep checkpoints and reports in a private run directory. The bootstrap smoke dataset has a separate root.
+The full V1 reference and its legacy junction were removed from the Windows development machine. Treat paths in the V1 runbooks as historical examples. Before a fit or evaluation, verify that the supplied dataset root contains `plan.json` and `frames/` and matches the frozen manifest. Report missing inputs without recreating the dataset or substituting smoke frames.
 
 Delegate each bounded execution job to `training_runner` using GPT-6 Luna with low reasoning. Include the checkout and code revision, command or [pilot runbook](../../../experiments/pilot-01/RUN.md), frozen data split, seed, device, training duration, checkpoint schedule and output directory. Give each run one owner. Use the same worker for dependent scoring and static report generation. If another worker owns the running job, collect its result.
 
