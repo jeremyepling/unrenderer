@@ -19,6 +19,8 @@ The coordinator chooses the experiment, compute budget and acceptance measure. A
 
 ## Execution
 
+On the Windows development machine, pass `D:/MinecraftDatasets/visible-block-training-v1` as `--root` for the full V1 reference. Check for `plan.json` and `frames/` there. The legacy `training-datasets/visible-block-training-v1/full` junction points to the same data. Treat both paths as read-only. If the drive is unavailable, stop and report the missing input. Keep checkpoints and reports in a private run directory. The bootstrap smoke dataset has a separate root.
+
 Delegate each bounded execution job to `training_runner` using GPT-6 Luna with low reasoning. Include the checkout and code revision, command or [pilot runbook](../../../experiments/pilot-01/RUN.md), frozen data split, seed, device, training duration, checkpoint schedule and output directory. Give each run one owner. Use the same worker for dependent scoring and static report generation. If another worker owns the running job, collect its result.
 
 For new fits and supported batched neural inference, prefer an available CUDA GPU. Check CUDA availability in the run's Python environment and check GPU occupancy and free memory before launch. Pass the device explicitly (`python -m training.train` defaults to CPU and accepts `--device cuda`). Honor an explicit device or compute budget. For exact replays, use the recorded device because small numerical differences can change rounded block votes. CPU-only registration and report generation can run alongside an independent fit.
